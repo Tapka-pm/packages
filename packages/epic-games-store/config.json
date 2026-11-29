@@ -1,0 +1,21 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "epic-games-store",
+  "get_version": "get_version.ps1",
+  "versions": {
+    "latest": { "type": "alias", "to": "20260924.1332.57" },
+    "20260924.1332.57": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://epicgames-download1.akamaized.net/Builds/UnrealEngineLauncher/Installers/Windows/EpicInstaller-20.3.3.msi?launcherfilename=EpicInstaller-20.3.3.msi"
+          },
+          "install": { "type": "msi", "uninstall": "uninstall.ps1" },
+          "commands": {}
+        }
+      }
+    }
+  }
+}

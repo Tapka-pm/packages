@@ -7,6 +7,22 @@
     "id",
     "versions"
   ],
+  "if": { "not": { "required": ["get_version"] } },
+  "then": {
+    "properties": {
+      "versions": {
+        "additionalProperties": {
+          "properties": {
+            "architectures": {
+              "additionalProperties": {
+                "properties": { "install": { "properties": { "type": { "const": "portable" } } } }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
   "properties": {
     "$schema": {
       "type": "string",
@@ -14,6 +30,10 @@
     },
     "id": {
       "$ref": "#/$defs/packageId"
+    },
+    "get_version": {
+      "$ref": "#/$defs/scriptPath",
+      "description": "PowerShell script that reports the installed MSI application's version."
     },
     "versions": {
       "type": "object",
@@ -120,6 +140,10 @@
       "pattern": "^(?!.*[. ](?:[/\\\\]|$))[^/\\\\:\"<>|?*\\x00-\\x1f]+(?:[/\\\\][^/\\\\:\"<>|?*\\x00-\\x1f]+)*$",
       "description": "A relative Windows path whose segments do not end in a dot or space."
     },
+    "scriptPath": {
+      "$ref": "#/$defs/relativePath",
+      "pattern": "\\.[pP][sS]1$"
+    },
     "windowsTarget": {
       "type": "object",
       "additionalProperties": false,
@@ -127,16 +151,16 @@
         "install",
         "commands"
       ],
+      "if": { "properties": { "install": { "properties": { "type": { "const": "msi" } } } } },
+      "then": { "properties": { "commands": { "maxProperties": 0 } } },
+      "else": { "properties": { "download": { "anyOf": [{ "required": ["sha256"] }, { "required": ["sha512"] }] } } },
       "properties": {
         "download": {
           "type": "object",
           "description": "Upstream distribution. Draft configurations may omit this field until an artifact is available.",
           "additionalProperties": false,
           "required": ["url"],
-          "oneOf": [
-            { "required": ["sha256"] },
-            { "required": ["sha512"] }
-          ],
+          "not": { "required": ["sha256", "sha512"] },
           "properties": {
             "url": {
               "type": "string",
@@ -162,14 +186,14 @@
           "type": "object",
           "additionalProperties": false,
           "required": ["type"],
-          "anyOf": [
-            { "required": ["script"] },
-            { "required": ["archive"] }
-          ],
+          "if": { "properties": { "type": { "const": "msi" } } },
+          "then": { "not": { "anyOf": [{ "required": ["script"] }, { "required": ["archive"] }] } },
+          "else": { "anyOf": [{ "required": ["script"] }, { "required": ["archive"] }] },
           "properties": {
             "type": {
-              "const": "portable"
+              "enum": ["portable", "msi"]
             },
+            "uninstall": { "$ref": "#/$defs/scriptPath" },
             "script": {
               "$ref": "#/$defs/relativePath",
               "pattern": "\\.[pP][sS]1$",
