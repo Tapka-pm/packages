@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "devspec",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.3.0"
+    },
+    "0.3.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/speclabs/devspec/releases/download/v0.3.0/devspec.exe",
+            "sha256": "9d6fd6e710be7d41cef630e04ca07a9e59412569d22e416c3db3eb9d6a285f5b"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "devspec": "devspec.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "coderadio",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.0"
+    },
+    "0.1.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/P1N2O/coderadio/releases/download/v0.1.0/coderadio-windows-x86_64.exe",
+            "sha256": "a4b01c2422bf50f2f93defec22cccf9b5f7a3971c897796dd8f6e633e37cf3e8"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "coderadio": "coderadio-windows-x86_64.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/P1N2O/coderadio/releases/download/v0.1.0/coderadio-windows-arm64.exe",
+            "sha256": "f0974e0d9b1a09022b59e37328cf74fd12cc3a9791494c650b367a7eb72214ff"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "coderadio": "coderadio-windows-arm64.exe"
+          }
+        }
+      }
+    }
+  }
+}

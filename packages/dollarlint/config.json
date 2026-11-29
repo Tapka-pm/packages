@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "dollarlint",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.29"
+    },
+    "0.1.29": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/dollarlint/dollarlint/releases/download/v0.1.29/dollarlint_0.1.29_windows_amd64.zip",
+            "sha256": "e3cd5bbf6f0ba14b9b89eb152967e7407a2256cf5b62ca35e0ffb46e4ca0e74c"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "dollarlint": "dollarlint.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/dollarlint/dollarlint/releases/download/v0.1.29/dollarlint_0.1.29_windows_arm64.zip",
+            "sha256": "0dd8931713428b29f01b73e2b55aafa98200bc6e74874dc98e7109adb01e51ec"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "dollarlint": "dollarlint.exe"
+          }
+        }
+      }
+    }
+  }
+}

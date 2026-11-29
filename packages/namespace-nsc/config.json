@@ -1,0 +1,46 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "namespace-nsc",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.0.601"
+    },
+    "0.0.601": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://get.namespace.so/packages/nsc/v0.0.601/nsc_0.0.601_windows_amd64.zip",
+            "sha256": "8133157e41916f9423dc08015d5a97fd4bba9139b7c9832aba43a897f20caf35"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "bazel-credential-nsc": "bazel-credential-nsc.exe",
+            "docker-credential-nsc": "docker-credential-nsc.exe",
+            "nsc": "nsc.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://get.namespace.so/packages/nsc/v0.0.601/nsc_0.0.601_windows_arm64.zip",
+            "sha256": "bd2888eae7885efdeb7385ad3abb152d610a26be94cb9f7b9e722d1b3bed4bf0"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "bazel-credential-nsc": "bazel-credential-nsc.exe",
+            "docker-credential-nsc": "docker-credential-nsc.exe",
+            "nsc": "nsc.exe"
+          }
+        }
+      }
+    }
+  }
+}

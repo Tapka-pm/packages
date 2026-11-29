@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "webdav-115drive",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.5"
+    },
+    "0.1.5": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/heartleo/webdav-115drive/releases/download/v0.1.5/webdav-115drive_v0.1.5_windows_amd64.zip",
+            "sha256": "72527e03458745f2aa0b92be8d675b35bb146ec44c1270d469ad35ff42040ab5"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "webdav-115drive": "webdav-115drive.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/heartleo/webdav-115drive/releases/download/v0.1.5/webdav-115drive_v0.1.5_windows_arm64.zip",
+            "sha256": "703c2d06007f8c9c44c1a5e70b75e04e2ceb46c756304ef25ef19ceed8998c61"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "webdav-115drive": "webdav-115drive.exe"
+          }
+        }
+      }
+    }
+  }
+}

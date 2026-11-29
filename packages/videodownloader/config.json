@@ -1,0 +1,28 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "videodownloader",
+  "get_version": "msi.ps1",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.7.3"
+    },
+    "0.7.3": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/askowron/VideoDownloader/releases/download/v0.7.3/VideoDownloader-0.7.3-Setup.msi",
+            "sha256": "89506a884a573918939a39a60a491668acd2eeafa12097f89ee97fa018094dcf"
+          },
+          "install": {
+            "type": "msi",
+            "uninstall": "msi.ps1"
+          },
+          "commands": {}
+        }
+      }
+    }
+  }
+}

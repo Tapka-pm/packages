@@ -1,0 +1,44 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "pythonembeddablepackage-3-14",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "3.14.6"
+    },
+    "3.14.6": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://www.python.org/ftp/python/3.14.6/python-3.14.6-embed-amd64.zip",
+            "sha256": "df901e84a896ff1ee720ad03377e0c8d8c2244fda79808aeeaff6316df1cb75c"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "python": "python.exe",
+            "pythonw": "pythonw.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://www.python.org/ftp/python/3.14.6/python-3.14.6-embed-arm64.zip",
+            "sha256": "0a7e80914709a9f3ebfccdb9d1d02a37e4ddb69bb7f80d6df1a7e95d54af9e58"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "python": "python.exe",
+            "pythonw": "pythonw.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "lnav",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.14.1"
+    },
+    "0.14.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/tstack/lnav/releases/download/v0.14.1/lnav-0.14.1-windows-x86_64.zip",
+            "sha256": "6eacbc1c540837cfef3bc555e985027d91638023462ecc96616c14ef49f521a1"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "lnav": "lnav-0.14.1/bin/lnav.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/tstack/lnav/releases/download/v0.14.1/lnav-0.14.1-windows-arm64.zip",
+            "sha256": "f11331898966ffa44e01dc2b505af518a5c09505f7124f6ae325abe69bccb60b"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "lnav": "lnav-0.14.1/bin/lnav.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "enterprisestateclassify",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.0"
+    },
+    "1.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/microsoft/EnterpriseStateClassify/releases/download/v1.0/EnterpriseStateClassify.exe",
+            "sha256": "667086d3e58280c28248341f9dd09cea3a6933f0d42b822da6cf5b3449a16047"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "enterprisestateclassify": "EnterpriseStateClassify.exe"
+          }
+        }
+      }
+    }
+  }
+}

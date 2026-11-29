@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "docker-agent",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "v1.167.0"
+    },
+    "v1.167.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/docker/docker-agent/releases/download/v1.167.0/docker-agent-windows-amd64.exe",
+            "sha256": "43aa75c4988d6ac7ada0b62671ae8b586237113fa242b775400d45eaace52660"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "docker-agent": "docker-agent-windows-amd64.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/docker/docker-agent/releases/download/v1.167.0/docker-agent-windows-arm64.exe",
+            "sha256": "e113c8495ab8bf0ecae2a80a84660fa06a5a0da2f1d8c877772cda7ad58f2b30"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "docker-agent": "docker-agent-windows-arm64.exe"
+          }
+        }
+      }
+    }
+  }
+}

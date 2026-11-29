@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "resticprofile",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.33.1"
+    },
+    "0.33.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/creativeprojects/resticprofile/releases/download/v0.33.1/resticprofile_0.33.1_windows_amd64.zip",
+            "sha256": "f1b5b313e742e3265f8ed3ca0097fd01b3433e2bed79f2925425f101359aac67"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "resticprofile": "resticprofile.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/creativeprojects/resticprofile/releases/download/v0.33.1/resticprofile_0.33.1_windows_arm64.zip",
+            "sha256": "94127401cfbb7e359017eb53d206d63954927ae12f86f852a94035eaa097eda2"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "resticprofile": "resticprofile.exe"
+          }
+        }
+      }
+    }
+  }
+}

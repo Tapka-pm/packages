@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "oci-to-wsl",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.0.2"
+    },
+    "0.0.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/tg123/oci-to-wsl/releases/download/v0.0.2/oci-to-wsl_windows_x86_64.zip",
+            "sha256": "4e2f5163b882a3365ab6d03365896e70d10b6f8beb6f283e1246357f05e15e1c"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "oci-to-wsl": "oci-to-wsl.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/tg123/oci-to-wsl/releases/download/v0.0.2/oci-to-wsl_windows_arm64.zip",
+            "sha256": "d5899b65db754af23d94ae763ff24d2197cd6aef864939ba62b24592674239dc"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "oci-to-wsl": "oci-to-wsl.exe"
+          }
+        }
+      }
+    }
+  }
+}

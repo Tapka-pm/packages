@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "telltale",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.3.0"
+    },
+    "0.3.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/sanlee-ys/telltale/releases/download/v0.3.0/telltale_0.3.0_windows_amd64.zip",
+            "sha256": "0525c0b4df0ec86510930b92643df03d28a43bd399aa5e08066b85b50c93d8f2"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "telltale": "telltale.exe"
+          }
+        }
+      }
+    }
+  }
+}

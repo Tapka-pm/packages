@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "rsipclient",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.6.2"
+    },
+    "2.6.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/mahirgul/rsipclient/releases/download/v2.6.2/rsipclient-windows-x86_64.exe",
+            "sha256": "f7558df3bd546ecba0b745cc858e8a2ff916a0a8d813ce18b54b316c85355765"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "rsipclient": "rsipclient-windows-x86_64.exe"
+          }
+        }
+      }
+    }
+  }
+}

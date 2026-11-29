@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "tufie",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.3.0"
+    },
+    "0.3.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/kairoaraujo/tufie/releases/download/v0.3.0/tufie_0.3.0_windows_amd64.zip",
+            "sha256": "1f545319705f3d1b72fdba98826a495eeeee94fe89c71ee508c84cebe0f93c34"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "tufie": "tufie.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/kairoaraujo/tufie/releases/download/v0.3.0/tufie_0.3.0_windows_arm64.zip",
+            "sha256": "d31a3714cc4c386d95d68bc701888257e8464d97673dc2562d09fec8e39a6bc1"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "tufie": "tufie.exe"
+          }
+        }
+      }
+    }
+  }
+}

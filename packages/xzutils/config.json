@@ -1,0 +1,32 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "xzutils",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "5.8.4"
+    },
+    "5.8.4": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/tukaani-project/xz/releases/download/v5.8.4/xz-5.8.4-windows.zip",
+            "sha256": "f31af7638391ecf286d48bc8555ce6e131691a1c52a9e44303bce57069e9de56"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "lzmadec": "bin_x86-64/lzmadec.exe",
+            "lzmainfo": "bin_x86-64/lzmainfo.exe",
+            "xz": "bin_x86-64/xz.exe",
+            "xzdec": "bin_x86-64/xzdec.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "xk6",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.5.1"
+    },
+    "1.5.1": {
+      "type": "package",
+      "dependencies": [
+        "go"
+      ],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/grafana/xk6/releases/download/v1.5.1/xk6_1.5.1_windows_amd64.zip",
+            "sha256": "a7b28f277d1ef6f1beb0e0ec8d7bc1e11f9eef7ea27b0e0d1330d223b1a9e6f3"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "xk6": "xk6.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/grafana/xk6/releases/download/v1.5.1/xk6_1.5.1_windows_arm64.zip",
+            "sha256": "91b3a0bfcc630adfc0c2653838114b9c141f540ed3e4f0c3b0293de350894b77"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "xk6": "xk6.exe"
+          }
+        }
+      }
+    }
+  }
+}

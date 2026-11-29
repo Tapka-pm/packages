@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "inkwell",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.5.2"
+    },
+    "1.5.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/4worlds4w-svg/inkwell/releases/download/v1.5.2/inkwell-windows-x64-v1.5.2.zip",
+            "sha256": "6aa670696ec22da09e67d262c61a85e439a2ca470bfa182ac6469c04cfd0d797"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "inkwell": "inkwell.exe"
+          }
+        }
+      }
+    }
+  }
+}

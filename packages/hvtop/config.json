@@ -1,0 +1,30 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "hvtop",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.9.2"
+    },
+    "0.9.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/mazvazzeg/hvtop/releases/download/0.9.2/hvtop-0.9.2-win-x64-portable.zip",
+            "sha256": "9b345b9bc07a313b7e4e82e8c48508783cde2d5be52ac83fa4cf9eb676b6073b"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "hvtop-rdc": "hvtop-rdc.exe",
+            "hvtop": "hvtop.exe"
+          }
+        }
+      }
+    }
+  }
+}

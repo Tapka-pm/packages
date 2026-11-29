@@ -1,0 +1,39 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "libwebp",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.6.0"
+    },
+    "1.6.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://storage.googleapis.com/downloads.webmproject.org/releases/webp/libwebp-1.6.0-windows-x64.zip",
+            "sha256": "48886f506b21f62e4661f0f4cbfca19800897c385128e8902542d29a950c93f1"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "anim_diff": "libwebp-1.6.0-windows-x64/bin/anim_diff.exe",
+            "anim_dump": "libwebp-1.6.0-windows-x64/bin/anim_dump.exe",
+            "cwebp": "libwebp-1.6.0-windows-x64/bin/cwebp.exe",
+            "dwebp": "libwebp-1.6.0-windows-x64/bin/dwebp.exe",
+            "get_disto": "libwebp-1.6.0-windows-x64/bin/get_disto.exe",
+            "gif2webp": "libwebp-1.6.0-windows-x64/bin/gif2webp.exe",
+            "img2webp": "libwebp-1.6.0-windows-x64/bin/img2webp.exe",
+            "vwebp": "libwebp-1.6.0-windows-x64/bin/vwebp.exe",
+            "webp_quality": "libwebp-1.6.0-windows-x64/bin/webp_quality.exe",
+            "webpinfo": "libwebp-1.6.0-windows-x64/bin/webpinfo.exe",
+            "webpmux": "libwebp-1.6.0-windows-x64/bin/webpmux.exe"
+          }
+        }
+      }
+    }
+  }
+}

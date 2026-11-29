@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "cromite",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "153.0.8010.37"
+    },
+    "153.0.8010.37": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/uazo/cromite/releases/download/v153.0.8010.37-11507ac1061b5ea227806f5e84db5a57df6ccf6a/chrome-win.zip",
+            "sha256": "c95d1c679142a421df7de2cab090539ccb4158f69410dc1878735fb8f60e0fab"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "cromite": "chrome-win/chrome.exe"
+          }
+        }
+      }
+    }
+  }
+}

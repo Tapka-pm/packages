@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "mediamtx",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.21.4"
+    },
+    "1.21.4": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/bluenviron/mediamtx/releases/download/v1.21.4/mediamtx_v1.21.4_windows_amd64.zip",
+            "sha256": "835645b2700ffce4d2b6cb04bfa0aadce95335da6dfc0d7c2114e6da585734f8"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "mediamtx": "mediamtx.exe"
+          }
+        }
+      }
+    }
+  }
+}

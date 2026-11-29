@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "miaagent",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.2.3"
+    },
+    "0.2.3": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/mastermach50/mia-agent/releases/download/v0.2.3/mia-agent-windows-x86_64.zip",
+            "sha256": "d4422f57926cc226acc8717afd2eddf19f06a809171ab03a95306cd86477963a"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "mia": "mia.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "simplecontainers",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.3.0"
+    },
+    "0.3.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://files.simplecontainers.app/cli/rel/0.3.0/simplecontainers-cli-0.3.0-windows-amd64.zip",
+            "sha256": "61fb5e1d5b5204e46ca62374bf4d7b6845ca89f61545a6b769b4a9c0edc61222"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "simple": "simple.exe",
+            "simplecontainers": "simplecontainers.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://files.simplecontainers.app/cli/rel/0.3.0/simplecontainers-cli-0.3.0-windows-arm64.zip",
+            "sha256": "4d7b46690129f325333e4332b498f6ef15d30c3798c756ab807af6e4eaae99c6"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "simple": "simple.exe",
+            "simplecontainers": "simplecontainers.exe"
+          }
+        }
+      }
+    }
+  }
+}

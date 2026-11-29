@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "simulide",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.1.0"
+    },
+    "1.1.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://simulide.com/p/fls/SimulIDE_1.1.0-SR2_Win64.zip",
+            "sha256": "8de5a3044ae5c3b756efe1f4f103ad5651c5f11b5a99b4f531070ae3acce2809"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "simulide": "SimulIDE_1.1.0-SR2_Win64/simulide.exe"
+          }
+        }
+      }
+    }
+  }
+}

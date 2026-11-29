@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "gauntletci",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.8.1"
+    },
+    "2.8.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/EricCogen/GauntletCI/releases/download/v2.8.1/gauntletci-win-x64-2.8.1.zip",
+            "sha256": "86a138a25892a7033bdca07d8156a92d34f1b18ad7906ad96e8ba92d4efcad49"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "gauntletci": "gauntletci.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/EricCogen/GauntletCI/releases/download/v2.8.1/gauntletci-win-arm64-2.8.1.zip",
+            "sha256": "c5857786e4314f5b3ae452fea5c9bb095396ac75dbf2bcd76ac5ffaab5d3fbb4"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "gauntletci": "gauntletci.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "orsaysimulator2013",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.6"
+    },
+    "2.6": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://s1.theubusu.xyz/0/simulator/release/RELEASE_simulator_2.6_win.zip",
+            "sha256": "5135fc8396f1fd6e8743f02869823751649fe48819841a672ef45552879eb270"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "orsaysimulator2013": "Simulator.exe"
+          }
+        }
+      }
+    }
+  }
+}

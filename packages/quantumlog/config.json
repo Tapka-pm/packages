@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "quantumlog",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.0"
+    },
+    "0.1.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/janpereira-dev/quantum_log/releases/download/v0.1.0/qlog_0.1.0_windows_amd64.zip",
+            "sha256": "fe408003b65a933f825f4d1e862daa177435ec07ea8a534d8800f2afb4af528f"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "qlog": "qlog.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/janpereira-dev/quantum_log/releases/download/v0.1.0/qlog_0.1.0_windows_arm64.zip",
+            "sha256": "cbed08f3eb61467baf4d0da9b8ec80c4c7f6906597f09e86a78e9f4b466e4a02"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "qlog": "qlog.exe"
+          }
+        }
+      }
+    }
+  }
+}

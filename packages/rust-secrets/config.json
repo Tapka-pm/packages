@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "rust-secrets",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.5.0"
+    },
+    "0.5.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/edenian-prince/rust-secrets/releases/download/v0.5.0/git-find-windows-x86_64.exe",
+            "sha256": "0e0b546884cecaa22201949c760a7629be690c860ada3d24c0e0bd02eea875c7"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "git-find": "git-find-windows-x86_64.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "timer",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.4.6"
+    },
+    "1.4.6": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/caarlos0/timer/releases/download/v1.4.6/timer_windows_amd64.zip",
+            "sha256": "0c204022ecb58b8d5b37f2459c4797c8560eed0b3f43c6bf2bdd8a59d234e030"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "timer": "timer.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/caarlos0/timer/releases/download/v1.4.6/timer_windows_arm64.zip",
+            "sha256": "d99e04f0ee99144331330f862d0576e723b949ff16909d9f8b6e994cd7019f72"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "timer": "timer.exe"
+          }
+        }
+      }
+    }
+  }
+}

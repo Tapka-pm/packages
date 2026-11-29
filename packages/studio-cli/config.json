@@ -1,0 +1,33 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "studio-cli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "25.9.0"
+    },
+    "25.9.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://distro.windriver.com/dist/wrstudio/wrstudio-cli-distro-cd-staged/25.9.0/win64/studio-cli_all.zip",
+            "sha256": "83ba303d1140d4b9beda9547ca1e19a1a957d9673d8465bcbf513719125896cb"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "studio-cli": "studio-cli.exe",
+            "glab": "glab.exe",
+            "mc": "mc.exe",
+            "vault": "vault.exe",
+            "gitlab": "gitlab.exe"
+          }
+        }
+      }
+    }
+  }
+}

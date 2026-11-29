@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "griffinpowermate",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.2.0"
+    },
+    "1.2.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/accolytebyte/griffinpowermate/releases/download/v1.2.0/PowerMate.exe",
+            "sha256": "463d4199f3e71e0d45cc356159574a5c5e7f3de166f548400bdd84da33e20a5b"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "powermate": "PowerMate.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "ramkeeper",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.1.0"
+    },
+    "1.1.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/ashishpatel26/RAMKeeper/releases/download/v1.1.0/RAMKeeper.exe",
+            "sha256": "1c410ba742c4b109031a31bf303a26a8f93123f37e1ab3b2546f2807a30ab680"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "ramkeeper": "RAMKeeper.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "jumpboot",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.0"
+    },
+    "0.1.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/KushChandak/jumpboot/releases/download/v0.1.0/jumpboot.zip",
+            "sha256": "0e66e1f2e8823acc6577b0791e7574b09eb780c871aad28cfe11f239346e38ba"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "jmp": "jmp.exe",
+            "jumpboot": "jumpboot.exe"
+          }
+        }
+      }
+    }
+  }
+}

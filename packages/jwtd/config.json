@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "jwtd",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "5.9.0"
+    },
+    "5.9.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/webcodr/jwtd/releases/download/v5.9.0/jwtd-windows-amd64.zip",
+            "sha256": "87202aae3890b015d6608115237944630392f512feeed5310dedca643dcbd4cd"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "jwtd": "jwtd.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/webcodr/jwtd/releases/download/v5.9.0/jwtd-windows-arm64.zip",
+            "sha256": "24e076d916630dc29dc913c3237ab5d7991ddf6ceee57f7827823b4ee1f1e292"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "jwtd": "jwtd.exe"
+          }
+        }
+      }
+    }
+  }
+}

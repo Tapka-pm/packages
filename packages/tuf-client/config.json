@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "tuf-client",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.0.7"
+    },
+    "0.0.7": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/rdimitrov/tuf-client-cli/releases/download/v0.0.7/tuf-client_0.0.7_windows_amd64.zip",
+            "sha256": "09cffaa312344de74db5355076ae146b1a73a6f54e60e61f085a4d26cac611c7"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "tuf-client": "tuf-client.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/rdimitrov/tuf-client-cli/releases/download/v0.0.7/tuf-client_0.0.7_windows_arm64.zip",
+            "sha256": "2f697c67b284b8d30157ab4c522599ddf228c05edb358cd8aa6ccb0d8ffc8671"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "tuf-client": "tuf-client.exe"
+          }
+        }
+      }
+    }
+  }
+}

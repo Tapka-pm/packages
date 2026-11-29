@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "cryptovault",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "3.0.0"
+    },
+    "3.0.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/tarunharitas/crypto-vault/releases/download/v3.0.0/CryptoVault.exe",
+            "sha256": "7d058a4ff346f63f5e247e75f1c574298bf19eac220784a30155c4f299df48f4"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "cryptovault": "CryptoVault.exe"
+          }
+        }
+      }
+    }
+  }
+}

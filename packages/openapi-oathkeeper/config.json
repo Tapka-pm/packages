@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "openapi-oathkeeper",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.8.1"
+    },
+    "0.8.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/cerberauth/openapi-oathkeeper/releases/download/v0.8.1/openapi-oathkeeper_Windows_x86_64.zip",
+            "sha256": "5a01a0c1ddf476546575399c314a2e2482789b4b6ec6aac05c1840ad45692a8d"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "openapi-oathkeeper": "openapi-oathkeeper.exe"
+          }
+        }
+      }
+    }
+  }
+}

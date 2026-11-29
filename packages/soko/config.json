@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "soko",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.23.0"
+    },
+    "0.23.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/CelikE/soko/releases/download/v0.23.0/soko_0.23.0_windows_amd64.zip",
+            "sha256": "fe4d3494558c9f1ba196d72c7af0594d4b327a8ba42bb30cdb881a62a3ef2805"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "soko": "soko.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/CelikE/soko/releases/download/v0.23.0/soko_0.23.0_windows_arm64.zip",
+            "sha256": "a6dee0e21aa60db8c4f84ebebc01926097a853e3752d1b01cad0eff2b6151525"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "soko": "soko.exe"
+          }
+        }
+      }
+    }
+  }
+}

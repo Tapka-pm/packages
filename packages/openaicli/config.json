@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "openaicli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.58.0"
+    },
+    "1.58.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/openai/openai-cli/releases/download/v1.58.0/openai_1.58.0_windows_amd64.zip",
+            "sha256": "510789b3465ac0f84e84ba1c7167827897e966415e476934387633bfe42fd36e"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "openai": "openai.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/openai/openai-cli/releases/download/v1.58.0/openai_1.58.0_windows_arm64.zip",
+            "sha256": "c8ac0562b20331217d67850c2a1e39190ae8a5e9e967d37a7effea1add674fba"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "openai": "openai.exe"
+          }
+        }
+      }
+    }
+  }
+}

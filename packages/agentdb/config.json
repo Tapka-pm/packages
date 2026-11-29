@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "agentdb",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.7.0"
+    },
+    "0.7.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/hvrcharon1/agentdb/releases/download/v0.7.0/agentdb-x86_64-pc-windows-msvc.zip",
+            "sha256": "9da26783c8cc2b42a0b4bd9c20ca44df9489a57205ad83a5cd4c33418b8d1fcf"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "agentdb": "agentdb.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "pat",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.2.0"
+    },
+    "0.2.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/scottmckendry/pat/releases/download/v0.2.0/pat_Windows_x86_64.zip",
+            "sha256": "41b84a0b220a0c47e827c2dd9c67e10f3b8964ad212f9dc5406a95251338626f"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "pat": "pat.exe"
+          }
+        }
+      }
+    }
+  }
+}

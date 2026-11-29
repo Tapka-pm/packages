@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "aws-iam-authenticator",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.7.24"
+    },
+    "0.7.24": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/kubernetes-sigs/aws-iam-authenticator/releases/download/v0.7.24/aws-iam-authenticator_0.7.24_windows_amd64.exe",
+            "sha256": "eb35cf2c8d87a1dce3ee3de49c84c4ac26b5d8c930e20eaf812f62800da955fa"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "aws-iam-authenticator": "aws-iam-authenticator_0.7.24_windows_amd64.exe"
+          }
+        }
+      }
+    }
+  }
+}

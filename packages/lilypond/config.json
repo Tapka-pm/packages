@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "lilypond",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.24.4"
+    },
+    "2.24.4": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://gitlab.com/lilypond/lilypond/-/releases/v2.24.4/downloads/lilypond-2.24.4-mingw-x86_64.zip",
+            "sha256": "e238f5a33ebde7466fe03d0fbcaa155a44536ca582951972482e0b00ceb0fbf1"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "lilypond": "lilypond-2.24.4/bin/lilypond.exe"
+          }
+        }
+      }
+    }
+  }
+}

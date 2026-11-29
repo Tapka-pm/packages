@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "ntfs2btrfs",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "20260810"
+    },
+    "20260810": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/maharmstone/ntfs2btrfs/releases/download/20260810/ntfs2btrfs-20260810.zip",
+            "sha256": "97663e3d4c84104d1b844b97b386149aa7b00ac6f500f4998fac09480ea5dfd2"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "ntfs2btrfs": "ntfs2btrfs.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "mapillarytools",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.15.2"
+    },
+    "0.15.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/mapillary/mapillary_tools/releases/download/v0.15.2/mapillary_tools-0.15.2-win-64bit.exe",
+            "sha256": "ce1a6d45d0c269bef601871f28fced6e6863b07a1db87a88d1a3f236f5c59941"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "mapillary_tools": "mapillary_tools-0.15.2-win-64bit.exe"
+          }
+        }
+      }
+    }
+  }
+}

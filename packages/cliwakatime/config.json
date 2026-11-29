@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "cliwakatime",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.28.4"
+    },
+    "2.28.4": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/wakatime/wakatime-cli/releases/download/v2.28.4/wakatime-cli-windows-amd64.zip",
+            "sha256": "76f90160dd5268f3b74be2aa75323c9387e79db0874cae71269d1d74c88dd661"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "wakatime-cli": "wakatime-cli-windows-amd64.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/wakatime/wakatime-cli/releases/download/v2.28.4/wakatime-cli-windows-arm64.zip",
+            "sha256": "d3d1d6df9383160fa7a95b592890d60bc39098e1dd72344609729dcb0ab18454"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "wakatime-cli": "wakatime-cli-windows-arm64.exe"
+          }
+        }
+      }
+    }
+  }
+}

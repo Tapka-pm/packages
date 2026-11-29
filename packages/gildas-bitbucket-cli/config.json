@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "gildas-bitbucket-cli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.18.7"
+    },
+    "0.18.7": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/gildas/bitbucket-cli/releases/download/v0.18.7/bitbucket-cli-0.18.7-windows-amd64.zip",
+            "sha256": "1f562f5c74676f536d77010062d6274aa6caeb1e01d2f394a712554bbaee42d6"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "bb": "bb.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/gildas/bitbucket-cli/releases/download/v0.18.7/bitbucket-cli-0.18.7-windows-arm64.zip",
+            "sha256": "cf8fb96449270d9e9059ce61bd0f48608b8b3d5de68004b7f3d3d77885d39994"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "bb": "bb.exe"
+          }
+        }
+      }
+    }
+  }
+}

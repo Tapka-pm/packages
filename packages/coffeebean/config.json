@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "coffeebean",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "6.0"
+    },
+    "6.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/PolarGoose/CoffeeBean/releases/download/v6.0/CoffeeBean.zip",
+            "sha256": "9c3e745a649cf07f08a3ec1f21adc10a8c01c1d15a7217baf4213a6c1be7bc1c"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "coffeebean": "CoffeeBean.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/PolarGoose/CoffeeBean/releases/download/v6.0/CoffeeBean.zip",
+            "sha256": "9c3e745a649cf07f08a3ec1f21adc10a8c01c1d15a7217baf4213a6c1be7bc1c"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "coffeebean": "CoffeeBean.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "rdbcpp",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.0.2"
+    },
+    "1.0.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Snesnopic/rdbcpp/releases/download/v1.0.2/rdbcpp-windows-x64.zip",
+            "sha256": "6aa7386e110650b7522aa2831c881c7019fef931e3a9fc8443acfb286529f8bc"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "rdbcpp": "Release/rdbcpp.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/Snesnopic/rdbcpp/releases/download/v1.0.2/rdbcpp-windows-arm64.zip",
+            "sha256": "2a59c289eacf98d5a150488b673b907905ed1ffe4f52f7df0490e1a50be80dcb"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "rdbcpp": "Release/rdbcpp.exe"
+          }
+        }
+      }
+    }
+  }
+}

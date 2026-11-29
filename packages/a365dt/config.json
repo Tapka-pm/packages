@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "a365dt",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.6.1"
+    },
+    "0.6.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Gridness/a365dt/releases/download/v0.6.1/a365dt-v0.6.1-x86_64-pc-windows-msvc.zip",
+            "sha256": "13700e62b068230113a21bbf2eb87779da6a8cb9711c698a5e2100f9dedb5811"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "a365dt": "a365dt.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/Gridness/a365dt/releases/download/v0.6.1/a365dt-v0.6.1-aarch64-pc-windows-msvc.zip",
+            "sha256": "0602fcab686998551d6dccf42abd6c0eebe53d6d97f9f2a166287ea72ac90b40"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "a365dt": "a365dt.exe"
+          }
+        }
+      }
+    }
+  }
+}

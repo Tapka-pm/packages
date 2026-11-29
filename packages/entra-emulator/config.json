@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "entra-emulator",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.9.0"
+    },
+    "0.9.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/calvinchengx/entra-emulator/releases/download/v0.9.0/entra-emulator_0.9.0_windows_amd64.zip",
+            "sha256": "cc28f5cf8f1bfd2c2fe3b952a0b94f9c442ed89adc43f69661d59f5ce7784539"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "entra-emulator": "entra-emulator.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/calvinchengx/entra-emulator/releases/download/v0.9.0/entra-emulator_0.9.0_windows_arm64.zip",
+            "sha256": "a6a0cffa22b12fcf9c17a3437272675082bceb207cd1db679144220dfe842ae7"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "entra-emulator": "entra-emulator.exe"
+          }
+        }
+      }
+    }
+  }
+}

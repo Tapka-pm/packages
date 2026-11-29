@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "troublescout",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.18.6"
+    },
+    "1.18.6": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/sasler/TroubleScout/releases/download/v1.18.6/TroubleScout-v1.18.6-win-x64.zip",
+            "sha256": "7cd501b22e46c9e6f80020246c301f6e6910bb10c63923a2b4ab7c0d4f2850ef"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "troublescout": "TroubleScout.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/sasler/TroubleScout/releases/download/v1.18.6/TroubleScout-v1.18.6-win-arm64.zip",
+            "sha256": "5b6e921ab6741c3ac31374bb72a04d7fd475a8d81dc43a24ecef4e72d590a95f"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "troublescout": "TroubleScout.exe"
+          }
+        }
+      }
+    }
+  }
+}

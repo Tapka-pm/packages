@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "ibkr-etaxstatement",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.4.1"
+    },
+    "0.4.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/jvonscheidt/ibkr-etaxstatement/releases/download/v0.4.1/ibkr-etaxstatement.exe",
+            "sha256": "ed6a9ebe0a3bb6c44f276d30dd3281f691d34318db8f57f38727eaa9eec0827f"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "ibkr-etaxstatement": "ibkr-etaxstatement.exe"
+          }
+        }
+      }
+    }
+  }
+}

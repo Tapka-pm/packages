@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "journeytothecenterofhawkthorne",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.1.0"
+    },
+    "1.1.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/hawkthorne/hawkthorne-journey/releases/download/v1.1.0/hawkthorne-win64.zip",
+            "sha256": "b7ae74f21cdb0c9849469a99f1f43d778f5d6343884fe1d4af5c55519abf763f"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "hawkthorne": "build/win64/hawkthorne.exe"
+          }
+        }
+      }
+    }
+  }
+}

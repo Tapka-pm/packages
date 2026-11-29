@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "go-cqhttp",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.2.0"
+    },
+    "1.2.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Mrs4s/go-cqhttp/releases/download/v1.2.0/go-cqhttp_windows_amd64.exe",
+            "sha256": "27cb2a6e1474eb999d8164af7b4e931edc6f3f62af4fd39419578145abe1b465"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "go-cqhttp_windows_amd64": "go-cqhttp_windows_amd64.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/Mrs4s/go-cqhttp/releases/download/v1.2.0/go-cqhttp_windows_amd64.exe",
+            "sha256": "27cb2a6e1474eb999d8164af7b4e931edc6f3f62af4fd39419578145abe1b465"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "go-cqhttp_windows_amd64": "go-cqhttp_windows_amd64.exe"
+          }
+        }
+      }
+    }
+  }
+}

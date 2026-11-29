@@ -1,0 +1,28 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "continuity",
+  "get_version": "msi.ps1",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.4.13"
+    },
+    "0.4.13": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/jatoran/continuity/releases/download/v0.4.13/continuity-0.4.13-setup.msi",
+            "sha256": "63a96f2f3c1f31271c671373a2bf1a362e343235160802496c54b3407ef19905"
+          },
+          "install": {
+            "type": "msi",
+            "uninstall": "msi.ps1"
+          },
+          "commands": {}
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "oxyon",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.6.0"
+    },
+    "1.6.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Promethyxx/oxyon/releases/download/1.6.0/Oxyon_Win_X64.exe",
+            "sha256": "5ef916238ccfd0551281f7d855ef62d686a4a4c515a2c5783107daaa7fc8251b"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "oxyon": "Oxyon_Win_X64.exe"
+          }
+        }
+      }
+    }
+  }
+}

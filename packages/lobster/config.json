@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "lobster",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2026.9"
+    },
+    "2026.9": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/aardappel/lobster/releases/download/v2026.9/lobster_windows_release.zip",
+            "sha256": "4d01ee653765fc70d257479caa5abeca7f4dbeda2af4a72598141754baf2b13b"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "lobster": "bin/lobster.exe"
+          }
+        }
+      }
+    }
+  }
+}

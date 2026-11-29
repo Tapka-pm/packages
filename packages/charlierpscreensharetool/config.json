@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "charlierpscreensharetool",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "4.0.1"
+    },
+    "4.0.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Leo-Galli/ScreenShareTool/releases/download/v4.0.1/ScreenShareTool-v4.0.1-GUI-x64.zip",
+            "sha256": "e56556f6a90c4ecf4a95155c69c541e873384bfaa1e8a035cff2f2c66015ba59"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "sstool": "sstool.exe"
+          }
+        }
+      }
+    }
+  }
+}

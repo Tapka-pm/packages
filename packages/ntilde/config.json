@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "ntilde",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.11.0"
+    },
+    "0.11.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/benyblack/ntilde/releases/download/v0.11.0/ntilde-win-x64-v0.11.0.zip",
+            "sha256": "a11280706d4b8d248d706ee18ad30d6c2f59ca75ceec4fde422c23b0177d761e"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "ntilde": "Ntilde.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "hubble",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.12.0"
+    },
+    "0.12.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/nebula-it/hubble/releases/download/v0.12.0/hubble-amd64.exe",
+            "sha256": "c5170b1ab444a06aa1238f21038bf6b9f3bfb396c3275f4c7f339bb19c91d0d8"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "hubble": "hubble-amd64.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/nebula-it/hubble/releases/download/v0.12.0/hubble-arm64.exe",
+            "sha256": "943e7ef5b1d7531e3fdcff8cd7e4aa2c58f8f5f804ebfa43ee1a009fb67b35dc"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "hubble": "hubble-arm64.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "tinywiibackupmanager",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "6.2.0"
+    },
+    "6.2.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/mq1/TinyWiiBackupManager/releases/download/v6.2.0/TinyWiiBackupManager-v6.2.0-windows-x64.exe",
+            "sha256": "4068fcfe3de2a6e9ee9b18e48c1f2518482de804a51008f3b2c13e6386f408d6"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "tinywiibackupmanager-v6.2.0-windows-x64": "TinyWiiBackupManager-v6.2.0-windows-x64.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/mq1/TinyWiiBackupManager/releases/download/v6.2.0/TinyWiiBackupManager-v6.2.0-windows-arm64.exe",
+            "sha256": "0536217407e731b3147af7aa5f6a5ab3b0b06ed5e8499742a622f23c996159f3"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "tinywiibackupmanager-v6.2.0-windows-arm64": "TinyWiiBackupManager-v6.2.0-windows-arm64.exe"
+          }
+        }
+      }
+    }
+  }
+}

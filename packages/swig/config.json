@@ -1,0 +1,30 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "swig",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "4.5.1"
+    },
+    "4.5.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://prdownloads.sourceforge.net/swig/swigwin-4.5.1.zip",
+            "sha256": "6a8662c063ba4d1e72beaecef24da4af3d631d73ffdde958fb42aa50fdefb962"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "ccache-swig": "swigwin-4.5.1/CCache/ccache-swig.exe",
+            "swig": "swigwin-4.5.1/swig.exe"
+          }
+        }
+      }
+    }
+  }
+}

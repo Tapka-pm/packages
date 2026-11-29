@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "dust3d",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.0.0-rc.9"
+    },
+    "1.0.0-rc.9": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/huxingyi/dust3d/releases/download/1.0.0-rc.9/dust3d-1.0.0-rc.9.zip",
+            "sha256": "16a9912e59e889822b40e116bbdae070a93d5f2896c3456dc10b102ef4c356e2"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "dust3d": "dust3d.exe"
+          }
+        }
+      }
+    }
+  }
+}

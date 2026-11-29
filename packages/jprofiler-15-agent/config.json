@@ -1,0 +1,31 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "jprofiler-15-agent",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "15.0.4"
+    },
+    "15.0.4": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://download.ej-technologies.com/jprofiler/jprofiler_agent_windows-x64_15_0_4.zip",
+            "sha256": "8d348d560db1db68fa47b51b8d29a0635090cf87b0d4ccd62a051cc7957b0334"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "jpcontroller": "jprofiler15/bin/jpcontroller.exe",
+            "jpdump": "jprofiler15/bin/jpdump.exe",
+            "jpenable": "jprofiler15/bin/jpenable.exe"
+          }
+        }
+      }
+    }
+  }
+}

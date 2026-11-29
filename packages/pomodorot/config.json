@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "pomodorot",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.13.3"
+    },
+    "0.13.3": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/mlm-games/pomodorot/releases/download/0.13.3/pomodorot.exe",
+            "sha256": "d6bb8a8842eaa11dd0c6d3e7986773ea759e24507c1b9824b12409a5a29c3467"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "pomodorot": "pomodorot.exe"
+          }
+        }
+      }
+    }
+  }
+}

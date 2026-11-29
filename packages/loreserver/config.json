@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "loreserver",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.14.0"
+    },
+    "0.14.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/EpicGames/lore/releases/download/v0.14.0/loreserver-v0.14.0-x86_64-pc-windows-msvc.zip",
+            "sha256": "118b9db157d85a34c5988c4d475cacc7dab50f7cef8b547ecf4c6cdb808db22f"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "loreserver": "loreserver.exe"
+          }
+        }
+      }
+    }
+  }
+}

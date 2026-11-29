@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "syncthingctl",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.1.9"
+    },
+    "2.1.9": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Martchus/syncthingtray/releases/download/v2.1.9/syncthingctl-2.1.9-x86_64-w64-mingw32.exe.zip",
+            "sha256": "c5bdd7e284d91642d61e0b4b3022759dfc63e33f5737eb7cbddcc40e334aa201"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "syncthingctl": "syncthingctl.exe"
+          }
+        }
+      }
+    }
+  }
+}

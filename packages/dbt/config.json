@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "dbt",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.0.13"
+    },
+    "2.0.13": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://public.cdn.getdbt.com/fs/cli/fs-v2.0.13-x86_64-pc-windows-msvc.zip",
+            "sha256": "a9968e4c27403b4a682904cc990ef0ed673e3d64a3ac43c2e3066b86ce8cd390"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "dbt": "dbt.exe"
+          }
+        }
+      }
+    }
+  }
+}

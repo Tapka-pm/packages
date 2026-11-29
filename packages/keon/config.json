@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "keon",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.67"
+    },
+    "0.1.67": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://kisenon.com/dl/v0.1.67/keon-win-x64.exe",
+            "sha256": "728e021d48b194ee78e32f655604e7f0cce4bbb389229e7a0af525ad5250e82a"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "keon": "keon-win-x64.exe"
+          }
+        }
+      }
+    }
+  }
+}

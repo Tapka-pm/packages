@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "bws",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.1.0"
+    },
+    "2.1.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/bitwarden/sdk-sm/releases/download/bws-v2.1.0/bws-x86_64-pc-windows-msvc-2.1.0.zip",
+            "sha256": "8d6f2b51beb6f992b5b1de8b85a98bdf18de74096b724d17fa06219fc23f2bd5"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "bws": "bws.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/bitwarden/sdk-sm/releases/download/bws-v2.1.0/bws-aarch64-pc-windows-msvc-2.1.0.zip",
+            "sha256": "ba18adeb5d123481211c47c4e4d0ad6d81a6b0139150704785542fdee542e583"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "bws": "bws.exe"
+          }
+        }
+      }
+    }
+  }
+}

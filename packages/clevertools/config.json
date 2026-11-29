@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "clevertools",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "5.5.0"
+    },
+    "5.5.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://clever-tools.clever-cloud.com/releases/5.5.0/clever-tools-5.5.0_win.zip",
+            "sha256": "7a169ec39ee6b7b7a518924f27de1208d9c40fba20fe215faa900d315851d688"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "clever": "clever-tools-5.5.0_win/clever.exe"
+          }
+        }
+      }
+    }
+  }
+}

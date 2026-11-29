@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "endstatecli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.32.1"
+    },
+    "2.32.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Artexis10/endstate/releases/download/v2.32.1/endstate.exe",
+            "sha256": "5c28c53417f03c2c199f06924d1c99e36a04f7bfadae61feb7919d288260b8f4"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "endstate": "endstate.exe"
+          }
+        }
+      }
+    }
+  }
+}

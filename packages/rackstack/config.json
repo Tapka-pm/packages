@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "rackstack",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.123.1"
+    },
+    "1.123.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/TheAbider/RackStack/releases/download/v1.123.1/RackStack.exe",
+            "sha256": "65559381cc4e7104cd48d13debc329523b06da3c7821f5f4a2ae767b0dfc4749"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "rackstack": "RackStack.exe"
+          }
+        }
+      }
+    }
+  }
+}

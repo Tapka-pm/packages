@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "stratos",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.0.23"
+    },
+    "0.0.23": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/sebastienrousseau/stratos/releases/download/v0.0.23/stratos-win-x64.exe",
+            "sha256": "3b4a8c48b9eaed84dbf14b129c345d3fb1a12dd0c2cbcadf432c7f12f6d84020"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "stratos": "stratos-win-x64.exe"
+          }
+        }
+      }
+    }
+  }
+}

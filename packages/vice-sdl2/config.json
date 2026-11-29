@@ -1,0 +1,41 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "vice-sdl2",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "3.10"
+    },
+    "3.10": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/VICE-Team/svn-mirror/releases/download/3.10.0/SDL2VICE-3.10-win64.zip",
+            "sha256": "dfa7e0223ea1357bae988b5c88b332c3b8f80dc3c7a2b51233f50bab5263dca5"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "c1541": "SDL2VICE-3.10-win64/c1541.exe",
+            "cartconv": "SDL2VICE-3.10-win64/cartconv.exe",
+            "petcat": "SDL2VICE-3.10-win64/petcat.exe",
+            "vsid": "SDL2VICE-3.10-win64/vsid.exe",
+            "x128": "SDL2VICE-3.10-win64/x128.exe",
+            "x64dtv": "SDL2VICE-3.10-win64/x64dtv.exe",
+            "x64sc": "SDL2VICE-3.10-win64/x64sc.exe",
+            "xcbm2": "SDL2VICE-3.10-win64/xcbm2.exe",
+            "xcbm5x0": "SDL2VICE-3.10-win64/xcbm5x0.exe",
+            "xpet": "SDL2VICE-3.10-win64/xpet.exe",
+            "xplus4": "SDL2VICE-3.10-win64/xplus4.exe",
+            "xscpu64": "SDL2VICE-3.10-win64/xscpu64.exe",
+            "xvic": "SDL2VICE-3.10-win64/xvic.exe"
+          }
+        }
+      }
+    }
+  }
+}

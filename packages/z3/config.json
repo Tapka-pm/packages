@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "z3",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "5.1.0"
+    },
+    "5.1.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Z3Prover/z3/releases/download/z3-5.1.0/z3-5.1.0-x64-win.zip",
+            "sha256": "6ff368eaa2f9dc18acf244e736a074df877026bfc83abede6f327ebb95680535"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "z3": "z3-5.1.0-x64-win/bin/z3.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/Z3Prover/z3/releases/download/z3-5.1.0/z3-5.1.0-arm64-win.zip",
+            "sha256": "82a21c5526ef47df895f43734aaea163caf92ce772502235817bcfc8daadcb40"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "z3": "z3-5.1.0-arm64-win/bin/z3.exe"
+          }
+        }
+      }
+    }
+  }
+}

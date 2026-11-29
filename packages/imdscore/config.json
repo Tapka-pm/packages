@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "imdscore",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.3-2025.09.03"
+    },
+    "2.3-2025.09.03": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/sashaOM231190/IMDSCore/releases/download/Beta-v2.3-2025.09.03_Windows/IMDSCore-Win_v2.3-2025.09.03.zip",
+            "sha256": "f4d3ec5d0d4d35bd542898d77e71aa2b01be073b58a3842189bdce953def4896"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "imdscore": "IMDSCore-Win_v2.3-2025.09.03/IMDSCore.exe"
+          }
+        }
+      }
+    }
+  }
+}

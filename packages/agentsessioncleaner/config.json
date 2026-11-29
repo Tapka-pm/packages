@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "agentsessioncleaner",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.8.1"
+    },
+    "0.8.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/haowang02/agent-session-cleaner/releases/download/v0.8.1/agent-session-cleaner-windows-x86_64.zip",
+            "sha256": "de082459b31044905549d97c7b1d94f3f7b53ded51de97bd10842b1eb1e775d5"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "agent-session-cleaner": "agent-session-cleaner.exe"
+          }
+        }
+      }
+    }
+  }
+}

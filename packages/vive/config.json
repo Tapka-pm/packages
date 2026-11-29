@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "vive",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.3.4"
+    },
+    "0.3.4": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "arm64": {
+          "download": {
+            "url": "https://github.com/thebookisclosed/ViVe/releases/download/v0.3.4/ViVeTool-v0.3.4-SnapdragonArm64.zip",
+            "sha256": "30ad9a4912686355bfce60e1d7bef608735475b7e2160d67418eed8f5e3ba8c7"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "vivetool": "ViVeTool.exe"
+          }
+        }
+      }
+    }
+  }
+}

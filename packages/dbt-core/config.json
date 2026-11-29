@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "dbt-core",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.0.11"
+    },
+    "2.0.11": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/dbt-labs/dbt-core/releases/download/v2.0.11/dbt-core-2.0.11-x86_64-pc-windows-msvc.zip",
+            "sha256": "34e5455264913b5e1453b9a05f1c3fa580ce63d8ec2613a0fcdc487f2e524bcf"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "dbt": "dbt-core-2.0.11-x86_64-pc-windows-msvc/dbt.exe"
+          }
+        }
+      }
+    }
+  }
+}

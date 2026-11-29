@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "hoppy",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.10.0"
+    },
+    "0.10.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/ractive/hoppy/releases/download/v0.10.0/hoppy-v0.10.0-x86_64-pc-windows-msvc.zip",
+            "sha256": "65db49142a60a78dc7f2493d92ee2d156f38a49cff3670b2c69ebe0f21c58dd1"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "hoppy": "hoppy.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/ractive/hoppy/releases/download/v0.10.0/hoppy-v0.10.0-aarch64-pc-windows-msvc.zip",
+            "sha256": "f0b7879f0263d9f4619c5ffc621ab903008d464e25e95dafec50f65b6dbd79b4"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "hoppy": "hoppy.exe"
+          }
+        }
+      }
+    }
+  }
+}

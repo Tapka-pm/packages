@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "mdns-tui-browser",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.11.1"
+    },
+    "1.11.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/hrzlgnm/mdns-tui-browser/releases/download/v1.11.1/mdns-tui-browser-v1.11.1-Windows-x86_64.zip",
+            "sha256": "0132ed9be366d44551126abcf56e3c08f06dda46f77bbb2d3c5f02246a79e8b5"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "mdns-tui-browser": "mdns-tui-browser-v1.11.1-Windows-x86_64/mdns-tui-browser.exe"
+          }
+        }
+      }
+    }
+  }
+}

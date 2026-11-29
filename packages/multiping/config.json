@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "multiping",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.0.0-beta.1"
+    },
+    "1.0.0-beta.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Mehuge/MultiPing/releases/download/v1.0.0-beta.1/MultiPing.exe",
+            "sha256": "65824a913f7d4212e0e58f9d198a170892696e55972f6e6ed02f01e16f39a9d4"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "multiping": "MultiPing.exe"
+          }
+        }
+      }
+    }
+  }
+}

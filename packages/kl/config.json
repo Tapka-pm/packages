@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "kl",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.9.1"
+    },
+    "0.9.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/robinovitch61/kl/releases/download/v0.9.1/kl_0.9.1_Windows_x86_64.zip",
+            "sha256": "72460ca9341d4bdae147562146c2b7986b06feaa1f2a2cac4d3ac54511a2e926"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "kl": "kl.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/robinovitch61/kl/releases/download/v0.9.1/kl_0.9.1_Windows_arm64.zip",
+            "sha256": "aefcbf8dc5b9201181339d0743d0a14518554ca5ba1de7ddcb3ac6ff8c646733"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "kl": "kl.exe"
+          }
+        }
+      }
+    }
+  }
+}

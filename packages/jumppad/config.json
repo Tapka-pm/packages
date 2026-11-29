@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "jumppad",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.30.0"
+    },
+    "0.30.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/jumppad-labs/jumppad/releases/download/0.30.0/jumppad_0.30.0_windows_x86_64.zip",
+            "sha256": "b0a3206805766b9a4925509b66629c8f86c47cfc8cd4173f3dd4cd8da7009769"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "jumppad": "jumppad.exe"
+          }
+        }
+      }
+    }
+  }
+}

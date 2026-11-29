@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "cin",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.6"
+    },
+    "0.1.6": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/kado-so/cin/releases/download/v0.1.6/cin_0.1.6_windows_amd64.zip",
+            "sha256": "13192a81b34d470d59cca98d53a5b3c788ea0dce6304cb203687d80ae18ffef5"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "cin": "cin.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/kado-so/cin/releases/download/v0.1.6/cin_0.1.6_windows_arm64.zip",
+            "sha256": "7186b34a6e74f9a60ace18a4c23fea6bff5974cad70c3591814cf32b2b4a5316"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "cin": "cin.exe"
+          }
+        }
+      }
+    }
+  }
+}

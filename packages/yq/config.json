@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "yq",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "4.54.3"
+    },
+    "4.54.3": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/mikefarah/yq/releases/download/v4.54.3/yq_windows_amd64.exe",
+            "sha256": "066ea0a09a282e47588ec1e1867280ff5ede458f7183617a2d99012e4e34f18a"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "yq": "yq_windows_amd64.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/mikefarah/yq/releases/download/v4.54.3/yq_windows_arm64.exe",
+            "sha256": "a0c37ad85f4dafdabeaaf46127e408356fd480b7096e3a41e5dede2f3e46080d"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "yq": "yq_windows_arm64.exe"
+          }
+        }
+      }
+    }
+  }
+}

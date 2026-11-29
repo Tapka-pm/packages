@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "zizmor",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.33.1"
+    },
+    "1.33.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/zizmorcore/zizmor/releases/download/v1.33.1/zizmor-x86_64-pc-windows-msvc.zip",
+            "sha256": "f02ebeedf651da468b4de19d31f0609050af74e11be41dc46d82e355cf44f68b"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "zizmor": "zizmor.exe"
+          }
+        }
+      }
+    }
+  }
+}

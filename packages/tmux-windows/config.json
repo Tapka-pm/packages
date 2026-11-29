@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "tmux-windows",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "3.6a-win32.7"
+    },
+    "3.6a-win32.7": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/arndawg/tmux-windows/releases/download/v3.6a-win32.7/tmux-windows-v3.6a-win32.7.zip",
+            "sha256": "8ac011c4d124084b6c159fe7a8d16557bb1e04a944e80c158c4352c2c0906460"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "tmux": "tmux.exe"
+          }
+        }
+      }
+    }
+  }
+}

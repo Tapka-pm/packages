@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "bluetoothdevicepairing",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "13.0"
+    },
+    "13.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/PolarGoose/BluetoothDevicePairing/releases/download/v13.0/BluetoothDevicePairing.zip",
+            "sha256": "48c95aa3f04175845e3c6bfc6f3a1495002a9fd8078bd254a38317a76ce2a80b"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "bluetoothdevicepairing": "BluetoothDevicePairing.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/PolarGoose/BluetoothDevicePairing/releases/download/v13.0/BluetoothDevicePairing.zip",
+            "sha256": "48c95aa3f04175845e3c6bfc6f3a1495002a9fd8078bd254a38317a76ce2a80b"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "bluetoothdevicepairing": "BluetoothDevicePairing.exe"
+          }
+        }
+      }
+    }
+  }
+}

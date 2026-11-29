@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "console2svg",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.10.2"
+    },
+    "0.10.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/arika0093/console2svg/releases/download/v0.10.2/console2svg-win-x64.zip",
+            "sha256": "ec63eed9b7bb10feb05184994251450bef645f5d2af6d2454362da38588ae864"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "console2svg": "console2svg.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/arika0093/console2svg/releases/download/v0.10.2/console2svg-win-arm64.zip",
+            "sha256": "afe9d5451fb3bb801008e4afd450eaadea85c3cedac8ea2506d9256f49435ca4"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "console2svg": "console2svg.exe"
+          }
+        }
+      }
+    }
+  }
+}

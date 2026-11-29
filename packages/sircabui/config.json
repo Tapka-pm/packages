@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "sircabui",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2025.1.110"
+    },
+    "2025.1.110": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/massimopaganigh/SirCab/releases/download/2025.1.110/SirCab.UI_fat.zip",
+            "sha256": "e177fa1cfa61766593b8823e4f81d0baebcef870975664e7c3b81797d6400cb7"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "sircabui": "SirCab.exe"
+          }
+        }
+      }
+    }
+  }
+}

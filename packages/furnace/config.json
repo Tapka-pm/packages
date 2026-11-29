@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "furnace",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.6.8.3"
+    },
+    "0.6.8.3": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/tildearrow/furnace/releases/download/v0.6.8.3/furnace-0.6.8.3-win64.zip",
+            "sha256": "040c30cb522c9446d76bf2f17995c8ad3f21b34e4984b4cca6db8e2a9bf0fd87"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "furnace": "furnace.exe"
+          }
+        }
+      }
+    }
+  }
+}

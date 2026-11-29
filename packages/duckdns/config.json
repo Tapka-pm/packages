@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "duckdns",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.2b"
+    },
+    "2.2b": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/XWolfOverride/DuckDNS/releases/download/2.2b/DuckDNS.zip",
+            "sha256": "0992f6e32fa1f36ff00634581a0ab6c8305478bad61f458d003c5079c5e5f211"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "duckdns": "DuckDNS.exe"
+          }
+        }
+      }
+    }
+  }
+}

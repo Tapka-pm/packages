@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "jnizm-hashcalc",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.0.2"
+    },
+    "1.0.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/jNizM/HashCalc/releases/download/v1.0.2/HashCalc.exe",
+            "sha256": "2626305cc1b06b5c1ef13ef0fd9e44964e7370fad31dbbb6afa58fbdf1883c54"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "jnizmhashcalc": "HashCalc.exe"
+          }
+        }
+      }
+    }
+  }
+}

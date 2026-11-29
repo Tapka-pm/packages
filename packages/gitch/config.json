@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "gitch",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.3.0"
+    },
+    "2.3.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/orzazade/gitch/releases/download/v2.3.0/gitch_2.3.0_windows_amd64.zip",
+            "sha256": "c987ecb876357aa3e16f2ea15000a5d1a88731f7c16b1dc2ce6ecc02d9a8bb0e"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "gitch": "gitch.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/orzazade/gitch/releases/download/v2.3.0/gitch_2.3.0_windows_arm64.zip",
+            "sha256": "c5b5f038fb9247e8a42763ad625b58a238e1ebffdb2ea9c70f20daf30cddb43c"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "gitch": "gitch.exe"
+          }
+        }
+      }
+    }
+  }
+}

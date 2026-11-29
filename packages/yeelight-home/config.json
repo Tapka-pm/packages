@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "yeelight-home",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.29"
+    },
+    "0.1.29": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Yeelight/yeelight-home/releases/download/v0.1.29/yeelight-home-windows-amd64.zip",
+            "sha256": "011541246815ba395223481a0197d6a25f41991081e586275b39fc8e9438b8ce"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "yeelight-home": "yeelight-home.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/Yeelight/yeelight-home/releases/download/v0.1.29/yeelight-home-windows-arm64.zip",
+            "sha256": "175bb5ba040f376d991b231f24db91449d8db51e9542ab8ef469cfeb22289c44"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "yeelight-home": "yeelight-home.exe"
+          }
+        }
+      }
+    }
+  }
+}

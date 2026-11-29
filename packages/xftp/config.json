@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "xftp",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.12.2"
+    },
+    "1.12.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/excelano/xfiles/releases/download/v1.12.2/xftp_1.12.2_windows_amd64.zip",
+            "sha256": "5e394769317ea444183bcbea6676ca8f0a335747365cc5ad3690429526a5be93"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "xftp": "xftp.exe"
+          }
+        }
+      }
+    }
+  }
+}

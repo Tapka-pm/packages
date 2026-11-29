@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "filesremote",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.13"
+    },
+    "1.13": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/allanrbo/filesremote/releases/download/v1.13/filesremote-1.13-Windows-x86_64-static.zip",
+            "sha256": "32b9cf574994d50ad67c6e53ad38dffeaf0029dd59a2b7672ade8692412fe23f"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "filesremote": "filesremote-1.13-Windows-x86_64-static/filesremote.exe"
+          }
+        }
+      }
+    }
+  }
+}

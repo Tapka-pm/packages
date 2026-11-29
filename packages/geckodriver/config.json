@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "geckodriver",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.37.1"
+    },
+    "0.37.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/mozilla/geckodriver/releases/download/v0.37.1/geckodriver-v0.37.1-win64.zip",
+            "sha256": "dfed9315abe8d2fbc1b6161a2ee8002452e79cf05ee92fdc653a4e26bc35edd8"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "geckodriver": "geckodriver.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/mozilla/geckodriver/releases/download/v0.37.1/geckodriver-v0.37.1-win-aarch64.zip",
+            "sha256": "30889cca635b794b327a59664ac9657bc338e62e1c66d01e40a8c422ff524057"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "geckodriver": "geckodriver.exe"
+          }
+        }
+      }
+    }
+  }
+}

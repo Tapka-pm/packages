@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "lilypond-unstable",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.25.22"
+    },
+    "2.25.22": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://gitlab.com/lilypond/lilypond/-/releases/v2.25.22/downloads/lilypond-2.25.22-mingw-x86_64.zip",
+            "sha256": "8cd5faebf0fbcc1b3d205fac32e1e244a845c1fb372f7354b3a4e8d0964a2763"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "lilypond": "lilypond-2.25.22/bin/lilypond.exe"
+          }
+        }
+      }
+    }
+  }
+}

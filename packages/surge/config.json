@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "surge",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.13.0"
+    },
+    "0.13.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/SurgeDM/Surge/releases/download/v0.13.0/Surge_0.13.0_windows_amd64.zip",
+            "sha256": "72b6f9265f95b97bb392b872cb2dd4e61b416e78303be68eeb7dbd8b1e19b0a6"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "surge": "surge.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/SurgeDM/Surge/releases/download/v0.13.0/Surge_0.13.0_windows_arm64.zip",
+            "sha256": "ae9c14b99366d178234e779490ea44cbdc46f8a9cbc45d49eb910488ffeb6526"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "surge": "surge.exe"
+          }
+        }
+      }
+    }
+  }
+}

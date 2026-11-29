@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "dbxcli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "3.8.3"
+    },
+    "3.8.3": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/dropbox/dbxcli/releases/download/v3.8.3/dbxcli_3.8.3_windows_amd64.zip",
+            "sha256": "09dce7867d6a70dc7888a19478985bff3c3817a5a4e7b0174353eda98df68a35"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "dbxcli": "dbxcli_3.8.3_windows_amd64/dbxcli.exe"
+          }
+        }
+      }
+    }
+  }
+}

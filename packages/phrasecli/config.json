@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "phrasecli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.76.0"
+    },
+    "2.76.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/phrase/phrase-cli/releases/download/2.76.0/phrase_windows_amd64.exe",
+            "sha256": "f176b306ee27538e1333fbe99f0de28da3c430bb77b17c4f87aadd09037fe96b"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "phrase": "phrase_windows_amd64.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "md2html",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.0.0"
+    },
+    "1.0.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/ScorpioNov2/md2html/releases/download/v1.0.0/md2html.zip",
+            "sha256": "6f7ac4a2a6a84e0afad89cb7c625931a163402d022c71109ff15eca83c14f950"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "md2html": "md2html.exe"
+          }
+        }
+      }
+    }
+  }
+}

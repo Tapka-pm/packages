@@ -1,0 +1,31 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "devincli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "3000.15.14"
+    },
+    "3000.15.14": {
+      "type": "package",
+      "dependencies": [
+        "git"
+      ],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://static.devin.ai/cli/3000.15.14/devin-3000.15.14-x86_64-pc-windows.zip",
+            "sha256": "7cee2a258d9043a66c84d7f1613418b40d6b0a7a7ea5dc4a20f83fd0a30f5ddf"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "devin": "bin/devin.exe"
+          }
+        }
+      }
+    }
+  }
+}

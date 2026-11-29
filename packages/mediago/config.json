@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "mediago",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.3.0"
+    },
+    "0.3.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Sophomoresty/mediago/releases/download/v0.3.0/mediago_0.3.0_windows_amd64.zip",
+            "sha256": "2d88d1741815382d6fc79cf1aeaadd261ae4ba9f3d44a56f9efa1f8d3379e98c"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "mediago": "mediago.exe"
+          }
+        }
+      }
+    }
+  }
+}

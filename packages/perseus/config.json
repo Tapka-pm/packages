@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "perseus",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.24.0"
+    },
+    "0.24.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/CrowdStrike/perseus/releases/download/v0.24.0/perseus_windows_amd64.zip",
+            "sha256": "48ffe59cdf63b69237325bd2cfc8ab959b55a751dd6b61fbb3ae33fad4de57d3"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "perseus": "perseus.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/CrowdStrike/perseus/releases/download/v0.24.0/perseus_windows_arm64.zip",
+            "sha256": "d2d0c7ffa1c23e321d701ad723630ad732e80d7791ddae2e070d54f9f0f4d22b"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "perseus": "perseus.exe"
+          }
+        }
+      }
+    }
+  }
+}

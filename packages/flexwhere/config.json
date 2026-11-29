@@ -1,0 +1,28 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "flexwhere",
+  "get_version": "msi.ps1",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "3.5.0"
+    },
+    "3.5.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://s3.eu-central-1.amazonaws.com/releases.flexwhere.net/Flexwhere+for+Desktop+3.5.msi",
+            "sha256": "50786b5d742a5f90ede3790e8a47153eaf3137cf1c6b3dc9e786ba3363d0ef70"
+          },
+          "install": {
+            "type": "msi",
+            "uninstall": "msi.ps1"
+          },
+          "commands": {}
+        }
+      }
+    }
+  }
+}

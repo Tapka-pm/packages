@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "latui",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.5.0"
+    },
+    "0.5.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/khanhtd36/latui/releases/download/v0.5.0/latui_0.5.0_windows_x86_64.zip",
+            "sha256": "6ff43f5d9d161478b4ded02d8a48fa49368a3a26a2acee732dcb331a42b86ce9"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "latui": "latui.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/khanhtd36/latui/releases/download/v0.5.0/latui_0.5.0_windows_arm64.zip",
+            "sha256": "f31e06bc22d8fbeba5e4814e7028505e99918b09b5f17272eae331be717605ff"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "latui": "latui.exe"
+          }
+        }
+      }
+    }
+  }
+}

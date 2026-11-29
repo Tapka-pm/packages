@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "mid",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.4"
+    },
+    "0.1.4": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/mresanto/mid/releases/download/v0.1.4/mid_msvc.exe",
+            "sha256": "1e35319bae6b18635da8f0515fb126cde08656a13c8d73979bff3d60ad703618"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "mid": "mid_msvc.exe"
+          }
+        }
+      }
+    }
+  }
+}

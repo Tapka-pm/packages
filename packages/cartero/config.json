@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "cartero",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "26.0"
+    },
+    "26.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/danirod/cartero/releases/download/v26.0/cartero-26.0-windows-x64.zip",
+            "sha256": "90aa3b4c5e68cf50b4d270ce9df209af36abf44846f671ebba4556d50e76d543"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "cartero": "bin/cartero.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/danirod/cartero/releases/download/v26.0/cartero-26.0-windows-arm64.zip",
+            "sha256": "876f43a9b8b79051f7cc2a9a86dab8353ffccbe5c20c1abbcdb94e774fca9e9a"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "cartero": "bin/cartero.exe"
+          }
+        }
+      }
+    }
+  }
+}

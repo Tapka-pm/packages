@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "chisel",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.0.1"
+    },
+    "2.0.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Snesnopic/chisel/releases/download/v2.0.1/chsl-windows-x64.zip",
+            "sha256": "3a361ae60f2abc6c6e7d534fe20dd6a6e0eeb18dad5d57858a595dbb68a7e1f5"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "chsl": "chsl.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/Snesnopic/chisel/releases/download/v2.0.1/chsl-windows-arm64.zip",
+            "sha256": "1d6121a18c853ecbea99afcb49b2a946849e751c32566fa189ff4903e4b3fdce"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "chsl": "chsl.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "devolutions-cli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2026.3.3.0"
+    },
+    "2026.3.3.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://cdn.devolutions.net/download/devo-cli-win-x64-2026.3.3.0.zip",
+            "sha256": "d25d564c9e5655b53044981b9091eca748aecad1dc7168a5ca40536695e47cef"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "devo": "devo.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://cdn.devolutions.net/download/devo-cli-win-arm64-2026.3.3.0.zip",
+            "sha256": "7c35e74465e5a43f30b43d5045c0d8ee04b5e68a61fc2661ed75035a6461a819"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "devo": "devo.exe"
+          }
+        }
+      }
+    }
+  }
+}

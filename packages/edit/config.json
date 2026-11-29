@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "edit",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.0.0"
+    },
+    "2.0.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/microsoft/edit/releases/download/v2.0.0/edit-2.0.0-x86_64-windows.zip",
+            "sha256": "97b8f2c667faea8f211af5f9c879602949164911d74d16f540bbe31ad46c14cb"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "edit": "edit-2.0.0-x86_64-windows/edit.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/microsoft/edit/releases/download/v2.0.0/edit-2.0.0-aarch64-windows.zip",
+            "sha256": "074012a4fa080391407d4e9963d3463cd24da007729f915490362e48061d2488"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "edit": "edit-2.0.0-aarch64-windows/edit.exe"
+          }
+        }
+      }
+    }
+  }
+}

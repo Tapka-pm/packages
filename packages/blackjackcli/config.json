@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "blackjackcli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.2.1"
+    },
+    "1.2.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Porzeraklon/blackjack/releases/download/1.2.1/BlackJackCLI-win-x64.zip",
+            "sha256": "6d9003882ac9c6edac79451ab1e7f19bf5a4cabcceb125ee2f101e205f77f07c"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "blackjack": "blackjack.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "go-p2ptunnel",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.2.39"
+    },
+    "0.2.39": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/chenjia404/go-p2ptunnel/releases/download/v0.2.39/go-p2ptunnel_0.2.39_windows_amd64.zip",
+            "sha256": "c5880d1336cd1766e7aa7f1f4501609bbe207ff57c30136efbbb6658b0503997"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "go-p2ptunnel": "go-p2ptunnel.exe"
+          }
+        }
+      }
+    }
+  }
+}

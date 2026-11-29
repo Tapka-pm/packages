@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "modbreeze",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.4.0"
+    },
+    "0.4.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Mr1cecream/Modbreeze/releases/download/v0.4.0/modbreeze-windows-x86_64.zip",
+            "sha256": "cce645cf1fc39942925d30718d6f57615d98175b435c4a5407640f1931e668e4"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "modbreeze": "modbreeze.exe"
+          }
+        }
+      }
+    }
+  }
+}

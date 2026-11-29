@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "shellexec",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.5.1"
+    },
+    "1.5.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Dave-Lowndes/ShellExec/releases/download/V1.5.1.0/ShellExec.zip",
+            "sha256": "fde0d6a8544892d5988d7c61858067aaaf5ea0266b948af57afd642866a37f45"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "shellexec": "ShellExec.exe"
+          }
+        }
+      }
+    }
+  }
+}

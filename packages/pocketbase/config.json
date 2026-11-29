@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "pocketbase",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.40.6"
+    },
+    "0.40.6": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/pocketbase/pocketbase/releases/download/v0.40.6/pocketbase_0.40.6_windows_amd64.zip",
+            "sha256": "33a2a1d255cadded77346fc7f5de37dca21ba4bad0d9cae0235a50b3b703d6d9"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "pocketbase": "pocketbase.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/pocketbase/pocketbase/releases/download/v0.40.6/pocketbase_0.40.6_windows_arm64.zip",
+            "sha256": "7ca50a72b768965f0da194b907d2a1e8865e614cdbebb27fa64ca7ff1d7f5182"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "pocketbase": "pocketbase.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "evexicli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.0.2"
+    },
+    "0.0.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/evexi/evexi-cli/releases/download/v0.0.2/evexi-cli_Windows_x86_64.zip",
+            "sha256": "b9374ae9f7a9fd91ac35a31bd574c42f7b4ab1fad51b78659200b0414bf21962"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "evexi": "evexi.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/evexi/evexi-cli/releases/download/v0.0.2/evexi-cli_Windows_arm64.zip",
+            "sha256": "abcef0b289f0458ab49b9425c2fe4d08bdf5b9a4338ba654aa1d2c78399af25a"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "evexi": "evexi.exe"
+          }
+        }
+      }
+    }
+  }
+}

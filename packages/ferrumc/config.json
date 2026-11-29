@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "ferrumc",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.3.0"
+    },
+    "0.3.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Ferrum-Language/Ferrum/releases/download/v0.3.0/ferrumc-v0.3.0-windows-x86_64-bundled.zip",
+            "sha256": "3de71fdefa0f282096497cb965d2fc7723a0cdf80d3a0ff1af295626fc5f3473"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "ferrumc": "ferrumc.exe"
+          }
+        }
+      }
+    }
+  }
+}

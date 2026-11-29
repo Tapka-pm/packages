@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "onessh",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.22"
+    },
+    "0.1.22": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Lynricsy/OneSSH/releases/download/v0.1.22/onessh_0.1.22_windows_amd64.zip",
+            "sha256": "8a1932b9802765ae570e686baee203e9fa0694376c6ff23f40a74b9623e9b57f"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "onessh": "onessh.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/Lynricsy/OneSSH/releases/download/v0.1.22/onessh_0.1.22_windows_arm64.zip",
+            "sha256": "f1a92258e2e22d4bbe1c282e01a25ce1d969c69e4242f900a7bfc59459f5a664"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "onessh": "onessh.exe"
+          }
+        }
+      }
+    }
+  }
+}

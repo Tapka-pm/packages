@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "cubby",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.1.0"
+    },
+    "1.1.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/becaring/cubby/releases/download/v1.1.0/Cubby-1.1.0-win-x64.zip",
+            "sha256": "82c054c152b3e9953359aa26ae67f2a73efad038b426208bb98f248cbefeb907"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "cubby": "Cubby-1.1.0-win-x64/Cubby.exe"
+          }
+        }
+      }
+    }
+  }
+}

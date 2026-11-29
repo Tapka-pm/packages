@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "gitflow-helper",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.7.0"
+    },
+    "0.7.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/novaemx/gitflow-helper/releases/download/v0.7.0/gitflow-0.7.0-windows-amd64.zip",
+            "sha256": "0828d6289206b7a8f576a2f018fe9ba23dffcf8b8ae408298c5505a78e415c66"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "gitflow": "gitflow.exe"
+          }
+        }
+      }
+    }
+  }
+}

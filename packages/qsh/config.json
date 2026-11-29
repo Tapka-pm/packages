@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "qsh",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.2.0"
+    },
+    "0.2.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/allenbijo/QuickSSH-terminal/releases/download/v0.2.0/qsh_windows_amd64.zip",
+            "sha256": "380b41393aad2b9af095ff91efab168445ae0975af7341a40ef13baf4ce3389c"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "qsh": "qsh.exe"
+          }
+        }
+      }
+    }
+  }
+}

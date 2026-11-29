@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "clewdr",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.13.8"
+    },
+    "0.13.8": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Xerxes-2/clewdr/releases/download/v0.13.8/clewdr-windows-x86_64.zip",
+            "sha256": "2c76e85657bb7f810eb40832125eb9b843dfdb09084fb33f8307ccbe8838e1f0"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "clewdr": "clewdr.exe"
+          }
+        }
+      }
+    }
+  }
+}

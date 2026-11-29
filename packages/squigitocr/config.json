@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "squigitocr",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.0"
+    },
+    "0.1.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/squigit-org/squigit/releases/download/ocr-v0.1.0/squigit-ocr-win-x64.zip",
+            "sha256": "c4f9938278db81148004f312734ab799215cc9e51d54eb09e29eb20d6da31890"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "squigit-ocr": "squigit-ocr.exe"
+          }
+        }
+      }
+    }
+  }
+}

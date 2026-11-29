@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "inputtip",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "3.6.12"
+    },
+    "3.6.12": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/abgox/InputTip/releases/download/v3.6.12/InputTip.exe",
+            "sha256": "e76ada5283466aae303d7a43989790dacd5ba5bb74bdfb2e9706a75927c6bdf4"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "inputtip": "InputTip.exe"
+          }
+        }
+      }
+    }
+  }
+}

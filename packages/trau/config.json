@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "trau",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.39.0"
+    },
+    "2.39.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/RomkaLTU/trau/releases/download/v2.39.0/trau_2.39.0_windows_amd64.zip",
+            "sha256": "0c2dfa9bd35c6a2b6a9e3a083f0374f2f7236a67bcdc5527cfc348c33ea0773d"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "trau": "trau.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/RomkaLTU/trau/releases/download/v2.39.0/trau_2.39.0_windows_arm64.zip",
+            "sha256": "5532ed6fbe0d4d119f42534d2ce28b0039b97cebddab802958debb36bb341206"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "trau": "trau.exe"
+          }
+        }
+      }
+    }
+  }
+}

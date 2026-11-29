@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "lfr-cli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "3.3.1"
+    },
+    "3.3.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/lgdd/lfr-cli/releases/download/v3.3.1/lfr-cli_3.3.1_windows_amd64.exe",
+            "sha256": "82d1b11b8f77fb3253f140d6f0ae2f4437775e62137274c9cd073a02a55b4bb6"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "lfr": "lfr-cli_3.3.1_windows_amd64.exe"
+          }
+        }
+      }
+    }
+  }
+}

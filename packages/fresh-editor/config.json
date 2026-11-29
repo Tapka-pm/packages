@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "fresh-editor",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.5.9"
+    },
+    "0.5.9": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/sinelaw/fresh/releases/download/v0.5.9/fresh-editor-x86_64-pc-windows-msvc.zip",
+            "sha256": "dbc6b71e493e187694b527245361e3e1b56e2d2459f7354b758b49199688c685"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "fresh": "fresh.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/sinelaw/fresh/releases/download/v0.5.9/fresh-editor-aarch64-pc-windows-msvc.zip",
+            "sha256": "5f463993f1d106886df23eed52689626da4b91f6ba25d915e0d2ee6cffc301bb"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "fresh": "fresh.exe"
+          }
+        }
+      }
+    }
+  }
+}

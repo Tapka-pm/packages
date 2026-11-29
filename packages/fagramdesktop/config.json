@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "fagramdesktop",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.1.10"
+    },
+    "1.1.10": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/FajoX1/fagramdesktop/releases/download/v1.1.10/FAgram_x64_portable.zip",
+            "sha256": "79902a9fae1ed55f1481743d8e7fdc577b34cef6b590ffdbb5013903cdddd152"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "fagram": "FAgram.exe"
+          }
+        }
+      }
+    }
+  }
+}

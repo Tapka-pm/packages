@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "infaux",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.2.0"
+    },
+    "1.2.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/TalviFox/inFaux/releases/download/1.2.0/inFaux.exe",
+            "sha256": "e8f987a7ad090d3db8f5f52e9ab34bd24ae20ad2a3ef89cb5093bbb9a2734ca3"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "infaux": "inFaux.exe"
+          }
+        }
+      }
+    }
+  }
+}

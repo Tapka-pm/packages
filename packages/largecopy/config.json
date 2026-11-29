@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "largecopy",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "3.0.16"
+    },
+    "3.0.16": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/yoogie27/largecopy/releases/download/v3.0.16/largecopy.exe",
+            "sha256": "37886c8e20f030583636eab538608124370dac8f8849ee2bd799c7094dc026f1"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "largecopy": "largecopy.exe"
+          }
+        }
+      }
+    }
+  }
+}

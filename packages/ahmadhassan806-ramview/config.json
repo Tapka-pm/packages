@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "ahmadhassan806-ramview",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.0.3"
+    },
+    "1.0.3": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Ahmadhassan806/RAMView/releases/download/v1.0.3/RAMView.zip",
+            "sha256": "9ee6a973209ca20338d6bd13aed0a137fb938698ff0a11b25c5e2dbaf0241773"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "ramview": "RAMView.App.exe"
+          }
+        }
+      }
+    }
+  }
+}

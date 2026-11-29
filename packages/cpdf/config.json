@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "cpdf",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.9"
+    },
+    "2.9": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/coherentgraphics/cpdf-binaries/raw/refs/tags/v2.9/Windows64bit/cpdf.exe",
+            "sha256": "8b049818bf64421d80c14a1cd1680ebba98dc184ed5a0f84670d93cdad27f71c"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "cpdf": "cpdf.exe"
+          }
+        }
+      }
+    }
+  }
+}

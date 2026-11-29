@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "snappydriverinstallerorigin",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.0.8.891"
+    },
+    "2.0.8.891": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://www.glenn.delahoy.com/downloads/sdio/SDIO_2.0.8.891.zip",
+            "sha256": "96f48d84d97ebda6e60fd67c45eaf388ae7d3b3db8e171d3c5d7e5381065ba89"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "sdio": "SDIO_x64_R891.exe"
+          }
+        }
+      }
+    }
+  }
+}

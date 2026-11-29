@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "coreos-ignition",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.28.0"
+    },
+    "2.28.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/coreos/ignition/releases/download/v2.28.0/ignition-validate-x86_64-pc-windows-gnu.exe",
+            "sha256": "1da3cfb86b0d05aee27682d9c25eb791013d6a3444ece8bac75d14451aba48f9"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "ignition": "ignition-validate-x86_64-pc-windows-gnu.exe"
+          }
+        }
+      }
+    }
+  }
+}

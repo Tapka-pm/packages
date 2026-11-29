@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "vsrecent",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.6.0"
+    },
+    "0.6.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/calebrob6/vsrecent/releases/download/v0.6.0/vsrecent-win-x64.exe",
+            "sha256": "27a9c44373276a779dcd4db020972401b6ff8f8a1786c7419f77a85bf4baa096"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "vsrecent": "vsrecent-win-x64.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/calebrob6/vsrecent/releases/download/v0.6.0/vsrecent-win-arm64.exe",
+            "sha256": "6209f392d9654cc4b7c1507fdb7a2f19e1382c9f72ea4f9549a8991948c2a305"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "vsrecent": "vsrecent-win-arm64.exe"
+          }
+        }
+      }
+    }
+  }
+}

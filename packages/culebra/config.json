@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "culebra",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.8.0"
+    },
+    "0.8.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/yhirose/culebra/releases/download/v0.8.0/culebra-windows-x64.zip",
+            "sha256": "9c04d2367daf0e737c96fc67f723e1ae8a2e2a45c2bd806533a72f32885755e5"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "culebra": "culebra-v0.8.0-windows-x64/culebra.exe"
+          }
+        }
+      }
+    }
+  }
+}

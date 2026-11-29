@@ -1,0 +1,44 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "mindersec-minder",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.4.0"
+    },
+    "0.4.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/mindersec/minder/releases/download/v0.4.0/minder_0.4.0_windows_amd64.zip",
+            "sha256": "51a95d3c0201d9fdea4888a6afe143ba25acc183507c5650a1efdc9da5d3ca9b"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "minder": "minder.exe",
+            "mindev": "mindev.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/mindersec/minder/releases/download/v0.4.0/minder_0.4.0_windows_arm64.zip",
+            "sha256": "1d12d5cd3a49792b57521022ac3a2ec69ef9aaf4ba9d5d06e1ccdb92a5b1d5bc"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "minder": "minder.exe",
+            "mindev": "mindev.exe"
+          }
+        }
+      }
+    }
+  }
+}

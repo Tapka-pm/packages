@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "pixelorama",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.2.3"
+    },
+    "1.2.3": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Orama-Interactive/Pixelorama/releases/download/v1.2.3/Pixelorama-Windows-64bit.zip",
+            "sha256": "942e38288b818ef44e0c834691a00a521f811739af523a2cfdc09aae58753646"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "pixelorama": "Pixelorama-Windows-64bit/Pixelorama.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "llgo-mingw",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.0.8"
+    },
+    "1.0.8": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/xgo-dev/llgo/releases/download/v1.0.8/llgo1.0.8.windows-amd64-mingw.zip",
+            "sha256": "f540b52c04d0b3116cee10b9b7fc17942a12ed111801c5458324cd8734b7c308"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "llgo": "bin/llgo.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/xgo-dev/llgo/releases/download/v1.0.8/llgo1.0.8.windows-arm64-mingw.zip",
+            "sha256": "03dd94cecb791f3067762f003c7dc967104c672225155bcd1ff55a390b2aaaac"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "llgo": "bin/llgo.exe"
+          }
+        }
+      }
+    }
+  }
+}

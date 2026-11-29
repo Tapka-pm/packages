@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "modpack",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.0.4"
+    },
+    "1.0.4": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/ehshit/ehmodpack/releases/download/v1.0.4/ehmodpack-windows-x86_64.zip",
+            "sha256": "a6abcc7bbd6e9e0c9509ba8263e0b992b5f1193a62b9f20f88a5489dd10664c4"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "ehmodpack": "ehmodpack.exe"
+          }
+        }
+      }
+    }
+  }
+}

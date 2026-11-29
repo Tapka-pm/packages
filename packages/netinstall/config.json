@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "netinstall",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "7.25.2"
+    },
+    "7.25.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://download.mikrotik.com/routeros/7.25.2/netinstall64-7.25.2.zip",
+            "sha256": "fa3e0e8aaeef8863453de6dfebe1e541118a4aa5d1ab028ad82c2637f0e6614d"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "netinstall": "netinstall64.exe"
+          }
+        }
+      }
+    }
+  }
+}

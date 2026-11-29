@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "haus",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.12.1"
+    },
+    "0.12.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/kevinboss/haus/releases/download/v0.12.1/haus.exe",
+            "sha256": "192ad916aeaf148679a3f75637157cc174e5be45e3d18b697206e55ae21e9d87"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "haus": "haus.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "ame2",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "20251011"
+    },
+    "20251011": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/KinectToVR/AME2/releases/download/ame2-latest/AME2-20251011-WINDOWS.zip",
+            "sha256": "a536d8352e67a4f4b4c6759bf5aaff5dd16826de3cd38dbc371531861ad53c6c"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "ame2": "Amethyst.Desktop.exe"
+          }
+        }
+      }
+    }
+  }
+}

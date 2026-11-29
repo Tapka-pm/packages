@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "tailcat",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.8.0"
+    },
+    "0.8.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/tailscale/tailcat/releases/download/v0.8.0/tailcat_0.8.0_windows_amd64.zip",
+            "sha256": "55d8c33f474fb2ecac31bc433ab9d713844e2bf80605737b1de9448ada747243"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "tailcat": "tailcat.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/tailscale/tailcat/releases/download/v0.8.0/tailcat_0.8.0_windows_arm64.zip",
+            "sha256": "1bb88a250ba02a12b4d07cdd372cb8465991ef7dc85f2af1b5b3f649956344eb"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "tailcat": "tailcat.exe"
+          }
+        }
+      }
+    }
+  }
+}

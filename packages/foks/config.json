@@ -1,0 +1,30 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "foks",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.9"
+    },
+    "0.1.9": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/foks-proj/go-foks/releases/download/v0.1.9/foks-v0.1.9-win-winget-amd64.zip",
+            "sha256": "caa90e043008a9d521237880c0388d3af6a9ef9f1f8fc1f4f494e8c61c17150c"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "foks": "foks.exe",
+            "git-remote-foks": "git-remote-foks.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "gitpin",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.2.3"
+    },
+    "1.2.3": {
+      "type": "package",
+      "dependencies": [
+        "git"
+      ],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/zhangtony239/GitPin/releases/download/v1.2.3/git-pin-v1.2.3-windows-x86_64.zip",
+            "sha256": "647339b39afc4fce2b059f25d7c0d033afc075ede5972d85786c3a4eb3692171"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "git-pin": "git-pin-v1.2.3-windows-x86_64/git-pin.exe",
+            "git-unpin": "git-pin-v1.2.3-windows-x86_64/git-unpin.exe"
+          }
+        }
+      }
+    }
+  }
+}

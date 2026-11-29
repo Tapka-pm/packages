@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "eyesandears",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.7"
+    },
+    "2.7": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Fedi-Must/EyesAndEars/releases/download/v2.7/EyesAndEars-2.7-x64.exe",
+            "sha256": "486c03f79a291546941c280ba2247df7ff21b6919537c6e3f79e21a16ba47221"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "eyesandears": "EyesAndEars-2.7-x64.exe"
+          }
+        }
+      }
+    }
+  }
+}

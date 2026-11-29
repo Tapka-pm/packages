@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "ghchinoy-a2acli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.3.0"
+    },
+    "2.3.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/ghchinoy/a2acli/releases/download/v2.3.0/a2acli_Windows_x86_64.zip",
+            "sha256": "24c7290dee74b54f43b4edcc0afbc8f68bb41e0ee72a2e6cc44b0e02d94d44f5"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "a2acli": "a2acli.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/ghchinoy/a2acli/releases/download/v2.3.0/a2acli_Windows_arm64.zip",
+            "sha256": "f0fe1c9f4c290a0fbfd1761f6be9794070634b69831b0e07b02faf2a12f62394"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "a2acli": "a2acli.exe"
+          }
+        }
+      }
+    }
+  }
+}

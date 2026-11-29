@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "instruqt-cli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2470-2b00637"
+    },
+    "2470-2b00637": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/instruqt/cli/releases/download/2470-2b00637/instruqt-windows-amd64.zip",
+            "sha256": "ffbc34098cf10d18df0ab46374c58479bd6d430e066ce4ce6170e12558fd1b01"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "instruqt": "instruqt.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/instruqt/cli/releases/download/2470-2b00637/instruqt-windows-arm64.zip",
+            "sha256": "696f79c29a604870b5c6f0275cefd1edd24312d06bbe3fc0bfd5732bb654d3ff"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "instruqt": "instruqt.exe"
+          }
+        }
+      }
+    }
+  }
+}

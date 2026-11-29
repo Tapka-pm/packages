@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "port",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "3.0.3"
+    },
+    "3.0.3": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/kevinboss/port/releases/download/v3.0.3/port.exe",
+            "sha256": "85826daa4d2b448dbda1ac97b7113454a9318a0f0d57451a648558dc88663970"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "port": "port.exe"
+          }
+        }
+      }
+    }
+  }
+}

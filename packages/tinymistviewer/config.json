@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "tinymistviewer",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.15.12"
+    },
+    "0.15.12": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Myriad-Dreamin/tinymist/releases/download/v0.15.12/tinymist-viewer-x86_64-pc-windows-msvc.zip",
+            "sha256": "66c35704c794936956435fd315864fd3d5ef6f12e441f7e7252308be11de2a1b"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "tinymist-viewer": "tinymist-viewer.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/Myriad-Dreamin/tinymist/releases/download/v0.15.12/tinymist-viewer-aarch64-pc-windows-msvc.zip",
+            "sha256": "a730d956526f9b649046e503c74e9120bf9120e3cf754d918155b0613103a173"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "tinymist-viewer": "tinymist-viewer.exe"
+          }
+        }
+      }
+    }
+  }
+}

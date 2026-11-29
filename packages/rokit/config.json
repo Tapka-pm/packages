@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "rokit",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.2.0"
+    },
+    "1.2.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/rojo-rbx/rokit/releases/download/v1.2.0/rokit-1.2.0-windows-x86_64.zip",
+            "sha256": "f9ba1704014ff67d51e8005f605955c7c26d2429a5312a9419dc477fc310e96d"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "rokit": "rokit.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/rojo-rbx/rokit/releases/download/v1.2.0/rokit-1.2.0-windows-aarch64.zip",
+            "sha256": "aff0e76e304fdc938cffa5b7ee1e183a052acac541868b4271192f20c734282a"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "rokit": "rokit.exe"
+          }
+        }
+      }
+    }
+  }
+}

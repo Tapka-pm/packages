@@ -1,0 +1,28 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "cli",
+  "get_version": "msi.ps1",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.31.2"
+    },
+    "2.31.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/OctopusDeploy/cli/releases/download/v2.31.2/octopus_2.31.2_windows_amd64.msi",
+            "sha256": "128ec1c7d3e264c3ee84682a1f919249e95f4b9617f8ea9fb767322003e1f244"
+          },
+          "install": {
+            "type": "msi",
+            "uninstall": "msi.ps1"
+          },
+          "commands": {}
+        }
+      }
+    }
+  }
+}

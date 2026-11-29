@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "k-brain",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.107.50"
+    },
+    "0.107.50": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Stack-Cairn/K-brain/releases/download/v0.107.50/k-brain-windows-x64.exe",
+            "sha256": "ab475ff352aae18348a191f53774b6bfd96d14c4486f70b29d7dd928999498bf"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "kn": "k-brain-windows-x64.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/Stack-Cairn/K-brain/releases/download/v0.107.50/k-brain-windows-arm64.exe",
+            "sha256": "2afaceeb0d9dc9c27c7616ec45b056d46b64782e96a502b92cd36fa00292a43c"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "kn": "k-brain-windows-arm64.exe"
+          }
+        }
+      }
+    }
+  }
+}

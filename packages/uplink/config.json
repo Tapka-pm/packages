@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "uplink",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.167.1"
+    },
+    "1.167.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/storj/storj/releases/download/v1.167.1/uplink_windows_amd64.zip",
+            "sha256": "b3fb4a216a029c53f3c66d2f7e96732e46223aa1d5034584fe8ecf08efdb3785"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "uplink": "uplink.exe"
+          }
+        }
+      }
+    }
+  }
+}

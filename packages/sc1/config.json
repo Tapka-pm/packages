@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "sc1",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "5.5.5"
+    },
+    "5.5.5": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://www.scintilla.org/Sc555.exe",
+            "sha256": "2ffaca707d184b3e261593540f42565d64890dc8e6884cb860d04aea1af444e4"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "sc1": "Sc555.exe"
+          }
+        }
+      }
+    }
+  }
+}

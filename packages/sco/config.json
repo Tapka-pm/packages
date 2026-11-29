@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "sco",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.7.0"
+    },
+    "2.7.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/qingfeng346/Scorpio-CSharp/releases/download/v2.7.0/sco-2.7.0-win-x64.zip",
+            "sha256": "7bc461c5a95ddaf892c6d515ccfdd2ed794dddadb0111d26e39371874593dedf"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "sco": "sco.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/qingfeng346/Scorpio-CSharp/releases/download/v2.7.0/sco-2.7.0-win-arm64.zip",
+            "sha256": "63db0a732ebb6b94d1acae51bcbd787787873cbb37ab23e9521184482e730615"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "sco": "sco.exe"
+          }
+        }
+      }
+    }
+  }
+}

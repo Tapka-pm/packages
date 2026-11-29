@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "timoni",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.38.0"
+    },
+    "0.38.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/stefanprodan/timoni/releases/download/v0.38.0/timoni_0.38.0_windows_amd64.zip",
+            "sha256": "e664cfc7c7507a71605d5932c8a249a3151d035e416ec85ce6778387cd995ff4"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "timoni": "timoni.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "quill",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.7.1"
+    },
+    "0.7.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/anchore/quill/releases/download/v0.7.1/quill_0.7.1_windows_amd64.zip",
+            "sha256": "aa078a209228ef1a4a96a5b06ab40edc8a3454d055f34be9a351cc74ac898b85"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "quill": "quill.exe"
+          }
+        }
+      }
+    }
+  }
+}

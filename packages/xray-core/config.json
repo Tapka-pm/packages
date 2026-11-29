@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "xray-core",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "26.11.9"
+    },
+    "26.11.9": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/XTLS/Xray-core/releases/download/v26.11.9/Xray-windows-64.zip",
+            "sha256": "1262522266337b824f07beb8e1375786b437683b3890105469088f8e17e0a69d"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "xray": "xray.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/XTLS/Xray-core/releases/download/v26.11.9/Xray-windows-arm64-v8a.zip",
+            "sha256": "9fdd48ff890e54ffdc37f92df9037c940fe4d4f914755b70cc644b97e9678a83"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "xray": "xray.exe"
+          }
+        }
+      }
+    }
+  }
+}

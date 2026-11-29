@@ -1,0 +1,44 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "terramate-cli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.17.4"
+    },
+    "0.17.4": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/terramate-io/terramate/releases/download/v0.17.4/terramate_0.17.4_windows_x86_64.zip",
+            "sha256": "61ce3c10017f21d46deec542bd85b2494a36f218a17e138b12e10b16f7bf9a2d"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "terramate-ls": "terramate-ls.exe",
+            "terramate": "terramate.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/terramate-io/terramate/releases/download/v0.17.4/terramate_0.17.4_windows_arm64.zip",
+            "sha256": "1518c6c72d500ee633cc87bb1696de59d7942b8e356df1d21712cc1c86eddc12"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "terramate-ls": "terramate-ls.exe",
+            "terramate": "terramate.exe"
+          }
+        }
+      }
+    }
+  }
+}

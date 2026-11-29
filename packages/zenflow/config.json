@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "zenflow",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.3.0"
+    },
+    "0.3.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/zendev-sh/zenflow/releases/download/v0.3.0/zenflow_0.3.0_windows_x86_64.zip",
+            "sha256": "47c7258110417c44f790589167bdc1d78c002ffebff7214b5d78ef9d0c712756"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "zenflow": "zenflow.exe"
+          }
+        }
+      }
+    }
+  }
+}

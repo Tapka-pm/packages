@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "dmr",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.0"
+    },
+    "0.1.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/docker/model-runner/releases/download/dmr-v0.1.0/dmr-windows-amd64.zip",
+            "sha256": "7a867617b6ec11ea362a1ae694e119fbaca6fa832cc98330bf2c7450789b3684"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "dmr": "dmr.exe"
+          }
+        }
+      }
+    }
+  }
+}

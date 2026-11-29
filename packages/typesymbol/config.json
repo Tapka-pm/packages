@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "typesymbol",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.9"
+    },
+    "0.1.9": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/yazanmwk/TypeSymbol/releases/download/v0.1.9/typesymbol-v0.1.9-x86_64-pc-windows-msvc.zip",
+            "sha256": "002c10d62ed0ff5f63901d0b9345ee621d6b6ee771dcad4aad0c298e69ec25ce"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "typesymbol": "typesymbol.exe"
+          }
+        }
+      }
+    }
+  }
+}

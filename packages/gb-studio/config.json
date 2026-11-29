@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "gb-studio",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "4.2.2"
+    },
+    "4.2.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/chrismaltby/gb-studio/releases/download/v4.2.2/gb-studio-windows-64bit-standalone.zip",
+            "sha256": "6b4f3297379f9adb979aa9a7db28c739623c231d081b6d2dba26c910a34de2ba"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "gb-studio": "GB Studio-win32-x64/gb-studio.exe"
+          }
+        }
+      }
+    }
+  }
+}

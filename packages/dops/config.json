@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "dops",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.13.1"
+    },
+    "0.13.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/rundops/dops/releases/download/v0.13.1/dops_0.13.1_windows_amd64.zip",
+            "sha256": "0781d84bb13413cda9ecf61f034d2d54aaa747e2dad5b4486ca0d80bc7838e9a"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "dops": "dops.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/rundops/dops/releases/download/v0.13.1/dops_0.13.1_windows_arm64.zip",
+            "sha256": "79995da7763164715a6276dcecd197cb61c4a8fd9e10217b3753c6f9b838a068"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "dops": "dops.exe"
+          }
+        }
+      }
+    }
+  }
+}

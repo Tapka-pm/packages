@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "spotatui",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.48.0"
+    },
+    "0.48.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/LargeModGames/spotatui/releases/download/v0.48.0/spotatui-windows-x86_64.zip",
+            "sha256": "67e7ac976dd69e235773bda05edd1e94f6febb86828c35e124eca5d07b8f28ff"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "spotatui": "spotatui.exe"
+          }
+        }
+      }
+    }
+  }
+}

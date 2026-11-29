@@ -1,0 +1,44 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "mlrift",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "v1.1.0"
+    },
+    "v1.1.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Heniokhos-Systems/MLRift/releases/download/v1.1.0/mlrc-windows-x86_64.zip",
+            "sha256": "f46d3106de31c3c94fca9e4aec0266d036586bf6145aad3273469823213c5a91"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "mlrc": "mlrc.exe",
+            "mlr": "mlr.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/Heniokhos-Systems/MLRift/releases/download/v1.1.0/mlrc-windows-arm64.zip",
+            "sha256": "3ddaf663b5bae283ba757ba783a92ecb563b03b2f32cd8d76746cf504bbe5216"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "mlrc": "mlrc.exe",
+            "mlr": "mlr.exe"
+          }
+        }
+      }
+    }
+  }
+}

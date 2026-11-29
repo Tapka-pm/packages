@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "mafold-cli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.9.178"
+    },
+    "0.9.178": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/mafold-lab/mafold-cli/releases/download/v0.9.178/mafold-x86_64-pc-windows-msvc.exe",
+            "sha256": "1ab87a59073a2cf710c7f6222c81ccfb23b948d2f585cbc63102590465672248"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "mafold": "mafold-x86_64-pc-windows-msvc.exe"
+          }
+        }
+      }
+    }
+  }
+}

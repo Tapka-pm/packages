@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "opautoclicker",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "4.1"
+    },
+    "4.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://sourceforge.net/projects/orphamielautoclicker/files/4.1/AutoClicker.exe",
+            "sha256": "1ce7da6f2813c2ad1d2e496be6714e08cd618e6d9fe2df26c2bd4d894c9a6ec1"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "opautoclicker": "AutoClicker.exe"
+          }
+        }
+      }
+    }
+  }
+}

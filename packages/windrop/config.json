@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "windrop",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.1.0"
+    },
+    "2.1.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Dking08/windrop/releases/download/v2.1.0/windrop.exe",
+            "sha256": "84c9c48683b59b177e763dc6208ac5172515aa1d9387ea39148cecaeec65b3b7"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "windrop": "windrop.exe"
+          }
+        }
+      }
+    }
+  }
+}

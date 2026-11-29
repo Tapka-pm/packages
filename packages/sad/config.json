@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "sad",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.4.32"
+    },
+    "0.4.32": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/ms-jpq/sad/releases/download/v0.4.32/x86_64-pc-windows-msvc.zip",
+            "sha256": "69d1545c64c93637e69d1bfbce62c78a8de11c1dd6bf947d4a281fb70bdd64ca"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "sad": "sad.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/ms-jpq/sad/releases/download/v0.4.32/aarch64-pc-windows-msvc.zip",
+            "sha256": "37290417cd469d8a4d601909685226573732e6a0a05173bcc41621772d43f377"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "sad": "sad.exe"
+          }
+        }
+      }
+    }
+  }
+}

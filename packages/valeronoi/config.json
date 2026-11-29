@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "valeronoi",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.4.2"
+    },
+    "0.4.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/ccoors/Valeronoi/releases/download/v0.4.2/Valeronoi-Windows-portable-x86_64.zip",
+            "sha256": "01685c95f3934c5eb3fcfd22849d16a0afe8940e64147537fec214a678faa9a0"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "valeronoi": "valeronoi.exe"
+          }
+        }
+      }
+    }
+  }
+}

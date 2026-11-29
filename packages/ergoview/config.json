@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "ergoview",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.6.0"
+    },
+    "0.6.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/jamestjsp/ergoview/releases/download/v0.6.0/ergoview_0.6.0_windows_amd64.zip",
+            "sha256": "45e1f39a1d8fbd6919b2e0020c9a5f1284a702fb1c4ac6c665e507363534ba53"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "ev": "ev.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/jamestjsp/ergoview/releases/download/v0.6.0/ergoview_0.6.0_windows_arm64.zip",
+            "sha256": "b0bc5b63eafdf2e14310ff895e961259589cd904ccd735ea1e0d939d23ce1e73"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "ev": "ev.exe"
+          }
+        }
+      }
+    }
+  }
+}

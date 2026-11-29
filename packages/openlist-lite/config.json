@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "openlist-lite",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "4.2.9"
+    },
+    "4.2.9": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/OpenListTeam/OpenList/releases/download/v4.2.9/openlist-windows-amd64-lite.zip",
+            "sha256": "1b10524f9e76bca436f2dd4307b549cd4229aa0678618d3c9e8571b933d9c9d1"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "openlist": "openlist.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/OpenListTeam/OpenList/releases/download/v4.2.9/openlist-windows-arm64-lite.zip",
+            "sha256": "9d9753315bd00db93bd8f18b30eeb7e6408c55c5344c3d8c58874da5fd84b4c3"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "openlist": "openlist.exe"
+          }
+        }
+      }
+    }
+  }
+}

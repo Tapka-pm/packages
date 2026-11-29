@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "iotop-w",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.0.3"
+    },
+    "1.0.3": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/gsmitheidw/iotop-w/releases/download/1.03/iotop-w.exe",
+            "sha256": "9104133e3ce258f1f5b3450e2a207fc3123392e75d126c0e73bb877fd4a2f7b6"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "iotop-w": "iotop-w.exe"
+          }
+        }
+      }
+    }
+  }
+}

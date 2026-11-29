@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "pecule",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.41.28"
+    },
+    "1.41.28": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/andre12230-png/Pecule/releases/download/v1.41.28/Pecule-1.41.28-win64.zip",
+            "sha256": "23564909236d674f29de20d7cb53ff97e2f1366ab09a8909d0a6c35f9030bb7c"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "pecule": "Pecule/Pecule.exe"
+          }
+        }
+      }
+    }
+  }
+}

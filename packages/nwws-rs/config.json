@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "nwws-rs",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.1"
+    },
+    "0.1.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/FahrenheitResearch/nwws-rs/releases/download/v0.1.1/nwws-x86_64-pc-windows-msvc.zip",
+            "sha256": "54dd71091e6888887a15874cc914c9bee2cef219a7feb4600382b8e72ac5263a"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "nwws": "nwws.exe"
+          }
+        }
+      }
+    }
+  }
+}

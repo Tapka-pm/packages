@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "portal",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.2.3"
+    },
+    "1.2.3": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/SpatiumPortae/portal/releases/download/v1.2.3/portal_1.2.3_Windows_x86_64.zip",
+            "sha256": "f775a4a9362da02d9ad19436deb18b01a371ad9ab5ba337c4815a2d00dcfef04"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "portal": "portal.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/SpatiumPortae/portal/releases/download/v1.2.3/portal_1.2.3_Windows_arm64.zip",
+            "sha256": "b504eb979099127b9ad5d8be2804b1bcae0d49fd49bbbedd6b96873b28ccf94f"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "portal": "portal.exe"
+          }
+        }
+      }
+    }
+  }
+}

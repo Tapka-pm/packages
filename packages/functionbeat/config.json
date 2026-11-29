@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "functionbeat",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "8.17.3"
+    },
+    "8.17.3": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://artifacts.elastic.co/downloads/beats/functionbeat/functionbeat-8.17.3-windows-x86_64.zip",
+            "sha256": "199473d6f4f8b373a7462c2b89217c711df1187878191e280457d1ee7f718a39"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "functionbeat": "functionbeat-8.17.3-windows-x86_64/functionbeat.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "kapicli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.2.0"
+    },
+    "1.2.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/neokapi/neokapi/releases/download/v1.2.0/kapi-cli_1.2.0_windows_amd64.zip",
+            "sha256": "f9944b3f7aa85de05616410f9185992c9aa00831039fd648693fa01305ec0dea"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "kapi": "kapi.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/neokapi/neokapi/releases/download/v1.2.0/kapi-cli_1.2.0_windows_arm64.zip",
+            "sha256": "3c3d1f050d134b5d50d391856ff37a4bfc1b2fb0cf49eb7d8677fe3254761459"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "kapi": "kapi.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "amneziavpn",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "5.1.0.6"
+    },
+    "5.1.0.6": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/amnezia-vpn/amnezia-client/releases/download/5.1.0.6/AmneziaVPN_5.1.0.6_windows_x64.exe",
+            "sha256": "ed9b3794d90e5979579b05e8cd57721a21755e19bf80a7451221c3bd12995598"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "amneziavpn_5.1.0.6_windows_x64": "AmneziaVPN_5.1.0.6_windows_x64.exe"
+          }
+        }
+      }
+    }
+  }
+}

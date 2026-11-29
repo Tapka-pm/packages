@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "datui",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.4.15"
+    },
+    "0.4.15": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/derekwisong/datui/releases/download/v0.4.15/datui-v0.4.15-x86_64-pc-windows-msvc.zip",
+            "sha256": "aff79c06955a4988ca7cdaf592740f102e43055fbd9836f36fd362122d826a2e"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "datui": "datui.exe"
+          }
+        }
+      }
+    }
+  }
+}

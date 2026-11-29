@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "conduit",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.31.3"
+    },
+    "1.31.3": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Icehunter/conduit/releases/download/v1.31.3/conduit_windows_amd64.zip",
+            "sha256": "bf03acb6cd202265bbd232cba7d7f64a0b872aff70a1efe71cf616374295e0a5"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "conduit": "conduit.exe"
+          }
+        }
+      }
+    }
+  }
+}

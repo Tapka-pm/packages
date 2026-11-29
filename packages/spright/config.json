@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "spright",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "4.0.0"
+    },
+    "4.0.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/houmain/spright/releases/download/4.0.0/spright-4.0.0-win64.zip",
+            "sha256": "c86950c73bfc1dc232273a124f03d55de514b8d330abda8593616a7c0f362080"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "spright": "spright-4.0.0-win64/spright.exe"
+          }
+        }
+      }
+    }
+  }
+}

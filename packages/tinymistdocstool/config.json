@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "tinymistdocstool",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.15.12"
+    },
+    "0.15.12": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Myriad-Dreamin/tinymist/releases/download/v0.15.12/tinymist-docs-tool-x86_64-pc-windows-msvc.zip",
+            "sha256": "124be3feca7470f2e541371d85d57b774a854be08de4f5f6f0fda8315c1440b1"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "tinymist-docs-tool": "tinymist-docs-tool.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/Myriad-Dreamin/tinymist/releases/download/v0.15.12/tinymist-docs-tool-aarch64-pc-windows-msvc.zip",
+            "sha256": "fc8badbd3b79e8ee9adaaebcd45946d32952c9868ff0f47abcfbbcdcd28938d9"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "tinymist-docs-tool": "tinymist-docs-tool.exe"
+          }
+        }
+      }
+    }
+  }
+}

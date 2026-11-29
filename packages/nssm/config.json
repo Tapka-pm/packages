@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "nssm",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.24-101-g897c7ad"
+    },
+    "2.24-101-g897c7ad": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://nssm.cc/ci/nssm-2.24-101-g897c7ad.zip",
+            "sha256": "99f5045fffbffb745d67fe3a065a953c4a3d9c253b868892d9b685b0ee7d07b8"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "nssm": "nssm-2.24-101-g897c7ad/win64/nssm.exe"
+          }
+        }
+      }
+    }
+  }
+}

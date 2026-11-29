@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "akka-cli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "3.0.86"
+    },
+    "3.0.86": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://downloads.akka.io/3.0.86/akka_windows_amd64_3.0.86.zip",
+            "sha256": "c131a43ee31c594300b8cadde0827c808126d487e328ff3ab13fa2a51d630207"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "akka": "akka.exe"
+          }
+        }
+      }
+    }
+  }
+}

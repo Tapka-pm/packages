@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "arturo",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.10.0"
+    },
+    "0.10.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/arturo-lang/arturo/releases/download/v0.10.0/arturo-0.10.0-windows-amd64.zip",
+            "sha256": "77b724d37fc70d3fb5d8d040b3c8ead103cf8323c1c32a650ccdba4465df6d86"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "arturo": "arturo.exe"
+          }
+        }
+      }
+    }
+  }
+}

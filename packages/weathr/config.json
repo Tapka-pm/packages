@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "weathr",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.4.0"
+    },
+    "1.4.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Veirt/weathr/releases/download/v1.4.0/weathr-windows-amd64.exe",
+            "sha256": "f9000404fdb875f5f1cc67d8f08a851ca2dd0bf8ac6826be41ddab01b354a531"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "weathr": "weathr-windows-amd64.exe"
+          }
+        }
+      }
+    }
+  }
+}

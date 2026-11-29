@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "luanti",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "5.18.0"
+    },
+    "5.18.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/luanti-org/luanti/releases/download/5.18.0/luanti-5.18.0-win64.zip",
+            "sha256": "bebce52b58555d8208bf16767d0717788479fef23c35ec8d7bf287774d641835"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "luanti": "luanti-5.18.0-win64/bin/luanti.exe"
+          }
+        }
+      }
+    }
+  }
+}

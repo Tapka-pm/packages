@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "phomv",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.2.1"
+    },
+    "0.2.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/chinny-labs/phomv/releases/download/v0.2.1/phomv-0.2.1-windows-amd64.zip",
+            "sha256": "deda89c7ee977b3ada99add9b611de32d7073973ecb0363309befe0942ec3cd5"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "phomv": "phomv.exe"
+          }
+        }
+      }
+    }
+  }
+}

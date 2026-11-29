@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "armor",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.4.14"
+    },
+    "0.4.14": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/labstack/armor/releases/download/v0.4.14/armor_0.4.14_windows_64-bit.zip",
+            "sha256": "2d40455b4978987923106a6a5d67fc7555dc74cd339edb5d05ed318d2dbc8ecd"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "armor": "armor.exe"
+          }
+        }
+      }
+    }
+  }
+}

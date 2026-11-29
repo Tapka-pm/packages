@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "subtrans",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.0.3"
+    },
+    "0.0.3": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/heartleo/subtrans/releases/download/v0.0.3/subtrans_0.0.3_windows_x86_64.zip",
+            "sha256": "60fe4c3a24126f82756749cf16207ce0a87fac9499192e3c28c6f101605315c4"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "subtrans": "subtrans.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/heartleo/subtrans/releases/download/v0.0.3/subtrans_0.0.3_windows_arm64.zip",
+            "sha256": "34ee82c169a820a5f44a56bb7ce94851a1951e51bb458877c301d33c98ad09a6"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "subtrans": "subtrans.exe"
+          }
+        }
+      }
+    }
+  }
+}

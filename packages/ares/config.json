@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "ares",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "148"
+    },
+    "148": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "arm64": {
+          "download": {
+            "url": "https://github.com/ares-emulator/ares/releases/download/v148/ares-windows-clang-cl-arm64.zip",
+            "sha256": "16fa3f5174cd9ee37bbe2416636bf00853b7f98b7a01699b27f7786e3129fc1f"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "ares": "ares-v148/ares.exe"
+          }
+        }
+      }
+    }
+  }
+}

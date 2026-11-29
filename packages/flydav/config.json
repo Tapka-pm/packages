@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "flydav",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.2.56"
+    },
+    "0.2.56": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/pluveto/flydav/releases/download/v0.2.56/flydav-app-windows-amd64.zip",
+            "sha256": "8e6f49016c15c9d9008cf22599c057f034817e92986bf3172e021de362322684"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "flydav": "flydav.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/pluveto/flydav/releases/download/v0.2.56/flydav-app-windows-arm64.zip",
+            "sha256": "8138863d0c645d91f97a50fc28e94f7262655ddddee3ce7f1d121b5960001572"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "flydav": "flydav.exe"
+          }
+        }
+      }
+    }
+  }
+}

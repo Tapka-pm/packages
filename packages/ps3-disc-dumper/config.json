@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "ps3-disc-dumper",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "4.5.2"
+    },
+    "4.5.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/13xforever/ps3-disc-dumper/releases/download/v4.5.2/ps3-disc-dumper_windows_v4.5.2.zip",
+            "sha256": "d59230ea114ed3d3d3d0578c1ca764b316dd5d57c4a863cf6ab242827ed49eda"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "ps3-disc-dumper": "ps3-disc-dumper.exe"
+          }
+        }
+      }
+    }
+  }
+}

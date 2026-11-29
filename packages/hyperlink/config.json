@@ -1,0 +1,32 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "hyperlink",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.7"
+    },
+    "0.1.7": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Chaoos-404/HyperLink/releases/download/v0.1.7/Hyperlink-0.1.7-windows-x64.zip",
+            "sha256": "16785f645b4eae19dd6730efea84e4834e2dde2dd841598e6bfed90087feed8d"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "hyperlink": "Hyperlink-0.1.7-windows-x64/bin/hyperlink.exe",
+            "hyperlink_bench": "Hyperlink-0.1.7-windows-x64/bin/hyperlink_bench.exe",
+            "hyperlink_file": "Hyperlink-0.1.7-windows-x64/bin/hyperlink_file.exe",
+            "hyperlink_probe": "Hyperlink-0.1.7-windows-x64/bin/hyperlink_probe.exe"
+          }
+        }
+      }
+    }
+  }
+}

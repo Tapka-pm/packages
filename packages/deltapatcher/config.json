@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "deltapatcher",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "3.1.6"
+    },
+    "3.1.6": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/marco-calautti/DeltaPatcher/releases/download/v3.1.6/windows_bin_x86_64.zip",
+            "sha256": "6fae5d8af839339a9adaf053f30d9444476ee2ca45cb0f38049f7c82ba5c01be"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "deltapatcher": "DeltaPatcher.exe"
+          }
+        }
+      }
+    }
+  }
+}

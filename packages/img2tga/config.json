@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "img2tga",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.1.1"
+    },
+    "1.1.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Snesnopic/img2tga/releases/download/v1.1.1/img2tga-windows-x64.zip",
+            "sha256": "3688bab7ac0a83c3c8a4add918a8212934978cf1eff0fa5dd74c5e91c98d7d3b"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "img2tga": "img2tga.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/Snesnopic/img2tga/releases/download/v1.1.1/img2tga-windows-arm.zip",
+            "sha256": "3c5aac8d9506b20e23c5f794b2f07c2c7f7f032682b268cf180d011c4211e49d"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "img2tga": "img2tga.exe"
+          }
+        }
+      }
+    }
+  }
+}

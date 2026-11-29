@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "atl",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.2.0"
+    },
+    "1.2.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/agentteamland/cli/releases/download/v1.2.0/atl_1.2.0_windows_amd64.zip",
+            "sha256": "5cc55dd50740235af07a04d9170156c25071efeb063ce3a8cf208ca9e8aa08c3"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "atl": "atl.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/agentteamland/cli/releases/download/v1.2.0/atl_1.2.0_windows_arm64.zip",
+            "sha256": "50020e1d2ef460a3eee209d0b023a42927d8b4c41dd1e78a06bf5501c7f57da5"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "atl": "atl.exe"
+          }
+        }
+      }
+    }
+  }
+}

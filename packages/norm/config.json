@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "norm",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.27.32"
+    },
+    "0.27.32": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/normlanguage/Norm/releases/download/v0.27.32/norm.exe",
+            "sha256": "315ccd521632a19066e28fa78c3a7df7a2fddd9ba489ac73d4e81e72aa159370"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "norm": "norm.exe"
+          }
+        }
+      }
+    }
+  }
+}

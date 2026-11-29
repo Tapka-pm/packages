@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "lefthook",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.2.4"
+    },
+    "2.2.4": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/evilmartians/lefthook/releases/download/v2.2.4/lefthook_2.2.4_Windows_x86_64.exe",
+            "sha256": "10970a8adfcb764ad456ac50bea092626d7a410900c567b9b980ca95cd920a32"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "lefthook": "lefthook_2.2.4_Windows_x86_64.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/evilmartians/lefthook/releases/download/v2.2.4/lefthook_2.2.4_Windows_arm64.exe",
+            "sha256": "8ce759578650520d788e34adb7dcb97648b3c25de948e3dbe75b8934a36a0e4f"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "lefthook": "lefthook_2.2.4_Windows_arm64.exe"
+          }
+        }
+      }
+    }
+  }
+}

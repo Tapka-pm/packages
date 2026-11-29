@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "cpamanagerplus",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.14.10"
+    },
+    "1.14.10": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/seakee/CPA-Manager-Plus/releases/download/v1.14.10/cpa-manager-plus_v1.14.10_windows_amd64.zip",
+            "sha256": "23a09a4b3b7a3182ed0885b30a21750aa252c5ba703465e87990ac63161bdb7e"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "cpa-manager-plus": "cpa-manager-plus_v1.14.10_windows_amd64/cpa-manager-plus.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/seakee/CPA-Manager-Plus/releases/download/v1.14.10/cpa-manager-plus_v1.14.10_windows_arm64.zip",
+            "sha256": "d208a0aa25fd72609580fc4a2432b8679911b2784caf29d4de2d7088f737adb1"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "cpa-manager-plus": "cpa-manager-plus_v1.14.10_windows_arm64/cpa-manager-plus.exe"
+          }
+        }
+      }
+    }
+  }
+}

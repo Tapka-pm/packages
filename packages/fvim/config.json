@@ -1,0 +1,44 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "fvim",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.3.543"
+    },
+    "0.3.543": {
+      "type": "package",
+      "dependencies": [
+        "neovim"
+      ],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/yatli/fvim/releases/download/v0.3.543+g18454bc/fvim-win-x64-v0.3.543+g18454bc.zip",
+            "sha256": "4008e194c4adeebaccbc2dd359043e2dba92e3cd2865174d18d083dc407a663e"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "fvim": "fvim.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/yatli/fvim/releases/download/v0.3.543+g18454bc/fvim-win-arm64-v0.3.543+g18454bc.zip",
+            "sha256": "c885c9672990dd2b10c1f43cb776ee0c5c72aebbc9b2ca6b436d5e69033c41c4"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "fvim": "fvim.exe"
+          }
+        }
+      }
+    }
+  }
+}

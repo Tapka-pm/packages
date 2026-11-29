@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "atlarixcli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "15.22.1"
+    },
+    "15.22.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/AmariahAK/atlarix-releases/releases/download/v15.22.1/atlarix-cli-windows-x64.zip",
+            "sha256": "78490bdc53b1823340116559ebefd461f63b1e02867a8b13abe289a7da48845b"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "atlarix": "atlarix.exe"
+          }
+        }
+      }
+    }
+  }
+}

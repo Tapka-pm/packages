@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "aithershell",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.16.0"
+    },
+    "1.16.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Aitherium/aither-adk/releases/download/shell-v1.16.0/aither-shell-win64.exe",
+            "sha256": "dd000fc290da8c5a58629973eaf810ec391e04048add0dca7df56dc765fbbe3f"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "aither": "aither-shell-win64.exe"
+          }
+        }
+      }
+    }
+  }
+}

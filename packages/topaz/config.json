@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "topaz",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.33.29"
+    },
+    "0.33.29": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/aserto-dev/topaz/releases/download/v0.33.29/topaz_windows_amd64.zip",
+            "sha256": "71c3f4b9992577832557d0cbbd60a9bf7a1abcfcef032926e8d4f3038d4bc588"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "topaz": "topaz.exe"
+          }
+        }
+      }
+    }
+  }
+}

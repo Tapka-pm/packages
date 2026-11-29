@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "gg",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.34.1"
+    },
+    "0.34.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/gagarin-cloud/gg/releases/download/v0.34.1/gg_0.34.1_windows_amd64.zip",
+            "sha256": "428e22d2a686b317c34d714f311263f53bc41444ee82af24a2835def909ecd95"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "gg": "gg.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/gagarin-cloud/gg/releases/download/v0.34.1/gg_0.34.1_windows_arm64.zip",
+            "sha256": "78846d4944b2b19eda484becffa187f2403663c64f556325a03533ee3c1f62ec"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "gg": "gg.exe"
+          }
+        }
+      }
+    }
+  }
+}

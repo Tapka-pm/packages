@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "copilocal",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.4"
+    },
+    "0.1.4": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/garylumsden/copilocal/releases/download/v0.1.4/copilocal-win-x64.exe",
+            "sha256": "364a0e50ddb209fc032d3aafb5282b433232f04cf073b6439165921ac7e91b56"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "copilocal": "copilocal-win-x64.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/garylumsden/copilocal/releases/download/v0.1.4/copilocal-win-arm64.exe",
+            "sha256": "d3360e4c1c881287dfb994f0c59825641ce80fd602c3a22a3bc76b69316b488a"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "copilocal": "copilocal-win-arm64.exe"
+          }
+        }
+      }
+    }
+  }
+}

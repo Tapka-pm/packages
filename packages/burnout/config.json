@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "burnout",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "3.4.1"
+    },
+    "3.4.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Stiven-Gjekaj/burnout/releases/download/v3.4.1/burnout-3.4.1-x86_64-pc-windows-msvc.exe",
+            "sha256": "d8941895f64bf5760be52d908d5a0ce2d018565e175bfddfb0c042b570e480fa"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "burnout": "burnout-3.4.1-x86_64-pc-windows-msvc.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/Stiven-Gjekaj/burnout/releases/download/v3.4.1/burnout-3.4.1-aarch64-pc-windows-msvc.exe",
+            "sha256": "d10369ec08a0f4d5bcad3edbcb4045d1798f49c6771d7c76e01e5ccc0fb9df32"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "burnout": "burnout-3.4.1-aarch64-pc-windows-msvc.exe"
+          }
+        }
+      }
+    }
+  }
+}

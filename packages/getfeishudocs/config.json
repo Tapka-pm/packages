@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "getfeishudocs",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.3.0"
+    },
+    "0.3.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/wangnov/get-feishu-docs/releases/download/v0.3.0/get-feishu-docs_0.3.0_windows_amd64.zip",
+            "sha256": "c2eb0b2b0870afe73bc020c8cbd67a96a003baf90ebaf674e047d049d73f0def"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "get-feishu-docs": "get-feishu-docs.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/wangnov/get-feishu-docs/releases/download/v0.3.0/get-feishu-docs_0.3.0_windows_arm64.zip",
+            "sha256": "73c9ebacbb5661bd022b7ce1078b923debd0cbac0b5ec618959f1a147f785a9a"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "get-feishu-docs": "get-feishu-docs.exe"
+          }
+        }
+      }
+    }
+  }
+}

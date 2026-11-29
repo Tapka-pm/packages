@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "framework-tool",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.6.7"
+    },
+    "0.6.7": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/FrameworkComputer/framework-system/releases/download/v0.6.7/framework_tool.exe",
+            "sha256": "de440fabc34bfde122d214f5e7d4fb54eb6c2129043f1b82b2d94b32d7f61c82"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "framework_tool": "framework_tool.exe"
+          }
+        }
+      }
+    }
+  }
+}

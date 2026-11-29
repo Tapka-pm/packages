@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "omo",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "5.1.86"
+    },
+    "5.1.86": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/code-yeongyu/oh-my-openagent/releases/download/v5.1.86/omo-windows-x64.exe",
+            "sha256": "9dfc15e8d6e378be97df7c0ddc5bc13f799e7befaa28c05f3309bf884e0a5d6e"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "omo": "omo-windows-x64.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/code-yeongyu/oh-my-openagent/releases/download/v5.1.86/omo-windows-arm64.exe",
+            "sha256": "db809b1373bef839873ee471ceb2772aded45445a058d94842db31c5f0d01a8e"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "omo": "omo-windows-arm64.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "mihomo",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.19.34"
+    },
+    "1.19.34": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-windows-amd64-v1.19.34.zip",
+            "sha256": "f6b855de8722781caea62686f0301f89625fc558d48c1103ffdd98dad7f7f488"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "mihomo-windows-amd64": "mihomo-windows-amd64.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-windows-arm64-v1.19.34.zip",
+            "sha256": "076cb04a21377675bcf009b8d1dd83006ce2464aa537e37bce1faf6d3504f554"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "mihomo-windows-arm64": "mihomo-windows-arm64.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "ngris",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.5.0"
+    },
+    "0.5.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/ngris-edge/ngris/releases/download/v0.5.0/ngris_windows_amd64.zip",
+            "sha256": "bc6b07bc4211aef1eee0feb2803e179c58e9e8354a09a29828c3726955e8d84a"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "ngris": "ngris.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/ngris-edge/ngris/releases/download/v0.5.0/ngris_windows_arm64.zip",
+            "sha256": "8c29dee94a28627808f0ee09a76abc57d1ee67043a76806eee7c7894747c556f"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "ngris": "ngris.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "txt",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.2.0"
+    },
+    "0.2.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/gasserp/textory-tools/releases/download/cli-v0.2.0/txt-windows-amd64.exe",
+            "sha256": "b6cbf6012031c78e3ba5a3d564d58646c5eebbb64797ac853a1387ab108ad7da"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "txt-windows-amd64": "txt-windows-amd64.exe"
+          }
+        }
+      }
+    }
+  }
+}

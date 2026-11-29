@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "nved",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.5.3"
+    },
+    "1.5.3": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/excelano/nved/releases/download/v1.5.3/nved_1.5.3_windows_amd64.zip",
+            "sha256": "24f37b529b0ff9d881ede072fd41d97d027a2c81c6b21d69b12bc3227d827cca"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "nved": "nved.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/excelano/nved/releases/download/v1.5.3/nved_1.5.3_windows_arm64.zip",
+            "sha256": "9b8f5852f6010217d8e75c962df24da415477f2e83ca14bbe4943570437995bd"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "nved": "nved.exe"
+          }
+        }
+      }
+    }
+  }
+}

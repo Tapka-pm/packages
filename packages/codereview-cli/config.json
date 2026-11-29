@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "codereview-cli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.10.374"
+    },
+    "0.10.374": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/open-cli-collective/codereview-cli/releases/download/v0.10.374/cr_v0.10.374_windows_amd64.zip",
+            "sha256": "594768ac8ba459c02774e137b16ba46ab189c0ec190020294d82035ad1f36258"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "cr": "cr.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/open-cli-collective/codereview-cli/releases/download/v0.10.374/cr_v0.10.374_windows_arm64.zip",
+            "sha256": "b661acf8f8718dff87a6371e8c92016243ddb34fa1acf20da5c195eadc30ea89"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "cr": "cr.exe"
+          }
+        }
+      }
+    }
+  }
+}

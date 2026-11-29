@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "furl",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.10.0"
+    },
+    "0.10.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/ghimiresdp/furl-cli/releases/download/v0.10.0/furl-v0.10.0-windows-x86_64.zip",
+            "sha256": "5b718fadb395621f2b12ec67c6d5b7f9360c5ed295a9345c9b05bd0ef4ae6e48"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "furl": "furl.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "argyllcms",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "3.5.0"
+    },
+    "3.5.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://www.argyllcms.com/Argyll_V3.5.0_win64_exe.zip",
+            "sha256": "c80f78ba30e715079a00a14c2e7c9f533c58e6c8fdbc27f2d32b3d7813f9d132"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "applycal": "Argyll_V3.5.0/bin/applycal.exe",
+            "average": "Argyll_V3.5.0/bin/average.exe",
+            "cb2ti3": "Argyll_V3.5.0/bin/cb2ti3.exe",
+            "cctiff": "Argyll_V3.5.0/bin/cctiff.exe",
+            "ccxxmake": "Argyll_V3.5.0/bin/ccxxmake.exe",
+            "chartread": "Argyll_V3.5.0/bin/chartread.exe",
+            "collink": "Argyll_V3.5.0/bin/collink.exe",
+            "colprof": "Argyll_V3.5.0/bin/colprof.exe",
+            "colverify": "Argyll_V3.5.0/bin/colverify.exe",
+            "cxf2ti3": "Argyll_V3.5.0/bin/cxf2ti3.exe",
+            "dispcal": "Argyll_V3.5.0/bin/dispcal.exe",
+            "dispread": "Argyll_V3.5.0/bin/dispread.exe",
+            "dispwin": "Argyll_V3.5.0/bin/dispwin.exe",
+            "extracticc": "Argyll_V3.5.0/bin/extracticc.exe",
+            "extractttag": "Argyll_V3.5.0/bin/extractttag.exe",
+            "fakecmy": "Argyll_V3.5.0/bin/fakeCMY.exe",
+            "fakeread": "Argyll_V3.5.0/bin/fakeread.exe",
+            "greytiff": "Argyll_V3.5.0/bin/greytiff.exe",
+            "iccdump": "Argyll_V3.5.0/bin/iccdump.exe",
+            "iccgamut": "Argyll_V3.5.0/bin/iccgamut.exe",
+            "icclu": "Argyll_V3.5.0/bin/icclu.exe",
+            "iccvcgt": "Argyll_V3.5.0/bin/iccvcgt.exe",
+            "illumread": "Argyll_V3.5.0/bin/illumread.exe",
+            "invprofcheck": "Argyll_V3.5.0/bin/invprofcheck.exe",
+            "kodak2ti3": "Argyll_V3.5.0/bin/kodak2ti3.exe",
+            "ls2ti3": "Argyll_V3.5.0/bin/ls2ti3.exe",
+            "mppcheck": "Argyll_V3.5.0/bin/mppcheck.exe",
+            "mpplu": "Argyll_V3.5.0/bin/mpplu.exe",
+            "mppprof": "Argyll_V3.5.0/bin/mppprof.exe",
+            "oeminst": "Argyll_V3.5.0/bin/oeminst.exe",
+            "printcal": "Argyll_V3.5.0/bin/printcal.exe",
+            "printtarg": "Argyll_V3.5.0/bin/printtarg.exe",
+            "profcheck": "Argyll_V3.5.0/bin/profcheck.exe",
+            "refine": "Argyll_V3.5.0/bin/refine.exe",
+            "revfix": "Argyll_V3.5.0/bin/revfix.exe",
+            "scanin": "Argyll_V3.5.0/bin/scanin.exe",
+            "spec2cie": "Argyll_V3.5.0/bin/spec2cie.exe",
+            "specplot": "Argyll_V3.5.0/bin/specplot.exe",
+            "splitti3": "Argyll_V3.5.0/bin/splitti3.exe",
+            "spotread": "Argyll_V3.5.0/bin/spotread.exe",
+            "synthcal": "Argyll_V3.5.0/bin/synthcal.exe",
+            "synthread": "Argyll_V3.5.0/bin/synthread.exe",
+            "targen": "Argyll_V3.5.0/bin/targen.exe",
+            "tiffgamut": "Argyll_V3.5.0/bin/tiffgamut.exe",
+            "timage": "Argyll_V3.5.0/bin/timage.exe",
+            "txt2ti3": "Argyll_V3.5.0/bin/txt2ti3.exe",
+            "viewgam": "Argyll_V3.5.0/bin/viewgam.exe",
+            "xicclu": "Argyll_V3.5.0/bin/xicclu.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://www.argyllcms.com/Argyll_V3.5.0_win_arm64_exe.zip",
+            "sha256": "e154c7e4db8e25ad1720280190edd344a16ce89c48ac8af52878221cce1ce787"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "applycal": "Argyll_V3.5.0/bin/applycal.exe",
+            "average": "Argyll_V3.5.0/bin/average.exe",
+            "cb2ti3": "Argyll_V3.5.0/bin/cb2ti3.exe",
+            "cctiff": "Argyll_V3.5.0/bin/cctiff.exe",
+            "ccxxmake": "Argyll_V3.5.0/bin/ccxxmake.exe",
+            "chartread": "Argyll_V3.5.0/bin/chartread.exe",
+            "collink": "Argyll_V3.5.0/bin/collink.exe",
+            "colprof": "Argyll_V3.5.0/bin/colprof.exe",
+            "colverify": "Argyll_V3.5.0/bin/colverify.exe",
+            "cxf2ti3": "Argyll_V3.5.0/bin/cxf2ti3.exe",
+            "dispcal": "Argyll_V3.5.0/bin/dispcal.exe",
+            "dispread": "Argyll_V3.5.0/bin/dispread.exe",
+            "dispwin": "Argyll_V3.5.0/bin/dispwin.exe",
+            "extracticc": "Argyll_V3.5.0/bin/extracticc.exe",
+            "extractttag": "Argyll_V3.5.0/bin/extractttag.exe",
+            "fakecmy": "Argyll_V3.5.0/bin/fakeCMY.exe",
+            "fakeread": "Argyll_V3.5.0/bin/fakeread.exe",
+            "greytiff": "Argyll_V3.5.0/bin/greytiff.exe",
+            "iccdump": "Argyll_V3.5.0/bin/iccdump.exe",
+            "iccgamut": "Argyll_V3.5.0/bin/iccgamut.exe",
+            "icclu": "Argyll_V3.5.0/bin/icclu.exe",
+            "iccvcgt": "Argyll_V3.5.0/bin/iccvcgt.exe",
+            "illumread": "Argyll_V3.5.0/bin/illumread.exe",
+            "invprofcheck": "Argyll_V3.5.0/bin/invprofcheck.exe",
+            "kodak2ti3": "Argyll_V3.5.0/bin/kodak2ti3.exe",
+            "ls2ti3": "Argyll_V3.5.0/bin/ls2ti3.exe",
+            "mppcheck": "Argyll_V3.5.0/bin/mppcheck.exe",
+            "mpplu": "Argyll_V3.5.0/bin/mpplu.exe",
+            "mppprof": "Argyll_V3.5.0/bin/mppprof.exe",
+            "oeminst": "Argyll_V3.5.0/bin/oeminst.exe",
+            "printcal": "Argyll_V3.5.0/bin/printcal.exe",
+            "printtarg": "Argyll_V3.5.0/bin/printtarg.exe",
+            "profcheck": "Argyll_V3.5.0/bin/profcheck.exe",
+            "refine": "Argyll_V3.5.0/bin/refine.exe",
+            "revfix": "Argyll_V3.5.0/bin/revfix.exe",
+            "scanin": "Argyll_V3.5.0/bin/scanin.exe",
+            "spec2cie": "Argyll_V3.5.0/bin/spec2cie.exe",
+            "specplot": "Argyll_V3.5.0/bin/specplot.exe",
+            "splitti3": "Argyll_V3.5.0/bin/splitti3.exe",
+            "spotread": "Argyll_V3.5.0/bin/spotread.exe",
+            "synthcal": "Argyll_V3.5.0/bin/synthcal.exe",
+            "synthread": "Argyll_V3.5.0/bin/synthread.exe",
+            "targen": "Argyll_V3.5.0/bin/targen.exe",
+            "tiffgamut": "Argyll_V3.5.0/bin/tiffgamut.exe",
+            "timage": "Argyll_V3.5.0/bin/timage.exe",
+            "txt2ti3": "Argyll_V3.5.0/bin/txt2ti3.exe",
+            "viewgam": "Argyll_V3.5.0/bin/viewgam.exe",
+            "xicclu": "Argyll_V3.5.0/bin/xicclu.exe"
+          }
+        }
+      }
+    }
+  }
+}

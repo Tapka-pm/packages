@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "mistralvibe",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.26.1"
+    },
+    "2.26.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/mistralai/mistral-vibe/releases/download/v2.26.1/vibe-windows-x86_64-2.26.1.zip",
+            "sha256": "58e475380311c3c0bba8495c77a52e2498a856547bbd2ac87ee8fec1388fcee1"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "vibe": "vibe.exe"
+          }
+        }
+      }
+    }
+  }
+}

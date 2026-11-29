@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "uupmediacreator",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "3.1.9.3"
+    },
+    "3.1.9.3": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/OSTooling/UUPMediaCreator/releases/download/v3.1.9.3/win-x64-binaries.zip",
+            "sha256": "00df4968fd4d6afbd61784fda15f3741423aa91051e5c7c432999b98341c5465"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "cdimage": "CDImage/cdimage.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/OSTooling/UUPMediaCreator/releases/download/v3.1.9.3/win-arm64-binaries.zip",
+            "sha256": "00be6a1505ad78d9e5b04126c77e160489c5551333c1d0a014a1029c82e2704e"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "cdimage": "CDImage/cdimage.exe"
+          }
+        }
+      }
+    }
+  }
+}

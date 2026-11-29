@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "winmtr",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.99"
+    },
+    "0.99": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/leeter/WinMTR-refresh/releases/download/v0.99/WinMTR_x64.zip",
+            "sha256": "384205137226365e0ea58481779d07aba88e1fcd16fe2cb39b7f419cfdf92252"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "winmtr": "WinMTR.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/leeter/WinMTR-refresh/releases/download/v0.99/WinMTR_Arm64.zip",
+            "sha256": "611a1535534d619e2df1bc0d74a26eca880730f01c521fbc11634f4e8bf12336"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "winmtr": "WinMTR.exe"
+          }
+        }
+      }
+    }
+  }
+}

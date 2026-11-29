@@ -1,0 +1,49 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "libjxl",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.13.0"
+    },
+    "0.13.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/libjxl/libjxl/releases/download/v0.13.0/jxl-x64-windows-static.zip",
+            "sha256": "e394519c05ea9e5b83947f89b40afbf1ea7c631a608406c5de945a4c5bdcdcb7"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "benchmark_xl": "x64-windows-static/bin/benchmark_xl.exe",
+            "butteraugli_main": "x64-windows-static/bin/butteraugli_main.exe",
+            "cjxl": "x64-windows-static/bin/cjxl.exe",
+            "decode_and_encode": "x64-windows-static/bin/decode_and_encode.exe",
+            "display_to_hlg": "x64-windows-static/bin/display_to_hlg.exe",
+            "djxl": "x64-windows-static/bin/djxl.exe",
+            "djxl_fuzzer_corpus": "x64-windows-static/bin/djxl_fuzzer_corpus.exe",
+            "exr_to_pq": "x64-windows-static/bin/exr_to_pq.exe",
+            "generate_lut_template": "x64-windows-static/bin/generate_lut_template.exe",
+            "icc_simplify": "x64-windows-static/bin/icc_simplify.exe",
+            "jxl_from_tree": "x64-windows-static/bin/jxl_from_tree.exe",
+            "jxlinfo": "x64-windows-static/bin/jxlinfo.exe",
+            "jxltran": "x64-windows-static/bin/jxltran.exe",
+            "local_tone_map": "x64-windows-static/bin/local_tone_map.exe",
+            "pq_to_hlg": "x64-windows-static/bin/pq_to_hlg.exe",
+            "render_hlg": "x64-windows-static/bin/render_hlg.exe",
+            "ssimulacra2": "x64-windows-static/bin/ssimulacra2.exe",
+            "ssimulacra_main": "x64-windows-static/bin/ssimulacra_main.exe",
+            "texture_to_cube": "x64-windows-static/bin/texture_to_cube.exe",
+            "tone_map": "x64-windows-static/bin/tone_map.exe",
+            "xyb_range": "x64-windows-static/bin/xyb_range.exe"
+          }
+        }
+      }
+    }
+  }
+}

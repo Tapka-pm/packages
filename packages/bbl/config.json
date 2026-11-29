@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "bbl",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.0"
+    },
+    "2.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/nehemiaharchives/bbl/releases/download/v2.0/bbl-windows-x64.exe",
+            "sha256": "920a7e98bad24e5d19986474bb01df0a52812fc2287328f39b6f0ca1f4b14a8d"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "bbl": "bbl-windows-x64.exe"
+          }
+        }
+      }
+    }
+  }
+}

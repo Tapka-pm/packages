@@ -1,0 +1,39 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "accessmanager-agent",
+  "get_version": "msi.ps1",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "3.1.1134"
+    },
+    "3.1.1134": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://packages.lithnet.io/win/access-manager-agent/v3.1/x64/LithnetAccessManagerAgent-Windows-3.1.1134.0-x64.msi",
+            "sha256": "6b5b16cf439ee70b0cfe6562a09b964881ed52a2ef2428d013a5a7e1d0997334"
+          },
+          "install": {
+            "type": "msi",
+            "uninstall": "msi.ps1"
+          },
+          "commands": {}
+        },
+        "arm64": {
+          "download": {
+            "url": "https://packages.lithnet.io/win/access-manager-agent/v3.1/arm64/LithnetAccessManagerAgent-Windows-3.1.1134.0-arm64.msi",
+            "sha256": "ce2ef70849428a627140b131554b2dfafe77b34be1ba0207ac46066e94bdc5ba"
+          },
+          "install": {
+            "type": "msi",
+            "uninstall": "msi.ps1"
+          },
+          "commands": {}
+        }
+      }
+    }
+  }
+}

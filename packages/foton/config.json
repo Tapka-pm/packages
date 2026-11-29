@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "foton",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.4"
+    },
+    "0.1.4": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/gifnksm/foton/releases/download/v0.1.4/foton-v0.1.4-x86_64-pc-windows-msvc.zip",
+            "sha256": "059471e7e43617c71fc76875b67677bb51a893aef920b14183e0d1f20772067a"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "foton": "foton.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/gifnksm/foton/releases/download/v0.1.4/foton-v0.1.4-aarch64-pc-windows-msvc.zip",
+            "sha256": "c6e04a59f7f1a116c84983e7a39bf6fcf0bd74ce6f3822ab9ab758e43f6d9c7d"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "foton": "foton.exe"
+          }
+        }
+      }
+    }
+  }
+}

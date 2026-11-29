@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "sed",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "4.9"
+    },
+    "4.9": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/mbuilov/sed-windows/releases/download/sed-4.9/sed-4.9-x64.exe",
+            "sha256": "55252fc023b7092d8f39b209a33ae2d56558a541ea6606af53e00c37f1296163"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "sed": "sed-4.9-x64.exe"
+          }
+        }
+      }
+    }
+  }
+}

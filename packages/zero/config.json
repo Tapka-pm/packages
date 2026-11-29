@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "zero",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.3.4"
+    },
+    "0.3.4": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/vercel-labs/zerolang/releases/download/v0.3.4/zero-win32-x64.exe",
+            "sha256": "51636f38a5e70940608fac0c592c012bdaaf122437b753a11521d4bc81e56a7f"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "zero": "zero-win32-x64.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/vercel-labs/zerolang/releases/download/v0.3.4/zero-win32-arm64.exe",
+            "sha256": "0c52096e3df3a082c61a986548b922d5d236a17e3f251e6523a19857840c3a0b"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "zero": "zero-win32-arm64.exe"
+          }
+        }
+      }
+    }
+  }
+}

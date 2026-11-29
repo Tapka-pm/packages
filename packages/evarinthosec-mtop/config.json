@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "evarinthosec-mtop",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.1.0"
+    },
+    "1.1.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/EvarinthoSec/mtop/releases/download/v1.1.0/mtop-windows-x86_64-1.1.0.zip",
+            "sha256": "372b2b422b9436cae0a992b793b467f22767c7333c15c0db84ba8a70f6514540"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "mtop": "mtop.exe"
+          }
+        }
+      }
+    }
+  }
+}

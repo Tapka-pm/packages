@@ -1,0 +1,30 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "px",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.13.2"
+    },
+    "0.13.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/genotrance/px/releases/download/v0.13.2/px-v0.13.2-windows-amd64.zip",
+            "sha256": "5be5e31818e4eae1c6f6db3492c8b99d848c7011540dfe941ee069dd180f415d"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "px": "px.exe",
+            "pxw": "pxw.exe"
+          }
+        }
+      }
+    }
+  }
+}

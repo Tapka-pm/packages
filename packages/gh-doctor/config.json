@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "gh-doctor",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.3.0"
+    },
+    "0.3.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/tekumara/gh-doctor/releases/download/v0.3.0/gh-doctor-windows-amd64.exe",
+            "sha256": "6a567fa27c1f9f8ff1a0b96480e3acd224853dcf7a34834cd3fcc1a7dfdb8064"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "gh-doctor": "gh-doctor-windows-amd64.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/tekumara/gh-doctor/releases/download/v0.3.0/gh-doctor-windows-arm64.exe",
+            "sha256": "cb4716b4274249329bbbf632f35cf537283fe9d849b7ef1a6e30991ac0564459"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "gh-doctor": "gh-doctor-windows-arm64.exe"
+          }
+        }
+      }
+    }
+  }
+}

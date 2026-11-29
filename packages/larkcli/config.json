@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "larkcli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.0.100"
+    },
+    "1.0.100": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/larksuite/cli/releases/download/v1.0.100/lark-cli-1.0.100-windows-amd64.zip",
+            "sha256": "93118ca1992b4e5f1a40c14301f6fbde703d5e9160a9113099e409b4bd1c1d8d"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "lark-cli": "lark-cli.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/larksuite/cli/releases/download/v1.0.100/lark-cli-1.0.100-windows-arm64.zip",
+            "sha256": "69bdaad4925567165086109b2ee02352dc81dc6b90e994095b14638e5cb8709e"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "lark-cli": "lark-cli.exe"
+          }
+        }
+      }
+    }
+  }
+}

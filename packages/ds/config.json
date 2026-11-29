@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "ds",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.6.2"
+    },
+    "1.6.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/delivery-station/ds/releases/download/v1.6.2/ds-windows-amd64.zip",
+            "sha256": "98787be7f3117a63540ecd61bda3c80e610b4e8cdf278abc8a2ce2ebf68dd3de"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "ds": "ds.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/delivery-station/ds/releases/download/v1.6.2/ds-windows-arm64.zip",
+            "sha256": "02cd518a735f5615d7cce5b1998aa83358dfd329c9486ed73ca9ddaeb2e01a07"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "ds": "ds.exe"
+          }
+        }
+      }
+    }
+  }
+}

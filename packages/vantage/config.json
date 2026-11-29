@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "vantage",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.8.0"
+    },
+    "1.8.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/adedayo/vantage/releases/download/v1.8.0/vantage_1.8.0_windows_amd64.zip",
+            "sha256": "64ad437f39effc311fd17ed13d6f5d1055476bbe0f4ccc7f658ac96d6be24323"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "vantage": "vantage.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/adedayo/vantage/releases/download/v1.8.0/vantage_1.8.0_windows_arm64.zip",
+            "sha256": "eea014eed2bf245e9c6b2a127035fbce00e7416d2b3e411b0b29453b105b492e"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "vantage": "vantage.exe"
+          }
+        }
+      }
+    }
+  }
+}

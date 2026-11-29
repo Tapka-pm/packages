@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "alibabacloudcli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "3.5.4"
+    },
+    "3.5.4": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/aliyun/aliyun-cli/releases/download/v3.5.4/aliyun-cli-windows-3.5.4-amd64.zip",
+            "sha256": "aa863bfe9092c01b6c3ab9b544615d40820f78c359499b0be93706aa62ee97db"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "aliyun": "aliyun.exe"
+          }
+        }
+      }
+    }
+  }
+}

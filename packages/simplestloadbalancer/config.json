@@ -1,0 +1,39 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "simplestloadbalancer",
+  "get_version": "msi.ps1",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.6.5"
+    },
+    "2.6.5": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/mlhpdx/SimplestLoadBalancer/releases/download/2.6.5/SimplestLoadBalancer-2.6.5-win-x64.msi",
+            "sha256": "3893db0f2757d994a3856a127f0b3dfd3a38c6060e42051248db2f6feb1d2a9f"
+          },
+          "install": {
+            "type": "msi",
+            "uninstall": "msi.ps1"
+          },
+          "commands": {}
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/mlhpdx/SimplestLoadBalancer/releases/download/2.6.5/SimplestLoadBalancer-2.6.5-win-arm64.msi",
+            "sha256": "eb9d7381d2cc59b2bd53626589f93f84be2767fd88a32dda450baf888b8e3335"
+          },
+          "install": {
+            "type": "msi",
+            "uninstall": "msi.ps1"
+          },
+          "commands": {}
+        }
+      }
+    }
+  }
+}

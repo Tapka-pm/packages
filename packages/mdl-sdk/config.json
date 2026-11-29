@@ -1,0 +1,31 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "mdl-sdk",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2025.0.5-387700.3418"
+    },
+    "2025.0.5-387700.3418": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/NVIDIA/MDL-SDK/releases/download/2025.0.5/MDL-SDK-2025.0.5-387700.3418-nt-x86-64.zip",
+            "sha256": "37977371cdc8524a6e356b320e6178426e53240ab9448ac0669a65580904a91a"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "mdlc": "MDL-SDK-2025.0.5-387700.3418-nt-x86-64/bin/mdlc.exe",
+            "mdlm": "MDL-SDK-2025.0.5-387700.3418-nt-x86-64/bin/mdlm.exe",
+            "mdltlc": "MDL-SDK-2025.0.5-387700.3418-nt-x86-64/bin/mdltlc.exe"
+          }
+        }
+      }
+    }
+  }
+}

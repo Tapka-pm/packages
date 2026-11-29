@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "opencode",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.4.1"
+    },
+    "2.4.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://opencode.ai/files/bin/2.4.1/opencode-windows-x64-baseline.zip",
+            "sha256": "40c4f842398abcba3837d554a2b0ddd9a11c5fae667f198e0bb716d101a2aab4"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "opencode": "opencode.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://opencode.ai/files/bin/2.4.1/opencode-windows-arm64.zip",
+            "sha256": "03ccc3d6a9b46ab082cbf7f5f86ff07c4bfcd7b802dbafe1614c257b1a96df8e"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "opencode": "opencode.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "daimon",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.4.1"
+    },
+    "0.4.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/sonicboom15/daimon/releases/download/v0.4.1/daimon_0.4.1_windows_amd64.zip",
+            "sha256": "486b4258b139e8e4d7c654fdc134b6807b5d42d7bab79405b05c7850b4195308"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "daimon": "daimon.exe"
+          }
+        }
+      }
+    }
+  }
+}

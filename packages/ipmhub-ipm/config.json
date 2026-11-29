@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "ipmhub-ipm",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.14.0"
+    },
+    "0.14.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/ipmhubio/ipm/releases/download/0.14.0/ipm-win-x64-full.zip",
+            "sha256": "360628c674611dd6cfdfe2ee3b5f99ec1c749b890b09d1eb17c3c469a90beb04"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "ipm": "ipm.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/ipmhubio/ipm/releases/download/0.14.0/ipm-win-arm64-full.zip",
+            "sha256": "a81c48e9093ad41ca599c2b6a301e2e259883a4de207d91eaa90fd9256f8a10c"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "ipm": "ipm.exe"
+          }
+        }
+      }
+    }
+  }
+}

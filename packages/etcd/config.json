@@ -1,0 +1,31 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "etcd",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "3.7.4"
+    },
+    "3.7.4": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/etcd-io/etcd/releases/download/v3.7.4/etcd-v3.7.4-windows-amd64.zip",
+            "sha256": "25cc2d77af4fbb49a9cf0960e8c182783595172cc2da815b1aca19df127e969d"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "etcd": "etcd-v3.7.4-windows-amd64/etcd.exe",
+            "etcdctl": "etcd-v3.7.4-windows-amd64/etcdctl.exe",
+            "etcdutl": "etcd-v3.7.4-windows-amd64/etcdutl.exe"
+          }
+        }
+      }
+    }
+  }
+}

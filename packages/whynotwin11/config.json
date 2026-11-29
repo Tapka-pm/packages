@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "whynotwin11",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.7.0"
+    },
+    "2.7.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/rcmaehl/WhyNotWin11/releases/download/2.7.0/WhyNotWin11.exe",
+            "sha256": "433bca5da906c35029a7cdf55f0739553602649f58acd2b9cdebafdeaba23edb"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "whynotwin11": "WhyNotWin11.exe"
+          }
+        }
+      }
+    }
+  }
+}

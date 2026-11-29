@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "jirac-mcp",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "3.2.0"
+    },
+    "3.2.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/mulhamna/jira-commands/releases/download/jira-mcp-v3.2.0/jirac-mcp-windows-x86_64.zip",
+            "sha256": "3524326655e154bb42ab297f4511c5d1effb68a017ac27d6ae2f93f2e8a14f7b"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "jirac-mcp": "jirac-mcp-windows-x86_64.exe"
+          }
+        }
+      }
+    }
+  }
+}

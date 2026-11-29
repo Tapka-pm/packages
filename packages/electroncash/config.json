@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "electroncash",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "4.4.3"
+    },
+    "4.4.3": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Electron-Cash/Electron-Cash/releases/download/4.4.3/Electron-Cash-4.4.3-portable.exe",
+            "sha256": "f5ea39933da189d9f94e85a3aaae89d74e42238b5574bc0a19046ac20d8af417"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "electron-cash-4.4.3-portable": "Electron-Cash-4.4.3-portable.exe"
+          }
+        }
+      }
+    }
+  }
+}

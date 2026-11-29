@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "cntdwn",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.8"
+    },
+    "0.1.8": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/satodaiki/cntdwn/releases/download/v0.1.8/cntdwn_Windows_x86_64.zip",
+            "sha256": "e21ad26f33f87dec9772e1570a067a922d4f38eb192388cdea3d8b297ffb5af9"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "cntdwn": "cntdwn.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/satodaiki/cntdwn/releases/download/v0.1.8/cntdwn_Windows_arm64.zip",
+            "sha256": "57a6c6c4c11704d4dac3a0737999658652cb6b5f23a838184d019a94c525bb7e"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "cntdwn": "cntdwn.exe"
+          }
+        }
+      }
+    }
+  }
+}

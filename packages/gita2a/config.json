@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "gita2a",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.1.1"
+    },
+    "2.1.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/neprel/git-a2a/releases/download/v2.1.1/git-a2a_2.1.1_windows_amd64.zip",
+            "sha256": "255cffc5f5796681e47c8a24099724fc05f9fb16a5c8f26568bf96325008a5ed"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "git-a2a": "git-a2a.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/neprel/git-a2a/releases/download/v2.1.1/git-a2a_2.1.1_windows_arm64.zip",
+            "sha256": "26ed2c369648c25da420d3dc0d4c902c78a4f88198f6e12a6ce5c0b2ad98b6d4"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "git-a2a": "git-a2a.exe"
+          }
+        }
+      }
+    }
+  }
+}

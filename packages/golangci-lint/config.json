@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "golangci-lint",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.15.0"
+    },
+    "2.15.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/golangci/golangci-lint/releases/download/v2.15.0/golangci-lint-2.15.0-windows-amd64.zip",
+            "sha256": "cd7ea6063c95de245e17e5246e42bdc14bb221792c429dbd239ab3a6ade6ca6a"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "golangci-lint": "golangci-lint-2.15.0-windows-amd64/golangci-lint.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/golangci/golangci-lint/releases/download/v2.15.0/golangci-lint-2.15.0-windows-arm64.zip",
+            "sha256": "4fb8988abf186158e30af1b8a0fb3671cf2cb02bc91d7e6ce6996f4c1e922e9a"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "golangci-lint": "golangci-lint-2.15.0-windows-arm64/golangci-lint.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "repomanager",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.4"
+    },
+    "0.1.4": {
+      "type": "package",
+      "dependencies": [
+        "git"
+      ],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/IcyShadow5/RepoManager/releases/download/v0.1.4/RepoManager-0.1.4-windows-x64.zip",
+            "sha256": "ab1b6de892a5f9cd540cb390275fea1898fc2cddbea1f2a73681cfa623a26c48"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "repomanager": "RepoManager/RepoManager.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "tesseraql",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.19.1"
+    },
+    "0.19.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/ingcreators/tesseraql/releases/download/v0.19.1/tesseraql-0.19.1-windows-x86_64.zip",
+            "sha256": "ff61748ff2b6ca92664a3740803c5a00119dd909bc15dfd33bafd03ba25b4962"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "tesseraql": "tesseraql/tesseraql.exe"
+          }
+        }
+      }
+    }
+  }
+}

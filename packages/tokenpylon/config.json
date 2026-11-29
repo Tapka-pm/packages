@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "tokenpylon",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.6.30"
+    },
+    "0.6.30": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/AndrewFribush/tokenpylon-releases/releases/download/v0.6.30/tokenpylon_0.6.30_windows_amd64.zip",
+            "sha256": "de1ab09fe9d1e3d98d6b552f32e76adf1e80cb4032a8a3e6bb21244d244e2c15"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "tokenpylon": "tokenpylon_0.6.30_windows_amd64/tokenpylon.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/AndrewFribush/tokenpylon-releases/releases/download/v0.6.30/tokenpylon_0.6.30_windows_arm64.zip",
+            "sha256": "a9b3b43a5c5b387b7fbb0e9c32775ba4548a42aff8b02884ceec09b8fe57973d"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "tokenpylon": "tokenpylon_0.6.30_windows_arm64/tokenpylon.exe"
+          }
+        }
+      }
+    }
+  }
+}

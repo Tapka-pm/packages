@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "ephemeralsandbox",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.4"
+    },
+    "0.1.4": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Ephemeral-AI-Lab/ephemeral-sandbox/releases/download/v0.1.4/ephemeral-sandbox-windows-amd64.zip",
+            "sha256": "9f2327578c186897578f0d502893d894aed52be27306f43f75afa3205eba9fdb"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "sandbox-manager-cli": "ephemeral-sandbox-windows-amd64/bin/sandbox-manager-cli.exe"
+          }
+        }
+      }
+    }
+  }
+}

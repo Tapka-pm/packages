@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "azure-quickreview",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "4.3.0"
+    },
+    "4.3.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Azure/azqr/releases/download/v.4.3.0/azqr-win-amd64.zip",
+            "sha256": "1a88b48ad88b9f02cb95a6afa76a825a0cd3f7a8340caedd3294105328c4f3ec"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "azqr": "bin/windows_amd64/azqr.exe"
+          }
+        }
+      }
+    }
+  }
+}

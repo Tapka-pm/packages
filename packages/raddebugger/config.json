@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "raddebugger",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.9.29-alpha"
+    },
+    "0.9.29-alpha": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/EpicGames/raddebugger/releases/download/v0.9.29-alpha/raddbg.exe",
+            "sha256": "a9ccb5f4894b530ec22019ae39128d24226ec377b9861c718fa701121eb80879"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "raddbg": "raddbg.exe"
+          }
+        }
+      }
+    }
+  }
+}

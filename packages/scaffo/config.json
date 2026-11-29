@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "scaffo",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.0.5"
+    },
+    "0.0.5": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/razpinator/scaffo/releases/download/v0.0.5/scaffo_Windows_x86_64.zip",
+            "sha256": "c324415e7567aaaebb10f17b379c9f9ca93dd2d982ff37371bef92943aca34a1"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "scaffo": "scaffo.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/razpinator/scaffo/releases/download/v0.0.5/scaffo_Windows_arm64.zip",
+            "sha256": "e8dbc1113c277cc538755708df37ef10dbceb1c6fd7284de52cfabea874295ae"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "scaffo": "scaffo.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "bowecho",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.35.0"
+    },
+    "0.35.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/FahrenheitResearch/bowecho/releases/download/v0.35.0/bowecho-windows-x64.exe",
+            "sha256": "28438d68522713897e4282de7301ab31e464d47dcc923906aae74c88e94f868d"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "bowecho": "bowecho-windows-x64.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/FahrenheitResearch/bowecho/releases/download/v0.35.0/bowecho-windows-arm64.exe",
+            "sha256": "3b3fd0173a92c97bcc5d15cbe0f51e40c6183ae7819030a95b63ceba7ef6828e"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "bowecho": "bowecho-windows-arm64.exe"
+          }
+        }
+      }
+    }
+  }
+}

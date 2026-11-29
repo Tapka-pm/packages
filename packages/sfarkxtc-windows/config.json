@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "sfarkxtc-windows",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "3.0b"
+    },
+    "3.0b": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/moltenform/sfarkxtc-windows/releases/download/3.0b/sfarkxtc-windows-3.0b-win64.zip",
+            "sha256": "e92e61dc5c82417e42e62857931d8be259f6d4ec7b307a607069f8ec75db2231"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "sfarkxtc": "sfarkxtc-windows-3.0b-win64/sfarkxtc.exe"
+          }
+        }
+      }
+    }
+  }
+}

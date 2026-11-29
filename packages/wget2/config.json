@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "wget2",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.2.1"
+    },
+    "2.2.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/rockdaboot/wget2/releases/download/v2.2.1/wget2.exe",
+            "sha256": "c65f66842888b878d1fad48294d1372553985b86613f279cf4ed9612c4f80428"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "wget2": "wget2.exe"
+          }
+        }
+      }
+    }
+  }
+}

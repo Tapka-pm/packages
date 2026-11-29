@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "dsr",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.5.0"
+    },
+    "2.5.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://git.mylloon.fr/Anri/dsr/releases/download/2.5.0/dsr-win32-x64-2.5.0.zip",
+            "sha256": "aa4689814d7bc7afe7a8ee1e02864899361c355bd7db3af5f4a5cff8f8456364"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "dsr": "dsr-win32-x64/dsr.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "prj",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.13.0"
+    },
+    "0.13.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/gorodulin/prj/releases/download/v0.13.0/prj-windows-amd64.exe",
+            "sha256": "2a2b4b122f7d2a8bf0168601f8469d0499278987ff867a0b1164eca72e89193d"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "prj": "prj-windows-amd64.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/gorodulin/prj/releases/download/v0.13.0/prj-windows-arm64.exe",
+            "sha256": "9981904b732a8c9f2f6d5338286b86134415ad22dbc984859dd7a75be127223d"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "prj": "prj-windows-arm64.exe"
+          }
+        }
+      }
+    }
+  }
+}

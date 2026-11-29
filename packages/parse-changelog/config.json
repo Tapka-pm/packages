@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "parse-changelog",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.6.18"
+    },
+    "0.6.18": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/taiki-e/parse-changelog/releases/download/v0.6.18/parse-changelog-x86_64-pc-windows-msvc.zip",
+            "sha256": "59e8271cb1f75b32bee13e6893109737d0752ae95f31055db34d7f1aa9bd4ed8"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "parse-changelog": "parse-changelog.exe"
+          }
+        }
+      }
+    }
+  }
+}

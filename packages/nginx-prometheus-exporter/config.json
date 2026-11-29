@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "nginx-prometheus-exporter",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.5.3"
+    },
+    "1.5.3": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/nginx/nginx-prometheus-exporter/releases/download/v1.5.3/nginx-prometheus-exporter_1.5.3_windows_amd64.zip",
+            "sha256": "471838fd7f47bd248e89ccc55037a08c25dcc93df85491c625cfff24bbf32f78"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "nginx-prometheus-exporter": "nginx-prometheus-exporter.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/nginx/nginx-prometheus-exporter/releases/download/v1.5.3/nginx-prometheus-exporter_1.5.3_windows_arm64.zip",
+            "sha256": "1c38550afd2ebac10c41ec34fad7d8e55a37b1dd021de6311930e5db07a9cc4f"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "nginx-prometheus-exporter": "nginx-prometheus-exporter.exe"
+          }
+        }
+      }
+    }
+  }
+}

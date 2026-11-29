@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "sshforward",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.1"
+    },
+    "0.1.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/pcpl2lab/sshforward/releases/download/v0.1.1/sshforward_windows_amd64.zip",
+            "sha256": "97769f203da7e1e81fa5fedefe46a69f13a9969b47ac8fb926ce0e4fb44d878f"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "sshforward": "sshforward.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/pcpl2lab/sshforward/releases/download/v0.1.1/sshforward_windows_arm64.zip",
+            "sha256": "e05a8afc2c20e74ec1d27693d080b7f5b12c2196b55a92d9e429aac821ea91ce"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "sshforward": "sshforward.exe"
+          }
+        }
+      }
+    }
+  }
+}

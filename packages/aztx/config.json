@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "aztx",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.6.10"
+    },
+    "1.6.10": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/riweston/aztx/releases/download/1.6.10/aztx_1.6.10_windows_amd64.zip",
+            "sha256": "3d4d0a51f587db38526042546c19759cae866720cce1864dc5a7265161f5d277"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "aztx": "aztx.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/riweston/aztx/releases/download/1.6.10/aztx_1.6.10_windows_arm64.zip",
+            "sha256": "1877fae9f2d78bfac19ace76dba1814b02caf0f223c8011aebb04177db8a841c"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "aztx": "aztx.exe"
+          }
+        }
+      }
+    }
+  }
+}

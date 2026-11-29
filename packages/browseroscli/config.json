@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "browseroscli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.2.2"
+    },
+    "0.2.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/browseros-ai/BrowserOS/releases/download/browseros-cli-v0.2.2/browseros-cli_0.2.2_windows_amd64.zip",
+            "sha256": "56010689b3d2e68f03ead783aa11bd745192da4d701a3c62c9fe328dd17c7158"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "browseros-cli": "browseros-cli.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/browseros-ai/BrowserOS/releases/download/browseros-cli-v0.2.2/browseros-cli_0.2.2_windows_arm64.zip",
+            "sha256": "1bb94257b4e9212ca5a3772c9b84b29d0cc6a5e784e15322528632f7b2c48a82"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "browseros-cli": "browseros-cli.exe"
+          }
+        }
+      }
+    }
+  }
+}

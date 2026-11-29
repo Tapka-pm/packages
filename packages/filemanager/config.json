@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "filemanager",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.0"
+    },
+    "0.1.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/14Malinka14/Malinka-File-Manager/releases/download/v0.1.0/MalinkaFileManager-v.0.1.0-win-x64.exe",
+            "sha256": "5a4d51f8639981a12ffcabb0f46d705022e2a47499cd374c049bb164a18ee32e"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "malinkafilemanager": "MalinkaFileManager-v.0.1.0-win-x64.exe"
+          }
+        }
+      }
+    }
+  }
+}

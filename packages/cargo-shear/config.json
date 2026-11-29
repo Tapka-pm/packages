@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "cargo-shear",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.14.1"
+    },
+    "1.14.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Boshen/cargo-shear/releases/download/v1.14.1/cargo-shear-x86_64-pc-windows-msvc.zip",
+            "sha256": "439a3c203c177b06c538e13cfb7260972738b9e9e8dc6433d4ace416cf40eb36"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "cargo-shear": "cargo-shear.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/Boshen/cargo-shear/releases/download/v1.14.1/cargo-shear-aarch64-pc-windows-msvc.zip",
+            "sha256": "261555c5001188bde76291f5ca8478b8f566900341ec14fded7d28571adafbbf"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "cargo-shear": "cargo-shear.exe"
+          }
+        }
+      }
+    }
+  }
+}

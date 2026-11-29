@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "editorconfig-checker",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "4.0.2"
+    },
+    "4.0.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/editorconfig-checker/editorconfig-checker/releases/download/v4.0.2/editorconfig-checker-windows-amd64.zip",
+            "sha256": "857f8f74dfc259d73dac93573e37cf3ce01150787d7b139bf839549cc6b5beb9"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "editorconfig-checker": "editorconfig-checker.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/editorconfig-checker/editorconfig-checker/releases/download/v4.0.2/editorconfig-checker-windows-arm64.zip",
+            "sha256": "24976a0734884eb5ec5a317bc06fd448749ea740ab21552e8dfd478c726f16a5"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "editorconfig-checker": "editorconfig-checker.exe"
+          }
+        }
+      }
+    }
+  }
+}

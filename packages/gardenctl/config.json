@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "gardenctl",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.19.1"
+    },
+    "2.19.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/gardener/gardenctl-v2/releases/download/v2.19.1/gardenctl_v2_windows_amd64.exe",
+            "sha256": "4ca245e2658118e6627c12c93191fb6d0b98a56bf017273ed2fa98f6a3258d3f"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "gardenctl": "gardenctl_v2_windows_amd64.exe"
+          }
+        }
+      }
+    }
+  }
+}

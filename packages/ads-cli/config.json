@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "ads-cli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.11.0"
+    },
+    "1.11.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://quark.aoss.cn-sh-01.sensecoreapi-oss.cn/ads-cli/release/v1.11.0/ads-cli.exe",
+            "sha256": "f4500f4c8689f9580eda9a6e4cb1d0d54b825e2e67e78075fc51a4d0fe400644"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "ads-cli": "ads-cli.exe"
+          }
+        }
+      }
+    }
+  }
+}

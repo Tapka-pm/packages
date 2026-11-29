@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "vcluster",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.38.0"
+    },
+    "0.38.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/loft-sh/vcluster/releases/download/v0.38.0/vcluster-windows-amd64.exe",
+            "sha256": "99ed6f02d3c9503cc08712d28f88cc2fe9bd1845e39ff2704b4b446f7e049309"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "vcluster": "vcluster-windows-amd64.exe"
+          }
+        }
+      }
+    }
+  }
+}

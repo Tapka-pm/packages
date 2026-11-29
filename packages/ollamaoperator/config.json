@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "ollamaoperator",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.10.10"
+    },
+    "0.10.10": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/nekomeowww/ollama-operator/releases/download/v0.10.10/kollama_v0.10.10_windows_amd64.zip",
+            "sha256": "34fcebc0d6d4becca4eeefd44fed2f3f085b0d3dbdf03c90ce1be8aa892b1b34"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "kollama": "kollama.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/nekomeowww/ollama-operator/releases/download/v0.10.10/kollama_v0.10.10_windows_arm64.zip",
+            "sha256": "a8a7e92d10a2a307d2bbd1d404b3f8ec14b11e1c9bbdd09bd2168676b66475a9"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "kollama": "kollama.exe"
+          }
+        }
+      }
+    }
+  }
+}

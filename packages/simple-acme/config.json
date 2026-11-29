@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "simple-acme",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.4.1.2444"
+    },
+    "2.4.1.2444": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/simple-acme/simple-acme/releases/download/v2.4.1/simple-acme.v2.4.1.2444.win-x64.pluggable.zip",
+            "sha256": "5d5e9ff6a7cd49da1578b48ee376446289d31ccae01a342d81b26914551e1264"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "wacs": "wacs.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/simple-acme/simple-acme/releases/download/v2.4.1/simple-acme.v2.4.1.2444.win-arm64.pluggable.zip",
+            "sha256": "03211129f400ff31c3da8208c38ec3277c6afef6dbe28f94699badc3b9271bb5"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "wacs": "wacs.exe"
+          }
+        }
+      }
+    }
+  }
+}

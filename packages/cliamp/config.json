@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "cliamp",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.4.1"
+    },
+    "2.4.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/bjarneo/cliamp/releases/download/v2.4.1/cliamp-windows-amd64.zip",
+            "sha256": "88855765c4ea3b169b3d69f09cbe49492ceb5730d276f981615f42ddadad7ebc"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "cliamp": "cliamp-windows-amd64/cliamp.exe"
+          }
+        }
+      }
+    }
+  }
+}

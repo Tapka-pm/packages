@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "aidbg",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.2"
+    },
+    "0.1.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/linsmod/aidbg/releases/download/v0.1.2/aidbg-x64-v0.1.2.zip",
+            "sha256": "042d595769f57a9bec249ac6777e6d317566e240eb80f8a0c08042ad2258d261"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "aidbg": "aidbg.exe"
+          }
+        }
+      }
+    }
+  }
+}

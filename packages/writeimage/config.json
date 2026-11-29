@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "writeimage",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.0.0"
+    },
+    "1.0.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/rtkktr/WriteImage/releases/download/v1.0.0/WriteImage.exe",
+            "sha256": "662759f0d4f01f29e7c59a500e9e65f43a2d88ede207d8ea3a56fe0b4f6f5e6e"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "writeimage": "WriteImage.exe"
+          }
+        }
+      }
+    }
+  }
+}

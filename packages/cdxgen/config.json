@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "cdxgen",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "13.9.0"
+    },
+    "13.9.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/cdxgen/cdxgen/releases/download/v13.9.0/cdxgen-windows-amd64.exe",
+            "sha256": "b85d631d7c1eeb262dc635e582425962fca6ca42ed5559b5bdfe1e83864aa286"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "cdxgen-windows-amd64": "cdxgen-windows-amd64.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/cdxgen/cdxgen/releases/download/v13.9.0/cdxgen-windows-arm64.exe",
+            "sha256": "6e1153ce300b803b95f2fe0e0eeb69c61f362a8d3f104bbd5dc0923716b7b546"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "cdxgen-windows-arm64": "cdxgen-windows-arm64.exe"
+          }
+        }
+      }
+    }
+  }
+}

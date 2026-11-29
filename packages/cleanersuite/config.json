@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "cleanersuite",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.0.0"
+    },
+    "1.0.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/gregorik/gregorigin-cleaner-suite/releases/download/1.0.0/GregOrigin.Cleaner.Suite.1.0.0.exe",
+            "sha256": "6d423d0e252f23afb7fdd0af014885ceaf0ad893dd27fb08f16ad96949631823"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "gregorigin-cleaner": "GregOrigin.Cleaner.Suite.1.0.0.exe"
+          }
+        }
+      }
+    }
+  }
+}

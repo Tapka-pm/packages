@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "uwp-midi-adapter",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.0"
+    },
+    "0.1.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/TesseractCat/UWP-Midi-Adapter/releases/download/v0.1.0/uwp-midi-shim.exe",
+            "sha256": "54296c1630961cd82f54b83806e5b88f2b6ed5054aab6ef6edda3f9d50ad65aa"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "uwp-midi-shim": "uwp-midi-shim.exe"
+          }
+        }
+      }
+    }
+  }
+}

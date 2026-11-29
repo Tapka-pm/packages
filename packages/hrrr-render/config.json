@@ -1,0 +1,30 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "hrrr-render",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.6.0"
+    },
+    "0.6.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/FahrenheitResearch/hrrr-render/releases/download/v0.6.0/hrrr-render-windows-x86_64.zip",
+            "sha256": "5fbefc643428a86b08e9f4058fad6d7a745886b6646a42c1b8b3f1aadbd0d377"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "hrrr-gui": "hrrr-gui.exe",
+            "hrrr-render": "hrrr-render.exe"
+          }
+        }
+      }
+    }
+  }
+}

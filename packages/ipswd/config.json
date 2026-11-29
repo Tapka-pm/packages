@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "ipswd",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "3.1.754"
+    },
+    "3.1.754": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/blacktop/ipsw/releases/download/v3.1.754/ipswd_3.1.754_windows_x86_64.zip",
+            "sha256": "a779a1ec04d04bb1c941550f0bbdb00a9adc9742304f681212167f290e8ef73a"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "ipswd": "ipswd.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/blacktop/ipsw/releases/download/v3.1.754/ipswd_3.1.754_windows_arm64.zip",
+            "sha256": "57bd5757f74d2cedb845dc0deaa70717003bb658f80e5dd03b8767eafd0a3524"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "ipswd": "ipswd.exe"
+          }
+        }
+      }
+    }
+  }
+}

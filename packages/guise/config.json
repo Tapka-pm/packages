@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "guise",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.7.0"
+    },
+    "0.7.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/jjshanks/guise/releases/download/v0.7.0/guise.exe",
+            "sha256": "8e5b8f749e1bee8f546c728188bc6ff77217304432a68261f65cfca50281097e"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "guise": "guise.exe"
+          }
+        }
+      }
+    }
+  }
+}

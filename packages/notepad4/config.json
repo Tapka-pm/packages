@@ -1,0 +1,44 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "notepad4",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "26.10r6392"
+    },
+    "26.10r6392": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/zufuliu/notepad4/releases/download/v26.10r6392/Notepad4_HD_i18n_x64_v26.10r6392.zip",
+            "sha256": "2b3f94fdc749283795e07eac2eb72dc9971f5f4005cdb00df7fd509fa067e4c1"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "notepad4": "Notepad4.exe",
+            "matepath": "matepath.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/zufuliu/notepad4/releases/download/v26.10r6392/Notepad4_HD_i18n_ARM64_v26.10r6392.zip",
+            "sha256": "c9d6b87b3d6ce64c0907bda3e6a6bc4da0acca7b2adfe06161990bc06afb0bc3"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "notepad4": "Notepad4.exe",
+            "matepath": "matepath.exe"
+          }
+        }
+      }
+    }
+  }
+}

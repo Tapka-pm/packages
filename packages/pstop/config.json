@@ -1,0 +1,30 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "pstop",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.5.5"
+    },
+    "0.5.5": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/psmux/pstop/releases/download/v0.5.5/pstop-windows-x86_64.zip",
+            "sha256": "1d2fa39680f9372a9d84e43aa4b88bd002a1860345180726d2f9912f50e3d06c"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "pstop": "pstop.exe",
+            "htop": "htop.exe"
+          }
+        }
+      }
+    }
+  }
+}

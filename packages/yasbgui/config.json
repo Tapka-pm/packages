@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "yasbgui",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.0.7"
+    },
+    "0.0.7": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/amnweb/yasb-gui/releases/download/v0.0.7/YASB.GUI_0.0.7_x64.zip",
+            "sha256": "a7f7dbd386d193348175fd12081229887210b43181d9ed41501bbdeae0cb4272"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "ygui": "ygui.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/amnweb/yasb-gui/releases/download/v0.0.7/YASB.GUI_0.0.7_aarch64.zip",
+            "sha256": "2f2bf552b6f94c32ececc961a65b0a5c260eca424e66861ef1860d3425edc176"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "ygui": "ygui.exe"
+          }
+        }
+      }
+    }
+  }
+}

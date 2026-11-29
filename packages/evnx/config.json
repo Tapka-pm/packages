@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "evnx",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.16.0"
+    },
+    "0.16.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/urwithajit9/evnx/releases/download/v0.16.0/evnx-x86_64-pc-windows-msvc.zip",
+            "sha256": "515d114312ff3aa501afb272adb27a1ef803fc343a4c371cb1caada855643de9"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "evnx": "evnx-x86_64-pc-windows-msvc.exe"
+          }
+        }
+      }
+    }
+  }
+}

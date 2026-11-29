@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "a2aproject-a2acli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.5.0"
+    },
+    "0.5.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/a2aproject/a2a-cli/releases/download/v0.5.0/a2a_0.5.0_windows_amd64.zip",
+            "sha256": "5cbf18b7bcb067d36163e720b98318e05429b1131ee06329a792be5607b64e68"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "a2a": "a2a.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/a2aproject/a2a-cli/releases/download/v0.5.0/a2a_0.5.0_windows_arm64.zip",
+            "sha256": "e09ce40b7ec0081ababfbc1275ea06dd4ce755192ce65627a06e7891a6a1214f"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "a2a": "a2a.exe"
+          }
+        }
+      }
+    }
+  }
+}

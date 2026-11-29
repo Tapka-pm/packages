@@ -1,0 +1,48 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "easytier",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.6.4"
+    },
+    "2.6.4": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/EasyTier/EasyTier/releases/download/v2.6.4/easytier-windows-x86_64-v2.6.4.zip",
+            "sha256": "27af91e270e554709b048bd32327fefd2dfce5062ae1e8701af7550c6f525f84"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "easytier-cli": "easytier-windows-x86_64/easytier-cli.exe",
+            "easytier-core": "easytier-windows-x86_64/easytier-core.exe",
+            "easytier-web": "easytier-windows-x86_64/easytier-web.exe",
+            "easytier-web-embed": "easytier-windows-x86_64/easytier-web-embed.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/EasyTier/EasyTier/releases/download/v2.6.4/easytier-windows-arm64-v2.6.4.zip",
+            "sha256": "37023f8a3451c9234b17ee2089a03dc344ce90d803b5b359cb6c46682b0549b4"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "easytier-cli": "easytier-windows-arm64/easytier-cli.exe",
+            "easytier-core": "easytier-windows-arm64/easytier-core.exe",
+            "easytier-web": "easytier-windows-arm64/easytier-web.exe",
+            "easytier-web-embed": "easytier-windows-arm64/easytier-web-embed.exe"
+          }
+        }
+      }
+    }
+  }
+}

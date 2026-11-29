@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "typioca",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "3.1.0"
+    },
+    "3.1.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/bloznelis/typioca/releases/download/3.1.0/typioca-win-amd64.exe",
+            "sha256": "3b5feb91a7e2f38a39f54643ae382699849859c46c66c135181e645ff34eeb75"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "typioca": "typioca-win-amd64.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/bloznelis/typioca/releases/download/3.1.0/typioca-win-arm64.exe",
+            "sha256": "94538d3f9b436adb1ad2166ef62024f262b76063a560775423bf5ea43cd2bf59"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "typioca": "typioca-win-arm64.exe"
+          }
+        }
+      }
+    }
+  }
+}

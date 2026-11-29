@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "avtr",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.0.2"
+    },
+    "1.0.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Jayakrishna20/file-converter/releases/download/v1.0.2/avtr_Windows_x86_64.zip",
+            "sha256": "231128fafae425b3ad80fc9b0c295de89680b99449814b49ec0eef07359516b4"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "avtr": "avtr.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/Jayakrishna20/file-converter/releases/download/v1.0.2/avtr_Windows_arm64.zip",
+            "sha256": "045a09726bc6d07be8fde9987b7e2b6bac40e0dfc367cf3d29f6adcc931a78bc"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "avtr": "avtr.exe"
+          }
+        }
+      }
+    }
+  }
+}

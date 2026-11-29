@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "watch",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.2.1"
+    },
+    "1.2.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/echocat/watch/releases/download/v1.2.1/watch-windows-amd64.exe",
+            "sha256": "0ad56a95e12b72b87a00eeac85e208e285635b8913c2c6c4be3384f6f6a38e53"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "watch": "watch-windows-amd64.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/echocat/watch/releases/download/v1.2.1/watch-windows-arm64.exe",
+            "sha256": "4a43992116675f6a79ab2212636680918242653d500340ba5ac764de2d56615d"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "watch": "watch-windows-arm64.exe"
+          }
+        }
+      }
+    }
+  }
+}

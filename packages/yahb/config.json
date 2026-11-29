@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "yahb",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.1.0.0"
+    },
+    "1.1.0.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/asdfjkl/yahb/releases/download/v1.1.0.0/yahb_1.1.0_portable.zip",
+            "sha256": "eb2e66f20d876fa227df1a9a321ad54cdfc2624ed67dfba43f7e02788b940719"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "yahb": "yahb.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "diskspd",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.3"
+    },
+    "2.3": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/microsoft/diskspd/releases/download/v2.3/DiskSpd.ZIP",
+            "sha256": "18609981e8b04b4f645f1fd182ad0541615fe71722de36a9a933c54f747218a3"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "diskspd": "amd64/diskspd.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/microsoft/diskspd/releases/download/v2.3/DiskSpd.ZIP",
+            "sha256": "18609981e8b04b4f645f1fd182ad0541615fe71722de36a9a933c54f747218a3"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "diskspd": "arm64/diskspd.exe"
+          }
+        }
+      }
+    }
+  }
+}

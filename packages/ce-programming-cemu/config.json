@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "ce-programming-cemu",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.0"
+    },
+    "2.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/CE-Programming/CEmu/releases/download/v2.0/CEmu-v2.0_win64_Qt6.exe",
+            "sha256": "5260f4460c4f0e08d2d8197ecd206d5156bb8f1fa62941eda35ef1034326cfc3"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "cemu": "CEmu-v2.0_win64_Qt6.exe"
+          }
+        }
+      }
+    }
+  }
+}

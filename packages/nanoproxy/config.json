@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "nanoproxy",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.17.8"
+    },
+    "0.17.8": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/ryanbekhen/nanoproxy/releases/download/v0.17.8/nanoproxy_Windows_x86_64.zip",
+            "sha256": "eabd582b117636d92bfb3600a0c3548b1110f4da9d46181ec7ecc58e89f5f6bf"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "nanoproxy": "nanoproxy.exe"
+          }
+        }
+      }
+    }
+  }
+}

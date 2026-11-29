@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "windows-terminal-quake",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.1.0"
+    },
+    "2.1.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/flyingpie/windows-terminal-quake/releases/download/v2.1.0/win-x64_self-contained.zip",
+            "sha256": "c00ccd0f243169ce716d33c2e8227d41ec50fbb109d8d49b6274d74eb8e47d25"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "wtq": "wtq.exe"
+          }
+        }
+      }
+    }
+  }
+}

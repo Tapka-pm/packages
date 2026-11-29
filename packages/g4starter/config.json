@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "g4starter",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.3.0"
+    },
+    "0.3.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/evandde/G4Starter/releases/download/v0.3.0/G4Starter.exe",
+            "sha256": "de081c5cce0dd2a5b397e6eb07e507381878f32f658b4508b2093e9bd8aeb3dd"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "g4starter": "G4Starter.exe"
+          }
+        }
+      }
+    }
+  }
+}

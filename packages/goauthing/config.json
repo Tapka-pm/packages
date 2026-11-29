@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "goauthing",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.4.0"
+    },
+    "2.4.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/z4yx/GoAuthing/releases/download/v2.4.0/auth-thu.win64.exe",
+            "sha256": "1ec528f5cb139bd4eaa21441b9ba4c5b84f8144eb53a0e4f4b5949ffceb30d51"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "auth-thu": "auth-thu.win64.exe"
+          }
+        }
+      }
+    }
+  }
+}

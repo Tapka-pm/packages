@@ -1,0 +1,31 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "goji",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.2.0"
+    },
+    "0.2.0": {
+      "type": "package",
+      "dependencies": [
+        "git"
+      ],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/muandane/goji/releases/download/v0.2.0/goji_v0.2.0_Windows_x86_64.zip",
+            "sha256": "ddb062fd85d59d1e109899158d36c92a58eb177d9323a829228d86998209a586"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "goji": "goji.exe"
+          }
+        }
+      }
+    }
+  }
+}

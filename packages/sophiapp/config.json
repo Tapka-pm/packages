@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "sophiapp",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.0.97"
+    },
+    "1.0.97": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Sophia-Community/SophiApp/releases/download/1.0.97/SophiApp.zip",
+            "sha256": "621226b572dcaa91d44e36450f82fcf28fce052dff5770d50b3f628987f59291"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "sophiapp": "SophiApp/SophiApp.exe"
+          }
+        }
+      }
+    }
+  }
+}

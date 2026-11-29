@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "reverbic",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.5.7"
+    },
+    "1.5.7": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/sewandev/Reverbic/releases/download/v1.5.7/reverbic-v1.5.7-x86_64-windows.exe",
+            "sha256": "bc7d54a73f0436cf69bfa79e8f77f5e0f225465523cc15a07bde7c59c3445424"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "reverbic-v1.5.7-x86_64-windows": "reverbic-v1.5.7-x86_64-windows.exe"
+          }
+        }
+      }
+    }
+  }
+}

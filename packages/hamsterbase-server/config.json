@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "hamsterbase-server",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.7.3"
+    },
+    "0.7.3": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/hamsterbase/hamsterbase/releases/download/0.7.3/hamsterbase-selfhosted-0.7.3-win-x64.exe",
+            "sha256": "9472adcec7ee8a1acb762b7132ee74e2ec3e4d383a89ca51299f8fee9b87d664"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "hamsterbase": "hamsterbase-selfhosted-0.7.3-win-x64.exe"
+          }
+        }
+      }
+    }
+  }
+}

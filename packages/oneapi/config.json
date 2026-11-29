@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "oneapi",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.6.10"
+    },
+    "0.6.10": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/songquanpeng/one-api/releases/download/v0.6.10/one-api.exe",
+            "sha256": "90bff24c61f84165ede220770b52d9cec2af3689b349054232a5c4ec582049ca"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "one-api": "one-api.exe"
+          }
+        }
+      }
+    }
+  }
+}

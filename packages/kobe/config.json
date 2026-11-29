@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "kobe",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.62.0"
+    },
+    "0.62.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/kunobi-ninja/kobe/releases/download/v0.62.0/kobe-x86_64-pc-windows-msvc.exe",
+            "sha256": "884b3a02b9802762c933dba4710b5d0d8a5fcb0f7248c032ea0398eff88ca961"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "kobe": "kobe-x86_64-pc-windows-msvc.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/kunobi-ninja/kobe/releases/download/v0.62.0/kobe-aarch64-pc-windows-msvc.exe",
+            "sha256": "d0813b85c073537ac33d99ebf887f664ded3093c0f44a86529b43d047adb0f08"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "kobe": "kobe-aarch64-pc-windows-msvc.exe"
+          }
+        }
+      }
+    }
+  }
+}

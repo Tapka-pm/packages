@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "tokei",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "12.1.2"
+    },
+    "12.1.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/XAMPPRocky/tokei/releases/download/v12.1.2/tokei-x86_64-pc-windows-msvc.exe",
+            "sha256": "b1d6c4b18f5fa238bd2c6e47caa65a7a3e4a1bd0de6df0b7c19c8083c941f57b"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "tokei": "tokei-x86_64-pc-windows-msvc.exe"
+          }
+        }
+      }
+    }
+  }
+}

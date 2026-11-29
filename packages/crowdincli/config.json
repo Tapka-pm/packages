@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "crowdincli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "5.6.0"
+    },
+    "5.6.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/crowdin/crowdin-cli/releases/download/5.6.0/crowdin.exe",
+            "sha256": "2c2789ee8959bfa899112b888c2ce110ce219d61c4eea5d1b7c47008b20536ce"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "crowdin": "crowdin.exe"
+          }
+        }
+      }
+    }
+  }
+}

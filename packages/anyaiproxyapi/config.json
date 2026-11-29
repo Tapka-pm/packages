@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "anyaiproxyapi",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.6.4"
+    },
+    "2.6.4": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/luispater/anyAIProxyAPI/releases/download/v2.6.4/anyAIProxyAPI_Windows_x86_64.zip",
+            "sha256": "6c4e97ef7ef9e209ec99f53ab7bd0ded475592b09e3e6dfaeee43549e49aa9d0"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "anyaiproxyapi": "anyAIProxyAPI.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/luispater/anyAIProxyAPI/releases/download/v2.6.4/anyAIProxyAPI_Windows_arm64.zip",
+            "sha256": "4fa21e6ce2f3900f08524635bf14bdd8d476302b6728f3f5c4ffa615cd128aa3"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "anyaiproxyapi": "anyAIProxyAPI.exe"
+          }
+        }
+      }
+    }
+  }
+}

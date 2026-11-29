@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "winlogbeat",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "9.5.7"
+    },
+    "9.5.7": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://artifacts.elastic.co/downloads/beats/winlogbeat/winlogbeat-9.5.7-windows-x86_64.zip",
+            "sha256": "d3c8010453959291fdfdaa02085e5c998842e3ba25ff3f2e4911b76ee3f66e31"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "winlogbeat": "winlogbeat-9.5.7-windows-x86_64/winlogbeat.exe"
+          }
+        }
+      }
+    }
+  }
+}

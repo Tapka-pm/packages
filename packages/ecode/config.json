@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "ecode",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.8.1"
+    },
+    "0.8.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/SpartanJ/ecode/releases/download/ecode-0.8.1/ecode-windows-0.8.1-x86_64.zip",
+            "sha256": "3f5b5c8f20a3bde60f7deb211cd39834144011ae242b422b296f9662da0d9783"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "ecode": "ecode/ecode.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/SpartanJ/ecode/releases/download/ecode-0.8.1/ecode-windows-0.8.1-arm64.zip",
+            "sha256": "b5e54f3b4e17fabdeb3c0c0299e981ab91963d188c897fe1dd3670834841f7b4"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "ecode": "ecode/ecode.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "ebpfforwindows",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.1.0"
+    },
+    "1.1.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/microsoft/ebpf-for-windows/releases/download/Release-v1.1.0/Build-native-only.NativeOnlyRelease.x64.zip",
+            "sha256": "26857f13fd97dbe662e0d4187c86b97271b27e5ee75304e15cd2efc7d170a81a"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "api_test": "Build-native-only NativeOnlyRelease x64/api_test.exe",
+            "bpf2c": "Build-native-only NativeOnlyRelease x64/bpf2c.exe",
+            "bpf2c_tests": "Build-native-only NativeOnlyRelease x64/bpf2c_tests.exe",
+            "bpftool": "Build-native-only NativeOnlyRelease x64/bpftool.exe",
+            "bpftool_tests": "Build-native-only NativeOnlyRelease x64/bpftool_tests.exe",
+            "connect_redirect_tests": "Build-native-only NativeOnlyRelease x64/connect_redirect_tests.exe",
+            "ebpfsvc": "Build-native-only NativeOnlyRelease x64/ebpfsvc.exe",
+            "ebpf_performance": "Build-native-only NativeOnlyRelease x64/ebpf_performance.exe",
+            "ebpf_restart_test_controller": "Build-native-only NativeOnlyRelease x64/ebpf_restart_test_controller.exe",
+            "ebpf_restart_test_helper": "Build-native-only NativeOnlyRelease x64/ebpf_restart_test_helper.exe",
+            "ebpf_stress_tests_km": "Build-native-only NativeOnlyRelease x64/ebpf_stress_tests_km.exe",
+            "ebpf_stress_tests_um": "Build-native-only NativeOnlyRelease x64/ebpf_stress_tests_um.exe",
+            "export_program_info": "Build-native-only NativeOnlyRelease x64/export_program_info.exe",
+            "export_program_info_sample": "Build-native-only NativeOnlyRelease x64/export_program_info_sample.exe",
+            "export_program_info_test": "Build-native-only NativeOnlyRelease x64/export_program_info_test.exe",
+            "port_leak": "Build-native-only NativeOnlyRelease x64/port_leak.exe",
+            "port_quota": "Build-native-only NativeOnlyRelease x64/port_quota.exe",
+            "sample_ext_app": "Build-native-only NativeOnlyRelease x64/sample_ext_app.exe",
+            "socket_tests": "Build-native-only NativeOnlyRelease x64/socket_tests.exe",
+            "tcp_udp_listener": "Build-native-only NativeOnlyRelease x64/tcp_udp_listener.exe",
+            "unit_tests": "Build-native-only NativeOnlyRelease x64/unit_tests.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/microsoft/ebpf-for-windows/releases/download/Release-v1.1.0/Build-native-only.NativeOnlyRelease.arm64.zip",
+            "sha256": "c53e87be06562ee7753cefcabfa04dc846a230736582983d8f6ef06475c1afd3"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "api_test": "Build-native-only NativeOnlyRelease arm64/api_test.exe",
+            "bpf2c": "Build-native-only NativeOnlyRelease arm64/bpf2c.exe",
+            "bpf2c_tests": "Build-native-only NativeOnlyRelease arm64/bpf2c_tests.exe",
+            "bpftool": "Build-native-only NativeOnlyRelease arm64/bpftool.exe",
+            "bpftool_tests": "Build-native-only NativeOnlyRelease arm64/bpftool_tests.exe",
+            "connect_redirect_tests": "Build-native-only NativeOnlyRelease arm64/connect_redirect_tests.exe",
+            "ebpfsvc": "Build-native-only NativeOnlyRelease arm64/ebpfsvc.exe",
+            "ebpf_performance": "Build-native-only NativeOnlyRelease arm64/ebpf_performance.exe",
+            "ebpf_restart_test_controller": "Build-native-only NativeOnlyRelease arm64/ebpf_restart_test_controller.exe",
+            "ebpf_restart_test_helper": "Build-native-only NativeOnlyRelease arm64/ebpf_restart_test_helper.exe",
+            "ebpf_stress_tests_km": "Build-native-only NativeOnlyRelease arm64/ebpf_stress_tests_km.exe",
+            "ebpf_stress_tests_um": "Build-native-only NativeOnlyRelease arm64/ebpf_stress_tests_um.exe",
+            "export_program_info": "Build-native-only NativeOnlyRelease arm64/export_program_info.exe",
+            "export_program_info_sample": "Build-native-only NativeOnlyRelease arm64/export_program_info_sample.exe",
+            "export_program_info_test": "Build-native-only NativeOnlyRelease arm64/export_program_info_test.exe",
+            "port_leak": "Build-native-only NativeOnlyRelease arm64/port_leak.exe",
+            "port_quota": "Build-native-only NativeOnlyRelease arm64/port_quota.exe",
+            "sample_ext_app": "Build-native-only NativeOnlyRelease arm64/sample_ext_app.exe",
+            "socket_tests": "Build-native-only NativeOnlyRelease arm64/socket_tests.exe",
+            "tcp_udp_listener": "Build-native-only NativeOnlyRelease arm64/tcp_udp_listener.exe",
+            "unit_tests": "Build-native-only NativeOnlyRelease arm64/unit_tests.exe"
+          }
+        }
+      }
+    }
+  }
+}

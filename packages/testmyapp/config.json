@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "testmyapp",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.0.76"
+    },
+    "0.0.76": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Gjergj/testmyapp/releases/download/v0.0.76/testmyapp_Windows_x86_64.zip",
+            "sha256": "5023745219e90fff9d7eefb8aa727463c0037bbefeda1162be70aee912c91a40"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "testmyapp": "testmyapp.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/Gjergj/testmyapp/releases/download/v0.0.76/testmyapp_Windows_arm64.zip",
+            "sha256": "5a7f3a7fe8015cedd64c58357aa74a96036ce2a17f6b5294e117f91df071cdd8"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "testmyapp": "testmyapp.exe"
+          }
+        }
+      }
+    }
+  }
+}

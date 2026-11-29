@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "pdfcropper",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.10.0"
+    },
+    "1.10.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/DimonSmart/PdfCropper/releases/download/v1.10.0/PdfCropper.Cli-win-x64.exe",
+            "sha256": "0dec4d84d773b511559b888ea45266076f279a65dacbb7f7cd41756d0a8b0fd8"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "pdfcropper": "PdfCropper.Cli-win-x64.exe"
+          }
+        }
+      }
+    }
+  }
+}

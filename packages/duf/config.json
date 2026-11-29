@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "duf",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.9.1"
+    },
+    "0.9.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/muesli/duf/releases/download/v0.9.1/duf_0.9.1_windows_x86_64.zip",
+            "sha256": "503934be81f847d9ddb1b739834217480633435ad16515dd199e372c0b2e1afc"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "duf": "duf.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/muesli/duf/releases/download/v0.9.1/duf_0.9.1_windows_arm64.zip",
+            "sha256": "6aa91380c7bd5ba935bab38bb826680255a0d9569614de7b0d149cea471ccf4b"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "duf": "duf.exe"
+          }
+        }
+      }
+    }
+  }
+}

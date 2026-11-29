@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "tuna",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.43.1"
+    },
+    "0.43.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://releases.tuna.am/tuna/v0.43.1/tuna_0.43.1_windows_amd64.zip",
+            "sha256": "eaf151a9e22e8974d6c3fd887699e745a2595985b6fac9715054a41c2f6e02b7"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "tuna": "tuna.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://releases.tuna.am/tuna/v0.43.1/tuna_0.43.1_windows_arm64.zip",
+            "sha256": "bc396ff410077534547adbf60df0b3867ed637c4a50d30e4c55ed6d5333693e2"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "tuna": "tuna.exe"
+          }
+        }
+      }
+    }
+  }
+}

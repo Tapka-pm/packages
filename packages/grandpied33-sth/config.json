@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "grandpied33-sth",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.2.32"
+    },
+    "0.2.32": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Grandpied33/sth-releases/releases/download/v0.2.32/sth-windows-amd64.zip",
+            "sha256": "7b02937234b64d3da00e08b2c8e7d6750b7bbc57243a62c69c498a5207792ddd"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "sth": "sth.exe"
+          }
+        }
+      }
+    }
+  }
+}

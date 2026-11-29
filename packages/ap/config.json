@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "ap",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.0.3"
+    },
+    "1.0.3": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/cat-forgor/AssignmentPacker/releases/download/v1.0.3/ap-windows-x64.exe",
+            "sha256": "a25788bc6c27a9b36c1e4a0631997c1a7a63c07f272a6bff31bfa6d4ae1dbddd"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "ap": "ap-windows-x64.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "lanytix",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.2.1343"
+    },
+    "1.2.1343": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://package.oo-software.com/winget/lanytix/1.2.1343/oolanytix_1.2.1343_eng_x64.exe",
+            "sha256": "2cdc52d903ff0378b598c4a93f3a6013c54295152ca6c582262b1c676ee519dc"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "lanytix": "oolanytix_1.2.1343_eng_x64.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "code-minions",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.4.1"
+    },
+    "0.4.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/willvelida/code-minions/releases/download/v0.4.1/code-minions_windows_amd64.zip",
+            "sha256": "f99729a8b2c8a101677a6a41f0e5eb29cef84a7cd88e80cd01c92d065931f32b"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "code-minions": "code-minions.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/willvelida/code-minions/releases/download/v0.4.1/code-minions_windows_arm64.zip",
+            "sha256": "eb074a052f7d4d7baeb6e9481fd1bcc6be726cde4e3784cc82e04f935ccfc5b5"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "code-minions": "code-minions.exe"
+          }
+        }
+      }
+    }
+  }
+}

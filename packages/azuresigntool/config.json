@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "azuresigntool",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "8.0.0"
+    },
+    "8.0.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/vcsjones/AzureSignTool/releases/download/v8.0.0/AzureSignTool-x64.exe",
+            "sha256": "362687909f6f6773b850a1d1c6728d9fbf59db48adb66de658a6967dd2595abc"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "azuresigntool": "AzureSignTool-x64.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/vcsjones/AzureSignTool/releases/download/v8.0.0/AzureSignTool-arm64.exe",
+            "sha256": "20277495839d606082c9ddc59880d27d983c30fc94d27e002ad4ccabcc80f196"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "azuresigntool": "AzureSignTool-arm64.exe"
+          }
+        }
+      }
+    }
+  }
+}

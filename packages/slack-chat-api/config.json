@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "slack-chat-api",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "3.1.16"
+    },
+    "3.1.16": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/open-cli-collective/slack-chat-api/releases/download/v3.1.16/slack-chat-api_v3.1.16_windows_amd64.zip",
+            "sha256": "8fe583ccdc4a33dd8ed15a60ec54706a779c7b548c5c669fd9c850623efdfbb7"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "slack-chat-api": "slack-chat-api.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/open-cli-collective/slack-chat-api/releases/download/v3.1.16/slack-chat-api_v3.1.16_windows_arm64.zip",
+            "sha256": "ba62f4fb94320407e73533dbca37158bfd4334492f44ba24246efeafcf4ac53d"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "slack-chat-api": "slack-chat-api.exe"
+          }
+        }
+      }
+    }
+  }
+}

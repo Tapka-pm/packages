@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "automouseclicker",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.0.0"
+    },
+    "1.0.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/EdenBeavis/AutoMouseClicker/releases/download/v1.0.0/AutoMouseClicker.exe",
+            "sha256": "05a6afc3b965e4af11e88eef44a62946cfa50b5820219836e81fc4fec853fd86"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "automouseclicker": "AutoMouseClicker.exe"
+          }
+        }
+      }
+    }
+  }
+}

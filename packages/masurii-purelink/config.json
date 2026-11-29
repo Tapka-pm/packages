@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "masurii-purelink",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.1.1"
+    },
+    "1.1.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/MasuRii/PureLink/releases/download/v1.1.1/purelink_1.1.1_windows_amd64.zip",
+            "sha256": "7f7f03e838a306695959890e3f5f42933be9d2707841d625574d6f9d15a23b73"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "purelink": "purelink.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/MasuRii/PureLink/releases/download/v1.1.1/purelink_1.1.1_windows_arm64.zip",
+            "sha256": "c4423c52e4e3214bf665d77eda7839742784e1c0f24aa017ef2382e58c981a39"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "purelink": "purelink.exe"
+          }
+        }
+      }
+    }
+  }
+}

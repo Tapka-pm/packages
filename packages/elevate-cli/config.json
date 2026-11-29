@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "elevate-cli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.12.2"
+    },
+    "1.12.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/FrodeHus/elevate/releases/download/v1.12.2/elevate-cli-1.12.2-win-x64.zip",
+            "sha256": "c1005e5561c62ab7cf9b3d82bae19af102599b33c36739ae9e296c0211780c38"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "elevate": "elevate.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/FrodeHus/elevate/releases/download/v1.12.2/elevate-cli-1.12.2-win-arm64.zip",
+            "sha256": "0df4177bb274ac8fe0984ca8c0c8b9d02321d429b309395c142c2c2c99b42353"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "elevate": "elevate.exe"
+          }
+        }
+      }
+    }
+  }
+}

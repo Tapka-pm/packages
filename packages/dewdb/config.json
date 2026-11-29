@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "dewdb",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.1.0"
+    },
+    "1.1.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/dewdb/dewdb/releases/download/v1.1.0/dewdb-v1.1.0-windows-x86_64.zip",
+            "sha256": "16e3bdfcbbe7a63fb35761f290bbd7cb9433e0dd3a61590b0f7e2f99df39dba6"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "dewdb": "dewdb.exe"
+          }
+        }
+      }
+    }
+  }
+}

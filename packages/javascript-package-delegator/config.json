@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "javascript-package-delegator",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "5.0.0"
+    },
+    "5.0.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/louiss0/javascript-package-delegator/releases/download/v5.0.0/javascript-package-delegator_5.0.0_windows_amd64.zip",
+            "sha256": "a075fedd3f9bde101366c247ec362e3fa93af393aa147bc42ef56bcc4f472c9a"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "jpd": "jpd.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/louiss0/javascript-package-delegator/releases/download/v5.0.0/javascript-package-delegator_5.0.0_windows_arm64.zip",
+            "sha256": "bb660c954d23b0a295ace3238b1b2d8108cd61fb94db91209a4195eb0ee03337"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "jpd": "jpd.exe"
+          }
+        }
+      }
+    }
+  }
+}

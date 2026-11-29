@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "evolutionengine",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.3.1"
+    },
+    "1.3.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/AMDphreak/evolution-engine/releases/download/v1.3.1/evolution-engine-windows-latest.exe",
+            "sha256": "baa4072dd05ea4c34e0f17e5bfa6bc48faf034e450503cd66f8b7fe42a42b92e"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "evolution-engine": "evolution-engine-windows-latest.exe"
+          }
+        }
+      }
+    }
+  }
+}

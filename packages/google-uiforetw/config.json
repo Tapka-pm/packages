@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "google-uiforetw",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.59"
+    },
+    "1.59": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/google/UIforETW/releases/download/v1.59/etwpackage1.59.zip",
+            "sha256": "af8b72385dbfb43f7296f276f1d4607e4bd0cb0a7577c4938477f93087247319"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "uiforetw": "etwpackage/bin/UIforETW.exe"
+          }
+        }
+      }
+    }
+  }
+}

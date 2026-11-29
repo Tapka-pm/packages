@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "rdbmsplayground",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.2.0"
+    },
+    "0.2.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://git.lazyeval.net/oli/rdbms-playground/releases/download/v0.2.0/rdbms-playground-v0.2.0-x86_64-pc-windows-gnu.exe",
+            "sha256": "0226a9d27699ef175821e7c1a81b46108adced60eccef670b5206675328ec4d1"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "rdbms-playground": "rdbms-playground-v0.2.0-x86_64-pc-windows-gnu.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://git.lazyeval.net/oli/rdbms-playground/releases/download/v0.2.0/rdbms-playground-v0.2.0-aarch64-pc-windows-gnullvm.exe",
+            "sha256": "e223b0d550f64ad1282d632027e7f6c41e1bc598a8a54a6fa67fc901a276ec45"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "rdbms-playground": "rdbms-playground-v0.2.0-aarch64-pc-windows-gnullvm.exe"
+          }
+        }
+      }
+    }
+  }
+}

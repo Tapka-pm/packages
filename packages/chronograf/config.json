@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "chronograf",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.10.8"
+    },
+    "1.10.8": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://dl.influxdata.com/chronograf/releases/chronograf-1.10.8_windows_amd64.zip",
+            "sha256": "4d3d8708d9e9a01e67ff030a444314babf284e28cf948699cb20514121d9e0fc"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "chronograf": "chronograf-1.10.8-1/chronograf.exe"
+          }
+        }
+      }
+    }
+  }
+}

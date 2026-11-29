@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "lazydocker",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.25.2"
+    },
+    "0.25.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/jesseduffield/lazydocker/releases/download/v0.25.2/lazydocker_0.25.2_Windows_x86_64.zip",
+            "sha256": "facae8869c1bf144468191c563002162273a2c2761f052659170530cae3fa8a9"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "lazydocker": "lazydocker.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/jesseduffield/lazydocker/releases/download/v0.25.2/lazydocker_0.25.2_Windows_arm64.zip",
+            "sha256": "25a4f4708b7f73a0aeadde13c8d7a172baa5a1ebabccb062765c28ae93029903"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "lazydocker": "lazydocker.exe"
+          }
+        }
+      }
+    }
+  }
+}

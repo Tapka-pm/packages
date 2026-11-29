@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "voltglean",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.0.3"
+    },
+    "0.0.3": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Taraflex/voltglean/releases/download/v0.0.3/voltglean-x86_64-pc-windows-msvc.zip",
+            "sha256": "321e602591250dfbd6fd5f25fde721ba33d9aa018d62f9d0f67e6112747f98b8"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "voltglean": "voltglean.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/Taraflex/voltglean/releases/download/v0.0.3/voltglean-aarch64-pc-windows-msvc.zip",
+            "sha256": "9c2b3912cdf21c416805a68b19806c154173c497a8553033cde1f6e9e82c6103"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "voltglean": "voltglean.exe"
+          }
+        }
+      }
+    }
+  }
+}

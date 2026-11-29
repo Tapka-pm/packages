@@ -1,0 +1,44 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "eden-mingw-pgo",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.2.1"
+    },
+    "0.2.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://stable.eden-emu.dev/v0.2.1/Eden-Windows-v0.2.1-amd64-clang-pgo.zip",
+            "sha256": "6c1b53ce325170a026cc0f87098380027dc6170d94ba95f913aab7596fd097cb"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "edenpgo": "eden.exe",
+            "edenclipgo": "eden-cli.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://stable.eden-emu.dev/v0.2.1/Eden-Windows-v0.2.1-arm64-clang-pgo.zip",
+            "sha256": "ed03e04606d06d8efa63f239775e19a3b5539227c042f133c3170234c9fd277a"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "edenpgoarm64": "eden.exe",
+            "edenclipgoarm64": "eden-cli.exe"
+          }
+        }
+      }
+    }
+  }
+}

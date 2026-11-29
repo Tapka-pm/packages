@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "tempr-cli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.9.30"
+    },
+    "0.9.30": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://temprhq.io/cli/v0.9.30/tempr-0.9.30-win-x64.zip",
+            "sha256": "469e5f60ff18790824810ca6e4cf021abf34af5362fc6adcbe9b3073674718b3"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "tempr": "tempr.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://temprhq.io/cli/v0.9.30/tempr-0.9.30-win-arm64.zip",
+            "sha256": "7abafd3a3f2727ddc967e2b186819fce70ca2b822f493987d782b76e4f96e866"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "tempr": "tempr.exe"
+          }
+        }
+      }
+    }
+  }
+}

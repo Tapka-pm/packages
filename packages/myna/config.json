@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "myna",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.2.0"
+    },
+    "0.2.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/jpalaniselvam/myna/releases/download/v0.2.0/myna_Windows_x86_64.zip",
+            "sha256": "cfaa0a4eccf5ab6709809190ba22a269cd8af7fea20f70fbb01a3bda7caed81a"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "myna": "myna.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/jpalaniselvam/myna/releases/download/v0.2.0/myna_Windows_arm64.zip",
+            "sha256": "0ad8d80238db949c6b1dbe220b53b3c9767874b423173eeed75bcf35b44e95a8"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "myna": "myna.exe"
+          }
+        }
+      }
+    }
+  }
+}

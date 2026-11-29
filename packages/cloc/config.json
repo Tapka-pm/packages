@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "cloc",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.12"
+    },
+    "2.12": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/AlDanial/cloc/releases/download/v2.12/cloc-2.12.exe",
+            "sha256": "b800034063ae3e3733ce34579d5d74cacd4dc4b842534d3f4b910d5a03ef63b1"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "cloc": "cloc-2.12.exe"
+          }
+        }
+      }
+    }
+  }
+}

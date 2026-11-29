@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "zls",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.17.0"
+    },
+    "0.17.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/zigtools/zls/releases/download/0.17.0/zls-x86_64-windows.zip",
+            "sha256": "b0e557b13032322f530a818ea4eb899a51a2e738808397a8cf3868fd56b73972"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "zls": "zls.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/zigtools/zls/releases/download/0.17.0/zls-aarch64-windows.zip",
+            "sha256": "98869d1d2e9532044a3bbb25be16a932041bdc2f422fe074cc499fd20d1b6f53"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "zls": "zls.exe"
+          }
+        }
+      }
+    }
+  }
+}

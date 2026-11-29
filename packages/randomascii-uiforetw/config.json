@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "randomascii-uiforetw",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.60"
+    },
+    "1.60": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/randomascii/UIforETW/releases/download/v1.60/etwpackage1.60.zip",
+            "sha256": "5d0dccda78cf5fbc5d5b414e6da929d84a60167f6057a734da57936f4982563b"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "uiforetw": "etwpackage/bin/UIforETW.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "localcargo",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.0.0"
+    },
+    "1.0.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/mehmetali011/LocalCargo/releases/download/v1.0.0/LocalCargo-windows.zip",
+            "sha256": "5abc1b178be7adcd6f261e958852c0a694542953fc6f567b4dac5e823e8fa40f"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "localcargo": "LocalCargo-windows/LocalCargo.exe"
+          }
+        }
+      }
+    }
+  }
+}

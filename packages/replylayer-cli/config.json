@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "replylayer-cli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.7.15"
+    },
+    "0.7.15": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/replylayer/rly/releases/download/cli-v0.7.15/replylayer-0.7.15-windows-x64.exe",
+            "sha256": "4942538043b83f33aafe71aed7260b7ba28b736c16937d25acb8a7d70cc068b3"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "rly": "replylayer-0.7.15-windows-x64.exe"
+          }
+        }
+      }
+    }
+  }
+}

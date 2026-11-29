@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "hevi",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.1.0"
+    },
+    "1.1.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Arnau478/hevi/releases/download/v1.1.0/hevi-x86_64-windows.exe",
+            "sha256": "b190dc83164330ab5869a0973ed5aa1a992529897fa4c7c8ad2ebf1054607e83"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "hevi-x86_64-windows": "hevi-x86_64-windows.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/Arnau478/hevi/releases/download/v1.1.0/hevi-aarch64-windows.exe",
+            "sha256": "852b06582a2626ea05bf2d8c592d698ce694e7a5313bdb45912ae32644a38da6"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "hevi-aarch64-windows": "hevi-aarch64-windows.exe"
+          }
+        }
+      }
+    }
+  }
+}

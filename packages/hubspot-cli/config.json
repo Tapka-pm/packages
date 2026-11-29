@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "hubspot-cli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.27"
+    },
+    "0.1.27": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/open-cli-collective/hubspot-cli/releases/download/v0.1.27/hspt_0.1.27_windows_amd64.zip",
+            "sha256": "c253b61e756758be8a4c1261c91ca97dfbb3343993456810f24859aad68c1168"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "hspt": "hspt.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/open-cli-collective/hubspot-cli/releases/download/v0.1.27/hspt_0.1.27_windows_arm64.zip",
+            "sha256": "983152fcf8a86cf4e8080e971056ccb252dd9317dcc34b4daea018bf01751c63"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "hspt": "hspt.exe"
+          }
+        }
+      }
+    }
+  }
+}

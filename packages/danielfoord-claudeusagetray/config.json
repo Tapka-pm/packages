@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "danielfoord-claudeusagetray",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.0"
+    },
+    "0.1.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/danielfoord/claude-usage-tray/releases/download/v0.1.0/claude-monitor.exe",
+            "sha256": "2d4b628ba0082f79df05c3d0d5765732e2709bc3d5458b1af07ad28ca0dc5529"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "claude-usage-tray": "claude-monitor.exe"
+          }
+        }
+      }
+    }
+  }
+}

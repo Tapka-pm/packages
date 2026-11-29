@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "juan7732-ergo",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.5.0"
+    },
+    "0.5.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/juan7732/ergo/releases/download/v0.5.0/ergo_0.5.0_windows_amd64.zip",
+            "sha256": "281044c7e7f265d5dc2da0161c9206702b744be55e385d76f26305230c21bda7"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "ergo": "ergo.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/juan7732/ergo/releases/download/v0.5.0/ergo_0.5.0_windows_arm64.zip",
+            "sha256": "16d03ae05de92db40c5c5174e9edc1bb0dbed5504cabff5dfd42681a356cbb84"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "ergo": "ergo.exe"
+          }
+        }
+      }
+    }
+  }
+}

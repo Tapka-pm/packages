@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "goxlrstreamlabssync",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.5.0"
+    },
+    "0.5.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Corail44/goxlr-streamlabs-sync/releases/download/v0.5.0/goxlr-streamlabs-sync.exe",
+            "sha256": "58fc2f9c2caffb35ab3cec5e68b1c1b21f50d70fdd392ae5ae5cc05e899ffca8"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "goxlr-streamlabs-sync": "goxlr-streamlabs-sync.exe"
+          }
+        }
+      }
+    }
+  }
+}

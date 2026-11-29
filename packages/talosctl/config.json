@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "talosctl",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.14.7"
+    },
+    "1.14.7": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/siderolabs/talos/releases/download/v1.14.7/talosctl-windows-amd64.exe",
+            "sha256": "7dcc418ffbd8a42a340a469c092ada4df38a0c980ec89e41fbc2009da3634743"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "talosctl": "talosctl-windows-amd64.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/siderolabs/talos/releases/download/v1.14.7/talosctl-windows-arm64.exe",
+            "sha256": "2ee3d3bb8c91237f818dd178ef51a378ab80f4c0b75fb8d67c5f2233706af6ae"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "talosctl": "talosctl-windows-arm64.exe"
+          }
+        }
+      }
+    }
+  }
+}

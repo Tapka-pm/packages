@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "ingitdb",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.67.0"
+    },
+    "0.67.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/ingitdb/ingitdb-cli/releases/download/v0.67.0/ingitdb_0.67.0_windows_amd64.zip",
+            "sha256": "c1a7a4c4e4e4be73df8f58230c47c6ab8cb33a9de6fb746887e8d2c69341cdee"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "ingitdb": "ingitdb.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "bookmux",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.14"
+    },
+    "0.1.14": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/MrZoidberg/bookmux/releases/download/v0.1.14/bookmux_0.1.14_Windows_x86_64.zip",
+            "sha256": "503f7de111ee20dd2f0a3b36177a519eb347ee43487cb89614c3e4fad8fe30aa"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "bookmux": "bookmux.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/MrZoidberg/bookmux/releases/download/v0.1.14/bookmux_0.1.14_Windows_arm64.zip",
+            "sha256": "f00ffbff3b9fc2cc7249828c34efcbfbca621ab797ac80e3b4223e7d6bd8da42"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "bookmux": "bookmux.exe"
+          }
+        }
+      }
+    }
+  }
+}

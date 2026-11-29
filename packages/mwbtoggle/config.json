@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "mwbtoggle",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.5.24"
+    },
+    "2.5.24": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/itsnateai/MousewithoutBordersToggle/releases/download/v2.5.24/MWBToggle.exe",
+            "sha256": "00f0bdad70ab0407ce65374b2e08adf099dd677ce845abcd4e33824596b2ae43"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "mwbtoggle": "MWBToggle.exe"
+          }
+        }
+      }
+    }
+  }
+}

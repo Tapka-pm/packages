@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "ingress2gateway",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.2.0"
+    },
+    "1.2.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/kubernetes-sigs/ingress2gateway/releases/download/v1.2.0/ingress2gateway_Windows_x86_64.zip",
+            "sha256": "005f89a80fa4f099036134a9c2d11376952ebc2f0f75e466958be255e0a85d30"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "ingress2gateway": "ingress2gateway.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/kubernetes-sigs/ingress2gateway/releases/download/v1.2.0/ingress2gateway_Windows_arm64.zip",
+            "sha256": "eac0b4cb0d3709ad8edff83a26032fa5ef5964abefddd80b2a844368e9877245"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "ingress2gateway": "ingress2gateway.exe"
+          }
+        }
+      }
+    }
+  }
+}

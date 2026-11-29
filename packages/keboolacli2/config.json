@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "keboolacli2",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.4.1"
+    },
+    "1.4.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://cli-dist.keboola.com/keboola-cli2/v1.4.1/keboola-cli2_1.4.1_windows_amd64.zip",
+            "sha256": "f2909ab9cdac349cbeee7379433e51e64aa314d15c7c8066e811dbde19fdf9ba"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "kbagent": "kbagent.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "siv",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "5.88"
+    },
+    "5.88": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://delivery2.filecroco.com/kits_a/siv_v5.88.zip",
+            "sha256": "b11884e5794380fbd7375ac926e42135862eed36d76c79395f836ff6a7b7271e"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "siv64x": "SIV64X.exe"
+          }
+        }
+      }
+    }
+  }
+}

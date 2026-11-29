@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "frizbee",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.12"
+    },
+    "0.1.12": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/stacklok/frizbee/releases/download/v0.1.12/frizbee_0.1.12_windows_amd64.zip",
+            "sha256": "31725a30acaf660429a42d562e5269bc1fbe04be0c1a2aaf75e2e606f5ac1b98"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "frizbee": "frizbee.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/stacklok/frizbee/releases/download/v0.1.12/frizbee_0.1.12_windows_arm64.zip",
+            "sha256": "6ca50f9f445c350e52ea5b061126099a3bf1c4a7210e97cdb66f0aff4454f8a1"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "frizbee": "frizbee.exe"
+          }
+        }
+      }
+    }
+  }
+}

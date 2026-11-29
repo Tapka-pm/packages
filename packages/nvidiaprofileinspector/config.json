@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "nvidiaprofileinspector",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "3.0.2.3"
+    },
+    "3.0.2.3": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Orbmu2k/nvidiaProfileInspector/releases/download/v3.0.2.3/nvidiaProfileInspector.zip",
+            "sha256": "e2d12f0956377efd0021bf5b1f63e5b05ecd6732a311274db679dbe598ad4e61"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "nvpi": "nvidiaProfileInspector.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "tetrus",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.2.1"
+    },
+    "0.2.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/JoseIgnacioGC/tetrus/releases/download/v0.2.1/tetrus-v0.2.1-x86_64-pc-windows-msvc.zip",
+            "sha256": "461a237b98a1fc679db9c69ddc124eb50713b5ca5223977b2d5ee35df7ea0c6b"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "tetrus": "tetrus.exe"
+          }
+        }
+      }
+    }
+  }
+}

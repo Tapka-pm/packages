@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "bambustudio",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "02.09.02.62"
+    },
+    "02.09.02.62": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/bambulab/BambuStudio/releases/download/v02.09.02.62/Bambu_Studio_win-v02.09.02.62-20261124164959.zip",
+            "sha256": "e99a704660a25beadfe4fb6a0ca18f9e4ecabcf044e9a8da002ed9365921d343"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "bambu-studio": "bambu-studio.exe"
+          }
+        }
+      }
+    }
+  }
+}

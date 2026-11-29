@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "web-researcher-mcp",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.51.1"
+    },
+    "1.51.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/zoharbabin/web-researcher-mcp/releases/download/v1.51.1/web-researcher-mcp_1.51.1_windows_amd64.zip",
+            "sha256": "386dc8a2098c470896506596aa3fe5e5ef2a57de33edb236de6db7a42ac2654a"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "web-researcher-mcp": "web-researcher-mcp.exe"
+          }
+        }
+      }
+    }
+  }
+}

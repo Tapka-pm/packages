@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "chapose",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.0.0"
+    },
+    "1.0.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/huanguan1978/chacrypt/releases/download/chapose-v1.0.0/chapose-windows-x64-1.0.0.zip",
+            "sha256": "34109d711680843bf743e0afb48adaa2a19b9a05671c744e12d0a759605e0595"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "chapose": "build/chapose-1.0.0-windows-x64.exe"
+          }
+        }
+      }
+    }
+  }
+}

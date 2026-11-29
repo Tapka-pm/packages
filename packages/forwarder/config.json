@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "forwarder",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.6.5"
+    },
+    "1.6.5": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/saucelabs/forwarder/releases/download/v1.6.5/forwarder-1.6.5_windows.x86_64.zip",
+            "sha256": "ee3c3022d2b49c3c6b08dc085226c16b53fea044e89467546915f72d46acbdc8"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "forwarder": "forwarder.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/saucelabs/forwarder/releases/download/v1.6.5/forwarder-1.6.5_windows.aarch64.zip",
+            "sha256": "311011de0a4426dd4b4f97b1383abafd338a838ec8b726f033a22dc840ff9c43"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "forwarder": "forwarder.exe"
+          }
+        }
+      }
+    }
+  }
+}

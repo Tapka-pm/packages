@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "robinovitch61-lore",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.4.0"
+    },
+    "0.4.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/robinovitch61/lore/releases/download/v0.4.0/lore_0.4.0_Windows_x86_64.zip",
+            "sha256": "bd3f3639d6d0ecf80fef0db55395b07f8c4d3d7c48b84aad2d8f046711b9a3ed"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "lore": "lore.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/robinovitch61/lore/releases/download/v0.4.0/lore_0.4.0_Windows_arm64.zip",
+            "sha256": "05f875d7999f4f6519a2729ef7a0d2202b8df41579e4c8887f6a53801dad609d"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "lore": "lore.exe"
+          }
+        }
+      }
+    }
+  }
+}

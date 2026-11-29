@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "hysteria",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.14.0"
+    },
+    "2.14.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/HyNetworks/hysteria/releases/download/app/v2.14.0/hysteria-windows-amd64.exe",
+            "sha256": "6ee18e99f826670a249ad20400c536900cb6fb5369237e30768df9032ac92d80"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "hysteria": "hysteria-windows-amd64.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/HyNetworks/hysteria/releases/download/app/v2.14.0/hysteria-windows-arm64.exe",
+            "sha256": "04d0e6cdde5cd6dc41f023e5f645ce76212f2f31d1d08d69a6f0cdba4c0b9c75"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "hysteria": "hysteria-windows-arm64.exe"
+          }
+        }
+      }
+    }
+  }
+}

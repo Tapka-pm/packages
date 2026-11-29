@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "serialflow",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.4.0"
+    },
+    "0.4.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Nirosoftware/serialflow-releases/releases/download/v0.4.0/serialflow-windows-x64.exe",
+            "sha256": "3da9f1911b138823780381681d122ffc5d996a78f44e8ff6a5c95a824bb051d6"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "serialflow": "serialflow-windows-x64.exe"
+          }
+        }
+      }
+    }
+  }
+}

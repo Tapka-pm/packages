@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "vswhitty",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "690"
+    },
+    "690": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://files.gamebanana.com/mods/vs_whitty_v690.zip",
+            "sha256": "f23b42a4bef12c7287296940f41332edf1fab904cb551ac0deadb0a04889e6e0"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "vs_whitty": "bin/Kade Engine.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "ajq",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.5"
+    },
+    "0.1.5": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/ricardocabral/ajq/releases/download/v0.1.5/ajq_0.1.5_Windows_x86_64.zip",
+            "sha256": "b8806f6d046cfeac06579cd1ae8e184a990dfe1f32a7876cce3ecf9575db9805"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "ajq": "ajq.exe"
+          }
+        }
+      }
+    }
+  }
+}

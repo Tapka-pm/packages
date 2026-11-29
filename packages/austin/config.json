@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "austin",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "4.1.0"
+    },
+    "4.1.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/P403n1x87/austin/releases/download/v4.1.0/austin-4.1.0-win64.zip",
+            "sha256": "6be050efc9ef0e0a7659da5752fc118449a81d95ee813e7a3366135d6b9efc34"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "austin": "austin.exe"
+          }
+        }
+      }
+    }
+  }
+}

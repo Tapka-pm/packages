@@ -1,0 +1,33 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "indexsearch",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.5.0"
+    },
+    "0.5.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Abyss116/IndexSearch/releases/download/v0.5.0/indexsearch-windows-x86_64.zip",
+            "sha256": "4136524aac95ff3e6896342d1d7c225dfe70a497a3d19078d99f1f4e9574c11f"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "is-daemon": "is-daemon.exe",
+            "indexsearch": "indexsearch.exe",
+            "is": "is.exe",
+            "isgrep": "isgrep.exe",
+            "istool": "istool.exe"
+          }
+        }
+      }
+    }
+  }
+}

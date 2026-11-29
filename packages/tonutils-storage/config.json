@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "tonutils-storage",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.5.5"
+    },
+    "1.5.5": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/xssnick/tonutils-storage/releases/download/v1.5.5/tonutils-storage-x64.exe",
+            "sha256": "18dc9f79422addd0b8bcf4f1d57b9db58c2840c8b286d8365f3e4562fc48b378"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "tonutils-storage-x64": "tonutils-storage-x64.exe"
+          }
+        }
+      }
+    }
+  }
+}

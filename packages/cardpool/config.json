@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "cardpool",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.2.3"
+    },
+    "1.2.3": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/piers-sinclair/cardpool/releases/download/v1.2.3/cpool-win-x64.zip",
+            "sha256": "4fd9d1b860ae78722dfdf00d1d0b9e45136302366ffa1b0a0040365ab4d585f4"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "cpool": "cpool.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/piers-sinclair/cardpool/releases/download/v1.2.3/cpool-win-arm64.zip",
+            "sha256": "29348efd6865a63fc6d51bbea0dd205fa4e60bb06ff4e4a68af8f3c570ac9a14"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "cpool": "cpool.exe"
+          }
+        }
+      }
+    }
+  }
+}

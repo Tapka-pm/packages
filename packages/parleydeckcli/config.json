@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "parleydeckcli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.57.0"
+    },
+    "1.57.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/feci/parley-deck-cli/releases/download/v1.57.0/parley-v1.57.0-windows-x64.exe",
+            "sha256": "a4397d0d0d7f70e30d6398539a7a46d571abbf664a8e17ddbbea68ea12eff6ae"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "parley": "parley-v1.57.0-windows-x64.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/feci/parley-deck-cli/releases/download/v1.57.0/parley-v1.57.0-windows-arm64.exe",
+            "sha256": "934b30201e8866b81e84fb801f16924f5af9cf74775eacca13a7fd5075ee6b10"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "parley": "parley-v1.57.0-windows-arm64.exe"
+          }
+        }
+      }
+    }
+  }
+}

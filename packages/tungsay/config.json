@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "tungsay",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.0"
+    },
+    "0.1.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Soltrubeg/TungSay/releases/download/v0.1.0/tungsay.exe",
+            "sha256": "5ced27719bd1ba32241894bd194dd798da3387b8ca0940059fc24cc2666aa9a8"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "tungsay": "tungsay.exe"
+          }
+        }
+      }
+    }
+  }
+}

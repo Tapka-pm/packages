@@ -1,0 +1,30 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "dochtmltranslate",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "26.1126.2358"
+    },
+    "26.1126.2358": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/SerZhyAle/doc-html-translate/releases/download/v26.1126.2358/doc-html-translate-26.1126.2358-windows-x64.zip",
+            "sha256": "abe5fd51f43286ab9f51ce3a6833349371503ab610d484780877e919ee1fa02a"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "doc-html-translate": "doc-html-translate.exe",
+            "doc-html-ui": "doc-html-ui.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "dtach-rs",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.1"
+    },
+    "0.1.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/NicoAvanzDev/dtach-rs/releases/download/v0.1.1/dtach-rs-x86_64-pc-windows-msvc.zip",
+            "sha256": "84c56e44c4e9aab6f5ef2df343f34a74d4fcde8281a86d584c01267c566152fd"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "dtach-rs": "dtach-rs.exe"
+          }
+        }
+      }
+    }
+  }
+}

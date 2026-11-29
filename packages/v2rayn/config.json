@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "v2rayn",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "7.25.6"
+    },
+    "7.25.6": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/2dust/v2rayN/releases/download/7.25.6/v2rayN-windows-64.zip",
+            "sha256": "9b94718c2a214a246b04dec84b9a27f1f0ced8489c2dd25eb80a0fbb806bd13f"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "v2rayn": "v2rayN-windows-64/v2rayN.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/2dust/v2rayN/releases/download/7.25.6/v2rayN-windows-arm64.zip",
+            "sha256": "4f01badc9bb3a1fd805104192d54f06d69b0d122ffbff884f521242619ad42f3"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "v2rayn": "v2rayN-windows-arm64/v2rayN.exe"
+          }
+        }
+      }
+    }
+  }
+}

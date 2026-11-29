@@ -1,0 +1,30 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "resurrector",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.2.0"
+    },
+    "1.2.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Maki-Daisuke/resurrector/releases/download/v1.2.0/resurrector-v1.2.0-windows-amd64.zip",
+            "sha256": "a9ed5c31b914a6178c665e2591d835ba576a433436a4fa35274986892bd507a5"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "resurrector-ui": "resurrector-ui.exe",
+            "resurrector": "resurrector.exe"
+          }
+        }
+      }
+    }
+  }
+}

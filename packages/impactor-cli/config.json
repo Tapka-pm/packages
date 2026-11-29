@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "impactor-cli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.7.3"
+    },
+    "2.7.3": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/claration/impactor/releases/download/v2.7.3/plumesign-windows-x86_64.exe",
+            "sha256": "94664749fbbceb9a16bf89583f473dafb9b35c8d058a9d8665dc963b3453c6fc"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "plumesign": "plumesign-windows-x86_64.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/claration/impactor/releases/download/v2.7.3/plumesign-windows-arm64.exe",
+            "sha256": "cb137127c3c4f1f5b43340bdf3976b5f5d581017152d7c218953e0575f2ec0c0"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "plumesign": "plumesign-windows-arm64.exe"
+          }
+        }
+      }
+    }
+  }
+}

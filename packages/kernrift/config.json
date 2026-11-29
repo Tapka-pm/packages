@@ -1,0 +1,44 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "kernrift",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "v2.11.0"
+    },
+    "v2.11.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Heniokhos-Systems/KernRift/releases/download/v2.11.0/krc-windows-x86_64.zip",
+            "sha256": "a4bbe941a498eabdae7244a8f09c7168d746c363b48317e592240c274cf973a3"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "krc": "krc.exe",
+            "kr": "kr.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/Heniokhos-Systems/KernRift/releases/download/v2.11.0/krc-windows-arm64.zip",
+            "sha256": "769785094035afd0a153b6b2cc767515526acabecda22b4cfd9c9656af054b38"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "krc": "krc.exe",
+            "kr": "kr.exe"
+          }
+        }
+      }
+    }
+  }
+}

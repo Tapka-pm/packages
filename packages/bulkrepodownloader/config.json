@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "bulkrepodownloader",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2026.01.26.01"
+    },
+    "2026.01.26.01": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/JamesStuder/AzureDevOpsProjectRepoDownloader/releases/download/2026.01.26.01/DevOps.BulkRepoDownloader.zip",
+            "sha256": "64f3d364ac6441adfd4769b0c850ceb1098c2fa8c28676928a17c1ed1dc98228"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "devops-sync": "DevOps.BulkRepoDownloader.exe"
+          }
+        }
+      }
+    }
+  }
+}

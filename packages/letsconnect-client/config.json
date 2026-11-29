@@ -1,0 +1,39 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "letsconnect-client",
+  "get_version": "msi.ps1",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "4.6.3"
+    },
+    "4.6.3": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://app.letsconnect-vpn.org/windows/LetsConnectClient_4.6.3_x64.msi",
+            "sha256": "51a2360fe085b6a9521fc65c43c36ef7de97af6bfaaf203146916e4c886b1f1a"
+          },
+          "install": {
+            "type": "msi",
+            "uninstall": "msi.ps1"
+          },
+          "commands": {}
+        },
+        "arm64": {
+          "download": {
+            "url": "https://app.letsconnect-vpn.org/windows/LetsConnectClient_4.6.3_ARM64.msi",
+            "sha256": "bdbfa34b05ea9be7f1e327968a38d8bd2681b019a09d21206fecaedac7068304"
+          },
+          "install": {
+            "type": "msi",
+            "uninstall": "msi.ps1"
+          },
+          "commands": {}
+        }
+      }
+    }
+  }
+}

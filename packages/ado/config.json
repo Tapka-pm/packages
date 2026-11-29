@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "ado",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.0.2"
+    },
+    "1.0.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/manfred-mueller/ado/releases/download/1.0.2/ado.exe",
+            "sha256": "1b9085f260e01958b2a7a009a508afa794f1a9d9a0efde1479a8caa18275989f"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "ado": "ado.exe"
+          }
+        }
+      }
+    }
+  }
+}

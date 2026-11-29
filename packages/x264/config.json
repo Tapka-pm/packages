@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "x264",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "3222"
+    },
+    "3222": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://artifacts.videolan.org/x264/release-win64/x264-r3222-b35605a.exe",
+            "sha256": "ca622e7a1ed7efd0953d8dbb9eb08672ca45d80ce962d63d637b79462a7de3ed"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "x264": "x264-r3222-b35605a.exe"
+          }
+        }
+      }
+    }
+  }
+}

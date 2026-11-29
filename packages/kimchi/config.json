@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "kimchi",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.42.4"
+    },
+    "1.42.4": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/getkimchi/kimchi/releases/download/v1.42.4/kimchi_windows_amd64.zip",
+            "sha256": "8c2f63a76b1f6cc9aa303b0bbc362565ddeec5d6e22a5d91cf72553e8d81cf3b"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "kimchi": "bin/kimchi.exe"
+          }
+        }
+      }
+    }
+  }
+}

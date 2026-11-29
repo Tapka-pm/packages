@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "hellogrok-cli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.41"
+    },
+    "0.1.41": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/hellowind777/hellogrok/releases/download/v0.1.41/hellogrok-cli-windows-amd64.exe",
+            "sha256": "bbbc1e04b299de18d75420c2d4d0db9462dea20efc8bca2d591a2e3400964e66"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "hellogrok": "hellogrok-cli-windows-amd64.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/hellowind777/hellogrok/releases/download/v0.1.41/hellogrok-cli-windows-arm64.exe",
+            "sha256": "687cfdc737f2775d4ad12ccf266724c3d1827bf81321892ddeee228ae69759a7"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "hellogrok": "hellogrok-cli-windows-arm64.exe"
+          }
+        }
+      }
+    }
+  }
+}

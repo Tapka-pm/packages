@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "boiler",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.5.0"
+    },
+    "0.5.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/rishiyaduwanshi/boiler/releases/download/v0.5.0/boiler_Windows_x86_64.zip",
+            "sha256": "9233d3e137ccd5065a99c418a340322594a6de7ac5707c8a379d259378869f36"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "boiler": "bl.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/rishiyaduwanshi/boiler/releases/download/v0.5.0/boiler_Windows_arm64.zip",
+            "sha256": "28a51ef224c11c95332de30b03e721b78ee9bcfbbc51998176e0797c6b239f07"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "boiler": "bl.exe"
+          }
+        }
+      }
+    }
+  }
+}

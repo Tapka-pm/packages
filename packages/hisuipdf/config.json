@@ -1,0 +1,28 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "hisuipdf",
+  "get_version": "msi.ps1",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.104"
+    },
+    "0.1.104": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/fileman/Hisui.PDF/releases/download/v0.1.104/HisuiPDF-0.1.104-win-x64.msi",
+            "sha256": "b45201a5596573fc3162a04c8f4a9caa7912ead0de9b9bcd0f2a4004a023bbd8"
+          },
+          "install": {
+            "type": "msi",
+            "uninstall": "msi.ps1"
+          },
+          "commands": {}
+        }
+      }
+    }
+  }
+}

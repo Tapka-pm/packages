@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "krp",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.0.9"
+    },
+    "1.0.9": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/eddietisma/krp/releases/download/v1.0.9/krp_1.0.9_win-x64.zip",
+            "sha256": "9fa5b8bfd23a644e060dc8deeb40887c38e4f3cfcb4b16bfa8d7ec19afd919ef"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "krp": "dotnet-krp.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/eddietisma/krp/releases/download/v1.0.9/krp_1.0.9_win-arm64.zip",
+            "sha256": "3a651128175c459753bdddbbf83f6e75596712d1e50db39ab8f89b6f0667781a"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "krp": "dotnet-krp.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "docto",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.16"
+    },
+    "1.16": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/tobya/DocTo/releases/download/v1.16/docto.exe",
+            "sha256": "ee4170cd8d2c0253618f24b7eadfbb19211d4cc76c0b03c3296ddcd1f3f83ea2"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "docto": "docto.exe"
+          }
+        }
+      }
+    }
+  }
+}

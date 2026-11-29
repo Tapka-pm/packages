@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "deltempo",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.0.0"
+    },
+    "2.0.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Beso1227/Deltempo/releases/download/2.0.0/Deltempo.exe",
+            "sha256": "2f3f937fa1e35672ce056f53ca50bef5baeae2ded75f84a3228310408ab95c2f"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "deltempo": "Deltempo.exe"
+          }
+        }
+      }
+    }
+  }
+}

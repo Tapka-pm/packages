@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "cjit",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.1.2"
+    },
+    "1.1.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/dyne/cjit/releases/download/v1.1.2/cjit.exe",
+            "sha256": "d508b92b45663fbe7a28c91693361d0a3828f59a4c3f6227c03bdd15bb745631"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "cjit": "cjit.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "cbqn",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.12.0"
+    },
+    "0.12.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/vylsaz/cbqn-win-docker-build/releases/download/cbqn-0.12.0/cbqn-ucrt-x86_64.zip",
+            "sha256": "ad5a1503a0e847cad30253becf42013a96ece51a8acde7053ee9e9a3f97c6f6c"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "bqn": "bqn/BQN.exe"
+          }
+        }
+      }
+    }
+  }
+}

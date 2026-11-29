@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "ayugramdesktop",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "7.2.9"
+    },
+    "7.2.9": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/AyuGram/AyuGramDesktop/releases/download/v7.2.9/AyuGram.zip",
+            "sha256": "69aab831164169a6713314bb06792314d4e3af8fba6f1cfbdf2cdcbf44364684"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "ayugram": "AyuGram.exe"
+          }
+        }
+      }
+    }
+  }
+}

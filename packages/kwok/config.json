@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "kwok",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.8.0"
+    },
+    "0.8.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/kubernetes-sigs/kwok/releases/download/v0.8.0/kwok-windows-amd64.exe",
+            "sha256": "82ae828df35e82be1a5b301fd5c1abe20f533ab0e1fac7f0c9da95c62abc6758"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "kwok": "kwok-windows-amd64.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/kubernetes-sigs/kwok/releases/download/v0.8.0/kwok-windows-arm64.exe",
+            "sha256": "d6c4b577184656cb509f6c8cfb758a5046a9be53bfd3fd65175ad48a188fa1ed"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "kwok": "kwok-windows-arm64.exe"
+          }
+        }
+      }
+    }
+  }
+}

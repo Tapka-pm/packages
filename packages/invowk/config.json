@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "invowk",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.19.0"
+    },
+    "0.19.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/invowk/invowk/releases/download/v0.19.0/invowk_0.19.0_windows_amd64.zip",
+            "sha256": "6aacb5873c0e3e1464334d9fc07914e5edbf6dbbcbb04eca9df92aff4988b30b"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "invowk": "invowk.exe"
+          }
+        }
+      }
+    }
+  }
+}

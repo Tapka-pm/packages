@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "fabric-emulator",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.41.1"
+    },
+    "0.41.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/calvinchengx/fabric-emulator/releases/download/v0.41.1/fabric-emulator_0.41.1_windows_amd64.zip",
+            "sha256": "188bdcec1c0d6b96fbe8661dacff2d7da9b52343cdd8b90fa9df31e3e7bb9d8e"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "fabric-emulator": "fabric-emulator.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/calvinchengx/fabric-emulator/releases/download/v0.41.1/fabric-emulator_0.41.1_windows_arm64.zip",
+            "sha256": "52af95915342a4cfd5b1f26a33082beb7118477e31b1e2e40b52d8136fb3dbe3"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "fabric-emulator": "fabric-emulator.exe"
+          }
+        }
+      }
+    }
+  }
+}

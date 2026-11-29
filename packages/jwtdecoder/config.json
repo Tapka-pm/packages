@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "jwtdecoder",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.2.2"
+    },
+    "1.2.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/ShikeChen-MS/JwtDecoder_local_cli/releases/download/v1.2.2/jwtdecode-1.2.2-win-x64.exe",
+            "sha256": "bfd9f0a4c92926f63ae2527f40ed2634ef706927574a962a7282e9b161166339"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "jwtdecode": "jwtdecode-1.2.2-win-x64.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/ShikeChen-MS/JwtDecoder_local_cli/releases/download/v1.2.2/jwtdecode-1.2.2-win-arm64.exe",
+            "sha256": "08de153843dd88abf40ad668a3c923aba52363312e79df029f8e027135f0ff87"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "jwtdecode": "jwtdecode-1.2.2-win-arm64.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "qblank",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "7.2.3"
+    },
+    "7.2.3": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/NuclearMeltdown/qBlank/releases/download/v7.2.3/qBlank.exe",
+            "sha256": "a19f710f9c14302a202d9b51e7e0bf9d53ab0a832dde793ba1baf81f04e33c77"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "qblank": "qBlank.exe"
+          }
+        }
+      }
+    }
+  }
+}

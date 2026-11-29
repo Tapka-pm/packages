@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "ha-backup-tool",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.5.2"
+    },
+    "1.5.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/librun/ha-backup-tool/releases/download/v1.5.2/ha-backup-tool-win64.zip",
+            "sha256": "d0a6c36244ee3fd1d6a8c1a906474f1004749dc1d85eaae5f72c9d49d77626b4"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "ha-backup-tool": "ha-backup-tool-win64/ha-backup-tool.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/librun/ha-backup-tool/releases/download/v1.5.2/ha-backup-tool-win-arm64.zip",
+            "sha256": "1bac8042902c0332d1605a07579d00d91a513b9a16f125dbd990d22fbb506031"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "ha-backup-tool": "ha-backup-tool-win-arm64/ha-backup-tool.exe"
+          }
+        }
+      }
+    }
+  }
+}

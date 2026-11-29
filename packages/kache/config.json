@@ -1,0 +1,46 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "kache",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.4.0"
+    },
+    "2.4.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/kunobi-ninja/kache/releases/download/v2.4.0/kache-x86_64-pc-windows-msvc.zip",
+            "sha256": "34c77d82e56d0d14509d5704255e8e05462e18fd5f919b5aa11bcaace3acfc3b"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "kache-cl": "kache-cl.exe",
+            "kache-clang-cl": "kache-clang-cl.exe",
+            "kache": "kache.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/kunobi-ninja/kache/releases/download/v2.4.0/kache-aarch64-pc-windows-msvc.zip",
+            "sha256": "b54d2e5e87be600923ab3ea0695c7371f95842c8cd1ff5a25ee33be164407394"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "kache-cl": "kache-cl.exe",
+            "kache-clang-cl": "kache-clang-cl.exe",
+            "kache": "kache.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "rb",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.4.1"
+    },
+    "0.4.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/ryuapp/rb/releases/download/v0.4.1/rb-x86_64-pc-windows-msvc.zip",
+            "sha256": "eae6e3e21d3cc5a028897594feb9b88a9c9356340a77584294ce09f544460ddb"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "rb": "rb.exe"
+          }
+        }
+      }
+    }
+  }
+}

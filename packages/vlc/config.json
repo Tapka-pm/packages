@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "vlc",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "3.0.24"
+    },
+    "3.0.24": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://download.videolan.org/pub/videolan/vlc/3.0.24/win64/vlc-3.0.24-win64.zip",
+            "sha256": "fcf30850371ad10c9373cc4f0f4501e7dee49e3e9ae9f20c72fb2661a1ca6323"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "vlc": "vlc-3.0.24/vlc.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://download.videolan.org/pub/videolan/vlc/3.0.24/winarm64/vlc-3.0.24-winarm64.zip",
+            "sha256": "f096226211f67f8e06e50cd0d6a948d842db128ff22a676dc1ca1cc6114baba5"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "vlc": "vlc-3.0.24/vlc.exe"
+          }
+        }
+      }
+    }
+  }
+}

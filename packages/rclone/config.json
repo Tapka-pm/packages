@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "rclone",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.76.0"
+    },
+    "1.76.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/rclone/rclone/releases/download/v1.76.0/rclone-v1.76.0-windows-amd64.zip",
+            "sha256": "8b4fd2737ade4e70c057ef4a49deb7cffe94b0fb9d7587c189d149823f21a1dc"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "rclone": "rclone-v1.76.0-windows-amd64/rclone.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/rclone/rclone/releases/download/v1.76.0/rclone-v1.76.0-windows-arm64.zip",
+            "sha256": "c406c8a69a5a408e50624aa990fbb0a6266b3a4e83782a94de3cb96f50f86f10"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "rclone": "rclone-v1.76.0-windows-arm64/rclone.exe"
+          }
+        }
+      }
+    }
+  }
+}

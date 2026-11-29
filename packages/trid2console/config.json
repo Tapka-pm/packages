@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "trid2console",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "4.0"
+    },
+    "4.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Papyrus7914/TrId2-file-type-identifier/releases/download/v4.0/TrId2Console-windows-x64.zip",
+            "sha256": "46747d61733578057e9d8bab150edd0cbbaf031e3e12193f26f3fc09ac9fc846"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "trid2console": "TrId2Console.exe"
+          }
+        }
+      }
+    }
+  }
+}

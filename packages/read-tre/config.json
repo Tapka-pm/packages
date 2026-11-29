@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "read-tre",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.0.3"
+    },
+    "1.0.3": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/polygonstew/read.tre/releases/download/v1.0.3/tre.exe",
+            "sha256": "1ab1530e9d3a0650b7eb2fd56c9b656e521970eac28f584bdba1a1c15b2c589f"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "tre": "tre.exe"
+          }
+        }
+      }
+    }
+  }
+}

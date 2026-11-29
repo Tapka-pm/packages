@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "lightdownloader",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.0.3"
+    },
+    "1.0.3": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/siarhei-m/light-downloader/releases/download/v1.0.3/LightDownloader-x64.exe",
+            "sha256": "9a6cb14ecdb7fbfa1f1b78967121456a471c68083539bd996bbd947426f0c0dc"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "lightdownloader": "LightDownloader-x64.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/siarhei-m/light-downloader/releases/download/v1.0.3/LightDownloader-ARM64.exe",
+            "sha256": "d502021be87dbfa6d3ee07853d916ceefdde07fb25497a22e30559a248a01bc5"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "lightdownloader": "LightDownloader-ARM64.exe"
+          }
+        }
+      }
+    }
+  }
+}

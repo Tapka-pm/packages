@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "rhash",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.4.6"
+    },
+    "1.4.6": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://downloads.sourceforge.net/project/rhash/rhash/1.4.6/rhash-1.4.6-win64.zip",
+            "sha256": "cb8ed409f7c41bcc4831778699935307b0440910c537dd390527dac1d797f0b8"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "rhash": "RHash-1.4.6-win64/rhash.exe"
+          }
+        }
+      }
+    }
+  }
+}

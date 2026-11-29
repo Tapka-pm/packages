@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "subrenamer",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.4.0"
+    },
+    "2.4.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/qwqcode/SubRenamer/releases/download/v2.4.0/SubRenamer_windows_amd64.zip",
+            "sha256": "8b93403d950dc2e6642e92a30cd7d1f7e2ab0f0d316f25101621218161e14efe"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "subrenamer": "SubRenamer/SubRenamer.exe"
+          }
+        }
+      }
+    }
+  }
+}

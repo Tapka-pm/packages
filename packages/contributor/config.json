@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "contributor",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.0.8"
+    },
+    "1.0.8": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/TraceCommons/trace-commons/releases/download/contributor-v1.0.8/trace-commons-contributor-x86_64-pc-windows-msvc.zip",
+            "sha256": "dea46351d7075ea46f51ba7ddcebcea4ab42e4eae4f83e203a44154181059355"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "trace-commons-contributor": "trace-commons-contributor.exe"
+          }
+        }
+      }
+    }
+  }
+}

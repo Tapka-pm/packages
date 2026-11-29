@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "librehardwaremonitorcli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.3.0-prerelease"
+    },
+    "0.3.0-prerelease": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/effeect/LibreHardwareMonitorCLI/releases/download/0.3.0-prerelease/LibreMonitor.exe",
+            "sha256": "bd5926f0cd773b0f898b5bf3d87fe86a33466f6d5a335164ee1c7e3d57b43d96"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "libremonitor": "LibreMonitor.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "relego",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.15.2"
+    },
+    "0.15.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/krusty93/relego/releases/download/cli%2Fv0.15.2/relego-0.15.2-win-x64.exe",
+            "sha256": "9a64d7192ee799865c4c304d6d1439c453dfae7a72dda96555fd3219d6381f0f"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "relego": "relego-0.15.2-win-x64.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/krusty93/relego/releases/download/cli%2Fv0.15.2/relego-0.15.2-win-arm64.exe",
+            "sha256": "943a016ba1630a833e56c770e062d1b65c6643d0d0c3eec1d44763d47560ac2e"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "relego": "relego-0.15.2-win-arm64.exe"
+          }
+        }
+      }
+    }
+  }
+}

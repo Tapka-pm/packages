@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "reasonixcli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.61.0"
+    },
+    "2.61.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/esengine/DeepSeek-Reasonix/releases/download/v2.61.0/reasonix-windows-amd64.zip",
+            "sha256": "50062ac360a5d2351f0568b700cab90eda6d57b2329c43809e37c5bbb02284ac"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "reasonix": "reasonix.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/esengine/DeepSeek-Reasonix/releases/download/v2.61.0/reasonix-windows-arm64.zip",
+            "sha256": "ea9966ea0beb3bf03b806898b650cfb649239b828819545eeafa006aef48977b"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "reasonix": "reasonix.exe"
+          }
+        }
+      }
+    }
+  }
+}

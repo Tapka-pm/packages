@@ -1,0 +1,31 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "vincent",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.14.0"
+    },
+    "0.14.0": {
+      "type": "package",
+      "dependencies": [
+        "git"
+      ],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/lezli01/vincent/releases/download/v0.14.0/vincent_0.14.0_windows_amd64.zip",
+            "sha256": "e28589a902544743df5d54fbee0a615899ef04663165ede149ef712b578c9fed"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "vincent": "vincent.exe"
+          }
+        }
+      }
+    }
+  }
+}

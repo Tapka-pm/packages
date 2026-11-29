@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "fip-c",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.4.1"
+    },
+    "0.4.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/flint-lang/fip/releases/download/v0.4.1/fip-c.exe",
+            "sha256": "8a87f0c0cfd4cdef3635fd5f813f519043f2931233ffb351d2732bc5c5c8a5f1"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "fip-c": "fip-c.exe"
+          }
+        }
+      }
+    }
+  }
+}

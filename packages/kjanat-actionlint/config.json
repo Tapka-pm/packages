@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "kjanat-actionlint",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.17.1"
+    },
+    "1.17.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/kjanat/actionlint/releases/download/v1.17.1/actionlint_1.17.1_windows_amd64.zip",
+            "sha256": "7a0e1a2466029df6b57e0e2690951a05339d05155fb7a4be80a8b14dc81586b8"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "actionlint": "actionlint.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/kjanat/actionlint/releases/download/v1.17.1/actionlint_1.17.1_windows_arm64.zip",
+            "sha256": "dda77255d828995bdb64acc7c42278fb0143703f0775c1cf293b31dff370076b"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "actionlint": "actionlint.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "compozify",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.2.1"
+    },
+    "0.2.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/profclems/compozify/releases/download/v0.2.1/compozify_0.2.1_windows_amd64.zip",
+            "sha256": "79354775cac53066c09c94d5eb189bb3d93229f671a6a5ae5d51db14feb777bc"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "compozify": "bin/compozify.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/profclems/compozify/releases/download/v0.2.1/compozify_0.2.1_windows_arm64.zip",
+            "sha256": "5bd998b227d222881f1f09d2d3775c417c66b76972b61564e630ff118d153b6a"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "compozify": "bin/compozify.exe"
+          }
+        }
+      }
+    }
+  }
+}

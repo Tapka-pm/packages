@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "opendeezer",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "3.1.4"
+    },
+    "3.1.4": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Cycl0o0/OpenDeezer/releases/download/v3.1.4/opendeezer-tui-windows-amd64.exe",
+            "sha256": "57aca3445af9516a9c4be3aee22974e6b18bac64ec714c40ab7eaca3cb5cd4b9"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "opendeezer": "opendeezer-tui-windows-amd64.exe"
+          }
+        }
+      }
+    }
+  }
+}

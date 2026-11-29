@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "mt",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.2.1"
+    },
+    "0.2.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/deliro/mt/releases/download/v0.2.1/mt-x86_64-pc-windows-msvc.exe",
+            "sha256": "635741267bea9ea3c12ace594d5ad24a3bbb48c22548dfa8b1423ee4e35a6f84"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "mt": "mt-x86_64-pc-windows-msvc.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "nimbus-fml",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "161.0"
+    },
+    "161.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://archive.mozilla.org/pub/app-services/releases/161.0/nimbus-fml.zip",
+            "sha256": "8ed92daf0a8db0332f726e90debea51efca1363a72f82a4bd6548c9b3e2eb18a"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "nimbusfml": "x86_64-pc-windows-gnu/release/nimbus-fml.exe"
+          }
+        }
+      }
+    }
+  }
+}

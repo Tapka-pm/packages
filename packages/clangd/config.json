@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "clangd",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "23.1.0"
+    },
+    "23.1.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/clangd/clangd/releases/download/23.1.0/clangd-windows-23.1.0.zip",
+            "sha256": "23412a240756a162e7b98a282f36aa2a23a88db5ce16a0cbc4fef7253768c810"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "clangd": "clangd_23.1.0/bin/clangd.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "sifty",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.10.0"
+    },
+    "0.10.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Vortrix5/sifty/releases/download/v0.10.0/sifty.exe",
+            "sha256": "9879b969cce9f1660c42dfd8e9a9772936830dfd7706b30c7e943b6812306935"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "sifty": "sifty.exe"
+          }
+        }
+      }
+    }
+  }
+}

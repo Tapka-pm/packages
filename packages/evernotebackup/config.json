@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "evernotebackup",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.15.0"
+    },
+    "1.15.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/vzhd1701/evernote-backup/releases/download/1.15.0/bin_evernote_backup_1.15.0_win_x64.zip",
+            "sha256": "febe5e0a90bcfd9ff79bfafd14814fab22b35225ddf3bde2930a1b87c227c0aa"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "evernote-backup": "evernote-backup.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/vzhd1701/evernote-backup/releases/download/1.15.0/bin_evernote_backup_1.15.0_win_arm64.zip",
+            "sha256": "30f15fcd447a0e47427dbc437516f7dbadf7457926fb5e2d2febe791780c8d84"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "evernote-backup": "evernote-backup.exe"
+          }
+        }
+      }
+    }
+  }
+}

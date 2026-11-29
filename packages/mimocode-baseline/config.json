@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "mimocode-baseline",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.18"
+    },
+    "0.1.18": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/XiaomiMiMo/MiMo-Code/releases/download/v0.1.18/mimocode-windows-x64-baseline.zip",
+            "sha256": "72af676f2d5b51948230f67e77df8663fdbac27716a02b4249a89501d59bf895"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "mimo": "mimo.exe"
+          }
+        }
+      }
+    }
+  }
+}

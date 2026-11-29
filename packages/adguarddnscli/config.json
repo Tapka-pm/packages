@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "adguarddnscli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.2.1"
+    },
+    "0.2.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/AdguardTeam/AdGuardDNSCLI/releases/download/v0.2.1/AdGuardDNSCLI_windows_amd64.zip",
+            "sha256": "cdd88996f0114aee086a65f94664672143cc981053e2a781a1ae2621f77d6737"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "adguarddns-cli": "AdGuardDNSCLI/adguarddns-cli.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/AdguardTeam/AdGuardDNSCLI/releases/download/v0.2.1/AdGuardDNSCLI_windows_arm64.zip",
+            "sha256": "916d2b0d46b74603f0e568a331928ca28b580eb13b722dee8af59c970279adc5"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "adguarddns-cli": "AdGuardDNSCLI/adguarddns-cli.exe"
+          }
+        }
+      }
+    }
+  }
+}

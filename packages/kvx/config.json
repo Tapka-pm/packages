@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "kvx",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.18.1"
+    },
+    "0.18.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/oakwood-commons/kvx/releases/download/v0.18.1/kvx_0.18.1_Windows_x86_64.zip",
+            "sha256": "bae71b2c9b7a983d231c9ffd71eccf3ee62913b8edcac64ef21fc0d56693b597"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "kvx": "kvx.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/oakwood-commons/kvx/releases/download/v0.18.1/kvx_0.18.1_Windows_arm64.zip",
+            "sha256": "6f97b233cb36c18f4115a8cc7db4cccb6d79d500291d5c80d85810b50d947ae0"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "kvx": "kvx.exe"
+          }
+        }
+      }
+    }
+  }
+}

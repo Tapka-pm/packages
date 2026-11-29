@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "unirate",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.0"
+    },
+    "0.1.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/UniRate-API/unirate-cli/releases/download/v0.1.0/unirate_0.1.0_windows_amd64.zip",
+            "sha256": "667f111dcaf53fea600e677dfeb8871a32eb019137ef2a407adc4e0cefb1957f"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "unirate": "unirate.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/UniRate-API/unirate-cli/releases/download/v0.1.0/unirate_0.1.0_windows_arm64.zip",
+            "sha256": "8105c43ee2e96a5df97392b469c941cdb492cbd39363582de95aaa55d5ddfacc"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "unirate": "unirate.exe"
+          }
+        }
+      }
+    }
+  }
+}

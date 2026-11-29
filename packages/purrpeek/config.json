@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "purrpeek",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.0"
+    },
+    "0.1.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/nikhil25803/purrpeek/releases/download/v0.1.0/purrpeek_0.1.0_windows_amd64.zip",
+            "sha256": "168240f8974b323c7802b55dd71bd19e1326a9df918282e40ec1d3d838948f7f"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "purrpeek": "purrpeek.exe"
+          }
+        }
+      }
+    }
+  }
+}

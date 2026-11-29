@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "oph-cli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.0.6"
+    },
+    "2.0.6": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/BuildmodeOne/oph-cli/releases/download/v2.0.6/oph-win32-x64.exe",
+            "sha256": "270fad87705195785fbc2ff608de0f7262d5dac6eba872ca3541230f388df379"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "oph": "oph-win32-x64.exe"
+          }
+        }
+      }
+    }
+  }
+}

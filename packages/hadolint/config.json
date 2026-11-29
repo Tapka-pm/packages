@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "hadolint",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.15.1"
+    },
+    "2.15.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/hadolint/hadolint/releases/download/v2.15.1/hadolint-windows-x86_64.exe",
+            "sha256": "01d927294962b5387f9ead4f18679158452be4f17c765ad0bdffe5264b9c7b0a"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "hadolint": "hadolint-windows-x86_64.exe"
+          }
+        }
+      }
+    }
+  }
+}

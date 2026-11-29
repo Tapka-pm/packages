@@ -1,0 +1,31 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "git-get",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.6.1"
+    },
+    "0.6.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/grdl/git-get/releases/download/v0.6.1/git-get_0.6.1_windows_amd64vv1.zip",
+            "sha256": "26a88754984a6df10bf64c780445181d71ba8c43cccbaa7eac3760f5abe56bb9"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "git-get": "git-get.exe",
+            "git-list": "git-list.exe"
+          }
+        }
+      }
+    }
+  }
+}

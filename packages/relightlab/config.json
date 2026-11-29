@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "relightlab",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2026.01"
+    },
+    "2026.01": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/cnr-isti-vclab/relight/releases/download/RelightLab-2026.01/RelightLab2026.01-windows.zip",
+            "sha256": "59ae9831cc4e83191202528fd23ab25c8996a72c1f55b77485d844a05cfa29e2"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "fax2tiff": "bin/fax2tiff.exe"
+          }
+        }
+      }
+    }
+  }
+}

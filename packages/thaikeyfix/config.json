@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "thaikeyfix",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.4.0"
+    },
+    "0.4.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/nchotenin-tech/thaikeyfix/releases/download/v0.4.0/thaikeyfix-v0.4.0-x64.exe",
+            "sha256": "a26d87e456c6caaa12081ecddf294aacdc51fa1aa7351ae488ee86d3178a5291"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "thaikeyfix": "thaikeyfix-v0.4.0-x64.exe"
+          }
+        }
+      }
+    }
+  }
+}

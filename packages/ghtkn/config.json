@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "ghtkn",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.4.3"
+    },
+    "0.4.3": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/suzuki-shunsuke/ghtkn/releases/download/v0.4.3/ghtkn_windows_amd64.zip",
+            "sha256": "66ec61d78df6daebaedaccea03ec4a0dae82389179b150f9d79b561a92d79420"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "ghtkn": "ghtkn.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/suzuki-shunsuke/ghtkn/releases/download/v0.4.3/ghtkn_windows_arm64.zip",
+            "sha256": "c788755d73005d77ac5bd85854099636b415652d538cb73e3dace27aa930e0a7"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "ghtkn": "ghtkn.exe"
+          }
+        }
+      }
+    }
+  }
+}

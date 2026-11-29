@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "jj-spice",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.3.0"
+    },
+    "0.3.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/alejoborbo/jj-spice/releases/download/v0.3.0/jj-spice_0.3.0_windows_amd64.zip",
+            "sha256": "4ed9ed6a9a56f3237f9f5481768576900cee2ea2ee595c801b578425be504dff"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "jj-spice": "jj-spice.exe"
+          }
+        }
+      }
+    }
+  }
+}

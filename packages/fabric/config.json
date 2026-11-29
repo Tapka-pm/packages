@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "fabric",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.4.585"
+    },
+    "1.4.585": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/danielmiessler/Fabric/releases/download/v1.4.585/fabric_Windows_x86_64.zip",
+            "sha256": "6a2d84596fff7ca299d452edf1771053ad5f3a90f276dd447f79fdc64e6936f6"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "fabric": "fabric.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/danielmiessler/Fabric/releases/download/v1.4.585/fabric_Windows_arm64.zip",
+            "sha256": "666fd2fb0d200316f12b1b68193457f0171d27c5910a82e5a0a872ebcaa809d4"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "fabric": "fabric.exe"
+          }
+        }
+      }
+    }
+  }
+}

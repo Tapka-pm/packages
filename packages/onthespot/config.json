@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "onthespot",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.8.1"
+    },
+    "1.8.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/ots-downloader/onthespot/releases/download/v1.8.1/OnTheSpot-x86_64.exe",
+            "sha256": "4339ba867ca1918180a9f09608b4d6f3b71411381f38028b4dafae2906415b85"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "onthespot": "OnTheSpot-x86_64.exe"
+          }
+        }
+      }
+    }
+  }
+}

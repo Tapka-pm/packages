@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "furlab-cli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.1.41"
+    },
+    "1.1.41": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/liphvf/FurLab/releases/download/v1.1.41/fur.exe",
+            "sha256": "c403b4066156d68984cb4cfab61a4defcaf47a4342730b7fa5f7274a53a20011"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "fur": "fur.exe"
+          }
+        }
+      }
+    }
+  }
+}

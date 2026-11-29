@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "nusget",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.5.3"
+    },
+    "1.5.3": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/NinjaCheetah/NUSGet/releases/download/v1.5.3/NUSGet-Windows-x86_64-bin.zip",
+            "sha256": "80fab6b9db6f3303dce96bcfd93daeb71dbd291880c4cb52839bcce6ce70239d"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "nusget": "NUSGet.exe"
+          }
+        }
+      }
+    }
+  }
+}

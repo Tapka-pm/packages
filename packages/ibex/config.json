@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "ibex",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.2.0"
+    },
+    "0.2.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/dev-centr/easy-installer/releases/download/v0.2.0/ibex-windows-amd64.exe",
+            "sha256": "38aa8101b4342e90db18da9ce58bcf9367ce79496bf2e19c3ed486d7e09ff9c4"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "ibex": "ibex-windows-amd64.exe"
+          }
+        }
+      }
+    }
+  }
+}

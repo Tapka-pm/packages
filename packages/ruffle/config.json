@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "ruffle",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.8.0"
+    },
+    "0.8.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/ruffle-rs/ruffle/releases/download/v0.8.0/ruffle-0.8.0-windows-x86_64.zip",
+            "sha256": "7833834077b76700dd69e01c0dbd8e7fce735235da555a59f9e83f27793bcf82"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "ruffle": "ruffle.exe"
+          }
+        }
+      }
+    }
+  }
+}

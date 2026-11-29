@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "diskinfo",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "3.5"
+    },
+    "3.5": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Hoang-Long2012/DiskInfo/releases/download/3.5/DiskInfo.zip",
+            "sha256": "8f38bf2bc34522c15aeb1a270972ebc1d5700402ac24ed0522fa5c83502a7cea"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "diskinfo": "DiskInfo.exe"
+          }
+        }
+      }
+    }
+  }
+}

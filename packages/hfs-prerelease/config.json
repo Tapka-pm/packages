@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "hfs-prerelease",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.56.0-rc9"
+    },
+    "0.56.0-rc9": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/rejetto/hfs/releases/download/v0.56.0-rc9/hfs-windows-x64-0.56.0-rc9.zip",
+            "sha256": "948a5f1014f1c1d24af54340c8768376a9593fba9f1d1090b15368200dc643dc"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "hfs": "hfs.exe"
+          }
+        }
+      }
+    }
+  }
+}

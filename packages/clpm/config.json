@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "clpm",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.4.2-rc.2"
+    },
+    "0.4.2-rc.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://files.clpm.dev/clpm/clpm-0.4.2-rc.2-windows-amd64.zip",
+            "sha256": "247a3df5eed62c56ee1c4f80d89bcf419d8c9602ac8c51a3cd3aca8b728b1130"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "clpm": "clpm-0.4.2-rc.2-windows-amd64/bin/clpm.exe"
+          }
+        }
+      }
+    }
+  }
+}

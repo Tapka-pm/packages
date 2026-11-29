@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "openra-playtest",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2026.10.11"
+    },
+    "2026.10.11": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/OpenRA/OpenRA/releases/download/playtest-20261011/OpenRA-playtest-20261011-x64.exe",
+            "sha256": "57349a62c381affcaa219d672c520a183b0995c1978f5361dbc56b3bd2047901"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "openra-playtest-20261011-x64": "OpenRA-playtest-20261011-x64.exe"
+          }
+        }
+      }
+    }
+  }
+}

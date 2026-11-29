@@ -1,0 +1,31 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "hledger",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.52.4"
+    },
+    "1.52.4": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/simonmichael/hledger/releases/download/1.52.4/hledger-windows-x64.zip",
+            "sha256": "2921b1c61b4d8ff32622b5eff01de4d5e7e166cb456e89002d42640f474b6fde"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "hledger-ui": "hledger-ui.exe",
+            "hledger-web": "hledger-web.exe",
+            "hledger": "hledger.exe"
+          }
+        }
+      }
+    }
+  }
+}

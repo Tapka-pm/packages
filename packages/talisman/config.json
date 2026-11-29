@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "talisman",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.37.0"
+    },
+    "1.37.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/thoughtworks/talisman/releases/download/v1.37.0/talisman_windows_amd64.exe",
+            "sha256": "64b4f61fadd254f0bf32b5411e678564a8f201bd61a811105e286495df644be1"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "talisman": "talisman_windows_amd64.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/thoughtworks/talisman/releases/download/v1.37.0/talisman_windows_arm64.exe",
+            "sha256": "ce3649680a427fa1204b418c9e5b67c83f32737c1426993796cd9ee6cde1ebc9"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "talisman": "talisman_windows_arm64.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "jar-cart",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.6.0"
+    },
+    "0.6.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Sudhanshu-Ambastha/jar-cart/releases/download/v0.6.0/jar-cart-x86_64-windows.zip",
+            "sha256": "1dfe41127028dfef2713fdaab694134fcaf1d64dc333ed42eb328a5a17ea849c"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "jc": "jar-cart.exe"
+          }
+        }
+      }
+    }
+  }
+}

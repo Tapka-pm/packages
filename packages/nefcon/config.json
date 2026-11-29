@@ -1,0 +1,44 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "nefcon",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.18.74"
+    },
+    "1.18.74": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/nefarius/nefcon/releases/download/v1.18.74/nefcon_v1.18.74.zip",
+            "sha256": "625abcdea9e84577d094ab65a8542c9977eb50f2371d216961af01cf4901f172"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "nefconc": "x64/nefconc.exe",
+            "nefconw": "x64/nefconw.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/nefarius/nefcon/releases/download/v1.18.74/nefcon_v1.18.74.zip",
+            "sha256": "625abcdea9e84577d094ab65a8542c9977eb50f2371d216961af01cf4901f172"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "nefconc": "ARM64/nefconc.exe",
+            "nefconw": "ARM64/nefconw.exe"
+          }
+        }
+      }
+    }
+  }
+}

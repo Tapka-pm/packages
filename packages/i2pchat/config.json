@@ -1,0 +1,30 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "i2pchat",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.7.1"
+    },
+    "1.7.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/MetanoicArmor/I2PChat-ng/releases/download/v1.7.1/I2PChat-windows-x64-winget-v1.7.1.zip",
+            "sha256": "55e92e5a97106036c4b76fe3c1fd8858e247b51294d7d47f1c57869fc002403f"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "i2pchat": "I2PChat/I2PChat.exe",
+            "i2pchat-tui": "I2PChat/I2PChat-tui.exe"
+          }
+        }
+      }
+    }
+  }
+}

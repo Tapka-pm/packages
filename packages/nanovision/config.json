@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "nanovision",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.2.1"
+    },
+    "0.2.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/IgorBayerl/nanovision/releases/download/v0.2.1/nanovision_0.2.1_windows_amd64.zip",
+            "sha256": "85fbb18ab1658e9b5ffe261298f5ed0d8f81477c8a8c636276b9f71fc2ab7128"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "nanovision": "nanovision.exe"
+          }
+        }
+      }
+    }
+  }
+}

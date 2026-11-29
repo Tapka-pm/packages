@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "unetbootin",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "702"
+    },
+    "702": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/unetbootin/unetbootin/releases/download/702/unetbootin-windows-702.exe",
+            "sha256": "65ba5ff090be1cc96dec40509c9002582f4663634cb63b311941321907701483"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "unetbootin": "unetbootin-windows-702.exe"
+          }
+        }
+      }
+    }
+  }
+}

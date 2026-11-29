@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "lando",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "3.26.9"
+    },
+    "3.26.9": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/lando/core/releases/download/v3.26.9/lando-win-x64-v3.26.9.exe",
+            "sha256": "65f1a30ab45f3d814d84552fe648526f7bc49135bdd205ff62a11a075f074fdb"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "lando": "lando-win-x64-v3.26.9.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/lando/core/releases/download/v3.26.9/lando-win-arm64-v3.26.9.exe",
+            "sha256": "48f0435cbaa607be12a5a20f3ba1edf71ad2c5e03a9533aa5e1b0262d7b9fc9f"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "lando": "lando-win-arm64-v3.26.9.exe"
+          }
+        }
+      }
+    }
+  }
+}

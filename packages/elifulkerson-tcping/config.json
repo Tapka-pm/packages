@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "elifulkerson-tcping",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.39"
+    },
+    "0.39": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://download.elifulkerson.com/files/tcping/0.39/x64/tcping64.exe",
+            "sha256": "af3c12da527e88c9db3774f5f12baecc2d211c801ae4421c7b16e80f6440ed35"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "tcping": "tcping64.exe"
+          }
+        }
+      }
+    }
+  }
+}

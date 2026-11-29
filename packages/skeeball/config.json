@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "skeeball",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.0.10"
+    },
+    "1.0.10": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "arm64": {
+          "download": {
+            "url": "https://saskeeballcusdev.blob.core.windows.net/cachefarms/CacheFarms.Skeeball-1.0.10.zip",
+            "sha256": "4b12d51befc7f865df2e940334be22a67aa370ba9e6a6f9fb982ea145925c3a5"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "skeeball": "SkeeBall.exe"
+          }
+        }
+      }
+    }
+  }
+}

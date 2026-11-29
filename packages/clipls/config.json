@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "clipls",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.0"
+    },
+    "0.1.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/h2depot/clipls/releases/download/v0.1.0/clipls.exe",
+            "sha256": "3c4679de54f21e98aaf61e9276b44ea7ba8b6e38aa3251d882f27d57c20180bd"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "clipls": "clipls.exe"
+          }
+        }
+      }
+    }
+  }
+}

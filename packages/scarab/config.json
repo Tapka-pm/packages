@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "scarab",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.7.0.0"
+    },
+    "2.7.0.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/fifty-six/Scarab/releases/download/v2.7.0.0/windows.zip",
+            "sha256": "5f243d82ac141ef9de7b1eca9af91c7fa6fbe970cdaa21354517b0087d863723"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "scarab": "Scarab.exe"
+          }
+        }
+      }
+    }
+  }
+}

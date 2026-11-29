@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "stepcode",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.8"
+    },
+    "0.1.8": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://static-openapi.stepfun.com/stepcode/0.1.8/step-0.1.8-windows-x64.zip",
+            "sha256": "f739aad2bf69d183348c8a3696872437e3b4003ffdcbdc5bec34bb09798b512b"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "step": "step.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://static-openapi.stepfun.com/stepcode/0.1.8/step-0.1.8-windows-arm64.zip",
+            "sha256": "8a5cd085a4cedbbce97d81e8f257ebdbf1be1e8bd0bf75cc088187fee4a0e104"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "step": "step.exe"
+          }
+        }
+      }
+    }
+  }
+}

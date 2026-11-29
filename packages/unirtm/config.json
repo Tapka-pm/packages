@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "unirtm",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.45.0"
+    },
+    "0.45.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/snowdreamtech/UniRTM/releases/download/v0.45.0/unirtm_0.45.0_windows_amd64.zip",
+            "sha256": "3765ef6bd40c254eb0db4a7231c24bb94672123bb3e5df405bd9fe61dda20466"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "unirtm": "unirtm_0.45.0_windows_amd64/unirtm.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/snowdreamtech/UniRTM/releases/download/v0.45.0/unirtm_0.45.0_windows_arm64.zip",
+            "sha256": "fc832ccf90db19fa38e023ecac10f30d24f62b2e7cb51fe809d4b39b67a93042"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "unirtm": "unirtm_0.45.0_windows_arm64/unirtm.exe"
+          }
+        }
+      }
+    }
+  }
+}

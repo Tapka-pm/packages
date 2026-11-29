@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "fend",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.5.9"
+    },
+    "1.5.9": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/printfn/fend/releases/download/v1.5.9/fend-1.5.9-windows-x64-exe.zip",
+            "sha256": "a20b24378baef4a732ea188f04b9462d7cfd344d65ec1a53f16a501a0d2a2c1d"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "fend": "fend.exe"
+          }
+        }
+      }
+    }
+  }
+}

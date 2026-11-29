@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "regit",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.4.2"
+    },
+    "0.4.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/woaitsAryan/regit/releases/download/v0.4.2/regit_Windows_x86_64.zip",
+            "sha256": "ed170f30f9e44c05d1574225c4f1de8c707939288cf473022c9f1e8bcda4c781"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "regit": "regit.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/woaitsAryan/regit/releases/download/v0.4.2/regit_Windows_arm64.zip",
+            "sha256": "7c453a5c5daa21d599c1159c54276b7228bb9c9c00fec8f8966ca914a8f8b122"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "regit": "regit.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "nerva",
+  "get_version": "msi.ps1",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.17"
+    },
+    "0.1.17": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/piyushptiwari1/nerva/releases/download/v0.1.17/Nerva_0.1.17_x64_en-US.msi",
+            "sha256": "ee6d675617478ed31ee1dd99d8ef9b2ee0b0719e16f7c5392a3d6d2335d13a31"
+          },
+          "install": {
+            "type": "msi",
+            "uninstall": "msi.ps1"
+          },
+          "commands": {}
+        }
+      }
+    }
+  }
+}

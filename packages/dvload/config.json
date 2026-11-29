@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "dvload",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.2.0"
+    },
+    "0.2.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/PowerPlatformProfessor/dvload/releases/download/v0.2.0/dvload.exe",
+            "sha256": "3446f37d0353f53c21e75d15e157ebc2f1ff257f416943d67a314115456e69af"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "dvload": "dvload.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "usage",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.34.15"
+    },
+    "0.34.15": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/aqua5230/usage/releases/download/v0.34.15/usage-windows.zip",
+            "sha256": "e86260fa9e050274e9b8681427ea2f39b96c3cd3fa609cd484c1bad6af351ff7"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "usage": "usage-windows/usage.exe"
+          }
+        }
+      }
+    }
+  }
+}

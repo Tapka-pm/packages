@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "vozii",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.10.0"
+    },
+    "1.10.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/haZiinstinct/VoZii/releases/download/v1.10.0/VoZii.exe",
+            "sha256": "0200dde2ccd7cafc50ae5037988c1a46df7f22f318e1a228ec836f07bc3eb00a"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "vozii": "VoZii.exe"
+          }
+        }
+      }
+    }
+  }
+}

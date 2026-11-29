@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "simple-dap-gui",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.5.0"
+    },
+    "0.5.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/guzmandrade-dev/simple-dap-gui/releases/download/v0.5.0/simple-dap-gui-0.5.0.exe",
+            "sha256": "d94f199da644ddafaa6e2a89fb178d9c6b18668c450958fb397c70d59cd8182d"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "simple-dap-gui-0.5.0": "simple-dap-gui-0.5.0.exe"
+          }
+        }
+      }
+    }
+  }
+}

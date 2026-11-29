@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "qrcp",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.11.6"
+    },
+    "0.11.6": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/claudiodangelis/qrcp/releases/download/v0.11.6/qrcp_0.11.6_windows_amd64.zip",
+            "sha256": "36c8df3988a5ae55251dbafc0f71c4f0100ab7003979c04787a7c680383662f3"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "qrcp": "qrcp.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/claudiodangelis/qrcp/releases/download/v0.11.6/qrcp_0.11.6_windows_arm64.zip",
+            "sha256": "0c07318587dc7487c812061a10db00f6650399e21be65e69248ce99fcb60ed4e"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "qrcp": "qrcp.exe"
+          }
+        }
+      }
+    }
+  }
+}

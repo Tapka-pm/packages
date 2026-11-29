@@ -1,0 +1,30 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "cataclysmdarkdaysahead",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.H"
+    },
+    "0.H": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/CleverRaven/Cataclysm-DDA/releases/download/0.H-RELEASE/cdda-windows-with-graphics-and-sounds-x64-2024-11-23-1857.zip",
+            "sha256": "856b4e27f570b0ffb791e4572dab5691b79918c15b41d36e49ab689419231540"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "cataclysm-tiles": "cataclysm-tiles.exe",
+            "json_formatter": "json_formatter.exe"
+          }
+        }
+      }
+    }
+  }
+}

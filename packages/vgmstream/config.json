@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "vgmstream",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "r2023"
+    },
+    "r2023": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/vgmstream/vgmstream/releases/download/r2023/vgmstream-win64.zip",
+            "sha256": "ace860d496266429d3eddaf67957bd619413d4793b16669a8817ea78085734d6"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "vgmstream-cli": "vgmstream-cli.exe"
+          }
+        }
+      }
+    }
+  }
+}

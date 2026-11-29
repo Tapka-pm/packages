@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "resolutionfilemanager",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "13.1.4"
+    },
+    "13.1.4": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/johnperky/ResolutionFileManager/releases/download/v13.1.4/ResolutionFileManager-13.1.4.exe",
+            "sha256": "9f01ecc5477eb9a900cce4bfbdd74ed23fa25dbac18c0b6696abeef38a13ef0e"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "resolutionfilemanager": "ResolutionFileManager-13.1.4.exe"
+          }
+        }
+      }
+    }
+  }
+}

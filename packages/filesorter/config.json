@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "filesorter",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.2.81"
+    },
+    "0.2.81": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/bc3tech/filesorter/releases/download/0.2.81/FileSorter_0.2.81.zip",
+            "sha256": "590d0b8cdcf38a2b85f24c5bd4e6715bbd083325060a4ed15e08b085a0606fba"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "filesorter": "FileSorter.exe"
+          }
+        }
+      }
+    }
+  }
+}

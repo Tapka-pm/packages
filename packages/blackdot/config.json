@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "blackdot",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "4.0.0"
+    },
+    "4.0.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/blackwell-systems/blackdot/releases/download/v4.0.0/blackdot_4.0.0_Windows_x86_64.zip",
+            "sha256": "a13d6a0458e46265e3bc649b576a70d2ca2a1ddba9897c99e12a0f0bdf18c5e3"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "blackdot": "blackdot.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/blackwell-systems/blackdot/releases/download/v4.0.0/blackdot_4.0.0_Windows_arm64.zip",
+            "sha256": "f5ffb5ad8282062509786a2c69889cf872767f0d0cd55817cb76626b591898bc"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "blackdot": "blackdot.exe"
+          }
+        }
+      }
+    }
+  }
+}

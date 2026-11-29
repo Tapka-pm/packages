@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "validator",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.4.0"
+    },
+    "0.4.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/geoparquet/geoparquet-validator/releases/download/v0.4.0/geoparquet-validator-v0.4.0-x86_64-pc-windows-msvc.zip",
+            "sha256": "44bab274fb11f25f76d795bdacdde28440d272cd35152bb4f0ae1af07cfba98f"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "geoparquet-validator": "geoparquet-validator-v0.4.0-x86_64-pc-windows-msvc/geoparquet-validator.exe"
+          }
+        }
+      }
+    }
+  }
+}

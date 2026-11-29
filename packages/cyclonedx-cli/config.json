@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "cyclonedx-cli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.33.1"
+    },
+    "0.33.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/CycloneDX/cyclonedx-cli/releases/download/v0.33.1/cyclonedx-win-x64.exe",
+            "sha256": "9b360974c41a5d612eb026fb5e3bb1fa28e08865f7a4f915665b8bc94bd3bc31"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "cyclonedx": "cyclonedx-win-x64.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/CycloneDX/cyclonedx-cli/releases/download/v0.33.1/cyclonedx-win-arm64.exe",
+            "sha256": "49e169fe8dd579e16dc5d31b32cb5c832cebbd1e6d4d317df9d363985fb907a2"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "cyclonedx": "cyclonedx-win-arm64.exe"
+          }
+        }
+      }
+    }
+  }
+}

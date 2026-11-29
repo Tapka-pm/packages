@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "foldersynccli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.2.0"
+    },
+    "1.2.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/tacitdynamics/folderSync-cli-releases/releases/download/v1.2.0/foldersync-cli_Windows_x86_64.zip",
+            "sha256": "8171b74517671ca553bc40fc5c1cf332c74c0a2f8673b2cf59fe71c49c3e1465"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "foldersync-cli": "foldersync-cli.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/tacitdynamics/folderSync-cli-releases/releases/download/v1.2.0/foldersync-cli_Windows_arm64.zip",
+            "sha256": "eba48eda85dd20376339de6ce3e0ec4a2136c0976a5ddedb1cb7017f027063d9"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "foldersync-cli": "foldersync-cli.exe"
+          }
+        }
+      }
+    }
+  }
+}

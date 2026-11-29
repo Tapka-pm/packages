@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "3va",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.13.0"
+    },
+    "2.13.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/OdinoCano/3va/releases/download/v2.13.0/3va-v2.13.0-x86_64-pc-windows-msvc.zip",
+            "sha256": "aa1588f51c97e4cc485493feeec18931aa135555ca641c7c602f30186232692b"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "3va": "3va.exe"
+          }
+        }
+      }
+    }
+  }
+}

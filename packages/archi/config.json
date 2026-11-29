@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "archi",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "5.11.0"
+    },
+    "5.11.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/archimatetool/archi.io/releases/download/5_11/Archi-Win64-5.11.0.zip",
+            "sha256": "f2af825759f5c4d81953fe2084a19cafdb770d3d45e2f1b88071dcb7317b8988"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "archi": "Archi/Archi.exe"
+          }
+        }
+      }
+    }
+  }
+}

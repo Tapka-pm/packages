@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "ccae",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "3.5.5"
+    },
+    "3.5.5": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/ThePacielloGroup/CCAe/releases/download/v3.5.5/CCA-Portable-x64-3.5.5.exe",
+            "sha256": "0b09a7399f68b766e24072efe251affc834c3b36be795783dd8dcdd530e526c4"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "ccae": "CCA-Portable-x64-3.5.5.exe"
+          }
+        }
+      }
+    }
+  }
+}

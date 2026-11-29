@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "dockercompose",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "5.8.1"
+    },
+    "5.8.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/docker/compose/releases/download/v5.8.1/docker-compose-windows-x86_64.exe",
+            "sha256": "7a0e8c884521adfb5dbf7c6250f89172cd7f5cb68ce284c401cc3fe1a116f988"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "docker-compose": "docker-compose-windows-x86_64.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/docker/compose/releases/download/v5.8.1/docker-compose-windows-aarch64.exe",
+            "sha256": "b20430bda14878cee26410c1aadd6e0282a44c26f81bad540d7c8c101b4b9139"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "docker-compose": "docker-compose-windows-aarch64.exe"
+          }
+        }
+      }
+    }
+  }
+}

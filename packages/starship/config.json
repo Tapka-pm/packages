@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "starship",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.27.0"
+    },
+    "1.27.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/starship/starship/releases/download/v1.27.0/starship-x86_64-pc-windows-msvc.zip",
+            "sha256": "7764f861805376af2812dd78c84fadc16b714cf3f346baed9b597bfda8484403"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "starship": "starship.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/starship/starship/releases/download/v1.27.0/starship-aarch64-pc-windows-msvc.zip",
+            "sha256": "1822b6cf1af28071b056976d3f445359d61df324918ffe76c6d0f851eef9366f"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "starship": "starship.exe"
+          }
+        }
+      }
+    }
+  }
+}

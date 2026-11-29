@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "towermaster",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.121"
+    },
+    "0.1.121": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/silvatower/towermasterstudio/releases/download/v0.1.121/TowerMaster-win-x64.zip",
+            "sha256": "9844c28b1c020f08613e758a989ed33e892f9a43c54d8de3df3a2ca4fd45309a"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "towermaster": "TowerMaster.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "harnesspicker",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.2.0"
+    },
+    "0.2.0": {
+      "type": "package",
+      "dependencies": [
+        "fzf"
+      ],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/devnull03/harness-picker/releases/download/v0.2.0/hpick-windows-x86_64.exe",
+            "sha256": "5f672614250c7ce2bc475bedbd2be6258d6f4ac790ce3eec8a2be6019240bfa0"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "hpick": "hpick-windows-x86_64.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "pj-tcping",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.8.0"
+    },
+    "2.8.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/pouriyajamshidi/tcping/releases/download/v2.8.0/tcping-windows-amd64-static.zip",
+            "sha256": "123feb4b3060c46f42168b3b22f45fece950120d54c70c255f6477707d96e2b0"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "tcping": "tcping.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/pouriyajamshidi/tcping/releases/download/v2.8.0/tcping-windows-arm64-static.zip",
+            "sha256": "b739f48097df5c5ed4cf8d840b596c3810dc89db9e6ccfabad47df68beb8e121"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "tcping": "tcping.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "floma",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.3.16"
+    },
+    "0.3.16": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://pub-3da12ce477ba4b969191f6514d7505ff.r2.dev/0.3.16/floma-windows-x86_64.exe",
+            "sha256": "628650d42e03f17b168485b93910b4c7546595d250cab6cc33efc803da27ad89"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "floma": "floma-windows-x86_64.exe"
+          }
+        }
+      }
+    }
+  }
+}

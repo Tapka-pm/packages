@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "materialgram",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "7.3.1.1"
+    },
+    "7.3.1.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/kukuruzka165/materialgram/releases/download/v7.3.1.1/win64_materialgram_v7.3.1.1.zip",
+            "sha256": "820a0ea3593cf66309520f67b0248e3deac784d5d5a405e093866a0aa49f16ff"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "materialgram": "materialgram.exe"
+          }
+        }
+      }
+    }
+  }
+}

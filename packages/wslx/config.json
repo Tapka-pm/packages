@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "wslx",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.2"
+    },
+    "0.1.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/shanewas/wslx/releases/download/v0.1.2/wslx_0.1.2_windows_amd64.zip",
+            "sha256": "71c7e3bbaccd0087b41ca69b64a5a231dbfc100e8189847d61c9c99e7cd6192c"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "wslx": "wslx.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/shanewas/wslx/releases/download/v0.1.2/wslx_0.1.2_windows_arm64.zip",
+            "sha256": "39b93463f6ba696ec53650c8d0b4a1047de1709303218997707fb7ca3112f9e3"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "wslx": "wslx.exe"
+          }
+        }
+      }
+    }
+  }
+}

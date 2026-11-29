@@ -1,0 +1,30 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "sh-guard",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.10"
+    },
+    "0.1.10": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/aryanbhosale/sh-guard/releases/download/v0.1.10/sh-guard-x86_64-pc-windows-msvc.zip",
+            "sha256": "c17bef35f021a2f59ff260f4147caa6f34425ca1f757292fc760f88341918645"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "sh-guard-mcp": "sh-guard-mcp.exe",
+            "sh-guard": "sh-guard.exe"
+          }
+        }
+      }
+    }
+  }
+}

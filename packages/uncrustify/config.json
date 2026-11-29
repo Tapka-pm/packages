@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "uncrustify",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.79.0"
+    },
+    "0.79.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/uncrustify/uncrustify/releases/download/uncrustify-0.79.0/uncrustify-0.79.0_f-win64.zip",
+            "sha256": "11b9b9212d90b7975b895eb7767630fbba7910bb02c272fa65d3ddc17193fcc0"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "uncrustify": "bin/uncrustify.exe"
+          }
+        }
+      }
+    }
+  }
+}

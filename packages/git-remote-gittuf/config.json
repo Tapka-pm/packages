@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "git-remote-gittuf",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.16.0"
+    },
+    "0.16.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/gittuf/gittuf/releases/download/v0.16.0/git-remote-gittuf_0.16.0_windows_amd64.exe",
+            "sha256": "562cb647c065f45518bfdd242f7f720d1dce59d89cae0a1606677bc1864abb2c"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "git-remote-gittuf": "git-remote-gittuf_0.16.0_windows_amd64.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/gittuf/gittuf/releases/download/v0.16.0/git-remote-gittuf_0.16.0_windows_arm64.exe",
+            "sha256": "1204baac7ad7faa5d11cd70e27d90971608c09cafac2be058af3a73a0c350b11"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "git-remote-gittuf": "git-remote-gittuf_0.16.0_windows_arm64.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "coder",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.39.5"
+    },
+    "2.39.5": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/coder/coder/releases/download/v2.39.5/coder_2.39.5_windows_amd64.zip",
+            "sha256": "74123b4bb7e20eb9d92b09f803acb0cc995953ad07f9672651646ff833aefab9"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "coder": "coder.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/coder/coder/releases/download/v2.39.5/coder_2.39.5_windows_arm64.zip",
+            "sha256": "6b16396bb72ca604328b07959e5bebd0891b618724c0930ab5811430c49ae8bb"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "coder": "coder.exe"
+          }
+        }
+      }
+    }
+  }
+}

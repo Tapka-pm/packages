@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "tssh",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.28"
+    },
+    "0.1.28": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/trzsz/trzsz-ssh/releases/download/v0.1.28/tssh_0.1.28_windows_x86_64.zip",
+            "sha256": "c2e87636ba4dc0aee2e246f331c45b194fd0e305b08598647a5e2c6fbebc4c53"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "tssh": "tssh_0.1.28_windows_x86_64/tssh.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/trzsz/trzsz-ssh/releases/download/v0.1.28/tssh_0.1.28_windows_aarch64.zip",
+            "sha256": "ae50db62929afcf4b294dca86224eb9e904811f8121d201c4a2e7c488519341f"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "tssh": "tssh_0.1.28_windows_aarch64/tssh.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "openrun",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.2611.230"
+    },
+    "1.2611.230": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/openrundev/openrun/releases/download/v1.2611.230/openrun-v1.2611.230-windows-amd64.zip",
+            "sha256": "ed48e6da3b6ad1e72287a410d6d2427401c892def9fac0e8720532e4c7bde622"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "openrun": "openrun-v1.2611.230-windows-amd64/openrun.exe"
+          }
+        }
+      }
+    }
+  }
+}

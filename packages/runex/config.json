@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "runex",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.21"
+    },
+    "0.1.21": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/ShortArrow/runex/releases/download/v0.1.21/runex-x86_64-pc-windows-msvc.zip",
+            "sha256": "56c9378a680ca8cb3cce0cb72c242f063c5162ca3ff7313c1c274a54912021df"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "runex": "runex.exe"
+          }
+        }
+      }
+    }
+  }
+}

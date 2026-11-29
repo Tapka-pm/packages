@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "kopiorapido",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2026.08.23"
+    },
+    "2026.08.23": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://releases.kopiorapido.com/2026.08.23/cli/kopiorapido-cli-win-x64-2026.08.23.zip",
+            "sha256": "114c528c005b6679f6db4a90e2c1051c85d4eb62b8c63f8867fd4aa277dee469"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "kp": "kp.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://releases.kopiorapido.com/2026.08.23/cli/kopiorapido-cli-win-arm64-2026.08.23.zip",
+            "sha256": "622bbaa054dddba86166c193de05bdc32f93077b5b500950b56ba9cf7ddf2c4d"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "kp": "kp.exe"
+          }
+        }
+      }
+    }
+  }
+}

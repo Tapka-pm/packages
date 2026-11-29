@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "altrun",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2026.11.26"
+    },
+    "2026.11.26": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/zhugecaomao/ALTRun/releases/download/2026.11.26/ALTRun_v2026.11.26.zip",
+            "sha256": "bc65ef851038ef9fc318cca26e9bf9738241bb71d34afdd4de94f258af1fc609"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "altrun": "ALTRun.exe"
+          }
+        }
+      }
+    }
+  }
+}

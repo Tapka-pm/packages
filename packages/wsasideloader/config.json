@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "wsasideloader",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.4.10"
+    },
+    "1.4.10": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/infinitepower18/WSA-Sideloader/releases/download/v1.4.10/WSASideloader_1.4.10_x64_portable.zip",
+            "sha256": "1e3bc18040c291c4b42438732e7334ecbe090d3be8588977b99c289c7608603d"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "wsasideloader": "WSASideloader.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/infinitepower18/WSA-Sideloader/releases/download/v1.4.10/WSASideloader_1.4.10_arm64_portable.zip",
+            "sha256": "46da887e69839b7804900a901c88a64c9ededb59e442909a3ba7337667411965"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "wsasideloader": "WSASideloader.exe"
+          }
+        }
+      }
+    }
+  }
+}

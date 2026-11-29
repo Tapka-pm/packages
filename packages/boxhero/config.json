@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "boxhero",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "3.1.6"
+    },
+    "3.1.6": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/bgpworks/boxhero-electron/releases/download/3.1.6/BoxHero-win32-x64-3.1.6.zip",
+            "sha256": "a2594642f0c8a0551abc68b26dd4dc37aa19657083404990d87fb2f63e68a783"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "boxhero": "BoxHero.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "dlbroadfoot-bb",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.87.1"
+    },
+    "2.87.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/dlbroadfoot/bitbucket-cli/releases/download/v2.87.1/bb_2.87.1_windows_amd64.zip",
+            "sha256": "e78eed95c8964930b3b0d1ef22dc7d18fdeb25815dcf1147f1ec9c7e814e7a04"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "bb": "bb.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/dlbroadfoot/bitbucket-cli/releases/download/v2.87.1/bb_2.87.1_windows_arm64.zip",
+            "sha256": "3b206e0c2c3770c5743c91f7dfbdcbab7a330b69f1ee3d7e9cc99f35ab7ac338"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "bb": "bb.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "isw",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.2.6"
+    },
+    "0.2.6": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/TP202610017/framework-llm-releases/releases/download/v0.2.6/isw_v0.2.6_windows_x86_64.zip",
+            "sha256": "1de25efeab3ef9f184c672248110121b2f1c5f9788d89414870b8ed55d426fce"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "isw": "isw.exe"
+          }
+        }
+      }
+    }
+  }
+}

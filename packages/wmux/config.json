@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "wmux",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.6.1"
+    },
+    "0.6.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/HomeOps/wmux/releases/download/v0.6.1/wmux-0.6.1-x64.zip",
+            "sha256": "c4f60e3ef16630e84c3e9ca7d468ad5947dd3154c7ecf6093e74057023c2a3c0"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "wmux": "wmux.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/HomeOps/wmux/releases/download/v0.6.1/wmux-0.6.1-arm64.zip",
+            "sha256": "1487470d434a2b7f2e3cdb1fee814c949aeeeef519df173a4f304197d5ac6acd"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "wmux": "wmux.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "mosdns",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "5.3.4"
+    },
+    "5.3.4": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/IrineSistiana/mosdns/releases/download/v5.3.4/mosdns-windows-amd64.zip",
+            "sha256": "3d55b6647e632ad86a1d86e7cf21b96bb63adfde3b4ffdc098c9af79381638ca"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "mosdns": "mosdns.exe"
+          }
+        }
+      }
+    }
+  }
+}

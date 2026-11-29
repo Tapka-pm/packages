@@ -1,0 +1,44 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "md-paste",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.4.4"
+    },
+    "1.4.4": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/stn1slv/md-paste/releases/download/v1.4.4/md-paste_Windows_x86_64.zip",
+            "sha256": "137ba4a81e12c4f954eb39b1856ce80e648906234d613005660ae3386c03a8fa"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "md-paste": "md-paste.exe",
+            "md-paste-tray": "md-paste-tray.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/stn1slv/md-paste/releases/download/v1.4.4/md-paste_Windows_arm64.zip",
+            "sha256": "0fb113e765ab09c7efe7061e1bef109a458bcb176e98ae359e44ee7d94499796"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "md-paste": "md-paste.exe",
+            "md-paste-tray": "md-paste-tray.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "vriesdemichael-bb",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "6.1.0"
+    },
+    "6.1.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/vriesdemichael/bitbucket-data-center-cli/releases/download/v6.1.0/bb_6.1.0_windows_amd64_noupdate.zip",
+            "sha256": "6ed93f5c0f8387020f2450c09af657300e1bfe72b7a027d1b255f97646bf6ea4"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "bb": "bb.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/vriesdemichael/bitbucket-data-center-cli/releases/download/v6.1.0/bb_6.1.0_windows_arm64_noupdate.zip",
+            "sha256": "699c9cb0bb8e02299cfcdba8ae04ca8768c7a0f47cf72c837b7551d054fbe8a6"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "bb": "bb.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "flac",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.5.0"
+    },
+    "1.5.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/xiph/flac/releases/download/1.5.0/flac-1.5.0-win.zip",
+            "sha256": "53f1500f0d6e7c61379d7fee50d4a9f7f504c650009506d9ba015530d76c0dde"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "flac": "flac-1.5.0-win/Win64/flac.exe",
+            "metaflac": "flac-1.5.0-win/Win64/metaflac.exe"
+          }
+        }
+      }
+    }
+  }
+}

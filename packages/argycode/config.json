@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "argycode",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.10.1"
+    },
+    "2.10.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/demkada/argy-code/releases/download/v2.10.1/argy-windows-x64.zip",
+            "sha256": "8485cf290cefa567ec768b05cdeea33d18b8495d7d4cd68c1193b4abc46bc11b"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "argy": "argy.exe"
+          }
+        }
+      }
+    }
+  }
+}

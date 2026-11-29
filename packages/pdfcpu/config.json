@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "pdfcpu",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.16.4"
+    },
+    "0.16.4": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/pdfcpu/pdfcpu/releases/download/v0.16.4/pdfcpu_0.16.4_Windows_x86_64.zip",
+            "sha256": "faf6c51d6f54d96a8c1ad5beee02143460b8ae97bd9630cbab1a253adaa43558"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "pdfcpu": "pdfcpu_0.16.4_Windows_x86_64/pdfcpu.exe"
+          }
+        }
+      }
+    }
+  }
+}

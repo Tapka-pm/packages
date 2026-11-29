@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "amass",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "4.2.0"
+    },
+    "4.2.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/owasp-amass/amass/releases/download/v4.2.0/amass_Windows_amd64.zip",
+            "sha256": "509e9cb4861e4e01742bd96d7a380c47dd4dae47a7a6b18cd474763041c010b1"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "amass": "amass_Windows_amd64/amass.exe"
+          }
+        }
+      }
+    }
+  }
+}

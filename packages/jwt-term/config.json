@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "jwt-term",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.1.5"
+    },
+    "1.1.5": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/FelipeMorandini/jwt-term/releases/download/v1.1.5/jwt-term-x86_64-pc-windows-msvc.zip",
+            "sha256": "4a3611e1b7ff36f1946333841c5f9dd5a4c93a5de022b6db1f5717c121bb843d"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "jwt-term": "jwt-term.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/FelipeMorandini/jwt-term/releases/download/v1.1.5/jwt-term-aarch64-pc-windows-msvc.zip",
+            "sha256": "49ee6fc00cbf58b40f8a5c95b8de0bf8342280bb8b5120741d34c9b808dc019a"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "jwt-term": "jwt-term.exe"
+          }
+        }
+      }
+    }
+  }
+}

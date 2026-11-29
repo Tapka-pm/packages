@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "depscop",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.2.0"
+    },
+    "0.2.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/tecnocrata/deps-cop/releases/download/0.2.0/depscop.exe",
+            "sha256": "6d2a9ee23be3992e0bd2afbd00749d054913232f3dca82e1797ed072b979dcf7"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "depscop": "depscop.exe"
+          }
+        }
+      }
+    }
+  }
+}

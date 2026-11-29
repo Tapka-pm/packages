@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "btptf",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.0.1"
+    },
+    "2.0.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/SAP/terraform-exporter-btp/releases/download/v2.0.1/btptf_2.0.1_windows_amd64.exe",
+            "sha256": "f70d53181cde92cd5346abc85214f00ee4a772e08871f7d003e9233fd2806f28"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "btptf": "btptf_2.0.1_windows_amd64.exe"
+          }
+        }
+      }
+    }
+  }
+}

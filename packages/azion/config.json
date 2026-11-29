@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "azion",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "4.26.2"
+    },
+    "4.26.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/aziontech/azion/releases/download/4.26.2/azion_4.26.2_windows_amd64.zip",
+            "sha256": "e3d14e7a4b0c84dda635ddfe6cca8179304111d7c5e61e18c311c930d9d588e3"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "azion": "azion.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/aziontech/azion/releases/download/4.26.2/azion_4.26.2_windows_arm64.zip",
+            "sha256": "13ea3975f55a8f744fd32783f9fbe963fe87e11939fbe483116b86dc6a9a7f1c"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "azion": "azion.exe"
+          }
+        }
+      }
+    }
+  }
+}

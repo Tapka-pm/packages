@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "filelist",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "5.0"
+    },
+    "5.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://downloads.jam-software.de/filelist/archive/v5.0.0.170/FileList.zip",
+            "sha256": "36332da09cd1a16b89f2449b72c9b5dc792aefd078be4b726e8dbf9d927a03b3"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "filelist": "FileList.exe"
+          }
+        }
+      }
+    }
+  }
+}

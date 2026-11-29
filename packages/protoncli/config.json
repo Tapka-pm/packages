@@ -1,0 +1,44 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "protoncli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "5.6.0"
+    },
+    "5.6.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/roman-16/proton-cli/releases/download/v5.6.0/proton-cli_5.6.0_windows_amd64.zip",
+            "sha256": "a8f3b3393597cf46bd9bb585b579713219a53e28f8ec01360b3446e50d6fed99"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "proton-cli": "proton-cli.exe",
+            "proton": "proton.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/roman-16/proton-cli/releases/download/v5.6.0/proton-cli_5.6.0_windows_arm64.zip",
+            "sha256": "682c98e3ee549d1ae800098bba3ec52dc2300a839438649c074bd2e8c66219f5"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "proton-cli": "proton-cli.exe",
+            "proton": "proton.exe"
+          }
+        }
+      }
+    }
+  }
+}

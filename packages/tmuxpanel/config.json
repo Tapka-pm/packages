@@ -1,0 +1,46 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "tmuxpanel",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.2.0"
+    },
+    "0.2.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/psmux/Tmux-Plugin-Panel/releases/download/v0.2.0/tmuxpanel-v0.2.0-windows-x64.zip",
+            "sha256": "682c3175e78a6ce41c4da8f36a4fa60415edaee4910bf8290ed82d131ec867f3"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "tmuxpanel": "tmuxpanel.exe",
+            "tmuxplugins": "tmuxplugins.exe",
+            "tmuxthemes": "tmuxthemes.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/psmux/Tmux-Plugin-Panel/releases/download/v0.2.0/tmuxpanel-v0.2.0-windows-arm64.zip",
+            "sha256": "2c43c54f8c680995a41ca3051bf6da26bfb0a5d944c12460e5b012087a29cce2"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "tmuxpanel": "tmuxpanel.exe",
+            "tmuxplugins": "tmuxplugins.exe",
+            "tmuxthemes": "tmuxthemes.exe"
+          }
+        }
+      }
+    }
+  }
+}

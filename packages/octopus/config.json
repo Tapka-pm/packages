@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "octopus",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.13.13"
+    },
+    "0.13.13": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/bestruirui/octopus/releases/download/v0.13.13/octopus-windows-amd64.zip",
+            "sha256": "b3777326893f2dc56cbfb4edb769c5f7cf900076cd505aaaf9811a2677fc97a6"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "octopus": "octopus.exe"
+          }
+        }
+      }
+    }
+  }
+}

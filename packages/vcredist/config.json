@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "vcredist",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.104.0"
+    },
+    "0.104.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/abbodi1406/vcredist/releases/download/v0.104.0/VisualCppRedist_AIO_x86_x64_104.zip",
+            "sha256": "b4be5c9e0e6299579f5d470b0cc6629d509c255e545076ceb9ed4110a4aca4ae"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "visualcppredist_aio_x86_x64": "VisualCppRedist_AIO_x86_x64.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/abbodi1406/vcredist/releases/download/v0.104.0/VisualCppRedist_AIO-arm64.exe",
+            "sha256": "d7a45bfca7056eeb57488acc4c33551479532775641d7e65a06e6458212fef1a"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "visualcppredist_aio-arm64": "VisualCppRedist_AIO-arm64.exe"
+          }
+        }
+      }
+    }
+  }
+}

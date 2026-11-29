@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "github-mcp-server",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.3.0"
+    },
+    "2.3.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/github/github-mcp-server/releases/download/v2.3.0/github-mcp-server_Windows_x86_64.zip",
+            "sha256": "15b658171f82622975f9d72037c7ad1ce8a5124cd1d516925c19c908a5b646d8"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "github-mcp-server": "github-mcp-server.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/github/github-mcp-server/releases/download/v2.3.0/github-mcp-server_Windows_arm64.zip",
+            "sha256": "0476af53024a9d9256737592b1e4b70cfb7bd815fd9d43cec4213b6b74856abf"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "github-mcp-server": "github-mcp-server.exe"
+          }
+        }
+      }
+    }
+  }
+}

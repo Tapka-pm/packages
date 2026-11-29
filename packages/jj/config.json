@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "jj",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.47.1"
+    },
+    "0.47.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/jj-vcs/jj/releases/download/v0.47.1/jj-v0.47.1-x86_64-pc-windows-msvc.zip",
+            "sha256": "72f9f80bc99d07a7f48d5f219cf5bab91f7e906e4b53f6c827948e646cd1152f"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "jj": "jj.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/jj-vcs/jj/releases/download/v0.47.1/jj-v0.47.1-aarch64-pc-windows-msvc.zip",
+            "sha256": "07f3cf6ed6db95f12be6c79c76aff948689375a9f201f521df4468d0a0c5de85"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "jj": "jj.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "ast-index",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "3.56.0"
+    },
+    "3.56.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/defendend/Claude-ast-index-search/releases/download/v3.56.0/ast-index-v3.56.0-windows-x86_64.zip",
+            "sha256": "ee90f56a8ec595b04415dae09bff3316b2873cba6fa5d3cdfa8bff881d50dca9"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "ast-index": "ast-index.exe"
+          }
+        }
+      }
+    }
+  }
+}

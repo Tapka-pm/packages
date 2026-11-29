@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "fly",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "8.3.4"
+    },
+    "8.3.4": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/concourse/concourse/releases/download/v8.3.4/fly-8.3.4-windows-amd64.zip",
+            "sha256": "c8b4b48f8db0a6d2362b217b3a3d86b7000336ae69a6cf3425b2f9f0fc56b30b"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "fly": "fly.exe"
+          }
+        }
+      }
+    }
+  }
+}

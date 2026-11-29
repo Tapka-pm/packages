@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "bt-keepalive",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1"
+    },
+    "0.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/JPInert/BT-KeepAlive/releases/download/v0.1/keepalive_win.exe",
+            "sha256": "5bffed32b0c38196daf627126ef8671caf798891a75649e880d4e776c0518375"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "keepalive": "keepalive_win.exe"
+          }
+        }
+      }
+    }
+  }
+}

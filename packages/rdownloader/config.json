@@ -1,0 +1,30 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "rdownloader",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.49.0"
+    },
+    "1.49.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/degoya/rDownloader/releases/download/v1.49.0/rdownloader-windows-x86_64.zip",
+            "sha256": "88f5d02a35551feb60ffed07a019c5728f67a41e85abb2fe711fe3a4b99d0cb9"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "rdownloader-capture": "rdownloader-capture.exe",
+            "rdownloader": "rdownloader.exe"
+          }
+        }
+      }
+    }
+  }
+}

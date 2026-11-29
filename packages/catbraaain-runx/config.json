@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "catbraaain-runx",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.0.1"
+    },
+    "0.0.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/CatBraaain/runx/releases/download/v0.0.1/runx.exe",
+            "sha256": "e8b06e53440ea65a8fef53dadac4564cb3d0e1a675d39a8365951c1b9957f9f9"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "runx": "runx.exe"
+          }
+        }
+      }
+    }
+  }
+}

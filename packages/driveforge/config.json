@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "driveforge",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "4.5.1"
+    },
+    "4.5.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/ForgeLabsSoft/driveforge/releases/download/v4.5.1/DriveForge.exe",
+            "sha256": "46e9318b229cde2560c44c0a13e9bacf7e5e12da21c8d2dc416663a4a807fd07"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "driveforge": "DriveForge.exe"
+          }
+        }
+      }
+    }
+  }
+}

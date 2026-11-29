@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "soft-serve",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.12.4"
+    },
+    "0.12.4": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/charmbracelet/soft-serve/releases/download/v0.12.4/soft-serve_0.12.4_Windows_x86_64.zip",
+            "sha256": "120af747596a55b241cd1fbff5923d913c578b1e39720a0cb894908c9ff72ee3"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "soft": "soft-serve_0.12.4_Windows_x86_64/soft.exe"
+          }
+        }
+      }
+    }
+  }
+}

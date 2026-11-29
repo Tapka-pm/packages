@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "minisat",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.2"
+    },
+    "2.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/PolarGoose/minisat-for-Windows/releases/download/v2.2.0-master-37dc6c6/minisat.zip",
+            "sha256": "17467b8e38d71b22c95e1d757c8c495aeb3af43405a8c2fbf2f790ba57c60745"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "minisat": "minisat.exe"
+          }
+        }
+      }
+    }
+  }
+}

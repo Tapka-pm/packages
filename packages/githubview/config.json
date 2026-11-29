@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "githubview",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2026.06.17.27686834029"
+    },
+    "2026.06.17.27686834029": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/DuckDuckStudio/GitHubView/releases/download/2026.06.17.27686834029/GitHubView-2026.06.17.27686834029-windows-2022-SingleFile.exe",
+            "sha256": "1780c122be55c8698a9a0cb91a454c94b09cb4d0296e81cd6c826ef690c79811"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "ghv": "GitHubView-2026.06.17.27686834029-windows-2022-SingleFile.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/DuckDuckStudio/GitHubView/releases/download/2026.06.17.27686834029/GitHubView-2026.06.17.27686834029-windows-2022-SingleFile.exe",
+            "sha256": "1780c122be55c8698a9a0cb91a454c94b09cb4d0296e81cd6c826ef690c79811"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "ghv": "GitHubView-2026.06.17.27686834029-windows-2022-SingleFile.exe"
+          }
+        }
+      }
+    }
+  }
+}

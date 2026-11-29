@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "clusterctl",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.14.4"
+    },
+    "1.14.4": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/kubernetes-sigs/cluster-api/releases/download/v1.14.4/clusterctl-windows-amd64.exe",
+            "sha256": "4ce6e6492d2dacf91f4264ae315d9b07ec0df2c726e0065a8ba8574eb0e7c340"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "clusterctl": "clusterctl-windows-amd64.exe"
+          }
+        }
+      }
+    }
+  }
+}

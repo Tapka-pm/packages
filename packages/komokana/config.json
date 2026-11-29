@@ -1,0 +1,28 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "komokana",
+  "get_version": "msi.ps1",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.6"
+    },
+    "0.1.6": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "arm64": {
+          "download": {
+            "url": "https://github.com/LGUG2Z/komokana/releases/download/v0.1.6/komokana-0.1.6-aarch64.msi",
+            "sha256": "df3ad74607af42fea23b7c76036e02461505d0cefba64a0ef2ac7d35b7246105"
+          },
+          "install": {
+            "type": "msi",
+            "uninstall": "msi.ps1"
+          },
+          "commands": {}
+        }
+      }
+    }
+  }
+}

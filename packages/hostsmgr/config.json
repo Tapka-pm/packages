@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "hostsmgr",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.1.1"
+    },
+    "2.1.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/henrypp/hostsmgr/releases/download/v.2.1.1/hostsmgr-2.1.1-bin.zip",
+            "sha256": "95b1f551c82a5a641c42b2543efa8bc915c46edd2aa97563329d62384de56d70"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "hostsmgr": "hostsmgr/64/hostsmgr.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "txikijs",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "26.11.0"
+    },
+    "26.11.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/saghul/txiki.js/releases/download/v26.11.0/txiki-windows-x86_64.zip",
+            "sha256": "93879731c79039af97cece865442d300e1bcf2af0760b60aea70a2949ce7fbac"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "tjs": "txiki-windows-x86_64/tjs.exe"
+          }
+        }
+      }
+    }
+  }
+}

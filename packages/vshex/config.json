@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "vshex",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "D11"
+    },
+    "D11": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://files.gamebanana.com/mods/fnf_-_hex_the_weekend_update_d11_patch_.zip",
+            "sha256": "4f074d95f1f558b7f63c7f8212451d7fbba879f24d744781f8b5d8dae8af5ea2"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "vs-hex": "Kade Engine.exe"
+          }
+        }
+      }
+    }
+  }
+}

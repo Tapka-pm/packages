@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "cron",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.2.0"
+    },
+    "0.2.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/cuong21951/cron/releases/download/v0.2.0/cron-0.2.0-x86_64-pc-windows-msvc.exe",
+            "sha256": "6e671393b2ce213e403118aa6fe65f102f0729f9259b6c923b30ebb89e57a909"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "cron": "cron-0.2.0-x86_64-pc-windows-msvc.exe"
+          }
+        }
+      }
+    }
+  }
+}

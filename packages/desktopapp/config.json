@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "desktopapp",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "5.4.9.2"
+    },
+    "5.4.9.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://desktop.splice.com/conveyor/stable/splice-5.4.9.2-windows-amd64.zip",
+            "sha256": "3dba9ea644c18878e8250bd972433eb7b1bfa71a796a1db396a4035728f1c3c0"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "splice": "Splice.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "literalizer-cli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2026.11.25"
+    },
+    "2026.11.25": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/adamtheturtle/literalizer-cli/releases/download/2026.11.25/literalize-windows.exe",
+            "sha256": "5a2436688a82a98fe1b2454489bbd03c1c8508e33ee47e8c39beeb4084eb0f5a"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "literalize": "literalize-windows.exe"
+          }
+        }
+      }
+    }
+  }
+}

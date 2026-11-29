@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "dbmate",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.38.2"
+    },
+    "2.38.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/amacneil/dbmate/releases/download/v2.38.2/dbmate-windows-amd64.exe",
+            "sha256": "d4caa0b63ab6a54a381eb2789f8bb438bab8c1a6f63b1a6572b5a6f324d234d6"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "dbmate": "dbmate-windows-amd64.exe"
+          }
+        }
+      }
+    }
+  }
+}

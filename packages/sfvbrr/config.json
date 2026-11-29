@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "sfvbrr",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.0.7"
+    },
+    "0.0.7": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/autobrr/sfvbrr/releases/download/v0.0.7/sfvbrr_0.0.7_windows_x86_64.zip",
+            "sha256": "2beb0c08569566ec522e7165686de924e58d93fa0dc9bda496fbeaa43e93aa6a"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "sfvbrr": "sfvbrr.exe"
+          }
+        }
+      }
+    }
+  }
+}

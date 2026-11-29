@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "jaeger",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.23.0"
+    },
+    "2.23.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/jaegertracing/jaeger/releases/download/v2.23.0/jaeger-2.23.0-windows-amd64.zip",
+            "sha256": "56eccf9d72df52b65fc1bcbe0cb3c9cd566681de99274f1e8ecf07a7f9bf9f4c"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "jaeger-all-in-one": "jaeger-2.23.0-windows-amd64/jaeger.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "socialdashboard",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.12.8"
+    },
+    "1.12.8": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://dl.pctweaker.app/redexa-social/v1.12.8/Redexa-Social-v1.12.8-win64.zip",
+            "sha256": "67c45b1586651f1729cb9faa6b296081b9a8c0de34d87a408258a06ccff64fc6"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "redexa-social": "Redexa Social.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "marchat",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.3.8"
+    },
+    "1.3.8": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Cod-e-Codes/marchat/releases/download/v1.3.8/marchat-v1.3.8-windows-amd64.zip",
+            "sha256": "8ae5df8f319adad1898841693a531e70ff1e7466c6767dae09e986e440ff521b"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "marchat-client": "marchat-client-windows-amd64.exe",
+            "marchat-server": "marchat-server-windows-amd64.exe"
+          }
+        }
+      }
+    }
+  }
+}

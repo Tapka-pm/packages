@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "azure-templateanalyzer",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.8.6"
+    },
+    "0.8.6": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Azure/template-analyzer/releases/download/v0.8.6/TemplateAnalyzer-win-x64.zip",
+            "sha256": "f047dd18decf93934bf92fa876db603196d4cc7319505e49ed87020ce2c81fe8"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "templateanalyzer": "TemplateAnalyzer.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/Azure/template-analyzer/releases/download/v0.8.6/TemplateAnalyzer-win-arm64.zip",
+            "sha256": "f374f480821b58c52179f223a5e680806869fa0f7d2d58d1a8d3486b7cddf7a5"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "templateanalyzer": "TemplateAnalyzer.exe"
+          }
+        }
+      }
+    }
+  }
+}

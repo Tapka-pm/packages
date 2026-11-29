@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "fleetlauncher-eap",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.9.221"
+    },
+    "1.9.221": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://download.jetbrains.com/fleet/launcher/windows_x64/launcher-1.9.221.exe",
+            "sha256": "ba79835994c4fa392c0e30b7c67a44c533bd37c8f648e8581c2a3ef4d1230aa6"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "fleet": "launcher-1.9.221.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "sql-pipe",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.27.1"
+    },
+    "0.27.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/vmvarela/sql-pipe/releases/download/v0.27.1/sql-pipe-x86_64-windows.exe",
+            "sha256": "3f9ffacfa1cad110e26dd509117fa88d1eb38cc91ecb5d4dbce2484170c70e28"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "sql-pipe": "sql-pipe-x86_64-windows.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/vmvarela/sql-pipe/releases/download/v0.27.1/sql-pipe-aarch64-windows.exe",
+            "sha256": "2e4f47a74ccb2319ea3f04bb303e04fa534f2670b80f9c9b76c6d5675a5bbb9f"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "sql-pipe": "sql-pipe-aarch64-windows.exe"
+          }
+        }
+      }
+    }
+  }
+}

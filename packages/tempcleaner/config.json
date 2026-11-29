@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "tempcleaner",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.4"
+    },
+    "1.4": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/RobertasTa/temp-cleaner/releases/download/v1.4/TempCleaner.exe",
+            "sha256": "09457321d84945b6738a0a1b4ca98fd61cef949798731b91059a7a535714c082"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "tempcleaner": "TempCleaner.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "svtplay-dl",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "4.211"
+    },
+    "4.211": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://svtplay-dl.se/download/4.211/svtplay-dl-amd64.zip",
+            "sha256": "3ef97815f532ec6dc16cce4a7d02bf17d66918f4fe59e9bbfd712ff751614ce5"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "svtplay-dl": "svtplay-dl/svtplay-dl.exe"
+          }
+        }
+      }
+    }
+  }
+}

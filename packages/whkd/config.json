@@ -1,0 +1,39 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "whkd",
+  "get_version": "msi.ps1",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.2.10"
+    },
+    "0.2.10": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/LGUG2Z/whkd/releases/download/v0.2.10/whkd-0.2.10-x86_64.msi",
+            "sha256": "54ee6ae13f5f70764779a3aca52103843a00450653afc68d0dab8f63d43d2638"
+          },
+          "install": {
+            "type": "msi",
+            "uninstall": "msi.ps1"
+          },
+          "commands": {}
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/LGUG2Z/whkd/releases/download/v0.2.10/whkd-0.2.10-aarch64.msi",
+            "sha256": "718eee120b2e0606c6d8a1953b738d340e51135033396e49cb90ac49b0496e6a"
+          },
+          "install": {
+            "type": "msi",
+            "uninstall": "msi.ps1"
+          },
+          "commands": {}
+        }
+      }
+    }
+  }
+}

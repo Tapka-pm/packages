@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "files",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.4.0"
+    },
+    "0.4.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Yortw/winix/releases/download/v0.4.0/files-win-x64.zip",
+            "sha256": "73d4fbfa3cf337bfc3fd54253dd86066e8d45621dc63bc8a8b4f91c29368f706"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "files": "files.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "champ-r",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.0.1"
+    },
+    "2.0.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/cangzhang/champ-r/releases/download/v2.0.1-fix/ChampR_v2.0.1-fix_unpacked.zip",
+            "sha256": "f29468e7b1c08ec4934a167241fcb15190e0f12ea1558bb7bf8ad0bd5af31007"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "champr": "ChampR.exe"
+          }
+        }
+      }
+    }
+  }
+}

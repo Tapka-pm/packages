@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "rcdir",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "5.5.1408"
+    },
+    "5.5.1408": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/relmer/RCDir/releases/download/v5.5.1408/rcdir.exe",
+            "sha256": "9aed38b134ee64be9e8e5e762b61848977659f1e78c28cddc8e7a6fb90256819"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "rcdir": "rcdir.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/relmer/RCDir/releases/download/v5.5.1408/rcdir-ARM64.exe",
+            "sha256": "e0b1b25a9d6ab0ba8855b3f965e1dd5817e1c8446787712058c664d8c8b088f7"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "rcdir": "rcdir-ARM64.exe"
+          }
+        }
+      }
+    }
+  }
+}

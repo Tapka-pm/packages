@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "prqlc",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.13.14"
+    },
+    "0.13.14": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/PRQL/prql/releases/download/0.13.14/prqlc-0.13.14-x86_64-pc-windows-msvc.zip",
+            "sha256": "fa8cb13b3871842c65de5f4101e7371b03191f0ddcb7a9d0c0e5feceff9b3f3c"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "prqlc": "prqlc.exe"
+          }
+        }
+      }
+    }
+  }
+}

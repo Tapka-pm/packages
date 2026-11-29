@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "credscope",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.2.2"
+    },
+    "0.2.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Bavlik/CredScope/releases/download/v0.2.2/credscope_0.2.2_windows_amd64.zip",
+            "sha256": "4cdd55b0d4fcca555a1f3d4c9e8cfbee98e7e69e26a2d3efb030bf2e3f6a85e8"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "credscope": "credscope_0.2.2_windows_amd64/credscope.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/Bavlik/CredScope/releases/download/v0.2.2/credscope_0.2.2_windows_arm64.zip",
+            "sha256": "d6ef2b980842f6e4026de4266b29abeeebd22ae261953033d34af587e44c9e3d"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "credscope": "credscope_0.2.2_windows_arm64/credscope.exe"
+          }
+        }
+      }
+    }
+  }
+}

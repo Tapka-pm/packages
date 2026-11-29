@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "zentao-cli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.2.2+21.7"
+    },
+    "1.2.2+21.7": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/windosx/zentao-cli/releases/download/v1.2.2+21.7/zentao-cli-1.2.2+21.7-windows-amd64.zip",
+            "sha256": "4ad873e77c5d47c27f5cefa7bb4664082f4e33ada9392410d0a301d959638fb3"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "zentao": "zentao-cli-1.2.2+21.7-windows-amd64/zentao.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/windosx/zentao-cli/releases/download/v1.2.2+21.7/zentao-cli-1.2.2+21.7-windows-arm64.zip",
+            "sha256": "4e0b0601d64185cd4d209c7cbf76dda5161e1a587d16e2c6282b525e7ed14cee"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "zentao": "zentao-cli-1.2.2+21.7-windows-arm64/zentao.exe"
+          }
+        }
+      }
+    }
+  }
+}

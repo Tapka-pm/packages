@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "istio",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.32.0"
+    },
+    "1.32.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/istio/istio/releases/download/1.32.0/istio-1.32.0-win-amd64.zip",
+            "sha256": "2522d7a72804d4b9677eb4558416ec7a773f611b48175019335629d6e131e92b"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "istioctl": "istio-1.32.0/bin/istioctl.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "sqlcmd",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.10.0"
+    },
+    "1.10.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/microsoft/go-sqlcmd/releases/download/v1.10.0/sqlcmd-windows-amd64.zip",
+            "sha256": "a4c28332fcc6e497d655e53ac8f4939f4ab170f9cfd32d0fa5081b60f4d9d691"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "sqlcmd": "sqlcmd.exe",
+            "sqlcmd_debug": "sqlcmd_debug.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/microsoft/go-sqlcmd/releases/download/v1.10.0/sqlcmd-windows-arm64.zip",
+            "sha256": "ac6f257dce55e7f34d618ea9af736d9077854cadb6af6fdb0259c90d42e0b8d2"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "sqlcmd": "sqlcmd.exe",
+            "sqlcmd_debug": "sqlcmd_debug.exe"
+          }
+        }
+      }
+    }
+  }
+}

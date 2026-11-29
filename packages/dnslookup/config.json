@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "dnslookup",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.12.0"
+    },
+    "1.12.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/ameshkov/dnslookup/releases/download/v1.12.0/dnslookup-windows-amd64-v1.12.0.zip",
+            "sha256": "eed786e7dd4e7b9b89913ed1c4eb8b62304d895fe8e0ffa6b9eb5f7aa4972593"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "dnslookup": "windows-amd64/dnslookup.exe"
+          }
+        }
+      }
+    }
+  }
+}

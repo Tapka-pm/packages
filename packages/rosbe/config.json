@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "rosbe",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "20261009"
+    },
+    "20261009": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/ahmedarif193/winget-rosbe/releases/download/v20261009/rosbe-bootstrapper-20261009-win-x64.zip",
+            "sha256": "0b0a5b0db718d028489a6f0b2fe54e129fdbd8eb36af1edbae8df9bdede74ebb"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "rosbe": "rosbe.exe"
+          }
+        }
+      }
+    }
+  }
+}

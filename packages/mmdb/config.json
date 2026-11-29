@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "mmdb",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.11.0"
+    },
+    "1.11.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/internetdata/mmdb/releases/download/v1.11.0/mmdb_1.11.0_windows_amd64.zip",
+            "sha256": "11b623803dd585ad10022aa358bb84dfc03811a5507150fe7f8f0c6848a8f897"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "mmdb": "mmdb.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/internetdata/mmdb/releases/download/v1.11.0/mmdb_1.11.0_windows_arm64.zip",
+            "sha256": "fdc1bd6dd395a44cd2c63b8021db8996ed1c11c316437dd7e5e5c5c27e791857"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "mmdb": "mmdb.exe"
+          }
+        }
+      }
+    }
+  }
+}

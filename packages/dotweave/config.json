@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "dotweave",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.6.3"
+    },
+    "2.6.3": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/tinyrack-net/dotweave/releases/download/v2.6.3/dotweave-win-x64.exe",
+            "sha256": "0afdd98334cb11f660a96189213d905a33c0471555aaecc47b8a4bf5e8f51309"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "dotweave": "dotweave-win-x64.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/tinyrack-net/dotweave/releases/download/v2.6.3/dotweave-win-arm64.exe",
+            "sha256": "1b82fff85b2f2a3e2b715029c4f4858fa0bf54c21b75cf03f5df6d1aa4a1b561"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "dotweave": "dotweave-win-arm64.exe"
+          }
+        }
+      }
+    }
+  }
+}

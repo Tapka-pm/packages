@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "luatools",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.2.5"
+    },
+    "1.2.5": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/madoiscool/LuaTools/releases/download/v1.2.5/LuaTools-win-Portable.zip",
+            "sha256": "2dcd158d8c3c32e6d2d53678ee3b63c94a4c6ee65b30bed2246b8a7e62da8620"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "luatools": "LuaTools.exe"
+          }
+        }
+      }
+    }
+  }
+}

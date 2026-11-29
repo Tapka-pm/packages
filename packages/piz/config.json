@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "piz",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.3.4"
+    },
+    "0.3.4": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/AriesOxO/piz/releases/download/v0.3.4/piz-x86_64-pc-windows-msvc.zip",
+            "sha256": "22b88deca194134828e7628c8f95613c23b9851fff0b6e0a21681b788b64bb88"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "piz": "piz.exe"
+          }
+        }
+      }
+    }
+  }
+}

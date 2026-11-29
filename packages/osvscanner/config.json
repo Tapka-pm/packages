@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "osvscanner",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.7.1"
+    },
+    "2.7.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/google/osv-scanner/releases/download/v2.7.1/osv-scanner_windows_amd64.exe",
+            "sha256": "7121dcf420aefbbf89a7f0050c4d3094e079ff93afd334dfc96f16b02ec85800"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "osv-scanner": "osv-scanner_windows_amd64.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/google/osv-scanner/releases/download/v2.7.1/osv-scanner_windows_arm64.exe",
+            "sha256": "5f3998b55c9268f8468502bbcb60645038fd5b145ee5e685e6ae2a32e923afc7"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "osv-scanner": "osv-scanner_windows_arm64.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "wingetcreategui",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.1"
+    },
+    "1.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/7gxycn08/WinGetCreateGui/releases/download/v1.1/WinGetCreateGui-win64.zip",
+            "sha256": "5bc944feb2e6aecbcfa0f8a93674b97f7938db2c2e6275af30c7dd2c327af2c8"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "wingetcreategui": "WinGetCreateGui-win64/WinGetCreateGui.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "iectl",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.0.6"
+    },
+    "0.0.6": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/deif/iectl/releases/download/v0.0.6/iectl_0.0.6_windows_amd64.zip",
+            "sha256": "52c7454c99e799333bbc10c41b506508cd8f5a6030518469e574b727fe11b593"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "iectl": "iectl.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/deif/iectl/releases/download/v0.0.6/iectl_0.0.6_windows_arm64.zip",
+            "sha256": "48360c8a88178744e3cb1d2dc46bbcbc08cb849b7c57600dbd4f166922d4039d"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "iectl": "iectl.exe"
+          }
+        }
+      }
+    }
+  }
+}

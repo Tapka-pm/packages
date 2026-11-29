@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "gitty",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.3.0"
+    },
+    "2.3.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Omibranch/gitty/releases/download/v2.3.0/gitty.exe",
+            "sha256": "869ff1e2bdbe8608b42ba6a249b6b964e03e55315e591a8d13928b3a4a550d74"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "gitty": "gitty.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "determinedai-cli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.37.0"
+    },
+    "0.37.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/sirredbeard/determined-windows-cli/releases/download/0.37.0/determined-cli.zip",
+            "sha256": "8c3e2ca8db44b31cedd476e21cf02de3e80273c934ec1a622d4f98e8070c7dca"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "det": "det.exe"
+          }
+        }
+      }
+    }
+  }
+}

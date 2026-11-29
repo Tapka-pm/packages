@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "mcp-assert",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.12.3"
+    },
+    "0.12.3": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/blackwell-systems/mcp-assert/releases/download/v0.12.3/mcp-assert_0.12.3_windows_amd64.zip",
+            "sha256": "62e33d01c47dccab7e72a5e7c038d5a7681c2aab450924ac17c9278e75836ae0"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "mcp-assert": "mcp-assert.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/blackwell-systems/mcp-assert/releases/download/v0.12.3/mcp-assert_0.12.3_windows_arm64.zip",
+            "sha256": "c08a5bc635d30c8bd63c85aa88e86f5bcc47bff563a3950cc306deceab9374da"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "mcp-assert": "mcp-assert.exe"
+          }
+        }
+      }
+    }
+  }
+}

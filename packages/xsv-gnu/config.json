@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "xsv-gnu",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.13.0"
+    },
+    "0.13.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/BurntSushi/xsv/releases/download/0.13.0/xsv-0.13.0-x86_64-pc-windows-gnu.zip",
+            "sha256": "c66b491a15d3b7cb9aae87c874d9479c3bbf28c882618d1775f2ee7377cda7fd"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "xsv": "xsv.exe"
+          }
+        }
+      }
+    }
+  }
+}

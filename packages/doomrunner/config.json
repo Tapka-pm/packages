@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "doomrunner",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.9.2"
+    },
+    "1.9.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Youda008/DoomRunner/releases/download/v1.9.2/DoomRunner-1.9.2-Windows-recent_x86_64-static_exe.zip",
+            "sha256": "3e02ffe9df757fe1a8f118dce8c1236065bfbf0b0b6fe450bd8b45db8292b676"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "doomrunner": "DoomRunner.exe"
+          }
+        }
+      }
+    }
+  }
+}

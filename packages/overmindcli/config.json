@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "overmindcli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.19.8"
+    },
+    "1.19.8": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/overmindtech/cli/releases/download/v1.19.8/overmind_cli_Windows_x86_64.zip",
+            "sha256": "c9cb5fde49a07306f18a310d9fc225f1763f5b960c43780d6390d37662a51ef7"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "overmind": "overmind.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/overmindtech/cli/releases/download/v1.19.8/overmind_cli_Windows_arm64.zip",
+            "sha256": "09ec1825abefc62d07de1ed555dc2b20630e6e1572032c65e204bfe7a9855947"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "overmind": "overmind.exe"
+          }
+        }
+      }
+    }
+  }
+}

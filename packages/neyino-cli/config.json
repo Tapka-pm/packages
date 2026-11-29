@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "neyino-cli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.6.0"
+    },
+    "0.6.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://neyino.com/dl/0.6.0/neyino-windows-x64.exe",
+            "sha256": "e0ecc466d1fd0ebdb84d17daff8f41db3ec3fea8ba97639e9564c900cd78e387"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "neyino": "neyino-windows-x64.exe"
+          }
+        }
+      }
+    }
+  }
+}

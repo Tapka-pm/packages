@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "oras",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.4.0"
+    },
+    "1.4.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/oras-project/oras/releases/download/v1.4.0/oras_1.4.0_windows_amd64.zip",
+            "sha256": "c70d25e3463a161a5aeeddd9fe5ef882c811dde8115ab0883c0b87d3f0c50832"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "oras": "oras.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/oras-project/oras/releases/download/v1.4.0/oras_1.4.0_windows_arm64.zip",
+            "sha256": "6603fe6f0dc27cb127b069f9cd2a55bd6a00c10e34e2288055e74fb60ee24cb8"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "oras": "oras.exe"
+          }
+        }
+      }
+    }
+  }
+}

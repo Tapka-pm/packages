@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "radar",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.22.1"
+    },
+    "1.22.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/skyhook-io/radar/releases/download/v1.22.1/radar-desktop_v1.22.1_windows_amd64.zip",
+            "sha256": "ff49256aa118709953e8b335ceb8425f5e6081c9278af4b048559fe81739ad42"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "radar": "Radar.exe"
+          }
+        }
+      }
+    }
+  }
+}

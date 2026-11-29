@@ -1,0 +1,44 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "pec",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.1.1"
+    },
+    "1.1.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://paranoiaworks.com/download/paranoia-error-correction-1.1.1-windows.zip",
+            "sha256": "8e31e021b14ba2f0605a70a25e63ca8762b8e38f843dbad66eb5f972af9b21c8"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "pec": "Paranoia Error Correction/windows-x64/pec.exe",
+            "pec-gui": "Paranoia Error Correction/windows-x64/pec-gui.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://paranoiaworks.com/download/paranoia-error-correction-1.1.1-windows.zip",
+            "sha256": "8e31e021b14ba2f0605a70a25e63ca8762b8e38f843dbad66eb5f972af9b21c8"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "pec": "Paranoia Error Correction/windows-arm64/pec.exe",
+            "pec-gui": "Paranoia Error Correction/windows-arm64/pec-gui.exe"
+          }
+        }
+      }
+    }
+  }
+}

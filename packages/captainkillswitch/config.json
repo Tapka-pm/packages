@@ -1,0 +1,28 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "captainkillswitch",
+  "get_version": "msi.ps1",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.4.16"
+    },
+    "0.4.16": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/captainkillswitch/downloads/releases/download/v0.4.16/captain-kill-switch-0.4.16-windows-x64.msi",
+            "sha256": "8f1441118788c8b2ed6b5b6b31ba584b4818c875231b292815bbd68b95b2fc7a"
+          },
+          "install": {
+            "type": "msi",
+            "uninstall": "msi.ps1"
+          },
+          "commands": {}
+        }
+      }
+    }
+  }
+}

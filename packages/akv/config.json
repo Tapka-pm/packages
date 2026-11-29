@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "akv",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.0.0"
+    },
+    "1.0.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/heaths/akv-cli-rs/releases/download/v1.0.0/akv-windows-amd64.zip",
+            "sha256": "8edd5f4a39a9b31397decd9bbeb87d42f130c4bace49bc07692365c00a03311f"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "akv": "akv.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/heaths/akv-cli-rs/releases/download/v1.0.0/akv-windows-arm64.zip",
+            "sha256": "17a42912f06ceac829beae186e05ffe54493b0a9b3b7616635797bde66a538f3"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "akv": "akv.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "cdnctl",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.38.0"
+    },
+    "0.38.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/mediatriple/cdnctl/releases/download/v0.38.0/cdnctl-0.38.0-windows-amd64.zip",
+            "sha256": "1dce8c90b5d7327d19298464dfc47e72347619a4eca16382bdc6f174a8406be1"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "cdnctl": "cdnctl-0.38.0-windows-amd64/cdnctl.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "gitlab-mcp-server",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "3.8.0"
+    },
+    "3.8.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/jmrplens/gitlab-mcp-server/releases/download/v3.8.0/gitlab-mcp-server-windows-amd64.exe",
+            "sha256": "80e4ea1f52ebb10d9b5af0de7572337cb4810390906f6d510f0b3b64126aca51"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "gitlab-mcp-server": "gitlab-mcp-server-windows-amd64.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/jmrplens/gitlab-mcp-server/releases/download/v3.8.0/gitlab-mcp-server-windows-arm64.exe",
+            "sha256": "fd507d91848ffc5f3a2e41c2a84e70e4d746da74f79224ad001b17eeb7cb0b99"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "gitlab-mcp-server": "gitlab-mcp-server-windows-arm64.exe"
+          }
+        }
+      }
+    }
+  }
+}

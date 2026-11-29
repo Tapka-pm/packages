@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "tofu",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.13.10"
+    },
+    "1.13.10": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/opentofu/opentofu/releases/download/v1.13.10/tofu_1.13.10_windows_amd64.zip",
+            "sha256": "643cbcb8d699a5aaf47da12ce8f9f715362f2fd84f10a407a32d44fbe2fe8e09"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "tofu": "tofu.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/opentofu/opentofu/releases/download/v1.13.10/tofu_1.13.10_windows_arm64.zip",
+            "sha256": "5c7279641fbe5099a000fc6815b295477775dd402997c5937b98d6ef4724cd1c"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "tofu": "tofu.exe"
+          }
+        }
+      }
+    }
+  }
+}

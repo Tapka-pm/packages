@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "linuxdo-cli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.0.2"
+    },
+    "1.0.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/TooAme/linuxdo-explorer/releases/download/CLI1.0.2/linuxdo-cli.exe",
+            "sha256": "4cb059dd61e1ac66ab9318128f6382d351a112bb619540031cec2ecda776662b"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "linuxdo-cli": "linuxdo-cli.exe"
+          }
+        }
+      }
+    }
+  }
+}

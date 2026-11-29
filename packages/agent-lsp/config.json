@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "agent-lsp",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.24.7"
+    },
+    "0.24.7": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/blackwell-systems/agent-lsp/releases/download/v0.24.7/agent-lsp_windows_amd64.zip",
+            "sha256": "aa49f6f01e05044c907570caa399087d2496a437b7f8650ac91682341ce5d1ca"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "agent-lsp": "agent-lsp.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/blackwell-systems/agent-lsp/releases/download/v0.24.7/agent-lsp_windows_arm64.zip",
+            "sha256": "a2b9fd1a0176447eca8e0eac005077e0813eaddbf9f0798484b20aa78875cf5b"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "agent-lsp": "agent-lsp.exe"
+          }
+        }
+      }
+    }
+  }
+}

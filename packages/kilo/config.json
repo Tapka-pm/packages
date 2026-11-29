@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "kilo",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "7.8.40"
+    },
+    "7.8.40": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Kilo-Org/kilocode/releases/download/v7.8.40/kilo-windows-x64.zip",
+            "sha256": "5cf0ea4bb783837a719f5ee08f2607e509b0c63068d4144576ff057614baa171"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "kilo": "kilo.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/Kilo-Org/kilocode/releases/download/v7.8.40/kilo-windows-arm64.zip",
+            "sha256": "2e9b18d84188a90e21f364fbdb2653a657c1f8ef5215334a1aa132b52c0a82c5"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "kilo": "kilo.exe"
+          }
+        }
+      }
+    }
+  }
+}

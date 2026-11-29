@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "oxlint",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.95.0"
+    },
+    "1.95.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/oxc-project/oxc/releases/download/oxlint_v1.95.0/oxlint-x86_64-pc-windows-msvc.zip",
+            "sha256": "8a0e8384ee8ff23892ff878dead150c8632fb447ca905e95aed2c5e6684ab921"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "oxlint": "oxlint-x86_64-pc-windows-msvc.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/oxc-project/oxc/releases/download/oxlint_v1.95.0/oxlint-aarch64-pc-windows-msvc.zip",
+            "sha256": "ce39668453df1999d126fcca999b4573601677a24eb25eed5f58d97bbfaa8d0f"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "oxlint": "oxlint-aarch64-pc-windows-msvc.exe"
+          }
+        }
+      }
+    }
+  }
+}

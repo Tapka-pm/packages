@@ -1,0 +1,30 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "commitizen",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.3.7"
+    },
+    "2.3.7": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/shipengqi/commitizen/releases/download/v2.3.7/commitizen-v2.3.7-windows-amd64.zip",
+            "sha256": "4d077fd206e1e5f76349754651b8d7abfe5beca8aa5d6565561438dea2a4a612"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "commitizen": "commitizen.exe",
+            "cz": "commitizen.exe"
+          }
+        }
+      }
+    }
+  }
+}

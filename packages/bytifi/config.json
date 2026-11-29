@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "bytifi",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.2.13"
+    },
+    "0.2.13": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/jpwcguy/Bytifi/releases/download/v0.2.13/bytifi.exe",
+            "sha256": "be0b3d3c6b462e82d37a697b7ee2766903b38106dc84a8a942c2ee386bbf3bc3"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "bytifi": "bytifi.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "metrics-server",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.9.1"
+    },
+    "0.9.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/kubernetes-sigs/metrics-server/releases/download/v0.9.1/metrics-server-windows-amd64.exe",
+            "sha256": "5a45c9591d1ba37bea3c473cfe6a427dd252ba2121fe39f384454d0070ec25fb"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "metrics-server": "metrics-server-windows-amd64.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/kubernetes-sigs/metrics-server/releases/download/v0.9.1/metrics-server-windows-arm64.exe",
+            "sha256": "4fc12738e76021c93ace28c4908ce06a23f972cbf99a267c0eb142cb8f7c6af1"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "metrics-server": "metrics-server-windows-arm64.exe"
+          }
+        }
+      }
+    }
+  }
+}

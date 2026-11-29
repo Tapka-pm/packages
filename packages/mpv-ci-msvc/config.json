@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "mpv-ci-msvc",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.42.0"
+    },
+    "0.42.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/mpv-player/mpv/releases/download/v0.42.0/mpv-v0.42.0-x86_64-pc-windows-msvc.zip",
+            "sha256": "8dd69cbab079086765fa5d873c09513b2834b85d146c1301718a757e8c0595ef"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "mpv": "mpv.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/mpv-player/mpv/releases/download/v0.42.0/mpv-v0.42.0-aarch64-pc-windows-msvc.zip",
+            "sha256": "8e7d12a532dea783d891ee97eeee2c3c052be71e5644abad6dffb615396c035d"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "mpv": "mpv.exe"
+          }
+        }
+      }
+    }
+  }
+}

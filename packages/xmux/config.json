@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "xmux",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.22.6"
+    },
+    "0.22.6": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/zer0ken/xmux/releases/download/v0.22.6/xmux-v0.22.6-x86_64-pc-windows-msvc.exe",
+            "sha256": "46199fd13454e1277533f5df94ce175a4aa8930095b85ac9ef6f6f8943d5eae3"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "xmux": "xmux-v0.22.6-x86_64-pc-windows-msvc.exe"
+          }
+        }
+      }
+    }
+  }
+}

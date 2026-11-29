@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "lfscloud",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.2.7"
+    },
+    "0.2.7": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Quicksaver/lfs-cloud/releases/download/v0.2.7/lfscloud-v0.2.7-windows-x86_64.zip",
+            "sha256": "48e9e98c76de2ede7b237132c0e73e8346c06a5558d3d67a2baeaac7efcd5ebc"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "lfscloud": "lfscloud-v0.2.7-windows-x86_64/lfscloud.exe"
+          }
+        }
+      }
+    }
+  }
+}

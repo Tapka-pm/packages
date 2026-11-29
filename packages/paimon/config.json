@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "paimon",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.2.0"
+    },
+    "0.2.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/AMMAAR-IC/paimon/releases/download/v0.2.0/paimon.exe",
+            "sha256": "ccaf889e31ba0851d557182716fa2ea2ded4950fa65e60b1fbebad18e1f55be3"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "paimon": "paimon.exe"
+          }
+        }
+      }
+    }
+  }
+}

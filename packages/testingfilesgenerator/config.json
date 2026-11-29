@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "testingfilesgenerator",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.6.0"
+    },
+    "0.6.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/donislawdev/TestingFilesGenerator/releases/download/v0.6.0/tfg-gui_0.6.0_windows_amd64.zip",
+            "sha256": "27bceaae4ad4f715effc151328df18015a65d4ae7c5dffd0fb1ae921fff4e6fe"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "tfg-gui": "tfg-gui.exe"
+          }
+        }
+      }
+    }
+  }
+}

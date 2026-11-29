@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "fastchess",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.8.3-alpha"
+    },
+    "1.8.3-alpha": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Disservin/fastchess/releases/download/v1.8.3-alpha/fastchess-windows-x86-64.zip",
+            "sha256": "e4c66cceec4122d0638022da55e6841487a1dd9a4819685893749dbd7c645033"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "fast-chess": "fastchess-windows-x86-64/fastchess.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/Disservin/fastchess/releases/download/v1.8.3-alpha/fastchess-windows-arm64.zip",
+            "sha256": "76d74706ac47808d3e4d2197434976e86e029f2def7265095c58ae7aa3845333"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "fastchess": "fastchess-windows-arm64/fastchess.exe"
+          }
+        }
+      }
+    }
+  }
+}

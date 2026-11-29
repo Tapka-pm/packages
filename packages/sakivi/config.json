@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "sakivi",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.0.0"
+    },
+    "1.0.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Saki-tw/Vi-SakiWin64/releases/download/v1.0.0/vi.exe",
+            "sha256": "f8235794d90eb100ced49bf6532a678c0dae5f5b53e132659817c920d88adf3b"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "vi": "vi.exe"
+          }
+        }
+      }
+    }
+  }
+}

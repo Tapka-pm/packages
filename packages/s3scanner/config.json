@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "s3scanner",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "3.1.1"
+    },
+    "3.1.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/sa7mon/S3Scanner/releases/download/v3.1.1/S3Scanner_Windows_x86_64.zip",
+            "sha256": "c90d93b952c357f216e6211be6a4299b2f9a879ec5d976222f1d35e9236a4cc7"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "s3scanner": "S3Scanner.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/sa7mon/S3Scanner/releases/download/v3.1.1/S3Scanner_Windows_arm64.zip",
+            "sha256": "ae292991293fcc8b0d93d23c616d17127c47e3db40258d41362c0607758b875e"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "s3scanner": "S3Scanner.exe"
+          }
+        }
+      }
+    }
+  }
+}

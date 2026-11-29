@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "gonavi",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.2.3"
+    },
+    "1.2.3": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Syngnat/GoNavi/releases/download/v1.2.3/GoNavi-1.2.3-Windows-Amd64-Portable.zip",
+            "sha256": "e125432120e88a340ca77b866fe79fd8cc3fa75d9bd7b52c0c050daf1110e786"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "gonavi": "GoNavi.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/Syngnat/GoNavi/releases/download/v1.2.3/GoNavi-1.2.3-Windows-Arm64-Portable.zip",
+            "sha256": "d4e88d2955f1ebff60a8e5c8a2a763c34d6363aa2ad7a6203a4a73a7aebfb1c6"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "gonavi": "GoNavi.exe"
+          }
+        }
+      }
+    }
+  }
+}

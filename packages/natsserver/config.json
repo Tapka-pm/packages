@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "natsserver",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.15.3"
+    },
+    "2.15.3": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/nats-io/nats-server/releases/download/v2.15.3/nats-server-v2.15.3-windows-amd64.zip",
+            "sha256": "b202c46689a56b17e88939b6c53a25294021b000b9c7225209bcb1bbda347bad"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "nats-server": "nats-server-v2.15.3-windows-amd64/nats-server.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/nats-io/nats-server/releases/download/v2.15.3/nats-server-v2.15.3-windows-arm64.zip",
+            "sha256": "76e51178ca20683d537c1bf627dd0fff8b28114c6aafd371c49a5ccb62a1355b"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "nats-server": "nats-server-v2.15.3-windows-arm64/nats-server.exe"
+          }
+        }
+      }
+    }
+  }
+}

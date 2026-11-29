@@ -1,0 +1,31 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "lean",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "4.36.0"
+    },
+    "4.36.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/leanprover/lean4/releases/download/v4.36.0/lean-4.36.0-windows.zip",
+            "sha256": "5af5f955df6cfe37082d71c56c7d47fe620faa9f59e14b917b43976c08dc676b"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "lake": "lean-4.36.0-windows/bin/lake.exe",
+            "lean": "lean-4.36.0-windows/bin/lean.exe",
+            "leanc": "lean-4.36.0-windows/bin/leanc.exe"
+          }
+        }
+      }
+    }
+  }
+}

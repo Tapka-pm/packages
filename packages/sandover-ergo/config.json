@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "sandover-ergo",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "6.0.7"
+    },
+    "6.0.7": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/sandover/ergo/releases/download/v6.0.7/ergo_6.0.7_windows_amd64.zip",
+            "sha256": "f29d6e29899e371bc665ddeb26c15c833bd98618ce4f93feb69f1447c4045fc8"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "ergo": "ergo.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/sandover/ergo/releases/download/v6.0.7/ergo_6.0.7_windows_arm64.zip",
+            "sha256": "c134878855cf8632c8a9b511f9b9dddf6785178b0aac41f101e726874d9474c1"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "ergo": "ergo.exe"
+          }
+        }
+      }
+    }
+  }
+}

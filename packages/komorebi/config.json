@@ -1,0 +1,39 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "komorebi",
+  "get_version": "msi.ps1",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.41"
+    },
+    "0.1.41": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/LGUG2Z/komorebi/releases/download/v0.1.41/komorebi-0.1.41-x86_64.msi",
+            "sha256": "bb91b972089dcfadd603656ad5535dc413071b9a17573b0624e62ac51dafd9d3"
+          },
+          "install": {
+            "type": "msi",
+            "uninstall": "msi.ps1"
+          },
+          "commands": {}
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/LGUG2Z/komorebi/releases/download/v0.1.41/komorebi-0.1.41-aarch64.msi",
+            "sha256": "41ada4434023f606623b4d5fa5d7cc3311349038df10f9d78108ebbd63892258"
+          },
+          "install": {
+            "type": "msi",
+            "uninstall": "msi.ps1"
+          },
+          "commands": {}
+        }
+      }
+    }
+  }
+}

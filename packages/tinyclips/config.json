@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "tinyclips",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.0.11"
+    },
+    "0.0.11": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/janode/tiny-clips-win/releases/download/v0.0.11/TinyClips-x64.zip",
+            "sha256": "62f79af638f8344d81eb6674df145122b742c69cebf1b6c2290fd32e971cb136"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "tinyclips": "TinyClips.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/janode/tiny-clips-win/releases/download/v0.0.11/TinyClips-arm64.zip",
+            "sha256": "00576a4b9b09110279820c7f6e094005d031838f16995359f4e320f212b7570a"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "tinyclips": "TinyClips.exe"
+          }
+        }
+      }
+    }
+  }
+}

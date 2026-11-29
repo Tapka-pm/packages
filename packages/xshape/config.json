@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "xshape",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.5.6"
+    },
+    "0.5.6": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/excelano/xshape/releases/download/v0.5.6/xshape-x86_64-pc-windows-msvc.zip",
+            "sha256": "9b2b88210b1a5fa688fb89121223d4fbbc7cac7aebb4fab23cf6ff8bd796de57"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "xshape": "xshape.exe"
+          }
+        }
+      }
+    }
+  }
+}

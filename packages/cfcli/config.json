@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "cfcli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.18.0"
+    },
+    "0.18.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/bitcraze/cfcli/releases/download/0.18.0/cfcli-x86_64-pc-windows-msvc.zip",
+            "sha256": "dc0babccb7a67337d4659e35ba41c75823de8a44e92ff2c6eca724691ac6d50b"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "cfcli": "cfcli.exe"
+          }
+        }
+      }
+    }
+  }
+}

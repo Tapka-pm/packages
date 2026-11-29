@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "eclipse-inst",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2025.06"
+    },
+    "2025.06": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://download.eclipse.org/oomph/epp/2025-06/R/eclipse-inst-jre-win64.zip",
+            "sha256": "6926b02254c0c2961ab492311a669648e3de4f758605be2d50d8e1d4116c3ddb"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "eclipse-inst": "eclipse-inst.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://download.eclipse.org/oomph/epp/2025-06/R/eclipse-inst-jre-win-aarch64.zip",
+            "sha256": "40be064b15110f3cfde215b748ecfc2e4172b3ee94d8e3d18e1c33848d68454e"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "eclipse-inst": "eclipse-inst.exe"
+          }
+        }
+      }
+    }
+  }
+}

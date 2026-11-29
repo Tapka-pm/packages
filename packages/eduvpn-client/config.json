@@ -1,0 +1,39 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "eduvpn-client",
+  "get_version": "msi.ps1",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "4.6.3"
+    },
+    "4.6.3": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://app.eduvpn.org/windows/eduVPNClient_4.6.3_x64.msi",
+            "sha256": "1f74e31e8360a49fc8c73eaabf05e4a8331c71f5f0c9ba2db852fd13e7c37b00"
+          },
+          "install": {
+            "type": "msi",
+            "uninstall": "msi.ps1"
+          },
+          "commands": {}
+        },
+        "arm64": {
+          "download": {
+            "url": "https://app.eduvpn.org/windows/eduVPNClient_4.6.3_ARM64.msi",
+            "sha256": "eae8e9b8e4deced19ecc1a0eb762834cd26ed4b6ccdb2f63c5566db6b91be03b"
+          },
+          "install": {
+            "type": "msi",
+            "uninstall": "msi.ps1"
+          },
+          "commands": {}
+        }
+      }
+    }
+  }
+}

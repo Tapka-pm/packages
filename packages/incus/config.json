@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "incus",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "7.7.0"
+    },
+    "7.7.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/lxc/incus/releases/download/v7.7.0/bin.windows.incus.x86_64.exe",
+            "sha256": "1074e4bc3014f2f442322687d749c69b53963ebf40177cce5729d90306dea938"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "incus": "bin.windows.incus.x86_64.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/lxc/incus/releases/download/v7.7.0/bin.windows.incus.aarch64.exe",
+            "sha256": "4c70032cebcb1e872e63ba95f2ce584731dd56b2757dcf7d4e3c3d88aa4b6882"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "incus": "bin.windows.incus.aarch64.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "chromedriver",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "158.0.8127.88"
+    },
+    "158.0.8127.88": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://storage.googleapis.com/chrome-for-testing-public/158.0.8127.88/win64/chromedriver-win64.zip",
+            "sha256": "a30e558b518cb1cfb5983edf14de0b6ab613f26f2a2fe1bdf3f6dee123e1b0e4"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "chromedriver": "chromedriver-win64/chromedriver.exe"
+          }
+        }
+      }
+    }
+  }
+}

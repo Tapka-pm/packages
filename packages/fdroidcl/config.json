@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "fdroidcl",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.8.1"
+    },
+    "0.8.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Hoverth/fdroidcl/releases/download/v0.8.1/fdroidcl_v0.8.1_windows_amd64.exe",
+            "sha256": "33ae9eeac5899b0fff9a74887ece001d7fa926f94a4e746cb7e3cc6452fbe861"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "fdroidcl": "fdroidcl_v0.8.1_windows_amd64.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/Hoverth/fdroidcl/releases/download/v0.8.1/fdroidcl_v0.8.1_windows_arm64.exe",
+            "sha256": "882c08bc5fa80b3977192d24f0394ae5ccbd18018d0713435c3101f14c2cfd7f"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "fdroidcl": "fdroidcl_v0.8.1_windows_arm64.exe"
+          }
+        }
+      }
+    }
+  }
+}

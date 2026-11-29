@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "tungsten",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "v3.1.1"
+    },
+    "v3.1.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/pwnwrkz/tungsten/releases/download/v3.1.1/tungsten-cli-x86_64-pc-windows-msvc.zip",
+            "sha256": "15060848fb3711f0f70bb4438c44b71684884fee6613567f828bd5a7974ef996"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "tungsten": "tungsten.exe"
+          }
+        }
+      }
+    }
+  }
+}

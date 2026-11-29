@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "eris",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.55.1"
+    },
+    "0.55.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/sibexico/Eris/releases/download/v0.55.1/eris_0.55.1_windows_x86_64.exe",
+            "sha256": "1678f885fa847e30cd95d827e2db0bedabd9cee6182d210d7619facbbb651140"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "eris": "eris_0.55.1_windows_x86_64.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/sibexico/Eris/releases/download/v0.55.1/eris_0.55.1_windows_arm64.exe",
+            "sha256": "e577ab2bb36f1619c94e6b9cc8b1ecd810fe44e0ac0734c05eeb83b9f88f0627"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "eris": "eris_0.55.1_windows_arm64.exe"
+          }
+        }
+      }
+    }
+  }
+}

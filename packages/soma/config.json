@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "soma",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.10.9"
+    },
+    "0.10.9": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/AwesomeDog/soma/releases/download/v0.10.9/soma-windows-x64.exe",
+            "sha256": "60d3c24adc7712b1e04fa0c35b5953953bfde8d84d12c1acbea54680c791e03c"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "soma": "soma-windows-x64.exe"
+          }
+        }
+      }
+    }
+  }
+}

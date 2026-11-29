@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "doccmd",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2026.09.16.1"
+    },
+    "2026.09.16.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/adamtheturtle/doccmd/releases/download/2026.09.16.1/doccmd-windows.exe",
+            "sha256": "2903dbb8cbed8814684974d7cc909935aaf544a052b3da1636e8daa61c16649b"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "doccmd": "doccmd-windows.exe"
+          }
+        }
+      }
+    }
+  }
+}

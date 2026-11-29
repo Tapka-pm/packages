@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "syncthing",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.1.7"
+    },
+    "2.1.7": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/syncthing/syncthing/releases/download/v2.1.7/syncthing-windows-amd64-v2.1.7.zip",
+            "sha256": "3ce7da770f546a8d02b65b2e7ee31f2a3b8b7c3f990ede045590cca4172ecfe1"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "syncthing": "syncthing-windows-amd64-v2.1.7/syncthing.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/syncthing/syncthing/releases/download/v2.1.7/syncthing-windows-arm64-v2.1.7.zip",
+            "sha256": "d535ffd611b3af223de64bc5dfc60c378881eb13d5c8ecb1431b7407094c15ff"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "syncthing": "syncthing-windows-arm64-v2.1.7/syncthing.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "datapress",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.8.6"
+    },
+    "0.8.6": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/jeroenflvr/datapress/releases/download/v0.8.6/datapress-v0.8.6-x86_64-pc-windows-msvc.zip",
+            "sha256": "aef9fe800249c4c7de7a76ec727be92a4140d2f78862e9d6a6cbaec0ff86db6e"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "datapress": "datapress.exe"
+          }
+        }
+      }
+    }
+  }
+}

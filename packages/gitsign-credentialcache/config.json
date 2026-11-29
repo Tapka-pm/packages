@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "gitsign-credentialcache",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.18.0"
+    },
+    "0.18.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/sigstore/gitsign/releases/download/v0.18.0/gitsign-credential-cache_0.18.0_windows_amd64.exe",
+            "sha256": "a49bb4202ba2429564b9595abba6e242fa41cc3f47c34404dd99d0a1acac4bf2"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "gitsign-credential-cache": "gitsign-credential-cache_0.18.0_windows_amd64.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/sigstore/gitsign/releases/download/v0.18.0/gitsign-credential-cache_0.18.0_windows_arm64.exe",
+            "sha256": "18c9eb8e98fd2609aeb23b2ea4e28cd72c58115e063970fa8c213e5914178e82"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "gitsign-credential-cache": "gitsign-credential-cache_0.18.0_windows_arm64.exe"
+          }
+        }
+      }
+    }
+  }
+}

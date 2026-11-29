@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "confluent-cli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "4.83.0"
+    },
+    "4.83.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/confluentinc/cli/releases/download/v4.83.0/confluent_4.83.0_windows_amd64.zip",
+            "sha256": "286debcbbb9d8ae4d9d3da581d9e80a16dec2828b7123cd380a14738dc15c24f"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "confluent": "confluent/confluent.exe"
+          }
+        }
+      }
+    }
+  }
+}

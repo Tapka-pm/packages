@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "kompose",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.39.0"
+    },
+    "1.39.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/kubernetes/kompose/releases/download/v1.39.0/kompose-windows-amd64.exe",
+            "sha256": "663ae6648256b0f58120ed5a2b810c6739a2b068e68d813b2a7fbc82341a7730"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "kompose": "kompose-windows-amd64.exe"
+          }
+        }
+      }
+    }
+  }
+}

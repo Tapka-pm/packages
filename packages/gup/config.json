@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "gup",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.10.5"
+    },
+    "1.10.5": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/nao1215/gup/releases/download/v1.10.5/gup_1.10.5_windows_amd64.zip",
+            "sha256": "e265f132607eef3f0397e63fa14a4b3aa1d0b1eb7470695ee359a0400f32b000"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "gup": "gup.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/nao1215/gup/releases/download/v1.10.5/gup_1.10.5_windows_arm64.zip",
+            "sha256": "d536ad71cdd5b2580121ddc32ec4b495cad9fdcfff2198ec0602951b5d11f94c"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "gup": "gup.exe"
+          }
+        }
+      }
+    }
+  }
+}

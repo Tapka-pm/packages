@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "raxolcli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.2.10"
+    },
+    "0.2.10": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/DROOdotFOO/raxol/releases/download/raxol-cli-v0.2.10/raxol_cli_windows.exe",
+            "sha256": "af5d389e48a07d95d0565f7c0e37f8d2fa97801dc4c21b6dd8d4d3fdd421290a"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "raxol": "raxol_cli_windows.exe"
+          }
+        }
+      }
+    }
+  }
+}

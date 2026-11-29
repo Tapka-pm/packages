@@ -1,0 +1,28 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "visualether",
+  "get_version": "msi.ps1",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "9.1.4"
+    },
+    "9.1.4": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://downloads.eventhelix.com/visualether/9.1.4/VisualEther-9.1.4-x86_64.msi",
+            "sha256": "815bac0f9dcbbf6e78b3b396d50116ff2a3bc30ceaa92ccc0a91cdf3c88890b2"
+          },
+          "install": {
+            "type": "msi",
+            "uninstall": "msi.ps1"
+          },
+          "commands": {}
+        }
+      }
+    }
+  }
+}

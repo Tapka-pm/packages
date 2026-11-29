@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "gardenlogin",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.11.0"
+    },
+    "0.11.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/gardener/gardenlogin/releases/download/v0.11.0/gardenlogin_windows_amd64.exe",
+            "sha256": "60cea3179712f7600bb44179fc4a414d55a6a8b320929068bd26d5171d065da8"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "kubectl-gardenlogin": "gardenlogin_windows_amd64.exe"
+          }
+        }
+      }
+    }
+  }
+}

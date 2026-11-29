@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "githubreleasenotes",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.0.10.1"
+    },
+    "1.0.10.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/StefH/GitHubReleaseNotes/releases/download/1.0.10.1/GitHubReleaseNotes.zip",
+            "sha256": "ce869fba29cc31e46d9fd87924466b2167f41624f7aa3a6722eceede47d28a7a"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "githubreleasenotes": "GitHubReleaseNotes.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "xpozcli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.3.11"
+    },
+    "0.3.11": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/XPOZpublic/xpoz-cli/releases/download/v0.3.11/xpoz-cli-windows-amd64.exe",
+            "sha256": "0354e36b14dd80e4a6092660e99b118c5123cca4d1bdd204971701fcfa163c87"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "xpoz-cli": "xpoz-cli-windows-amd64.exe"
+          }
+        }
+      }
+    }
+  }
+}

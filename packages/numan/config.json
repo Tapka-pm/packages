@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "numan",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.4.0"
+    },
+    "0.4.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/numan-cli/numan/releases/download/v0.4.0/numan-0.4.0-x86_64-pc-windows-msvc.zip",
+            "sha256": "93454f895c1b24187784bc547cf858cda3f1cd269ba668bf6ee1491f9de614de"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "numan": "numan-0.4.0-x86_64-pc-windows-msvc/numan.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/numan-cli/numan/releases/download/v0.4.0/numan-0.4.0-aarch64-pc-windows-msvc.zip",
+            "sha256": "f1ea61df85ac70e0bcac2001032256e533aa39398412a18f049d949f87961cd3"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "numan": "numan-0.4.0-aarch64-pc-windows-msvc/numan.exe"
+          }
+        }
+      }
+    }
+  }
+}

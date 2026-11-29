@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "harpocrates",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.16.0"
+    },
+    "2.16.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/BESTSELLER/harpocrates/releases/download/2.16.0/harpocrates_Windows_x86_64.zip",
+            "sha256": "92efb3cf3d64b685baed40f6913f03c463348527ca21552d8d11043206fb380c"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "harpocrates": "harpocrates.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/BESTSELLER/harpocrates/releases/download/2.16.0/harpocrates_Windows_arm64.zip",
+            "sha256": "3c4c7afe52eacd117ef2b41803bb2caafbd22a071356f602d27b421e0be88899"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "harpocrates": "harpocrates.exe"
+          }
+        }
+      }
+    }
+  }
+}

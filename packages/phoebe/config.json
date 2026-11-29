@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "phoebe",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.37.0"
+    },
+    "0.37.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/lunascape/phoebe-installer/releases/download/v0.37.0/Phoebe-0.37.0.Setup.exe",
+            "sha256": "d8f4f6186f58125c26146a0fae0c05173623dddcf56706d9b9836b9f21b6f8a1"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "phoebe-0.37.0.setup": "Phoebe-0.37.0.Setup.exe"
+          }
+        }
+      }
+    }
+  }
+}

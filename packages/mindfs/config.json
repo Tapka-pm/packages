@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "mindfs",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.5.9"
+    },
+    "0.5.9": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/a9gent/mindfs/releases/download/v0.5.9/mindfs_v0.5.9_windows_amd64.zip",
+            "sha256": "bc97647dca3ea06638a64855e313f1608702529a5697301a722e4f875a3f1294"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "mindfs": "mindfs_v0.5.9_windows_amd64/mindfs.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/a9gent/mindfs/releases/download/v0.5.9/mindfs_v0.5.9_windows_arm64.zip",
+            "sha256": "6bb9dce65c689595db07111a47f4d5be59fe81557a031bef441425a34f8d4832"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "mindfs": "mindfs_v0.5.9_windows_arm64/mindfs.exe"
+          }
+        }
+      }
+    }
+  }
+}

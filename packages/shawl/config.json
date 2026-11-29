@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "shawl",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.9.0"
+    },
+    "1.9.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/mtkennerly/shawl/releases/download/v1.9.0/shawl-v1.9.0-win64.zip",
+            "sha256": "f883c5d09c9beae2efaeabd8513e7d3f57cd1d0864cec3df4f4a7b6ee904351c"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "shawl": "shawl.exe"
+          }
+        }
+      }
+    }
+  }
+}

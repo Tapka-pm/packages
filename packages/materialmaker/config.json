@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "materialmaker",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.7"
+    },
+    "1.7": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/RodZill4/material-maker/releases/download/1.7/material_maker_1_7_windows.zip",
+            "sha256": "deb4416bc939861d48097a866a8b2bf0363c29ff64874f2e04478658ff900808"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "material_maker": "material_maker_1_7_windows/material_maker.exe"
+          }
+        }
+      }
+    }
+  }
+}

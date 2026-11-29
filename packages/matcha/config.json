@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "matcha",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.6.0"
+    },
+    "1.6.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/floatpane/matcha/releases/download/v1.6.0/matcha_1.6.0_windows_amd64.zip",
+            "sha256": "90dd1f6e98cc154fc2d46205040d3059f4196d5e52ff946f278541313b81fbf7"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "matcha": "matcha.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/floatpane/matcha/releases/download/v1.6.0/matcha_1.6.0_windows_arm64.zip",
+            "sha256": "1196e03f16bef83d76522b0a935ca92ea31fda142bf5cdcdad4828d8c286ccf3"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "matcha": "matcha.exe"
+          }
+        }
+      }
+    }
+  }
+}

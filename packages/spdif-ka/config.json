@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "spdif-ka",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.4"
+    },
+    "1.4": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/handruin/spdif-ka/releases/download/v1.4.0/SPDIFKA.exe",
+            "sha256": "42d4fa487028a462b35ec0ea81247497795ec4f38fe3d4ca578bddc19367c3ad"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "spdifka": "SPDIFKA.exe"
+          }
+        }
+      }
+    }
+  }
+}

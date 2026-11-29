@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "peek",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.0"
+    },
+    "0.1.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/HaBaDEDE/Peek/releases/download/v0.1.0/Peek.exe",
+            "sha256": "9a93d452897b121307490fd905bcdbce842096041a74c49b449e2ab1754bf783"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "peek": "Peek.exe"
+          }
+        }
+      }
+    }
+  }
+}

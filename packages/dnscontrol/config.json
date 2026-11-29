@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "dnscontrol",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "5.10.1"
+    },
+    "5.10.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/DNSControl/dnscontrol/releases/download/v5.10.1/dnscontrol_5.10.1_windows_amd64.zip",
+            "sha256": "ffabd100d37c4673b45c91ed264135b73c59ecb37076cbb1d6a451e5410cd04c"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "dnscontrol": "dnscontrol.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/DNSControl/dnscontrol/releases/download/v5.10.1/dnscontrol_5.10.1_windows_arm64.zip",
+            "sha256": "0f490da5adc4860ba9e1ef66f15dc02f841d430435c07bcecf586318fc6cabdc"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "dnscontrol": "dnscontrol.exe"
+          }
+        }
+      }
+    }
+  }
+}

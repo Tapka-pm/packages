@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "fzf",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.75.0"
+    },
+    "0.75.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/junegunn/fzf/releases/download/v0.75.0/fzf-0.75.0-windows_amd64.zip",
+            "sha256": "e3fb809d48094bea7f9f4df03b2fea33ae6e28a6cd32fdad9970cd79e1103901"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "fzf": "fzf.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/junegunn/fzf/releases/download/v0.75.0/fzf-0.75.0-windows_arm64.zip",
+            "sha256": "56c9465827208bdfb7b8dfee56fdd6a7e5932ff0341a659350a908da885ebdca"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "fzf": "fzf.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "cat",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.155"
+    },
+    "1.155": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Gilgamech/Cat/releases/download/1.155/Cat.exe",
+            "sha256": "b4a9e937e2888c7a46bb3a9602994a9a44442a9a17bbd1e3d3570722f9a8787c"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "cat": "Cat.exe"
+          }
+        }
+      }
+    }
+  }
+}

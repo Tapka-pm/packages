@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "lemonade",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.1.1"
+    },
+    "1.1.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/lemonade-command/lemonade/releases/download/v1.1.1/lemonade_windows_amd64.zip",
+            "sha256": "81b755a69e69e7ac90cd0fe1a6910f3d5060ec740ab43c7993fdaa447e08ed3a"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "lemonade": "lemonade.exe"
+          }
+        }
+      }
+    }
+  }
+}

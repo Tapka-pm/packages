@@ -1,0 +1,30 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "reinstate",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.6.0"
+    },
+    "0.6.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/HarjjotSinghh/reinstate/releases/download/v0.6.0/reinstate_0.6.0_windows_amd64.zip",
+            "sha256": "8e7bc4227da3a87f525b066eeeea1d44cfccb92a83c2a897a59c5c931ee0b8e8"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "rein": "rein.exe",
+            "reinstate": "reinstate.exe"
+          }
+        }
+      }
+    }
+  }
+}

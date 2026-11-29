@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "devprofile",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.2.0"
+    },
+    "0.2.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/mod-0-dev/DevProfile/releases/download/v0.2.0/DevProfile-0.2.0-win-x64.zip",
+            "sha256": "194cffcd3ea7436147f5a0d294fa19c42a7a97e3c891516057d83d91b2943c87"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "devprofile-gui": "DevProfile.App.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/mod-0-dev/DevProfile/releases/download/v0.2.0/DevProfile-0.2.0-win-arm64.zip",
+            "sha256": "950ace7d32b868e004ed51bffd3e5d1eb88add7d7e5a7312cbd2c2fa86114b0d"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "devprofile-gui": "DevProfile.App.exe"
+          }
+        }
+      }
+    }
+  }
+}

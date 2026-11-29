@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "vban-receptor",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.0.0.5"
+    },
+    "1.0.0.5": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://download.vb-audio.com/Download_CABLE/VBANReceptor_v1005.zip",
+            "sha256": "84f16a2ecbdad965040595414a2b72a4bbc861ada0a509860ebce11c3c997dba"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "vbanreceptor": "VBANReceptor.exe"
+          }
+        }
+      }
+    }
+  }
+}

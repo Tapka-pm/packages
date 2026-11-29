@@ -1,0 +1,30 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "smartdump",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.13"
+    },
+    "1.13": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/microsoft/SmartDump/releases/download/v1.13/SmartDump_v1.13.zip",
+            "sha256": "44d65cda308251dd3fd08a857e0ba20308d821260fc65155bf16fafe843b689f"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "smartdump": "SmartDump64.exe",
+            "smartdump86": "SmartDump.exe"
+          }
+        }
+      }
+    }
+  }
+}

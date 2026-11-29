@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "aspire-prerelease",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "13.3.0-preview.1.26111.5"
+    },
+    "13.3.0-preview.1.26111.5": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://ci.dot.net/public/aspire/13.3.0-preview.1.26111.5/aspire-cli-win-x64-13.3.0-preview.1.26111.5.zip",
+            "sha256": "3673c3d8471ab43334a1eb50528d28f2e48bbb3c9367b697ae0a1ab308fe757c"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "aspire": "aspire.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://ci.dot.net/public/aspire/13.3.0-preview.1.26111.5/aspire-cli-win-arm64-13.3.0-preview.1.26111.5.zip",
+            "sha256": "3e3ba1a237af816a2fed9090d925b2efd34c176b108373202e4e865f3670d326"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "aspire": "aspire.exe"
+          }
+        }
+      }
+    }
+  }
+}

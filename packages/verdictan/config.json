@@ -1,0 +1,44 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "verdictan",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.6.30"
+    },
+    "0.6.30": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/verdictan/packages/releases/download/v0.6.30/verdictan-x86_64-pc-windows-msvc.zip",
+            "sha256": "68c5fcfde5be35c25fae6e2ff5afeaf63e54a29f1e11458f5bf0e6ecb8642cd7"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "verdictan": "verdictan.exe",
+            "verdictan-update": "verdictan-update.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/verdictan/packages/releases/download/v0.6.30/verdictan-aarch64-pc-windows-msvc.zip",
+            "sha256": "999ca387fd2ab067d052e41b0b6bbb2125b10c90e381b21050c74493e61355d3"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "verdictan": "verdictan.exe",
+            "verdictan-update": "verdictan-update.exe"
+          }
+        }
+      }
+    }
+  }
+}

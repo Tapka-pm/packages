@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "etl2pcapng",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.11.0"
+    },
+    "1.11.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/microsoft/etl2pcapng/releases/download/v1.11.0/etl2pcapng.exe",
+            "sha256": "c2d03aac43ea0f5626fc8d909e6688393feaf71bd6facd39aaf8a637382d9043"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "etl2pcapng": "etl2pcapng.exe"
+          }
+        }
+      }
+    }
+  }
+}

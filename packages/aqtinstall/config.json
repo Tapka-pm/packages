@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "aqtinstall",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "3.3.0"
+    },
+    "3.3.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/miurahr/aqtinstall/releases/download/v3.3.0/aqt_x64.exe",
+            "sha256": "4f74d4c95c464d238d7e17ec2d9b7f22a7c333f0f5270a62584e2b47fc765150"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "aqt": "aqt_x64.exe"
+          }
+        }
+      }
+    }
+  }
+}

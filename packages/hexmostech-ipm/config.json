@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "hexmostech-ipm",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.44"
+    },
+    "0.1.44": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/HexmosTech/Installerpedia/releases/download/v0.1.44/ipm-windows-amd64.exe",
+            "sha256": "1bf313f383f3a9578bb8404f42e6b9a43e6ea1ae5c9e47e719e85f9be4e4094a"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "ipm": "ipm-windows-amd64.exe"
+          }
+        }
+      }
+    }
+  }
+}

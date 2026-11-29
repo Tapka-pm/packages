@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "vouch",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2026.11.3"
+    },
+    "2026.11.3": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/vouch-sh/vouch/releases/download/v2026.11.3/vouch-v2026.11.3-x86_64-pc-windows-msvc.zip",
+            "sha256": "f165181061759220631f86a96a9bd4f53b538c4d2f7e73a16fb843ca310b946c"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "vouch": "vouch.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/vouch-sh/vouch/releases/download/v2026.11.3/vouch-v2026.11.3-aarch64-pc-windows-msvc.zip",
+            "sha256": "c1ce39004a2f2a7ca013a7331679738d6b22e8b5a0d64eb019cd2e62b4e991d1"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "vouch": "vouch.exe"
+          }
+        }
+      }
+    }
+  }
+}

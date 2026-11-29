@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "logbasset",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.5.0"
+    },
+    "0.5.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/andreagrandi/logbasset/releases/download/v0.5.0/logbasset_Windows_x86_64.zip",
+            "sha256": "bba64ad7324d6e122ef676d033fb80c4255a1822f099f18764691ba5f7183b7b"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "logbasset": "logbasset.exe"
+          }
+        }
+      }
+    }
+  }
+}

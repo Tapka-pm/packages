@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "avivsinai-bitbucket-cli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.41.1"
+    },
+    "0.41.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/avivsinai/bitbucket-cli/releases/download/v0.41.1/bkt_0.41.1_windows_x86_64.zip",
+            "sha256": "359937fdf271952c56611f671df34db94a7ee5122de1f0e69b26956919e82d11"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "bkt": "bkt.exe"
+          }
+        }
+      }
+    }
+  }
+}

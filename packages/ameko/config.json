@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "ameko",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.2.2"
+    },
+    "1.2.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/AmekoProject/Ameko/releases/download/v1.2.2/ameko-win-x64-1.2.2.11a2a4a.zip",
+            "sha256": "5bbd1a364ba6524a29bb96cc385f1d7467c7c575627228b8993bef70093f175c"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "ameko": "Ameko.exe"
+          }
+        }
+      }
+    }
+  }
+}

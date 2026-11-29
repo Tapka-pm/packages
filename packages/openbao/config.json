@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "openbao",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.7.3"
+    },
+    "2.7.3": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/openbao/openbao/releases/download/v2.7.3/openbao_2.7.3_windows_amd64.zip",
+            "sha256": "969e4872b21eeee7c9b4cd312e77027e624528ca7bc9dc2361311b97e34e6e90"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "bao": "bao.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/openbao/openbao/releases/download/v2.7.3/openbao_2.7.3_windows_arm64.zip",
+            "sha256": "c4fbcec2c4b58281a42cadd541d11c42c797da58df5c9a53ba48507827e78221"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "bao": "bao.exe"
+          }
+        }
+      }
+    }
+  }
+}

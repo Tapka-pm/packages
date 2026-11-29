@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "bruno",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "4.4.0"
+    },
+    "4.4.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/usebruno/bruno/releases/download/v4.4.0/bruno_4.4.0_x64_win.zip",
+            "sha256": "6a81d51c8fe9f3d2bbb63febff95d93871b48b2340d0f73c65f162522a522821"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "bruno": "Bruno.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/usebruno/bruno/releases/download/v4.4.0/bruno_4.4.0_arm64_win.zip",
+            "sha256": "ff166ecad84d55c828f231979e363e1720fb52208a29440c0d3094cdfb17df84"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "bruno": "Bruno.exe"
+          }
+        }
+      }
+    }
+  }
+}

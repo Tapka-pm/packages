@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "skillmux",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "3.2.3"
+    },
+    "3.2.3": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/zack-zzq/skillmux/releases/download/v3.2.3/skillmux-3.2.3-x86_64-pc-windows-msvc.exe",
+            "sha256": "bb73c7a07a43c0b34e6d3d3a7b8907861cd2804b2fe134bd2b71aeff375e4b7f"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "skillmux": "skillmux-3.2.3-x86_64-pc-windows-msvc.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/zack-zzq/skillmux/releases/download/v3.2.3/skillmux-3.2.3-aarch64-pc-windows-msvc.exe",
+            "sha256": "e1a629346b0a4dd1af4faef6a6eb878f8730a1a201f5e12f7a7e602bd9d2442b"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "skillmux": "skillmux-3.2.3-aarch64-pc-windows-msvc.exe"
+          }
+        }
+      }
+    }
+  }
+}

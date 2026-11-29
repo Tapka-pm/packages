@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "shelfctl",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.4.12"
+    },
+    "0.4.12": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/blackwell-systems/shelfctl/releases/download/v0.4.12/shelfctl_0.4.12_Windows_x86_64.zip",
+            "sha256": "655a54ab00a9173385c547d97cc4084dea2920b75c2a224840fcececfa54eaee"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "shelfctl": "shelfctl.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/blackwell-systems/shelfctl/releases/download/v0.4.12/shelfctl_0.4.12_Windows_arm64.zip",
+            "sha256": "73b2adab483fd63ab61a603fcc94f336d2ef61b08bc28c42424fa2561c408b0a"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "shelfctl": "shelfctl.exe"
+          }
+        }
+      }
+    }
+  }
+}

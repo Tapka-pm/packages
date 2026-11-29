@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "quickimageviewer",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "3.2.0.452"
+    },
+    "3.2.0.452": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/icyhoty2k/QuickImageViewer/releases/download/v3.2.0.452/QuickImageViewer.exe",
+            "sha256": "852f10effe6a99c96b73efd1720c56749c8aaa659c7057da72f9d833aa0e5cd4"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "qiv": "QuickImageViewer.exe"
+          }
+        }
+      }
+    }
+  }
+}

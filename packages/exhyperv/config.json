@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "exhyperv",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.5.2"
+    },
+    "1.5.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Justsenger/ExHyperV/releases/download/V1.5.2/ExHyperV_V1.5.2_x64.exe",
+            "sha256": "3be0de2ed2e1eee5b526c3c4a539488980d71af869842fec17a071e8170080e1"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "exhyperv_v1.5.2_x64": "ExHyperV_V1.5.2_x64.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/Justsenger/ExHyperV/releases/download/V1.5.2/ExHyperV_V1.5.2_arm64.exe",
+            "sha256": "7a27691523e5a05050d419f93040d2906fcd14187a3afe5d853423585882f937"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "exhyperv_v1.5.2_arm64": "ExHyperV_V1.5.2_arm64.exe"
+          }
+        }
+      }
+    }
+  }
+}

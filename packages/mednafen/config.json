@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "mednafen",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.32.1"
+    },
+    "1.32.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://mednafen.github.io/releases/files/mednafen-1.32.1-win64.zip",
+            "sha256": "3b680ce6b50a17bcbb2ac611e38962ee469e399b412cc435ffacd6e7f6fb1982"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "mednafen": "mednafen.exe"
+          }
+        }
+      }
+    }
+  }
+}

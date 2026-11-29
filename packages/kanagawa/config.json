@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "kanagawa",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.4.0"
+    },
+    "1.4.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/microsoft/kanagawa/releases/download/v1.4.0/kanagawa-1.4.0-windows-x86_64.zip",
+            "sha256": "fc66d77813dab67a966fd9b8ec3719518bfc28664a6d3f8ad8788d4d57985ed9"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "kanagawa": "kanagawa-1.4.0-windows-x86_64/bin/kanagawa.exe"
+          }
+        }
+      }
+    }
+  }
+}

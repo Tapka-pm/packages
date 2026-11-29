@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "uhm",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.4"
+    },
+    "0.1.4": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Thwani47/uhm/releases/download/v0.1.4/uhm_0.1.4_windows_amd64.exe",
+            "sha256": "a8158d81b65831fdb5113aa36244897285417315d4aea21680cc6fa62e71625a"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "uhm": "uhm_0.1.4_windows_amd64.exe"
+          }
+        }
+      }
+    }
+  }
+}

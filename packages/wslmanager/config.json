@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "wslmanager",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.6.1"
+    },
+    "2.6.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/bostrot/wsl2-distro-manager/releases/download/v2.6.1/wsl2-distro-manager-v2.6.1.zip",
+            "sha256": "9caf63f6156369445c727a10d6fc93e1c31a6858354cefdfc3d5802568614760"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "wsl2distromanager": "wsl2distromanager.exe"
+          }
+        }
+      }
+    }
+  }
+}

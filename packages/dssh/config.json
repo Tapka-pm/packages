@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "dssh",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.2.1"
+    },
+    "2.2.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/madLinux7/dssh/releases/download/v2.2.1/dssh.exe",
+            "sha256": "cfeda5ef9ad644e997afa0e2a6cd7e222c3b6517bececa05d40358f522bbae59"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "dssh": "dssh.exe"
+          }
+        }
+      }
+    }
+  }
+}

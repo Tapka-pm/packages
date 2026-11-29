@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "kube-linter",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.8.3"
+    },
+    "0.8.3": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/stackrox/kube-linter/releases/download/v0.8.3/kube-linter.exe",
+            "sha256": "8b0ccf51f18ab786fdcdede55046afc701a75c75122e046a2f0d3244bc91274a"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "kube-linter": "kube-linter.exe"
+          }
+        }
+      }
+    }
+  }
+}

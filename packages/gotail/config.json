@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "gotail",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.1.0"
+    },
+    "1.1.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/borisdvlpr/gotail/releases/download/v1.1.0/gotail_Windows_x86_64.zip",
+            "sha256": "a422058cdb0fec64f84e288c957b2446fc017484d714093a4915c80e71aa7252"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "gotail": "gotail.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/borisdvlpr/gotail/releases/download/v1.1.0/gotail_Windows_arm64.zip",
+            "sha256": "baf90a97ef2a5d39a1d2ca3d24e7a8da432a4b5abbdfe99986de719bfd15ff03"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "gotail": "gotail.exe"
+          }
+        }
+      }
+    }
+  }
+}

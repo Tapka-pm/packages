@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "mangodisk-cli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.1.2"
+    },
+    "2.1.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/harry0703/MangoDisk/releases/download/v2.1.2/MangoDisk-2.1.2-windows-cli.exe",
+            "sha256": "3adcfae53dbbb7a3f2c4531cdc68e66b23326ae958b5333a0af9931683c93fa5"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "mangodisk": "MangoDisk-2.1.2-windows-cli.exe"
+          }
+        }
+      }
+    }
+  }
+}

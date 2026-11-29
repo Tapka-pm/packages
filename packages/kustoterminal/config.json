@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "kustoterminal",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.0"
+    },
+    "0.1.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/basaba/kusto-terminal/releases/download/v0.1.0/KustoTerminal-win-x64-winget.zip",
+            "sha256": "4775563aacad003bea1322c94cf0ecdbbe9da9214ff7d8b0b2cc5de645369c3e"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "kustoterminal": "KustoTerminal.exe"
+          }
+        }
+      }
+    }
+  }
+}

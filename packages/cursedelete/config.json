@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "cursedelete",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.0.0"
+    },
+    "2.0.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/repasscloud/cursedelete-2/releases/download/v2.0.0/cursdel-2.0.0-x86_64-pc-windows-msvc.zip",
+            "sha256": "e269b558d8d9bc2315ea56d806ae264213abcb6f2f9a4eeebd98600b697bfb33"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "cursdel": "cursdel.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/repasscloud/cursedelete-2/releases/download/v2.0.0/cursdel-2.0.0-aarch64-pc-windows-msvc.zip",
+            "sha256": "dbf3c8e6a4908b82c76a256a946de7306f176f561a9e83b2324fd7d9dd385dae"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "cursdel": "cursdel.exe"
+          }
+        }
+      }
+    }
+  }
+}

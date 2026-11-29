@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "spektrum",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.1.0"
+    },
+    "2.1.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/pavels/spektrum/releases/download/2.1.0/spektrum-win64.zip",
+            "sha256": "2411517d5b8e373d0e9ec52939b82012c4fd07ce0ab3f17ddee32c90fae4b6b2"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "spektrum": "spektrum/spektrum.exe"
+          }
+        }
+      }
+    }
+  }
+}

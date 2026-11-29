@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "afunix-agent",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.1"
+    },
+    "0.1.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Nanamiiiii/afunix-agent/releases/download/v0.1.1/afunix-agent-x86_64-pc-windows-msvc.exe",
+            "sha256": "9bb9ddc01fd431f5753cc36065603232d4d5a6b498564d3e92fcec0361efd3f5"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "afunix-agent": "afunix-agent-x86_64-pc-windows-msvc.exe"
+          }
+        }
+      }
+    }
+  }
+}

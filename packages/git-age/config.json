@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "git-age",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.3.0"
+    },
+    "0.3.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/prskr/git-age/releases/download/v0.3.0/git-age_Windows_x86_64.zip",
+            "sha256": "3285771e002e3c623efe5d780acd18ff6edd96a71f60be7c1ebc0e59f1ba7167"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "git-age": "git-age.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/prskr/git-age/releases/download/v0.3.0/git-age_Windows_arm64.zip",
+            "sha256": "6bc631774d09c0334d047fb862bfa7d2e5c11b363e6f929c9cbf6a5d2ccdf4bc"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "git-age": "git-age.exe"
+          }
+        }
+      }
+    }
+  }
+}

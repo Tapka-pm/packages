@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "flauinspect",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "3.0.0"
+    },
+    "3.0.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/FlaUI/FlaUInspect/releases/download/v3.0.0/FlaUInspect.3.0.0.zip",
+            "sha256": "e2a6b5112296b05c62de0efb2a5369e06ef50382a5b7ca15163aa84282d149a0"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "flauinspect": "FlaUInspect.exe"
+          }
+        }
+      }
+    }
+  }
+}

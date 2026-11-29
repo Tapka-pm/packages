@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "mtracer",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.2.1"
+    },
+    "0.2.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/mtracer-project/mtracer/releases/download/v0.2.1/mtracer_0.2.1_Windows_x86_64.zip",
+            "sha256": "a55d99307329e847d0c0cc646c8192f0916810e7a4b3c56d4c1fa8aff409f069"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "mtracer": "mtracer.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/mtracer-project/mtracer/releases/download/v0.2.1/mtracer_0.2.1_Windows_arm64.zip",
+            "sha256": "192b57eb2ed840aef0821f50be48f107dd32d942c9fe424a60bdfdd6a0c1e738"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "mtracer": "mtracer.exe"
+          }
+        }
+      }
+    }
+  }
+}

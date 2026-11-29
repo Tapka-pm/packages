@@ -1,0 +1,31 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "xh",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.26.3"
+    },
+    "0.26.3": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/ducaale/xh/releases/download/v0.26.3/xh-v0.26.3-x86_64-pc-windows-msvc.zip",
+            "sha256": "23d92fd78ff6a93c4e1c4de3a6b614bb8a31999acb441793630bcc37f9cd6c45"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "xh": "xh-v0.26.3-x86_64-pc-windows-msvc/xh.exe",
+            "xhs": "xh-v0.26.3-x86_64-pc-windows-msvc/xhs.exe"
+          }
+        }
+      }
+    }
+  }
+}

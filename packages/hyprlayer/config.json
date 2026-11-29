@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "hyprlayer",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.6.4"
+    },
+    "1.6.4": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/BrightBlock/hyprlayer-cli/releases/download/v1.6.4/hyprlayer-x86_64-pc-windows-msvc.exe",
+            "sha256": "e10d9da1c7a68961fb9aa0da485e773d9195b9a4e2d24a12ab7b0cc88556e12f"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "hyprlayer": "hyprlayer-x86_64-pc-windows-msvc.exe"
+          }
+        }
+      }
+    }
+  }
+}

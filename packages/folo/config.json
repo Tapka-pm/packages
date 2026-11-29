@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "folo",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.17.0"
+    },
+    "1.17.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/RSSNext/Folo/releases/download/desktop/v1.17.0/Folo-1.17.0-windows-x64.exe",
+            "sha256": "090536e268de045a36712c057d75848b226e9169ff43ed3024d1a5f9d4cacc3e"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "folo": "Folo-1.17.0-windows-x64.exe"
+          }
+        }
+      }
+    }
+  }
+}

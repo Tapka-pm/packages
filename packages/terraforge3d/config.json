@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "terraforge3d",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.3"
+    },
+    "2.3": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Jaysmito101/TerraForge3D/releases/download/v2.3/TerraForge3D.Win64.zip",
+            "sha256": "d342732cd439c3f6b4d5a7c9ea367fbf8f6e95651a1141cee721c651e2f0f70f"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "terraforge3d": "TerraForge3D.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "licdtool",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.1.1"
+    },
+    "1.1.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/AB-KeyNub/KeyNub-SDK/raw/licd-tool-v1.1.1/natives/win-x64/licd-tool.exe",
+            "sha256": "517ebf48695d19bc890b54df8fa02b69e8400b955e53c2708dcbaff6e076a81e"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "licd-tool": "licd-tool.exe"
+          }
+        }
+      }
+    }
+  }
+}

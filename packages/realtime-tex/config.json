@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "realtime-tex",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.0.8"
+    },
+    "0.0.8": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/HenryXiaoYang/realtime-tex/releases/download/v0.0.8/rtex-x86_64-pc-windows-msvc.zip",
+            "sha256": "b36a2e5abc6216301d180d7b800b1dbbb34672b04946d0b25d227ce6f9590e54"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "rtex": "rtex-0.0.8-x86_64-pc-windows-msvc/bin/rtex.exe"
+          }
+        }
+      }
+    }
+  }
+}

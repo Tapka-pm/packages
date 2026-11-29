@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "selebrow",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.6.1"
+    },
+    "1.6.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/selebrow/selebrow/releases/download/v1.6.1/selebrow-windows-amd64.exe",
+            "sha256": "307115941f3142df905a14234c275aa575c2ca2978f1b59964bbe25f21ff1008"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "selebrow": "selebrow-windows-amd64.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/selebrow/selebrow/releases/download/v1.6.1/selebrow-windows-arm64.exe",
+            "sha256": "38e317e80758bb8f3d8f2cc31467b40819079e4923a47f3aa410b0e124d01f2e"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "selebrow": "selebrow-windows-arm64.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "ipsw",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "3.1.754"
+    },
+    "3.1.754": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/blacktop/ipsw/releases/download/v3.1.754/ipsw_3.1.754_windows_x86_64.zip",
+            "sha256": "db078454cd37ade67ddcf666c7098bdd3479e92681b21fc8be3b5e657ff310d4"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "ipsw": "ipsw.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/blacktop/ipsw/releases/download/v3.1.754/ipsw_3.1.754_windows_arm64.zip",
+            "sha256": "33de317135ffe2d5e1d254abbcc525854abb14b9f881ca41d6b08e5be933196b"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "ipsw": "ipsw.exe"
+          }
+        }
+      }
+    }
+  }
+}

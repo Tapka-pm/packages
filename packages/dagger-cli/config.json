@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "dagger-cli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.0.0-beta.30"
+    },
+    "1.0.0-beta.30": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://dl.dagger.io/dagger/releases/1.0.0-beta.30/dagger_v1.0.0-beta.30_windows_amd64.zip",
+            "sha256": "5d0cb6f3d3c31002f11a757b47fc2a83ee348e2ce140de79ba77e0d0c19bafaa"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "dagger": "dagger.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://dl.dagger.io/dagger/releases/1.0.0-beta.30/dagger_v1.0.0-beta.30_windows_arm64.zip",
+            "sha256": "77799c7af219463aa9dcc77db78032589c3b6bd1d518d42866dc101b8848f787"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "dagger": "dagger.exe"
+          }
+        }
+      }
+    }
+  }
+}

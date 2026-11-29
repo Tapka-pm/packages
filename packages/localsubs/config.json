@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "localsubs",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.7.0"
+    },
+    "0.7.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/aiden1020/localsubs/releases/download/v0.7.0/localsubs_windows_amd64.zip",
+            "sha256": "5c3e7870415337c0fccc9bf440f0129def31534e10b5c6100f562172986d1162"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "localsubs": "localsubs.exe"
+          }
+        }
+      }
+    }
+  }
+}

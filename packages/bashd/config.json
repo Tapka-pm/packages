@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "bashd",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.4.0"
+    },
+    "0.4.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/matkrin/bashd/releases/download/v0.4.0/bashd-v0.4.0-windows-amd64.zip",
+            "sha256": "bf781fb07cdb636c2e9a600a7ae570b7eb8552dc41cd4da9dd6d3b7ad0146b17"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "bashd": "bashd-v0.4.0-windows-amd64/bashd.exe"
+          }
+        }
+      }
+    }
+  }
+}

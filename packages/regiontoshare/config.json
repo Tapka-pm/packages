@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "regiontoshare",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.12.0"
+    },
+    "1.12.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/tom-englert/RegionToShare/releases/download/1.12.0/RegionToShare.exe",
+            "sha256": "ed46a0a905645e16bef8b3136a968152f022620a40691d384abd5335131ceefa"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "regiontoshare": "RegionToShare.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/tom-englert/RegionToShare/releases/download/1.12.0/RegionToShare-arm64.exe",
+            "sha256": "54878c1017815f4e53b0515f0d73de9ff9fe6cd1d57b7c39bd7c2cd9150a41de"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "regiontoshare": "RegionToShare-arm64.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "milkytracker",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.05.01"
+    },
+    "1.05.01": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/milkytracker/MilkyTracker/releases/download/v1.05.01/milkytracker-1.05.01-win64.zip",
+            "sha256": "d2af55f26fe51ae411fd30890d7840d8327c78307b602b335b94fac5af6d3844"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "milkytracker": "milkytracker-1.05.01-win64/MilkyTracker.exe"
+          }
+        }
+      }
+    }
+  }
+}

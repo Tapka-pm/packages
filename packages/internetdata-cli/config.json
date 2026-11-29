@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "internetdata-cli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.0.0"
+    },
+    "2.0.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/internetdata/cli/releases/download/v2.0.0/internetdata_2.0.0_windows_amd64.zip",
+            "sha256": "18f80fa80b9785fffe83e92c425160754e05939b93d0231126d1165f193ca490"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "internetdata": "internetdata.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/internetdata/cli/releases/download/v2.0.0/internetdata_2.0.0_windows_arm64.zip",
+            "sha256": "658970d0774b567673804e777fcc72cfa437315e8190803660ce2f4d728477c6"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "internetdata": "internetdata.exe"
+          }
+        }
+      }
+    }
+  }
+}

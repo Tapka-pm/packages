@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "stools",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.0.2"
+    },
+    "1.0.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/qingfeng346/stools/releases/download/v1.0.2/stools-1.0.2-win-x64.zip",
+            "sha256": "5a29bfb42c74ca25e3c6b38b7d5d2c0358fa31e0c4666e7a298c86759f1b416a"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "stools": "stools.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/qingfeng346/stools/releases/download/v1.0.2/stools-1.0.2-win-arm64.zip",
+            "sha256": "b03585db7c8026a9b2c2457c7bdb268b156b55c0c40874315eb803526082377f"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "stools": "stools.exe"
+          }
+        }
+      }
+    }
+  }
+}

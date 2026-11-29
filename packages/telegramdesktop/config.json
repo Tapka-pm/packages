@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "telegramdesktop",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "7.4.7"
+    },
+    "7.4.7": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/telegramdesktop/tdesktop/releases/download/v7.4.7/td-portable-win-x64-7.4.7.zip",
+            "sha256": "4e3b268ed94305106cdb41c021674c1ea978ae5e69546047d0fd01ade79c2230"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "telegram": "Telegram/Telegram.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/telegramdesktop/tdesktop/releases/download/v7.4.7/td-portable-win-arm-7.4.7.zip",
+            "sha256": "e72f1b1a77017ee08b1511e2dbb9bcc250d579acfd5085e428137a633f15f5c7"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "telegram": "Telegram/Telegram.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "kanban",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.13.1"
+    },
+    "0.13.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/kanban-rs/kanban/releases/download/v0.13.1/kanban-v0.13.1-x86_64-pc-windows-msvc.zip",
+            "sha256": "42c43637e10497cb2998d407469d2fbb75bef73b704d9813d780e666b3b04684"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "kanban-mcp": "kanban-mcp.exe",
+            "kanban": "kanban.exe"
+          }
+        }
+      }
+    }
+  }
+}

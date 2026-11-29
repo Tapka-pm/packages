@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "hostpad",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.1.0"
+    },
+    "1.1.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Hostpad/Hostpad/releases/download/v1.1.0/Hostpad-1.1.0-win-x64.exe",
+            "sha256": "28f6c85e6be6e4b8428d5003ef694c62695f9b8e054a0581ba80e77cb30d246d"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "hostpad": "Hostpad-1.1.0-win-x64.exe"
+          }
+        }
+      }
+    }
+  }
+}

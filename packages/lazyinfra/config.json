@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "lazyinfra",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.3.5"
+    },
+    "0.3.5": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/luchopcerra/lazyinfra/releases/download/v0.3.5/lazyinfra_0.3.5_windows_amd64.zip",
+            "sha256": "e466fd292a84064261685125ad0ba3b2b45d7a13f967ae44c0f7583b971612b5"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "lazyinfra": "lazyinfra.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/luchopcerra/lazyinfra/releases/download/v0.3.5/lazyinfra_0.3.5_windows_arm64.zip",
+            "sha256": "8025e2fab7e1332cbd4c4f276106e2ffabbd5082c895f5ad6f393f460eb1d679"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "lazyinfra": "lazyinfra.exe"
+          }
+        }
+      }
+    }
+  }
+}

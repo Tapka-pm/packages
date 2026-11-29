@@ -1,0 +1,43 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "nodejs-lts",
+  "get_version": "msi.ps1",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "26.13.1"
+    },
+    "lts": {
+      "type": "alias",
+      "to": "26.13.1"
+    },
+    "26.13.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://nodejs.org/dist/v26.13.1/node-v26.13.1-x64.msi",
+            "sha256": "0398ced8446e119478c724d1aa37c5afd6aa1a76fceab12787eb9714c5ed8b45"
+          },
+          "install": {
+            "type": "msi",
+            "uninstall": "msi.ps1"
+          },
+          "commands": {}
+        },
+        "arm64": {
+          "download": {
+            "url": "https://nodejs.org/dist/v26.13.1/node-v26.13.1-arm64.msi",
+            "sha256": "7ec0190f09d3293afee0a5a5beea82638afb3c6fa41b7af14fdfe7524a865f0f"
+          },
+          "install": {
+            "type": "msi",
+            "uninstall": "msi.ps1"
+          },
+          "commands": {}
+        }
+      }
+    }
+  }
+}

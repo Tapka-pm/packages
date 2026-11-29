@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "nibble",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.0.0"
+    },
+    "1.0.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/backendsystems/nibble/releases/download/v1.0.0/nibble_windows_amd64.zip",
+            "sha256": "ee7d8804af389614f4908c10d17daf99319581df72ee2c07602bc1924327bde7"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "nibble": "nibble.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/backendsystems/nibble/releases/download/v1.0.0/nibble_windows_arm64.zip",
+            "sha256": "86e3771f3fed8d1d2f4005cf04941612f6afa5df1a81b50c2122ca8178b26731"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "nibble": "nibble.exe"
+          }
+        }
+      }
+    }
+  }
+}

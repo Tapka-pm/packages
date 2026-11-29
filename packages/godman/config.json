@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "godman",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.4.1"
+    },
+    "1.4.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/jame581/GodotManager/releases/download/v1.4.1/godman-windows-x64-1.4.1.zip",
+            "sha256": "fea07e712df17fde4dbf67782b46eed06b7cf289c071b656e4454f2fc17093c9"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "godman": "godman.exe"
+          }
+        }
+      }
+    }
+  }
+}

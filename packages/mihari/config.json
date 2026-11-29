@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "mihari",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.9.7"
+    },
+    "0.9.7": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/mihari-proxy/mihari/releases/download/v0.9.7/mihari-windows-amd64.exe",
+            "sha256": "a36d3778782d0354c8d59ab5e92d17eb8eb73bec120b908fb402a90ea3780a13"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "mihari": "mihari-windows-amd64.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/mihari-proxy/mihari/releases/download/v0.9.7/mihari-windows-arm64.exe",
+            "sha256": "2ada365680b2d41362bd514c8ad2f066fef684a5ed4758f45fb658e11470d1e2"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "mihari": "mihari-windows-arm64.exe"
+          }
+        }
+      }
+    }
+  }
+}

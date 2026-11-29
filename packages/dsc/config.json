@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "dsc",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "3.2.2"
+    },
+    "3.2.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/PowerShell/DSC/releases/download/v3.2.2/DSC-3.2.2-x86_64-pc-windows-msvc.zip",
+            "sha256": "b9ef5e209358a3613239ef9bcabb1406e956013f010eac831e4ce05bf4de6adc"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "dsc": "dsc.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/PowerShell/DSC/releases/download/v3.2.2/DSC-3.2.2-aarch64-pc-windows-msvc.zip",
+            "sha256": "ee210eca80d32354dad84a45c3d42c9c3939d6e1912d45e06d4ceb7ff19d2847"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "dsc": "dsc.exe"
+          }
+        }
+      }
+    }
+  }
+}

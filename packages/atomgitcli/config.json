@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "atomgitcli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.7.5"
+    },
+    "0.7.5": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://atomgit.com/hust-open-atom-club/atomgit-cli/releases/download/v0.7.5/ag_windows_amd64.zip",
+            "sha256": "eeca72f69b6e04357133ab1f182c07da09f171932d24cd30f6fbc889186d48df"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "ag-cli": "ag-cli.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://atomgit.com/hust-open-atom-club/atomgit-cli/releases/download/v0.7.5/ag_windows_arm64.zip",
+            "sha256": "f6c2f8ec00feb37cd7e7cb20f247222f4b45446a310652b600cc9ccd00bdc211"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "ag-cli": "ag-cli.exe"
+          }
+        }
+      }
+    }
+  }
+}

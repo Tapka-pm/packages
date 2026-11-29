@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "win-alias",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.0.1"
+    },
+    "1.0.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Nidzoki/win-alias/releases/download/v1.0.1/win-alias.exe",
+            "sha256": "69c3e0e9a2027d4b4a97e61367c9a09b2b48b12f9244dbe13e6437ce5c3936ae"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "win-alias": "win-alias.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "ipinfo",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "3.3.2"
+    },
+    "3.3.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/ipinfo/cli/releases/download/ipinfo-3.3.2/ipinfo_3.3.2_windows_amd64.zip",
+            "sha256": "4dd90321cf023b941f8b53db4554cb83d8437879e890b9ecb2a7ca492b0556d3"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "ipinfo": "ipinfo.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/ipinfo/cli/releases/download/ipinfo-3.3.2/ipinfo_3.3.2_windows_arm64.zip",
+            "sha256": "798739d37f03d6a9f0870d37d2c92dcbce6903be42e803414d1c61cfe4b0dc16"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "ipinfo": "ipinfo.exe"
+          }
+        }
+      }
+    }
+  }
+}

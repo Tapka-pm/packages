@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "lyra",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.0"
+    },
+    "0.1.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/cristianobleve/lyra/releases/download/v0.1.0/lyra-windows-x64.exe",
+            "sha256": "d4a704da2f53f2c59b70c230c7187372486efff9ff34127352bf755a2ee47c65"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "lyra": "lyra-windows-x64.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "duckdb-cli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.0.1"
+    },
+    "2.0.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/duckdb/duckdb/releases/download/v2.0.1/duckdb-cli-windows-amd64.zip",
+            "sha256": "9df372514a06e9edbdca294cc43fdfbfc4e80799c8292d0964239cfcbb8718cf"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "duckdb": "duckdb.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/duckdb/duckdb/releases/download/v2.0.1/duckdb-cli-windows-arm64.zip",
+            "sha256": "484f1c0df9949f33c30dd81288ac28bbf751a01c61045e8ad2c03527d33e3634"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "duckdb": "duckdb.exe"
+          }
+        }
+      }
+    }
+  }
+}

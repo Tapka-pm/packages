@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "nomad",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.1.1"
+    },
+    "2.1.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://releases.hashicorp.com/nomad/2.1.1/nomad_2.1.1_windows_amd64.zip",
+            "sha256": "b15fabb13a86a270b6e673ef93dd47e368463d516b958fea86d571227b27d8f2"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "nomad": "nomad.exe"
+          }
+        }
+      }
+    }
+  }
+}

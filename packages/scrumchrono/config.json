@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "scrumchrono",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.6"
+    },
+    "0.1.6": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/pedrojreis/ScrumChrono/releases/download/v0.1.6/ScrumChrono_Windows_x86_64.zip",
+            "sha256": "fa0c20651b616fecda6bc0fcd156a010d555aae890c25ddf6094db5721491007"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "scrumchrono": "ScrumChrono.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/pedrojreis/ScrumChrono/releases/download/v0.1.6/ScrumChrono_Windows_arm64.zip",
+            "sha256": "65e58acc3cc64a4d1381e61789f4f4e706fa75eaedf23f8a627c45273125b77f"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "scrumchrono": "ScrumChrono.exe"
+          }
+        }
+      }
+    }
+  }
+}

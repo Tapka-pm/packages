@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "leanrows",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.7.0"
+    },
+    "0.7.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/abooodbah/leanrows/releases/download/v0.7.0/LeanRows-v0.7.0-windows-x64-unsigned.zip",
+            "sha256": "884285fd7e23dbd667e7c29a4ad5db3ece856e5189e557ecf8679cf9141ab649"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "leanrows": "LeanRows-v0.7.0-windows-x64-unsigned/leanrows.exe"
+          }
+        }
+      }
+    }
+  }
+}

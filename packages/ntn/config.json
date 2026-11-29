@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "ntn",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.23.31"
+    },
+    "0.23.31": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://ntn.dev/releases/v0.23.31/ntn-x86_64-pc-windows-msvc.zip",
+            "sha256": "14e95e49f707334a5846a14e7450e4f7df2f1ca51bddc23547ff72415bbb5f3c"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "ntn": "ntn-x86_64-pc-windows-msvc/ntn.exe"
+          }
+        }
+      }
+    }
+  }
+}

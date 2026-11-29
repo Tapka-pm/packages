@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "skrog",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.11.0"
+    },
+    "0.11.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/wslkit/skrog/releases/download/v0.11.0/skrog_0.11.0_windows_amd64.zip",
+            "sha256": "3ace5316aa59fc20a49808c3c21a8cbcebe69d071be8fad2bbd223669a19f39e"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "skrog": "skrog.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/wslkit/skrog/releases/download/v0.11.0/skrog_0.11.0_windows_arm64.zip",
+            "sha256": "e0fc43b5095e0e0b8bbad98f4e8da568f008c839e92c8061a9b3d25dff777d83"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "skrog": "skrog.exe"
+          }
+        }
+      }
+    }
+  }
+}

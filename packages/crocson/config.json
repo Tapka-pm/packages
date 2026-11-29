@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "crocson",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.11.77"
+    },
+    "1.11.77": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/abakum/crocson/releases/download/v1.11.77/crocson.exe",
+            "sha256": "ee3d3a3a5546aea23217accd06f1965014d4e9abf2af98fa56ab10f8a8dcb051"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "crocson": "crocson.exe"
+          }
+        }
+      }
+    }
+  }
+}

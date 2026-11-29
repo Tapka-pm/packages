@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "punktf",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "3.1.2"
+    },
+    "3.1.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Shemnei/punktf/releases/download/v3.1.2/punktf-x86_64-pc-windows-msvc-static.zip",
+            "sha256": "406594f17a79e7c726d4ff6319a406e2054fe976d6b96f1ca50496f758b8dd8c"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "punktf": "punktf-x86_64-pc-windows-msvc-static/punktf.exe"
+          }
+        }
+      }
+    }
+  }
+}

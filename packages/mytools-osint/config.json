@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "mytools-osint",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "4.2.1"
+    },
+    "4.2.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Azizbek16l/mytools-osint/releases/download/v4.2.1/osint-windows-x64.exe",
+            "sha256": "a8ec199d28494137db6141668d774ba9ef27777ca6e027577a6876afb2967b3b"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "osint": "osint-windows-x64.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "wiliwili",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.6.0"
+    },
+    "1.6.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/xfangfang/wiliwili/releases/download/v1.6.0/wiliwili-Windows-x86_64.zip",
+            "sha256": "e98bdbbbc0ab0ac5860c50e35c6414bcd093d0b695e5cce31ccc52b85155d760"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "wiliwili": "wiliwili/wiliwili.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/xfangfang/wiliwili/releases/download/v1.6.0/wiliwili-Windows-arm64.zip",
+            "sha256": "778c8c52b98524188bbbd71bb7312bbfed1abb4cf7e461ad8bccb8e8ce3f4c02"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "wiliwili": "wiliwili/wiliwili.exe"
+          }
+        }
+      }
+    }
+  }
+}

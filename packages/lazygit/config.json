@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "lazygit",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.66.3"
+    },
+    "0.66.3": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/jesseduffield/lazygit/releases/download/v0.66.3/lazygit_0.66.3_Windows_x86_64.zip",
+            "sha256": "a76fe17339fd387c20addc09060f07c240e4b20a9f55fee4ad7c86a251c0741e"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "lazygit": "lazygit.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/jesseduffield/lazygit/releases/download/v0.66.3/lazygit_0.66.3_Windows_arm64.zip",
+            "sha256": "c8b3b7141387f9c317b098147cf674166154a98dcad3fcd322b07c882ba1eed4"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "lazygit": "lazygit.exe"
+          }
+        }
+      }
+    }
+  }
+}

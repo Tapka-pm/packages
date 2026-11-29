@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "fork-cleaner",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.4.0"
+    },
+    "2.4.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/caarlos0/fork-cleaner/releases/download/v2.4.0/fork-cleaner_2.4.0_windows_amd64.zip",
+            "sha256": "3f5e485201fb7c698de629195ecf9d85ba66e68ff3dee16976d068498e700fbb"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "fork-cleaner": "fork-cleaner.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/caarlos0/fork-cleaner/releases/download/v2.4.0/fork-cleaner_2.4.0_windows_arm64.zip",
+            "sha256": "c948c3fe0a2ad38f4404dc26d806c0465625ac52e5f0a4741c729c76f78034a0"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "fork-cleaner": "fork-cleaner.exe"
+          }
+        }
+      }
+    }
+  }
+}

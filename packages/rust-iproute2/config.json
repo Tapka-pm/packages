@@ -1,0 +1,31 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "rust-iproute2",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.0"
+    },
+    "0.1.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/hhktony/rust-iproute2/releases/download/v0.1.0/rust-iproute2-0.1.0-x86_64-pc-windows-msvc.zip",
+            "sha256": "be88bed39870d33e971c1a7df2b01d4d1a91edc19b03aa8da705876db5431efe"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "ip": "ip.exe",
+            "bridge": "bridge.exe",
+            "ss": "ss.exe"
+          }
+        }
+      }
+    }
+  }
+}

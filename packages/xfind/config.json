@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "xfind",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.12.2"
+    },
+    "1.12.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/excelano/xfiles/releases/download/v1.12.2/xfind_1.12.2_windows_amd64.zip",
+            "sha256": "3bb090460f1c6d9f66dd769807dd9cd82d8a5d7cb292ca0eaf4f44bff99148a5"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "xfind": "xfind.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "helderrdt",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.0.1.1-preview"
+    },
+    "1.0.1.1-preview": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Helder-Telecom-ICT/Helder-Recording-Download-tool-Public/releases/download/1.0.1.1-preview/HelderRDT.exe",
+            "sha256": "37de0b580594198bb937d5ff4f2a0074d6366413760079bb2132eb8f7bec4470"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "helderrdt": "HelderRDT.exe"
+          }
+        }
+      }
+    }
+  }
+}

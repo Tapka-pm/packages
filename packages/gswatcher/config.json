@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "gswatcher",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.8.0"
+    },
+    "1.8.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/lxndr/gswatcher/releases/download/v1.8.0/gswatcher-1.8.0-windows-portable-x86_64.zip",
+            "sha256": "a8cd046c48fc705e1b594aec3f6783bdba38361c2323e19dd1942005472e5f70"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "gswatcher": "bin/gswatcher.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/lxndr/gswatcher/releases/download/v1.8.0/gswatcher-1.8.0-windows-portable-aarch64.zip",
+            "sha256": "bf29cc8e488b4064e8b8a43169997fa405d94833f8a26a4d6f5a6be78af938c5"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "gswatcher": "bin/gswatcher.exe"
+          }
+        }
+      }
+    }
+  }
+}

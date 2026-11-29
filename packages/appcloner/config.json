@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "appcloner",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "4.2.0"
+    },
+    "4.2.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/EazyHood/AppCloner/releases/download/v4.2.0/AppCloner.exe",
+            "sha256": "50714e769b6fcbcfc669e68d12674bc19ffc7716bfc30930fb889b80103fa4c9"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "appcloner": "AppCloner.exe"
+          }
+        }
+      }
+    }
+  }
+}

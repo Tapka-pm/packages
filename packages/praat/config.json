@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "praat",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "7.0.03"
+    },
+    "7.0.03": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/praat/praat.github.io/releases/download/v7.0.03/praat7003_win-x64v3.zip",
+            "sha256": "393622c0e148a660f4dbc69ab7b44e7fa786c53d399c80486dc0f94c829fd657"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "praat": "Praat.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/praat/praat.github.io/releases/download/v7.0.03/praat7003_win-arm64.zip",
+            "sha256": "ad1be120271aa5235e067d82dac582a253593e1b28a5a7664645ec9186cbfb75"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "praat": "Praat.exe"
+          }
+        }
+      }
+    }
+  }
+}

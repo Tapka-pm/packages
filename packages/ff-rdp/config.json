@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "ff-rdp",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.5.1"
+    },
+    "0.5.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/ractive/ff-rdp/releases/download/v0.5.1/ff-rdp-v0.5.1-x86_64-pc-windows-msvc.zip",
+            "sha256": "07c5e6751d42e905e31de5d8c4313959e2c9ce9dce8f7b598b698253e5359c98"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "ff-rdp": "ff-rdp.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/ractive/ff-rdp/releases/download/v0.5.1/ff-rdp-v0.5.1-aarch64-pc-windows-msvc.zip",
+            "sha256": "071646c6fd77bee4b7abaa11638d65ecd54fda3532757baaa3d3be5afc761d93"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "ff-rdp": "ff-rdp.exe"
+          }
+        }
+      }
+    }
+  }
+}

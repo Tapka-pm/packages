@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "mfctl",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.8.0"
+    },
+    "0.8.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/fathomise/MailFathom/releases/download/v0.8.0/mfctl-0.8.0-win-x64.exe",
+            "sha256": "be4322163b87d46be65e3e9b298c6da1371c9ddbb519edb023abb2c5d4cf657c"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "mfctl": "mfctl-0.8.0-win-x64.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/fathomise/MailFathom/releases/download/v0.8.0/mfctl-0.8.0-win-arm64.exe",
+            "sha256": "a58f5aba6b085b10635c9b7af8017839264b9e28bdfeedfdea3943e4471bf3cd"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "mfctl": "mfctl-0.8.0-win-arm64.exe"
+          }
+        }
+      }
+    }
+  }
+}

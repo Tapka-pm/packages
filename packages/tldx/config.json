@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "tldx",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.6.1"
+    },
+    "1.6.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/brandonyoungdev/tldx/releases/download/v1.6.1/tldx_1.6.1_windows_amd64.zip",
+            "sha256": "b2cd47878803678f327a263b8a18a9faf48bf76ec1e141a60aa68a0fd365a489"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "tldx": "tldx.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/brandonyoungdev/tldx/releases/download/v1.6.1/tldx_1.6.1_windows_arm64.zip",
+            "sha256": "0701a3672248e9bccbef20252b1579f386a5399549af409421560d3c0c26234f"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "tldx": "tldx.exe"
+          }
+        }
+      }
+    }
+  }
+}

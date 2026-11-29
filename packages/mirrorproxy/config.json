@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "mirrorproxy",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.8.1"
+    },
+    "1.8.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/inbjo/MirrorProxy/releases/download/v1.8.1/mirrorproxy-client-x86_64-pc-windows-msvc.zip",
+            "sha256": "137e40233162c8a5a6c3381e4186b58223adf65290e0fe85ea897d34e5004d23"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "mirrorproxy": "mirrorproxy.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/inbjo/MirrorProxy/releases/download/v1.8.1/mirrorproxy-client-aarch64-pc-windows-msvc.zip",
+            "sha256": "ccf98a3158afd5081632f5163add7b11f12f8c7498811b7ba1537d77b6e99e7b"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "mirrorproxy": "mirrorproxy.exe"
+          }
+        }
+      }
+    }
+  }
+}

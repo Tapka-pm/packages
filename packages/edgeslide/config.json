@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "edgeslide",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.2.1"
+    },
+    "0.2.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/puttingpixelstogether-ops/edgeslide/releases/download/v0.2.1/EdgeSlide-Portable.exe",
+            "sha256": "ee1c77f080752c7864e6aa15449ce5ea10c26e78fa95f4df31000ff2789af8c8"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "edgeslide-portable": "EdgeSlide-Portable.exe"
+          }
+        }
+      }
+    }
+  }
+}

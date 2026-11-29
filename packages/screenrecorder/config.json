@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "screenrecorder",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.0"
+    },
+    "0.1.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/microsoft/screenrecorder/releases/download/v0.1.0/irexplorer-x64.zip",
+            "sha256": "0b945995a5e619853172fa9e25c01ce1b3ca17e3147392139e2dd5589040c8d4"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "screenrecorder": "ScreenRecorder.exe"
+          }
+        }
+      }
+    }
+  }
+}

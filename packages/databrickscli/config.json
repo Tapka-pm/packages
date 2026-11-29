@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "databrickscli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.28.0"
+    },
+    "1.28.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/databricks/cli/releases/download/v1.28.0/databricks_cli_1.28.0_windows_amd64.zip",
+            "sha256": "476b8b7034d3c24e490e5328694a775bf66bb4b4b98b953c8c677ff46fc72a38"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "databricks": "databricks.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/databricks/cli/releases/download/v1.28.0/databricks_cli_1.28.0_windows_arm64.zip",
+            "sha256": "b8f7dd1b5f1f1b0c66e32f5c88e99228e5ab1e302a6a6800fc60129e0cd3743c"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "databricks": "databricks.exe"
+          }
+        }
+      }
+    }
+  }
+}

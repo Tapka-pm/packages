@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "neveraway",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.0.10"
+    },
+    "2.0.10": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://neverawayteams.com/downloads/NeverAway-2.0.10.zip",
+            "sha256": "5493c13ed9d7d0df4146aaa95097a3d0ea7b47a117eed832434c7c5272e22a9a"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "neveraway": "NeverAway.exe"
+          }
+        }
+      }
+    }
+  }
+}

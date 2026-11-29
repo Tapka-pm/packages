@@ -1,0 +1,30 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "qaac",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "3.07"
+    },
+    "3.07": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/nu774/qaac/releases/download/v3.07/qaac_3.07.zip",
+            "sha256": "1fb3ab4aa81725e2607ac1b31afa0e13d2617ee6eb5900f5070c092f5271cbb3"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "qaac": "qaac_3.07/x64/qaac64.exe",
+            "refalac": "qaac_3.07/x64/refalac64.exe"
+          }
+        }
+      }
+    }
+  }
+}

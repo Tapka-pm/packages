@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "omniculator",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.5.3"
+    },
+    "0.5.3": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/turtle170/Omniculator/releases/download/v0.5.3/omniculator.exe",
+            "sha256": "e588a5651687f6595af78061eb6b8ac5aee736258b8e23501ba399d2147fab37"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "omniculator": "omniculator.exe"
+          }
+        }
+      }
+    }
+  }
+}

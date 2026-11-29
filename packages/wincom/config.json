@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "wincom",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.0"
+    },
+    "0.1.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Moggla/wincom/releases/download/v0.1.0/wincom.exe",
+            "sha256": "aceace1dccd20d9e38fc465aed26bf5f388fec02231bf7be431a83dcd555eb09"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "wincom": "wincom.exe"
+          }
+        }
+      }
+    }
+  }
+}

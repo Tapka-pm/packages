@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "json2table",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.2.0"
+    },
+    "1.2.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/SiakHooi/Json2Table/releases/download/v1.2.0/json2table_1.2.0_Windows_x86_64.zip",
+            "sha256": "fcf5fce017aa315d5295d201aae106dfb1005d15579c1eb2c54fe6927f7a44f9"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "json2table": "json2table.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/SiakHooi/Json2Table/releases/download/v1.2.0/json2table_1.2.0_Windows_arm64.zip",
+            "sha256": "fea5006000d92a68f06594164a127a9062c67b3c6ceca1aa8322fd444aa75229"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "json2table": "json2table.exe"
+          }
+        }
+      }
+    }
+  }
+}

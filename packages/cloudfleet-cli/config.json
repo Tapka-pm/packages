@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "cloudfleet-cli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.13.0"
+    },
+    "1.13.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://downloads.cloudfleet.ai/cli/1.13.0/cloudfleet_windows_amd64.zip",
+            "sha256": "cac610ab5034025f0ce438ef26584be0726fca147a606c9fde50f1c9b6ebd720"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "cloudfleet": "cloudfleet.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://downloads.cloudfleet.ai/cli/1.13.0/cloudfleet_windows_arm64.zip",
+            "sha256": "a64e85e4b602479fb788904b999013d69e30792ebc0c6ae73a3fcb906674731d"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "cloudfleet": "cloudfleet.exe"
+          }
+        }
+      }
+    }
+  }
+}

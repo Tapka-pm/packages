@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "zuliproxybrokerextended",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.1.0"
+    },
+    "1.1.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/zuli2021/zuli-proxybroker-extended/releases/download/v1.1.0/proxybroker-v1.1.0-x86_64-pc-windows-msvc.zip",
+            "sha256": "498fe40e8881538fe9ec8b99a9b5e3a07ada163ae965159fd3919c982e2dfd5e"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "proxybroker": "proxybroker.exe"
+          }
+        }
+      }
+    }
+  }
+}

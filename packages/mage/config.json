@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "mage",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.15.0"
+    },
+    "1.15.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/magefile/mage/releases/download/v1.15.0/mage_1.15.0_Windows-64bit.zip",
+            "sha256": "62985aa44e178dc4ad8d1cc01431e7f527ece96b3d9d7d30c8996caa289d7205"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "mage": "mage.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "tooka",
+  "get_version": "msi.ps1",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.2.0"
+    },
+    "1.2.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Benji377/tooka/releases/download/v1.2.0/tooka_1.2.0_x64_en-US.msi",
+            "sha256": "fb4ea3b20f28def34a5d43f03a0efafdbb0af2a36618a3bc413f83fd8eae124f"
+          },
+          "install": {
+            "type": "msi",
+            "uninstall": "msi.ps1"
+          },
+          "commands": {}
+        }
+      }
+    }
+  }
+}

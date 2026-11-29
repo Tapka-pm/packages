@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "newrelic-cli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.1.62"
+    },
+    "1.1.62": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/open-cli-collective/newrelic-cli/releases/download/v1.1.62/nrq_v1.1.62_windows_amd64.zip",
+            "sha256": "7db3d60114a068f8d2ac2f6cf235f575caa6a237bc6c7e0c01a03cdba63ea6b5"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "nrq": "nrq.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/open-cli-collective/newrelic-cli/releases/download/v1.1.62/nrq_v1.1.62_windows_arm64.zip",
+            "sha256": "75fa16eddb30204bb97a49619f9c0ab74c79a2c884273f44953542448c322ab5"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "nrq": "nrq.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "nos",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.1.9"
+    },
+    "1.1.9": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/11bDev/nos/releases/download/v1.1.9/nos-1.1.9-windows-amd64.exe",
+            "sha256": "3e19326a6c540e7be4ca91dbdb6c6459c45f72b744be1ec7d3e050ae8d4f0f70"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "nos": "nos-1.1.9-windows-amd64.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/11bDev/nos/releases/download/v1.1.9/nos-1.1.9-windows-arm64.exe",
+            "sha256": "ea13d58643f99646f4afef7b0d7da863b22f6f6b271a12592b1b3eaf927d0a49"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "nos": "nos-1.1.9-windows-arm64.exe"
+          }
+        }
+      }
+    }
+  }
+}

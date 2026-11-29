@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "blick",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.17.0"
+    },
+    "0.17.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/excelano/blick-cli/releases/download/v0.17.0/blick_0.17.0_windows_amd64.zip",
+            "sha256": "f3637493ac9b16bdb085be2e99869928c66fa3237bff7e48a6a7e76e15f004ae"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "blick": "blick.exe"
+          }
+        }
+      }
+    }
+  }
+}

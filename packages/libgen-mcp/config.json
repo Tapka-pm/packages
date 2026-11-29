@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "libgen-mcp",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.7.2"
+    },
+    "1.7.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/jmrplens/libgen-mcp/releases/download/v1.7.2/libgen-mcp-windows-amd64.exe",
+            "sha256": "82c673d3fa892f62eea441bfc40bc71023e4c71e8e29f104633d3ebcd2710032"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "libgen-mcp": "libgen-mcp-windows-amd64.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/jmrplens/libgen-mcp/releases/download/v1.7.2/libgen-mcp-windows-arm64.exe",
+            "sha256": "24f952ed0f2ec5f7f6df83baea0dd00c4ff4e646eef617f4494f296e325ef2cc"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "libgen-mcp": "libgen-mcp-windows-arm64.exe"
+          }
+        }
+      }
+    }
+  }
+}

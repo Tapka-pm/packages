@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "codium",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.93.1.24277"
+    },
+    "1.93.1.24277": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Alex313031/codium/releases/download/1.93.1.24277/Codium_win64_1.93.1.24277.zip",
+            "sha256": "6c7e53519dcda8ebb0723ca647a21e14d89cc54e65cee4f497a046833e4f5529"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "codium": "Codium.exe"
+          }
+        }
+      }
+    }
+  }
+}

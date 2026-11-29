@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "acorn",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.10.1"
+    },
+    "0.10.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/acorn-io/runtime/releases/download/v0.10.1/acorn-v0.10.1-windows-amd64.zip",
+            "sha256": "10101602a428dbf0479c268de390ba73159af62e3dfe1762d9b9b61c8b5f76c9"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "acorn": "acorn.exe"
+          }
+        }
+      }
+    }
+  }
+}

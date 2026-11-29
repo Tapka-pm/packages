@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "weather",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.0.2"
+    },
+    "1.0.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/FlorinChess/Weather/releases/download/1.0.2/Weather.exe",
+            "sha256": "5446efb02f75ec2a7ffde64757dbc538e02f703b81535c0f498b50a10a81ba07"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "florinweather": "Weather.exe"
+          }
+        }
+      }
+    }
+  }
+}

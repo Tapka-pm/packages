@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "wget",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.25.0"
+    },
+    "1.25.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://eternallybored.org/misc/wget/1.25.0/64/wget.exe",
+            "sha256": "28068376aab98ff7747ae1792fcb902aadbadc3ef25ca0422724387984cbcd5d"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "wget": "wget.exe"
+          }
+        }
+      }
+    }
+  }
+}

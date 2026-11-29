@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "picaso",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.5"
+    },
+    "0.5": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/forecaster-cyber/Picaso_open-source/releases/download/0.5/Picaso.exe",
+            "sha256": "f267a551bfa5858b655f54b251182303b9e9300f800524a845294899ace75570"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "picaso": "Picaso.exe"
+          }
+        }
+      }
+    }
+  }
+}

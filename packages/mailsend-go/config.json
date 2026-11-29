@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "mailsend-go",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.0.14"
+    },
+    "1.0.14": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/muquit/mailsend-go/releases/download/v1.0.14/mailsend-go-v1.0.14-windows-amd64.d.zip",
+            "sha256": "8604b135af205b67ec51959f5fa281cb6c4e7c05bb8283b0b7f651407a652176"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "mailsend-go": "mailsend-go-v1.0.14-windows-amd64.d/mailsend-go-v1.0.14-windows-amd64.exe"
+          }
+        }
+      }
+    }
+  }
+}

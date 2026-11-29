@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "pal",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.0"
+    },
+    "0.1.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://git.markembling.info/markembling/pal/releases/download/v0.1.0/pal_0.1.0_windows_amd64.zip",
+            "sha256": "6ca68a05fe7f9ac0afd4234185afce6b9bde86b5d7f9a7d58121e8d27c6881ea"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "pal": "pal.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://git.markembling.info/markembling/pal/releases/download/v0.1.0/pal_0.1.0_windows_arm64.zip",
+            "sha256": "0c32e0f708915e2b026aa3402a5ad1d596a194c423585de26886248f7fc4134f"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "pal": "pal.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "michaelsanford-wtop",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.3.1"
+    },
+    "1.3.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/michaelsanford/wtop/releases/download/v1.3.1/wtop-v1.3.1-windows-amd64.exe",
+            "sha256": "1c65245efd351633eb17feb1c067e4b1d1b2d51af04a76d1657960243ddabf0c"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "wtop": "wtop-v1.3.1-windows-amd64.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/michaelsanford/wtop/releases/download/v1.3.1/wtop-v1.3.1-windows-arm64.exe",
+            "sha256": "25bedca42d05084f40a82972915cf412966383e38ac5e3523c66a879f342274a"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "wtop": "wtop-v1.3.1-windows-arm64.exe"
+          }
+        }
+      }
+    }
+  }
+}

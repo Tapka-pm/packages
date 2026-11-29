@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "hato",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.2.1"
+    },
+    "1.2.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/midry3/hato/releases/download/v1.2.1/hato_windows_amd64.zip",
+            "sha256": "65e7ee9e160340bc9254529f4915c1861c23897f6a3f2c06d42db60bccfca095"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "hato": "hato.exe"
+          }
+        }
+      }
+    }
+  }
+}

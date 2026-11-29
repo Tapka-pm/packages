@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "mwcli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.0"
+    },
+    "0.1.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://releases.wikimedia.org/mwcli/0.1.0/mw_v0.1.0_windows_amd64.exe",
+            "sha256": "10707cb92346f8992a45127f6327ac1d1a98bdf7cd437e0370ebeb4653805ac3"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "mwcli": "mw_v0.1.0_windows_amd64.exe"
+          }
+        }
+      }
+    }
+  }
+}

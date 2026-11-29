@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "devflow",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.5"
+    },
+    "0.1.5": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/daphnee-ovo/dev-flow/releases/download/v0.1.5/dow-v0.1.5-windows-x86_64.zip",
+            "sha256": "12ef48d108e6e60369cb96c6d9acde1ca29a1561051e41d5f4e38a41becd0692"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "dow": "bin/dow.exe"
+          }
+        }
+      }
+    }
+  }
+}

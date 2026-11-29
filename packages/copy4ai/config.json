@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "copy4ai",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.2.0"
+    },
+    "1.2.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/copy4ai/copy4ai-cli/releases/download/v1.2.0/copy4ai-windows-x86_64.zip",
+            "sha256": "72c5287b9a13622a86dae2082a38f636b411dce3f56f592c3b28097556ab4eac"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "copy4ai": "copy4ai.exe"
+          }
+        }
+      }
+    }
+  }
+}

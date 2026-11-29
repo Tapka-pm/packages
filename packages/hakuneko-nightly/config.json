@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "hakuneko-nightly",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "20200705.1"
+    },
+    "20200705.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/manga-download/hakuneko/releases/download/nightly-20200705.1/hakuneko-desktop_8.3.4_windows-portable_amd64.zip",
+            "sha256": "011a2f4cbc6581499c0a3fe0f4e910232de1576d51ac963c0bf4a2a556f8659a"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "hakuneko": "hakuneko-desktop_8.3.4_windows-portable_amd64/hakuneko.exe"
+          }
+        }
+      }
+    }
+  }
+}

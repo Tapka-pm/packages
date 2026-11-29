@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "procmonx",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.0Beta1"
+    },
+    "2.0Beta1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/zodiacon/ProcMonXv2/releases/download/2.0Beta1/ProcMonX.exe",
+            "sha256": "0d93440fac083196f8523d43e6d196fe1e6483c33765df31094ec457f3636511"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "procmonx": "ProcMonX.exe"
+          }
+        }
+      }
+    }
+  }
+}

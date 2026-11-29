@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "speakeasy",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.813.1"
+    },
+    "1.813.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/speakeasy-api/speakeasy/releases/download/v1.813.1/speakeasy_windows_amd64.zip",
+            "sha256": "24915b36bb14ae53c3096fbff9f1ab34b6054d009d008f6e8922515f2da6f4f0"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "speakeasy": "speakeasy.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/speakeasy-api/speakeasy/releases/download/v1.813.1/speakeasy_windows_arm64.zip",
+            "sha256": "8735afbb3dfd8fd0c2aa9eb5ed42abf4071d500f6a2edd2731f8234811ae00bb"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "speakeasy": "speakeasy.exe"
+          }
+        }
+      }
+    }
+  }
+}

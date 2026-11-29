@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "winbox",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "4.5"
+    },
+    "4.5": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://download.mikrotik.com/routeros/winbox/4.5/WinBox_Windows.zip",
+            "sha256": "c98c23f4d7e9e3c68264a79967e59ede8defc86e4c7af3c7eae05d071ea867fd"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "winbox": "WinBox.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://download.mikrotik.com/routeros/winbox/4.5/WinBox_Windows_arm64.zip",
+            "sha256": "dcb69170ee7db9763640f9a437035814dd71cc51b5df7d11ff3ca512dc0ad7db"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "winbox": "WinBox.exe"
+          }
+        }
+      }
+    }
+  }
+}

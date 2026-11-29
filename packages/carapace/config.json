@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "carapace",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.8.5"
+    },
+    "1.8.5": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/carapace-sh/carapace-bin/releases/download/v1.8.5/carapace-bin_1.8.5_windows_amd64.zip",
+            "sha256": "d8886fddfbd679d0acc9086abc77556649f3170f339bae0b91d3f591af19ec9e"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "carapace": "carapace.exe"
+          }
+        }
+      }
+    }
+  }
+}

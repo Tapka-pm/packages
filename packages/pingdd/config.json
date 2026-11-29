@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "pingdd",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.1.2"
+    },
+    "2.1.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "arm64": {
+          "download": {
+            "url": "https://github.com/darthdemono/PingDD/releases/download/v2.1.2/pingdd-2.1.2-windows-arm64.zip",
+            "sha256": "1ad12e9f7dfd0ae3dc1479059e881c17f0bb29a89e70d39595d4eb50510e8c4a"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "pingdd": "pingdd.exe"
+          }
+        }
+      }
+    }
+  }
+}

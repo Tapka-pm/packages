@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "speedtest-cli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.2.0"
+    },
+    "1.2.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://install.speedtest.net/app/cli/ookla-speedtest-1.2.0-win64.zip",
+            "sha256": "13e3d888b845d301a556419e31f14ab9bff57e3f06089ef2fd3bdc9ba6841efa"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "speedtest": "speedtest.exe"
+          }
+        }
+      }
+    }
+  }
+}

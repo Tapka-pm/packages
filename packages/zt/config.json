@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "zt",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.11.0"
+    },
+    "0.11.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/casablanque-code/cfzt/releases/download/v0.11.0/zt-windows-amd64.exe",
+            "sha256": "46642e4fdf78dcdc326b6a7ce0092e9abfbdbec1654695e294a80fa54836d091"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "zt": "zt-windows-amd64.exe"
+          }
+        }
+      }
+    }
+  }
+}

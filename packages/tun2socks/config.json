@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "tun2socks",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "v2.7.0"
+    },
+    "v2.7.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/xjasonlyu/tun2socks/releases/download/v2.7.0/tun2socks-windows-amd64.zip",
+            "sha256": "c5d46e9452f6c9cc7c15ab9158d6d6a0169ceecd6bca019ce476b49337d2be43"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "tun2socks-windows-amd64": "tun2socks-windows-amd64.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/xjasonlyu/tun2socks/releases/download/v2.7.0/tun2socks-windows-arm64.zip",
+            "sha256": "74497771068da13f42921adfc540f2abb9ac822404582c8cbe34d30e8c0ea1f5"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "tun2socks-windows-arm64": "tun2socks-windows-arm64.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "shiprig",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.29.0"
+    },
+    "1.29.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/rigsmith/rigsmith/releases/download/v1.29.0/shiprig_1.29.0_windows_amd64.zip",
+            "sha256": "d32f0755ebf1ff6446b77ae4dff394fa03a68241b40a64108070e55ecef9f5ac"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "shiprig": "shiprig.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/rigsmith/rigsmith/releases/download/v1.29.0/shiprig_1.29.0_windows_arm64.zip",
+            "sha256": "361e3dc73ef6e8eaa8515cf838adf446462835ca336fdb6b4c6e28cd4ad683cf"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "shiprig": "shiprig.exe"
+          }
+        }
+      }
+    }
+  }
+}

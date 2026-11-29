@@ -1,0 +1,44 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "fastfetch",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.72.0"
+    },
+    "2.72.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-windows-amd64.zip",
+            "sha256": "97f71d460f514acb8405aa861e7a957b8378d79f91ce17adfb1193e32a6b4038"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "fastfetch": "fastfetch.exe",
+            "flashfetch": "flashfetch.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-windows-aarch64.zip",
+            "sha256": "0ea242ab86978c0a8faab0e836160f86c1dee95eecd62596a374aae797815e1d"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "fastfetch": "fastfetch.exe",
+            "flashfetch": "flashfetch.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "cloudflarewarpspeedtest",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.5.15"
+    },
+    "1.5.15": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/peanut996/CloudflareWarpSpeedTest/releases/download/v1.5.15/CloudflareWarpSpeedTest-v1.5.15-windows-amd64.zip",
+            "sha256": "1db8e568e01f29f00fd6ad7cbef389b47b39792ba7078be8cb22abe38f824911"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "cloudflarewarpspeedtest": "CloudflareWarpSpeedTest.exe"
+          }
+        }
+      }
+    }
+  }
+}

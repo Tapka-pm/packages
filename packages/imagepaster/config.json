@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "imagepaster",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.0.0"
+    },
+    "1.0.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/bnxxx/Image-Paster/releases/download/v1.0.0/ClipboardPaster.exe",
+            "sha256": "497b733e397da208dca98abf4cce86318eb19aea2ef0600149880a5bd5c1c43f"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "clipboardpaster": "ClipboardPaster.exe"
+          }
+        }
+      }
+    }
+  }
+}

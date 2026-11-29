@@ -1,0 +1,44 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "nethack",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "5.0.0"
+    },
+    "5.0.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://nethack.org/download/5.0.0/nethack-500-win-x64-4.zip",
+            "sha256": "0c45a45051dddfdbc30ca2f8da7b3e7b4f260f2dea70917eb812aa63912ee058"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "nethackcmd": "NetHack.exe",
+            "nethackw": "NetHackW.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://nethack.org/download/5.0.0/nethack-500-win-arm64-4.zip",
+            "sha256": "e8b4ddb3f23ca2c7fa9c4ae167bc2283478dfe22d6d82b32059bb960dabdcd16"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "nethackcmd": "NetHack.exe",
+            "nethackw": "NetHackW.exe"
+          }
+        }
+      }
+    }
+  }
+}

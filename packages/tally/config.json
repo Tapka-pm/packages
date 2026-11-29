@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "tally",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.45.0"
+    },
+    "0.45.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/wharflab/tally/releases/download/v0.45.0/tally_0.45.0_Windows_x86_64.exe",
+            "sha256": "13a021b51453bdacbe62f895979f4ab05ca26413d4cade95ee63b76b08b91485"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "tally": "tally_0.45.0_Windows_x86_64.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/wharflab/tally/releases/download/v0.45.0/tally_0.45.0_Windows_arm64.exe",
+            "sha256": "b8c5271af90d7b504a7a3a274cde72718e4a30e4570f41a41dc45095fcbdf9f2"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "tally": "tally_0.45.0_Windows_arm64.exe"
+          }
+        }
+      }
+    }
+  }
+}

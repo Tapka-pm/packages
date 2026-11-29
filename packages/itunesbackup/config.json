@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "itunesbackup",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "4.0.1"
+    },
+    "4.0.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/jfarley248/iTunes_Backup_Reader/releases/download/v4.0.1/iTunes_Backup_Reader.exe",
+            "sha256": "8cf12bb8f0a99065deaee5233d736b76dd3d96ca9c70abc045cede416be122b6"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "itunes_backup_reader": "iTunes_Backup_Reader.exe"
+          }
+        }
+      }
+    }
+  }
+}

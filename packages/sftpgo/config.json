@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "sftpgo",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.7.5"
+    },
+    "2.7.5": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/drakkan/sftpgo/releases/download/v2.7.5/sftpgo_v2.7.5_windows_portable.zip",
+            "sha256": "75d803598d2c714e3262847ee87a1ea48e4dcddbbd5690b0ef88adea84478838"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "sftpgo": "sftpgo.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/drakkan/sftpgo/releases/download/v2.7.5/sftpgo_v2.7.5_windows_portable.zip",
+            "sha256": "75d803598d2c714e3262847ee87a1ea48e4dcddbbd5690b0ef88adea84478838"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "sftpgo": "arm64/sftpgo.exe"
+          }
+        }
+      }
+    }
+  }
+}

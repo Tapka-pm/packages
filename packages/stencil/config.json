@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "stencil",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "3.0.0"
+    },
+    "3.0.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://git.rgst.io/rgst-io/stencil/releases/download/v3.0.0/stencil_3.0.0_windows_amd64.zip",
+            "sha256": "91f6d53bad7c71f277f04babb617936dffb2acbae10ee72713bdcdf7ccafd961"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "stencil": "stencil.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://git.rgst.io/rgst-io/stencil/releases/download/v3.0.0/stencil_3.0.0_windows_arm64.zip",
+            "sha256": "9b0a4efedcb3449a061ca68b3b6af204e99f95c782e74e63db43bf8a156120fa"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "stencil": "stencil.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "radarrsanalyst",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.2.2"
+    },
+    "0.2.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/FahrenheitResearch/radar-rs-analyst/releases/download/v0.2.2/radar-rs-analyst-windows-x64.zip",
+            "sha256": "f058db33d4ed408fb7f362d57279443db67a18df66bdfc1605e4a410b01ba062"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "radar-rs-analyst": "radar-rs-analyst.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/FahrenheitResearch/radar-rs-analyst/releases/download/v0.2.2/radar-rs-analyst-windows-arm64.zip",
+            "sha256": "999595e4194d71b861dffb60de7f8d7ca4abfea3c3b093b09d9f285cb89deba5"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "radar-rs-analyst": "radar-rs-analyst.exe"
+          }
+        }
+      }
+    }
+  }
+}

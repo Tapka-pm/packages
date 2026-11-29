@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "aperture",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.3.0"
+    },
+    "0.3.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/stylebending/Aperture/releases/download/v0.3.0/Aperture.exe",
+            "sha256": "093cbfbc411f44013573416e98680563cb5c5626f8176285a6a74b01a9319de2"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "aperture": "Aperture.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "git-credential-oauth",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.18.0"
+    },
+    "0.18.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/hickford/git-credential-oauth/releases/download/v0.18.0/git-credential-oauth_0.18.0_windows_amd64.zip",
+            "sha256": "2f79d374f2da04db358632a552aeb4e21adf10d8ad5f8f9eea62a2ae7fd1ca7a"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "git-credential-oauth": "git-credential-oauth.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/hickford/git-credential-oauth/releases/download/v0.18.0/git-credential-oauth_0.18.0_windows_arm64.zip",
+            "sha256": "3c646829508a44091272124d1b457294276f68be796f32c162adef449f940383"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "git-credential-oauth": "git-credential-oauth.exe"
+          }
+        }
+      }
+    }
+  }
+}

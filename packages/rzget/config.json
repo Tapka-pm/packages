@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "rzget",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.7.3.11"
+    },
+    "1.7.3.11": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/rzander/ruckzuck/releases/download/1.7.3.11/RZGet.exe",
+            "sha256": "e224af31fcfdebdbb1c3cdf5973f6dcd9d7193c505220fb61c84ea6dfa435f26"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "rzget": "RZGet.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/rzander/ruckzuck/releases/download/1.7.3.11/RZGet.exe",
+            "sha256": "e224af31fcfdebdbb1c3cdf5973f6dcd9d7193c505220fb61c84ea6dfa435f26"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "rzget": "RZGet.exe"
+          }
+        }
+      }
+    }
+  }
+}

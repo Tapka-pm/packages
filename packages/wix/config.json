@@ -1,0 +1,28 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "wix",
+  "get_version": "msi.ps1",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "7.0.1"
+    },
+    "7.0.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/wixtoolset/wix/releases/download/v7.0.1/wix-cli-x64.msi",
+            "sha256": "93673c89ab33b1fd3f07ad5e609b7cae694bd716b2914259b61a41c02303b64c"
+          },
+          "install": {
+            "type": "msi",
+            "uninstall": "msi.ps1"
+          },
+          "commands": {}
+        }
+      }
+    }
+  }
+}

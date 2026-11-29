@@ -1,0 +1,48 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "soulstack",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.0-beta.1"
+    },
+    "0.1.0-beta.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/souls-guild/soul-stack/releases/download/v0.1.0-beta.1/soul-stack_0.1.0-beta.1_windows_amd64.zip",
+            "sha256": "2947e7e28d121695e09615963b6d145f36c2c215ec2bd5fcf9da66fc0836d137"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "soulctl": "soulctl.exe",
+            "soul-lint": "soul-lint.exe",
+            "soul-trial": "soul-trial.exe",
+            "soul-legion": "soul-legion.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/souls-guild/soul-stack/releases/download/v0.1.0-beta.1/soul-stack_0.1.0-beta.1_windows_arm64.zip",
+            "sha256": "87c96f3251eb599482fff3095b2bd89c83168936f7caff835809af99ce4e46a0"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "soulctl": "soulctl.exe",
+            "soul-lint": "soul-lint.exe",
+            "soul-trial": "soul-trial.exe",
+            "soul-legion": "soul-legion.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "wenget",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "4.2.1"
+    },
+    "4.2.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/superyngo/wenget/releases/download/v4.2.1/wenget-windows-x86_64.exe",
+            "sha256": "1352504470d1686d5a28411a34c5b061ae8c94853658a18a1a5703dca031f6c8"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "wenget": "wenget-windows-x86_64.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/superyngo/wenget/releases/download/v4.2.1/wenget-windows-aarch64.exe",
+            "sha256": "89193e728a85ec15ed5a30ec0b0ed9c5f555d1d699b827d1c2c2a9a10d336fa5"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "wenget": "wenget-windows-aarch64.exe"
+          }
+        }
+      }
+    }
+  }
+}

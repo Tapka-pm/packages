@@ -1,0 +1,30 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "notepad4-avx2",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "26.10r6392"
+    },
+    "26.10r6392": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/zufuliu/notepad4/releases/download/v26.10r6392/Notepad4_HD_i18n_AVX2_v26.10r6392.zip",
+            "sha256": "80316b65ce9b6a0f460799be93e6c2d9426e2da3d001e80a68310631669f7030"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "notepad4": "Notepad4.exe",
+            "matepath": "matepath.exe"
+          }
+        }
+      }
+    }
+  }
+}

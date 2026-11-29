@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "deja-vu",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.25.2"
+    },
+    "0.25.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/vshulcz/deja-vu/releases/download/v0.25.2/deja-vu_0.25.2_windows_amd64.zip",
+            "sha256": "05e0092e9867d3108b0d7fc1b8333d83ca251a6af292008e167fe8d4ea510943"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "deja": "deja.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/vshulcz/deja-vu/releases/download/v0.25.2/deja-vu_0.25.2_windows_arm64.zip",
+            "sha256": "b839cc8eb0830ccfa745dd42c245756c40261a7fcf3a74a4174f2d3d9408441a"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "deja": "deja.exe"
+          }
+        }
+      }
+    }
+  }
+}

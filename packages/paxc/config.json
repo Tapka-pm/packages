@@ -1,0 +1,30 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "paxc",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "4.0.2"
+    },
+    "4.0.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/excelano/paxc/releases/download/v4.0.2/paxc-x86_64-pc-windows-msvc.zip",
+            "sha256": "922c8cfe617fc82095ef0c78db6467c07cda89e71e30f8488ae72e9097dd3757"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "paxc": "paxc.exe",
+            "paxr": "paxr.exe"
+          }
+        }
+      }
+    }
+  }
+}

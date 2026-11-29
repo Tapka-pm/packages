@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "devskim-cli-librarypackage",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.0.59"
+    },
+    "1.0.59": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/microsoft/DevSkim/releases/download/v1.0.59/DevSkim_CLI_win_1.0.59.zip",
+            "sha256": "746ebbc8fc5330e9671cb8bccd50fe8d6c89852127ce334f1c0d8b3092bc9f32"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "devskim": "DevSkim_CLI_win_1.0.59/devskim.exe"
+          }
+        }
+      }
+    }
+  }
+}

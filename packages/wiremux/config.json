@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "wiremux",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.11.16"
+    },
+    "0.11.16": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/wiremuxhq/wiremux/releases/download/v0.11.16/wiremux-x86_64-pc-windows-msvc.zip",
+            "sha256": "f81d54558cfa4e5510d0a7d16007bde8a20166d4152f22de239e58abdabe246f"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "wiremux": "wiremux.exe"
+          }
+        }
+      }
+    }
+  }
+}

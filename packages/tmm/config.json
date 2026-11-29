@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "tmm",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "3.14.1.7"
+    },
+    "3.14.1.7": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Chill-Astro/Trust-My-Msix/releases/download/v3.14.1.7/tmm.exe",
+            "sha256": "705ee2394f68e0241c0077e9f6bfb43e2250ca31758f3d03535984085b73234a"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "tmm": "tmm.exe"
+          }
+        }
+      }
+    }
+  }
+}

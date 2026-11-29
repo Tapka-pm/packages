@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "psfserver",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.5.0"
+    },
+    "1.5.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Krishna-Noutiyal/psf-server/releases/download/v1.5.0/psfserver.zip",
+            "sha256": "b32952194f2c9c0985f721ca7404c8ff91d7a40e016234d4141f212c1ae84be8"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "psfserver": "psfserver/psfserver.exe"
+          }
+        }
+      }
+    }
+  }
+}

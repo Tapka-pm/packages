@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "thv",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.70.1"
+    },
+    "0.70.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/stacklok/toolhive/releases/download/v0.70.1/toolhive_0.70.1_windows_amd64.zip",
+            "sha256": "77bbfe87382b71ebe8617fcba139b45b6b4be1b4923b239d7a5dc0c8d3ce1da3"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "thv": "thv.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/stacklok/toolhive/releases/download/v0.70.1/toolhive_0.70.1_windows_arm64.zip",
+            "sha256": "47908345b1f67f6f78fec42410d99eeb4e1810db6e3f6c85771316f23a4b00f1"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "thv": "thv.exe"
+          }
+        }
+      }
+    }
+  }
+}

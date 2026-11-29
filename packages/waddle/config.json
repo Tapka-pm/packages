@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "waddle",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.6.0"
+    },
+    "0.6.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/excelano/waddle/releases/download/v0.6.0/waddle-x86_64-pc-windows-msvc.zip",
+            "sha256": "76dac1ba760ad6cdbf5433c8478b652fe9f19dd228b02fa04d995477f2b79903"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "waddle": "waddle.exe"
+          }
+        }
+      }
+    }
+  }
+}

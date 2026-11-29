@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "collabfs",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.1.0"
+    },
+    "1.1.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/kashish-naresh/collabfs/releases/download/v1.1.0/collabfs-win.exe",
+            "sha256": "1d22ea2664d42aaa39de5b658b6856d739b410906f642c2be1c1a1c74541261e"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "collab": "collabfs-win.exe"
+          }
+        }
+      }
+    }
+  }
+}

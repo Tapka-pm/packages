@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "grype",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.122.1"
+    },
+    "0.122.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/anchore/grype/releases/download/v0.122.1/grype_0.122.1_windows_amd64.zip",
+            "sha256": "24e19d6378782d2da343b80c632e342bcdd3bd1bf44e415a0ff81cf85ce1043a"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "grype": "grype.exe"
+          }
+        }
+      }
+    }
+  }
+}

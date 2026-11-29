@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "wingodarktray",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.3.1"
+    },
+    "2.3.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/5mdt/WinGoDarkTray/releases/download/v2.3.1/WinGoDarkTray-x64.exe",
+            "sha256": "4b008d10e9cae1aa86a57453398e6ec3f8a3d1c1004ac3a4c434f7754dc16097"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "wingodarktray": "WinGoDarkTray-x64.exe"
+          }
+        }
+      }
+    }
+  }
+}

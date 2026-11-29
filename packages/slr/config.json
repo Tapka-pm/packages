@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "slr",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.53.1"
+    },
+    "0.53.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/sikalabs/slr/releases/download/v0.53.1/slr.exe",
+            "sha256": "c8740aeda91159493661bf5362e16fd5344b184148c20e669a126988843e5755"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "slr": "slr.exe"
+          }
+        }
+      }
+    }
+  }
+}

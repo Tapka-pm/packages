@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "uloop",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "3.18.2"
+    },
+    "3.18.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/hatayama/unity-cli-loop/releases/download/dispatcher-v3.18.2/uloop-dispatcher-windows-amd64.zip",
+            "sha256": "b202a5fb54d77f1aee9c83b6b72d3dd3a6d96c361a3c93e9b25864e563ddeced"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "uloop": "uloop.exe"
+          }
+        }
+      }
+    }
+  }
+}

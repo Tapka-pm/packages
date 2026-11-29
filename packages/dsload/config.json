@@ -1,0 +1,37 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "dsload",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.32.7"
+    },
+    "0.32.7": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/aserto-dev/ds-load/releases/download/v0.32.7/ds-load_0.32.7_windows_x86_64.zip",
+            "sha256": "22a9e84897b532359cc8ec508bd247d9f85bf0926c96ae384832b4f363a0a61f"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "ds-load-auth0": "ds-load-auth0.exe",
+            "ds-load-azuread": "ds-load-azuread.exe",
+            "ds-load-cognito": "ds-load-cognito.exe",
+            "ds-load-fusionauth": "ds-load-fusionauth.exe",
+            "ds-load-google": "ds-load-google.exe",
+            "ds-load-ldap": "ds-load-ldap.exe",
+            "ds-load-okta": "ds-load-okta.exe",
+            "ds-load-openapi": "ds-load-openapi.exe",
+            "ds-load": "ds-load.exe"
+          }
+        }
+      }
+    }
+  }
+}

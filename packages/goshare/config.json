@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "goshare",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.3.1"
+    },
+    "0.3.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Orwell-coder/goshare/releases/download/v0.3.1/goshare.exe",
+            "sha256": "11887ef986eed290d6b728af96b075840d6db6ab623a6221110593e08c950493"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "goshare": "goshare.exe"
+          }
+        }
+      }
+    }
+  }
+}

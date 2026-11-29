@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "herdrcore",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.22"
+    },
+    "0.1.22": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://releases.herdr.dev/core/0.1.22/herdr-core-windows-x86_64.zip",
+            "sha256": "37cae9d6c522e205efcdb55a42d354285f41b8cbb4c6e60fb505b73b151966c9"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "hc": "herdr-core.exe"
+          }
+        }
+      }
+    }
+  }
+}

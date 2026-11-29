@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "symcryptunittest",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "103.13.0"
+    },
+    "103.13.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/microsoft/SymCrypt/releases/download/v103.13.0/symcrypt-windows-amd64-release-103.13.0-286762b7.zip",
+            "sha256": "90ea7631331d23a43e0abc7f7af89b44bda67cfa183a70a8b76d988d9d3036b8"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "symcryptunittest": "test/symcryptunittest.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/microsoft/SymCrypt/releases/download/v103.13.0/symcrypt-windows-arm64-release-103.13.0-286762b7.zip",
+            "sha256": "57e0f769c9d9effdba98010997e470de90914eb81e1a99881e0fc7f61d31f5c0"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "symcryptunittest": "test/symcryptunittest.exe"
+          }
+        }
+      }
+    }
+  }
+}

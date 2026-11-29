@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "nfpm",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.49.0"
+    },
+    "2.49.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/goreleaser/nfpm/releases/download/v2.49.0/nfpm_2.49.0_Windows_x86_64.zip",
+            "sha256": "e410472f50b580c05087acc9a8e62bbe617a9e17226aff274f207c3b1bd31c5f"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "nfpm": "nfpm.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/goreleaser/nfpm/releases/download/v2.49.0/nfpm_2.49.0_Windows_arm64.zip",
+            "sha256": "f4966da7364ed5ca4c0e5ba445e80c0443e1e2d3cfd787ecc77ef8adca13a78e"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "nfpm": "nfpm.exe"
+          }
+        }
+      }
+    }
+  }
+}

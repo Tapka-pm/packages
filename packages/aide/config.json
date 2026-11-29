@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "aide",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.9.0"
+    },
+    "0.9.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/accreation/aide/releases/download/v0.9.0/aide-windows-amd64.exe.zip",
+            "sha256": "11153ba9f9453449d7e9635db866cc57f2068be9a7539cd9d3306b6e3f4e8093"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "aide": "aide-windows-amd64.exe"
+          }
+        }
+      }
+    }
+  }
+}

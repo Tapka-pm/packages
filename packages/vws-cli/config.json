@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "vws-cli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2026.10.09"
+    },
+    "2026.10.09": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/VWS-Python/vws-cli/releases/download/2026.10.09/vws-windows.exe",
+            "sha256": "809d7e46076fb71cc009669168d62cbd3ad730ff29300d3aa36b3a3330f92daa"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "vws": "vws-windows.exe"
+          }
+        }
+      }
+    }
+  }
+}

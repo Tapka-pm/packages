@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "kontext",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.0.0"
+    },
+    "2.0.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/orbatschow/kontext/releases/download/v2.0.0/kontext_Windows_x86_64.zip",
+            "sha256": "7c84e9627b0a79db7224dd1dc763ad0c3370dc390294123125ce1f4c03cafd90"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "kontext": "kontext.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/orbatschow/kontext/releases/download/v2.0.0/kontext_Windows_arm64.zip",
+            "sha256": "85992714a452868f0ed23d04426b9f0504a431e5802acb5668df8143a787955a"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "kontext": "kontext.exe"
+          }
+        }
+      }
+    }
+  }
+}

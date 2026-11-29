@@ -1,0 +1,31 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "ghsync",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.2"
+    },
+    "0.1.2": {
+      "type": "package",
+      "dependencies": [
+        "git"
+      ],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/samykabu/ghsync/releases/download/v0.1.2/ghsync_0.1.2_windows_amd64.zip",
+            "sha256": "139e3d1a4b921885c402ca19bbb3517fa071879a9a41e377b0fefed1aa91a9db"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "ghsync": "ghsync.exe"
+          }
+        }
+      }
+    }
+  }
+}

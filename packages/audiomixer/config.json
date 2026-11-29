@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "audiomixer",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.0.0"
+    },
+    "1.0.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/MM120-i/Adaptive-Game-Audio-Mixer/releases/download/v.1.0.0/AudioMixer-Release.zip",
+            "sha256": "13c6c3b59ff8373f95f727ef6607ebfe7f9081cd1988b35d7f677f86a887a915"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "audiomixer": "AudioMixer.exe"
+          }
+        }
+      }
+    }
+  }
+}

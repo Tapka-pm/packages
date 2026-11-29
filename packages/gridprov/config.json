@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "gridprov",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.3.5"
+    },
+    "0.3.5": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/The-AI-Grid/grid-cli/releases/download/v0.3.5/gridprov_0.3.5_windows_amd64.zip",
+            "sha256": "d24d9a67375aa93378607c3300cd430ca60a23bf3a2ec468c23e7b0ddb940b2e"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "gridprov": "gridprov.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/The-AI-Grid/grid-cli/releases/download/v0.3.5/gridprov_0.3.5_windows_arm64.zip",
+            "sha256": "9ee4c4bf8c982f2bc0cd30c0c6409a1052a65fbd4accb4bc8ce55f41d34c723b"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "gridprov": "gridprov.exe"
+          }
+        }
+      }
+    }
+  }
+}

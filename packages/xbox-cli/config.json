@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "xbox-cli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.5.1"
+    },
+    "0.5.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/xbox/cli/releases/download/v0.5.1/xbox-win-x64.zip",
+            "sha256": "e534eafb997bf87c0416427522993a0abbd395ecfc15a518ea2995e9e0456b43"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "xbox": "xbox.exe"
+          }
+        }
+      }
+    }
+  }
+}

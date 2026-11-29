@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "bonjou",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.2.0"
+    },
+    "1.2.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/hamzaabdulwahab/bonjou-cli/releases/download/v1.2.0/bonjou.exe",
+            "sha256": "1891c8063916432cc8fb79901d086ab7e94931cbe9d356a2113f2323bb5221ff"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "bonjou": "bonjou.exe"
+          }
+        }
+      }
+    }
+  }
+}

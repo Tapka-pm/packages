@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "openmv-mcp",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.5.1"
+    },
+    "2.5.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/SingTown/openmv-mcp/releases/download/v2.5.1/openmv_mcp_server-2.5.1-windows-x86_64.exe",
+            "sha256": "449050df0f2ad55ea46e32f91974b422ba170dc570bd63966c13ba0f1f00cdde"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "openmv_mcp_server": "openmv_mcp_server-2.5.1-windows-x86_64.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/SingTown/openmv-mcp/releases/download/v2.5.1/openmv_mcp_server-2.5.1-windows-arm64.exe",
+            "sha256": "91b4e8ecd30c065876ecd2f565737f91a14ca145d3939dcd9335c127185b3b1f"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "openmv_mcp_server": "openmv_mcp_server-2.5.1-windows-arm64.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "smartversion",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "4.00"
+    },
+    "4.00": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://www.smartversion.com/smartvs400_x64.zip",
+            "sha256": "57a08915a4d38f0fba2e96ec820ec8a4acdbde1899623fd886f74e168ec044eb"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "smv": "smv.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://www.smartversion.com/smartvs400_arm64.zip",
+            "sha256": "3fd4b10c9e3a823992adca1367a32e53c7b0aebc36e737c43b42ffc272c226d6"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "smv": "smv.exe"
+          }
+        }
+      }
+    }
+  }
+}

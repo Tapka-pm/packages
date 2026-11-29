@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "devpit",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.5.4"
+    },
+    "0.5.4": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/zubairbinshaukat/devpit/releases/download/v0.5.4/devpit_0.5.4_windows_amd64.zip",
+            "sha256": "290ec981fc1dc8db692cb3a88fd75e9cf56136beb80bb802322b312a88ed83d5"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "devpit": "devpit.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/zubairbinshaukat/devpit/releases/download/v0.5.4/devpit_0.5.4_windows_arm64.zip",
+            "sha256": "ab6610660e7df9cee1c5d2eae4dbca7eaa312abf9dbdd4455216dfd105285843"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "devpit": "devpit.exe"
+          }
+        }
+      }
+    }
+  }
+}

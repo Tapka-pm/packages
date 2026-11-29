@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "mcontroltray",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.1.1"
+    },
+    "1.1.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Flakroup/MControlTray/releases/download/v1.1.1/MControlTray-win-x64.exe",
+            "sha256": "1ed7009bef167e1c5a46ba67660e6577672076d081879ea33acb4af8e527f02e"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "mcontroltray": "MControlTray-win-x64.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "aaaaxy",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.8.34"
+    },
+    "1.8.34": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/divVerent/aaaaxy/releases/download/v1.8.34/aaaaxy-windows-amd64-v1.8.34.zip",
+            "sha256": "1184db5a0962b40110cbe9a6dc7887166ca2022ecacd96b425a3c36e5197486b"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "aaaaxy-windows-amd64": "aaaaxy-windows-amd64.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "cli-v7",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "7.7.11"
+    },
+    "7.7.11": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://s3-us-west-1.amazonaws.com/v7-cf-cli-releases/releases/v7.7.11/cf7-cli_7.7.11_winx64.zip",
+            "sha256": "b878027deb61144ce51846bcb25e94f377038795cea73487545b980c384a34ec"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "cf": "cf.exe",
+            "cf7": "cf7.exe"
+          }
+        }
+      }
+    }
+  }
+}

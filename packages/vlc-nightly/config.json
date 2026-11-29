@@ -1,0 +1,46 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "vlc-nightly",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "4.0.0"
+    },
+    "4.0.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://artifacts.videolan.org/vlc/nightly-win64-llvm/20261127-0436/vlc-4.0.0-dev-win64-562a3049.zip",
+            "sha256": "a05237274a2431c7a79c909d92a7481b09d718b0faeb2cd7c94da41d576d9b80"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "vlc": "vlc-4.0.0-dev/vlc.exe",
+            "vlc-cache-gen": "vlc-4.0.0-dev/vlc-cache-gen.exe",
+            "vlc-preparser": "vlc-4.0.0-dev/vlc-preparser.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://artifacts.videolan.org/vlc/nightly-win64-arm-llvm/20261127-0435/vlc-4.0.0-dev-winarm64-562a3049.zip",
+            "sha256": "e746d04867ecc9aa1dcea5744234355dd7465336c633d36efb4517fc77811e0d"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "vlc": "vlc-4.0.0-dev/vlc.exe",
+            "vlc-cache-gen": "vlc-4.0.0-dev/vlc-cache-gen.exe",
+            "vlc-preparser": "vlc-4.0.0-dev/vlc-preparser.exe"
+          }
+        }
+      }
+    }
+  }
+}

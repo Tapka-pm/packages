@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "chawyehsu-nano",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "9.3"
+    },
+    "9.3": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/chawyehsu/nano-for-windows/releases/download/v9.3/nano-9.3-win-64.zip",
+            "sha256": "33b60092321c6f3c3fdb9b8c39cd4b3c2e89f45785f4598ffb05a7a2068c771e"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "nano": "bin/nano.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/chawyehsu/nano-for-windows/releases/download/v9.3/nano-9.3-win-arm64.zip",
+            "sha256": "7a7f1f7081438d82b8360f4231792eb87c64e787a37652bc0bba2b3bb8078377"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "nano": "bin/nano.exe"
+          }
+        }
+      }
+    }
+  }
+}

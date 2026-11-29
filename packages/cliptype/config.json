@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "cliptype",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.0.0"
+    },
+    "2.0.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/ahmedthebest31/ClipType/releases/download/v2.0.0/ClipType-Windows-x64.exe",
+            "sha256": "d2c1bad8f4a796b8af2a1e8be2f10ecd4048c835f848cf803cd228fff4a7320c"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "cliptype": "ClipType-Windows-x64.exe"
+          }
+        }
+      }
+    }
+  }
+}

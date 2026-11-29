@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "jsshell",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "161.0"
+    },
+    "161.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://archive.mozilla.org/pub/firefox/releases/161.0/jsshell/jsshell-win64.zip",
+            "sha256": "e7247f7d8660a5dd5efdfda9660dca8ea4b9f002b09bc6ddd25898a6aa11360f"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "js": "js.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://archive.mozilla.org/pub/firefox/releases/161.0/jsshell/jsshell-win64-aarch64.zip",
+            "sha256": "2848b4796e970148b6d53e65484859ea5e101956cb6f6924baec82fd504e30d1"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "js": "js.exe"
+          }
+        }
+      }
+    }
+  }
+}

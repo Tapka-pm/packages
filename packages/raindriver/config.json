@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "raindriver",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.1.0"
+    },
+    "2.1.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://raincleaner.eu/download/driver/RainDriver-2.1.0-win10-11-x64.exe",
+            "sha256": "91bfde559a5b69b14122f7be9a3d6db80b8b6e134b2d59e24d6ab6c763c7a0dc"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "raindriver": "RainDriver-2.1.0-win10-11-x64.exe"
+          }
+        }
+      }
+    }
+  }
+}

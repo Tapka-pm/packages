@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "slickcmd",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.3.0"
+    },
+    "2.3.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/johnlng/slickcmd/releases/download/v2.3.0/slickcmd-2.3.0-x86_64-pc-windows-msvc.zip",
+            "sha256": "38c79a6147a47f0f335d7a6b4da50208d1e122021f5c37659c95d97a4c6a8c25"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "slickcmd": "slickcmd.exe"
+          }
+        }
+      }
+    }
+  }
+}

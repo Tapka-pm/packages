@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "ore2ca",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.4"
+    },
+    "1.4": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/mar1mo-41414/ore2ca/releases/download/v1.4/ore2ca_v1.4_windows_amd64.zip",
+            "sha256": "20595a3939d5ceedec3d4caff8801e1818d2b1b5114d197a9af5a49f54125e50"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "ore2ca": "ore2ca.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/mar1mo-41414/ore2ca/releases/download/v1.4/ore2ca_v1.4_windows_arm64.zip",
+            "sha256": "303c0980e69a2f98f78f98c409a5e08151aaa7fe1fa1d432af5ce60fd7c95a18"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "ore2ca": "ore2ca.exe"
+          }
+        }
+      }
+    }
+  }
+}

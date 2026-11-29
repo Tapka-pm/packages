@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "buildkite-agent",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "4.13.0"
+    },
+    "4.13.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/buildkite/agent/releases/download/v4.13.0/buildkite-agent-windows-amd64-4.13.0.zip",
+            "sha256": "d0d7e5d986576f94008d6ad32d13095afd280e956dbccdb86156ec3164789f79"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "buildkite-agent": "buildkite-agent.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/buildkite/agent/releases/download/v4.13.0/buildkite-agent-windows-arm64-4.13.0.zip",
+            "sha256": "8376ecf026833d0fef0fac546d80813823c68a29a08591f5cd9076d37eb72ecf"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "buildkite-agent": "buildkite-agent.exe"
+          }
+        }
+      }
+    }
+  }
+}

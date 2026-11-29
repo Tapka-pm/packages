@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "clauderig",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.29.0"
+    },
+    "1.29.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/rigsmith/rigsmith/releases/download/v1.29.0/clauderig_1.29.0_windows_amd64.zip",
+            "sha256": "dcb6a7b2fdb3adbfc1aecf1473b1c19c0843e94c224eae55826515e60b24b59d"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "clauderig": "clauderig.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/rigsmith/rigsmith/releases/download/v1.29.0/clauderig_1.29.0_windows_arm64.zip",
+            "sha256": "cbde0e57e87cb4408a886c36b20e2bacc836d040b8cf19becc46d86771222f4f"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "clauderig": "clauderig.exe"
+          }
+        }
+      }
+    }
+  }
+}

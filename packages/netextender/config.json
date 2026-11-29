@@ -1,0 +1,39 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "netextender",
+  "get_version": "msi.ps1",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "10.3.6"
+    },
+    "10.3.6": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://software.sonicwall.com/NetExtender/NetExtender-x64-10.3.6.msi",
+            "sha256": "d6809ef5a5af5cbb47bf469e9199e54666eecce5c44d5b5d58e2f8d6128ac7df"
+          },
+          "install": {
+            "type": "msi",
+            "uninstall": "msi.ps1"
+          },
+          "commands": {}
+        },
+        "arm64": {
+          "download": {
+            "url": "https://software.sonicwall.com/NetExtender/NetExtender-arm64-10.3.6.msi",
+            "sha256": "e98f2b86950c83e4d097b177dc2d3621cdb5b263067da2b32a30933c6754bacf"
+          },
+          "install": {
+            "type": "msi",
+            "uninstall": "msi.ps1"
+          },
+          "commands": {}
+        }
+      }
+    }
+  }
+}

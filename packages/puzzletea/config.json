@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "puzzletea",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.0.1"
+    },
+    "2.0.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/FelineStateMachine/puzzletea/releases/download/v2.0.1/puzzletea_2.0.1_windows_amd64.zip",
+            "sha256": "d5fabd75b3ff2c3c42d0a6908f4d8aebe554f03f8cc9434d3edc29baafc5b90b"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "puzzletea": "puzzletea.exe"
+          }
+        }
+      }
+    }
+  }
+}

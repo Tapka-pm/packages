@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "dotenvx",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.38.2"
+    },
+    "2.38.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/dotenvx/dotenvx/releases/download/v2.38.2/dotenvx-2.38.2-windows-x86_64.zip",
+            "sha256": "099193faddf138dc3fe1425a096efed1436ff08b72b1bec5747b0701440b5cb8"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "dotenvx": "dotenvx.exe"
+          }
+        }
+      }
+    }
+  }
+}

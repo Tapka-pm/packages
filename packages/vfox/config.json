@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "vfox",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.1.0"
+    },
+    "1.1.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/version-fox/vfox/releases/download/v1.1.0/vfox_1.1.0_windows_x86_64.zip",
+            "sha256": "1bbec8fffddbb62de0d93030c3f6203c69680662bc65257ca4a5e611cb607d0a"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "vfox": "vfox_1.1.0_windows_x86_64/vfox.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/version-fox/vfox/releases/download/v1.1.0/vfox_1.1.0_windows_aarch64.zip",
+            "sha256": "67bf5c8b3bde5c1b3fc06dcaa460db9bb1dc9fc587b467d1dc96205377767465"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "vfox": "vfox_1.1.0_windows_aarch64/vfox.exe"
+          }
+        }
+      }
+    }
+  }
+}

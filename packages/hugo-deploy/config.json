@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "hugo-deploy",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.170.1"
+    },
+    "0.170.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/gohugoio/hugo/releases/download/v0.170.1/hugo_withdeploy_0.170.1_windows-amd64.zip",
+            "sha256": "3b8c867577e95357ca5e737a246ab32eef721acc843f27933c93569295e4842f"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "hugo": "hugo.exe"
+          }
+        }
+      }
+    }
+  }
+}

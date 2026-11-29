@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "iis-servicemonitor",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.0.1.10"
+    },
+    "2.0.1.10": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/microsoft/IIS.ServiceMonitor/releases/download/v2.0.1.10/ServiceMonitor.exe",
+            "sha256": "e9ad64617f3250c70904e7bf8e68d9105c9178ee469b71b313b533bca527a227"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "iisservicemonitor": "ServiceMonitor.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "winspy",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.10.0"
+    },
+    "1.10.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/strobejb/winspy/releases/download/v1.10.0/WinSpy_x64.exe",
+            "sha256": "404f26ffadb9c1f7e6c5ead9fd4f732d20e84981b4277f3ff7f048c449a27df7"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "winspy": "WinSpy_x64.exe"
+          }
+        }
+      }
+    }
+  }
+}

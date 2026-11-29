@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "restic-server",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.14.0"
+    },
+    "0.14.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/restic/rest-server/releases/download/v0.14.0/rest-server_0.14.0_windows_amd64.zip",
+            "sha256": "98e31e33816861722e0f04c7f56811a3ff2f37e006def217ad6eda8e438c9d82"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "rest-server": "rest-server_0.14.0_windows_amd64/rest-server.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/restic/rest-server/releases/download/v0.14.0/rest-server_0.14.0_windows_arm64.zip",
+            "sha256": "b870395b8b51feca23d187cca5993aaf9e4998442e6ab78cce78ee72fc619969"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "rest-server": "rest-server_0.14.0_windows_arm64/rest-server.exe"
+          }
+        }
+      }
+    }
+  }
+}

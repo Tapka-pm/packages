@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "rusty-rain",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.5.0"
+    },
+    "0.5.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/cowboy8625/rusty-rain/releases/download/v0.5.0/x86_64-pc-windows-gnu-rusty-rain-v0.5.0.exe",
+            "sha256": "3fc6f71feef202c661094b94c508ef8932fdc1a69249a553dbbf1ef7b44caf19"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "rusty-rain": "x86_64-pc-windows-gnu-rusty-rain-v0.5.0.exe"
+          }
+        }
+      }
+    }
+  }
+}

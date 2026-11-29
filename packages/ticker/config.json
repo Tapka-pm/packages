@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "ticker",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "5.3.0"
+    },
+    "5.3.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/achannarasappa/ticker/releases/download/v5.3.0/ticker-5.3.0-windows-amd64.zip",
+            "sha256": "c661900c72a2d8a0c1cbba218afef7e047aa8b829d31f5c0bb1667a86436cc76"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "ticker": "ticker.exe"
+          }
+        }
+      }
+    }
+  }
+}

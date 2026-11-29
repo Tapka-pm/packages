@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "transcribeoffline",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.2.8"
+    },
+    "0.2.8": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/KristjanHS/transcribe-offline/releases/download/v0.2.8/transcribe-offline-v0.2.8.zip",
+            "sha256": "72c3e7a3ca66d7ee17b8e83f7345adce18825cf6f589fe9c408a9f55b27c7596"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "transcribe-offline-setup": "transcribe-offline-v0.2.8/Transcribe-Setup.exe"
+          }
+        }
+      }
+    }
+  }
+}

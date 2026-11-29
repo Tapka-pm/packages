@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "hugo",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.170.1"
+    },
+    "0.170.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/gohugoio/hugo/releases/download/v0.170.1/hugo_0.170.1_windows-amd64.zip",
+            "sha256": "e4a8bec642b5d18f451452fafb318bbb6b7f09e5208f3dca76a204c888c9e072"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "hugo": "hugo.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/gohugoio/hugo/releases/download/v0.170.1/hugo_0.170.1_windows-arm64.zip",
+            "sha256": "5d19b657ec60144f75cd326d9e82a0e55fcd72e8e4ed178562ddd5856b6e1757"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "hugo": "hugo.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "zoterocitationpicker",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.9.2"
+    },
+    "0.9.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/boan-anbo/Zotero-Citation-Picker-for-Windows/raw/0d266ddc6407620192d8126613b2ba4e167b4824/ZoteroWindowsPicker_v.0.9.2.exe",
+            "sha256": "cd511ea2f1def51c8c9f4600f8105bf6cd0face72fd681527af01f389f465668"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "zoterowindowspicker_v.0.9.2": "ZoteroWindowsPicker_v.0.9.2.exe"
+          }
+        }
+      }
+    }
+  }
+}

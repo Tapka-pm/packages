@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "diskspacemonitor",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.1.0"
+    },
+    "1.1.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/ExitStatus/DiskSpaceMonitor/releases/download/v1.1.0/DiskSpaceMonitor-1.1.0-win-x64-selfcontained.exe",
+            "sha256": "01f4352852bba3c3026d15a1f34b98f09bd737dbea1bc0abc3fd784e60242ea5"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "diskspacemonitor": "DiskSpaceMonitor-1.1.0-win-x64-selfcontained.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/ExitStatus/DiskSpaceMonitor/releases/download/v1.1.0/DiskSpaceMonitor-1.1.0-win-arm64-selfcontained.exe",
+            "sha256": "cfe3dfb75abd3b29503df744d5a76c0dd5d84bf8e94c08282681d9eb6f4d5c76"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "diskspacemonitor": "DiskSpaceMonitor-1.1.0-win-arm64-selfcontained.exe"
+          }
+        }
+      }
+    }
+  }
+}

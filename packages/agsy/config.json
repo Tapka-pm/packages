@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "agsy",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.2.1"
+    },
+    "0.2.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/IngSquared99/agent-sync/releases/download/v0.2.1/agsy_windows_x64.zip",
+            "sha256": "14baa325d8a95765573473fbd95ec5732ae851be71d8498cf2ce84b46c9c32f2"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "agsy": "agsy.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/IngSquared99/agent-sync/releases/download/v0.2.1/agsy_windows_arm64.zip",
+            "sha256": "de19b313e680c082ddb7cc3bc62ce4e7df6b1f8f4ff0c3aa7ff80f340b2f3801"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "agsy": "agsy.exe"
+          }
+        }
+      }
+    }
+  }
+}

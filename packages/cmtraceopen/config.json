@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "cmtraceopen",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.6.3"
+    },
+    "1.6.3": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/adamgell/cmtraceopen/releases/download/v1.6.3/CMTrace-Open_1.6.3_x64.exe",
+            "sha256": "81f2241046ca65419ba11fd96d428304d559470f4d7e4beb923ef2bab759a100"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "cmtrace-open_1.6.3_x64": "CMTrace-Open_1.6.3_x64.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/adamgell/cmtraceopen/releases/download/v1.6.3/CMTrace-Open_1.6.3_arm64.exe",
+            "sha256": "d4278c22c84c12f288d1e61a5621c7dfee2008530bd824ad8d08a2165c74c11f"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "cmtrace-open_1.6.3_arm64": "CMTrace-Open_1.6.3_arm64.exe"
+          }
+        }
+      }
+    }
+  }
+}

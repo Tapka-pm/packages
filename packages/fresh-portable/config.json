@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "fresh-portable",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "26.11.0"
+    },
+    "26.11.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/S42yt/FreSH/releases/download/v26.11.0/FreSH.exe",
+            "sha256": "6db753204f7ed3b7051eb80a76aa490233789c158be7d1e4729ff5b4fb0219ab"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "fresh": "FreSH.exe"
+          }
+        }
+      }
+    }
+  }
+}

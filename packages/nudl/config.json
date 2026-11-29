@@ -1,0 +1,30 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "nudl",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.2.0"
+    },
+    "0.2.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Coreho/nudl/releases/download/v0.2.0/nudl-0.2.0-win64.zip",
+            "sha256": "bc6242763694b882279a330c9e6a37f25f4f21646990ee957f1daa72fdf37316"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "nudl": "nudl.exe",
+            "nudlw": "nudlw.exe"
+          }
+        }
+      }
+    }
+  }
+}

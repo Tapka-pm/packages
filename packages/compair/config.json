@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "compair",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.6.4"
+    },
+    "0.6.4": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/RocketResearch-Inc/compair-cli/releases/download/v0.6.4/compair_0.6.4_windows_amd64.zip",
+            "sha256": "e4fde8a43fd01fc221fa3b7af7e4e8faae1ed2c4526dd958422921f87c7fe719"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "compair": "compair.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/RocketResearch-Inc/compair-cli/releases/download/v0.6.4/compair_0.6.4_windows_arm64.zip",
+            "sha256": "6eda940c6613b0c6ba82e36f5bd53e871a188993bba56ebe2dc73a36c22fd97b"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "compair": "compair.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "circleci-config-merge",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.1.6"
+    },
+    "1.1.6": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/suzuki-shunsuke/circleci-config-merge/releases/download/v1.1.6/circleci-config-merge_1.1.6_windows_amd64.zip",
+            "sha256": "14e2bd8fcfd72dc5c990a51a76ba0d03e97f8d3301ed6f0017961b25b75cdb99"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "circleci-config-merge": "circleci-config-merge.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/suzuki-shunsuke/circleci-config-merge/releases/download/v1.1.6/circleci-config-merge_1.1.6_windows_arm64.zip",
+            "sha256": "f29886c2e65027efe3fc648cacb9adf3b2fc9665e86737271bd0d78a754b461c"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "circleci-config-merge": "circleci-config-merge.exe"
+          }
+        }
+      }
+    }
+  }
+}

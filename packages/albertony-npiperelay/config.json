@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "albertony-npiperelay",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.12.3"
+    },
+    "1.12.3": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/albertony/npiperelay/releases/download/v1.12.3/npiperelay_windows_amd64.zip",
+            "sha256": "e862f1a698b52983cf7fe930d7877c2396e71d00eddae5ea45df2e1c00184a45"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "npiperelay": "npiperelay.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "geteduroam",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "4.2.6"
+    },
+    "4.2.6": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/geteduroam/windows-app/releases/download/v4.2.6/geteduroam.exe",
+            "sha256": "3661e86cddccba8bf816a0b706a07c2ca998225e1c0ce7f038a215df8f19c879"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "geteduroam": "geteduroam.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/geteduroam/windows-app/releases/download/v4.2.6/geteduroam_arm.exe",
+            "sha256": "b847cd0fb45fbc05f8a6773f1c71828c4e51a2ce820c591eb1bbd3341778fb6e"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "geteduroam_arm": "geteduroam_arm.exe"
+          }
+        }
+      }
+    }
+  }
+}

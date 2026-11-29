@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "monad",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.2.4"
+    },
+    "2.2.4": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/leduftw/monad/releases/download/v2.2.4/monad-windows-x64.zip",
+            "sha256": "b3ebbd354c0b9787e156ecc0d733c3c701e8da9609d4ea7cafdea2234b050a12"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "monad": "monad.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/leduftw/monad/releases/download/v2.2.4/monad-windows-arm64.zip",
+            "sha256": "5ee86950a3ba0a5664b6e3986ffb869a811880c1135bb27712ba8e1fd46a71b2"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "monad": "monad.exe"
+          }
+        }
+      }
+    }
+  }
+}

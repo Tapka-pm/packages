@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "koukai2editor",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.4.26"
+    },
+    "0.4.26": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/genishs/dh2-py-editor/releases/download/v0.4.26/koukai2_editor.exe",
+            "sha256": "b41c87f1f192101f398b0ee63f86a2df347d6c7ffc762a05a7bf71fe266c315a"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "koukai2-editor": "koukai2_editor.exe"
+          }
+        }
+      }
+    }
+  }
+}

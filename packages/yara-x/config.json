@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "yara-x",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.25.0"
+    },
+    "1.25.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/VirusTotal/yara-x/releases/download/v1.25.0/yara-x-v1.25.0-x86_64-pc-windows-msvc.zip",
+            "sha256": "9798c3bcb81652df005f00b9b72e92732c998e925a2973dbd2558ad6f5ccc0ea"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "yr": "yr.exe"
+          }
+        }
+      }
+    }
+  }
+}

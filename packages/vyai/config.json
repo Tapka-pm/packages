@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "vyai",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.1.1"
+    },
+    "1.1.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/vybraan/vyai/releases/download/v1.1.1/vyai_Windows_x86_64.zip",
+            "sha256": "95c5033649ba0b2bd77b930679eabe4bed5802d79daac81fba3de3c590a432cc"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "vyai": "vyai.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/vybraan/vyai/releases/download/v1.1.1/vyai_Windows_arm64.zip",
+            "sha256": "9aaa70cf6e1683c76665b84a10506f7a685602e313831c4c1dcc418dd433d57f"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "vyai": "vyai.exe"
+          }
+        }
+      }
+    }
+  }
+}

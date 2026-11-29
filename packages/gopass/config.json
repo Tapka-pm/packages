@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "gopass",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.17.3"
+    },
+    "1.17.3": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/gopasspw/gopass/releases/download/v1.17.3/gopass-1.17.3-windows-amd64.zip",
+            "sha256": "16b3300f711c7b3936687dadedf9673b5dc98bd85cc0f569b5f37e1ffcc733ac"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "gopass": "gopass.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/gopasspw/gopass/releases/download/v1.17.3/gopass-1.17.3-windows-arm64.zip",
+            "sha256": "0826bda934c9730d6cbab3867804592381754577146c89f3fc6557fc7a951772"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "gopass": "gopass.exe"
+          }
+        }
+      }
+    }
+  }
+}

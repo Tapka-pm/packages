@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "a2fa",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.16.5"
+    },
+    "0.16.5": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/csyezheng/a2fa/releases/download/v0.16.5/a2fa_Windows_x86_64.zip",
+            "sha256": "ec2028ba556f1b86077531c56104260eb1065347f77e7725fbdcdc2660978563"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "a2fa": "a2fa.exe"
+          }
+        }
+      }
+    }
+  }
+}

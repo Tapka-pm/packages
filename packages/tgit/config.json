@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "tgit",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.6.1"
+    },
+    "1.6.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/MarkJamesHoward/TGit/releases/download/v1.6.1/TGit-1.6.1-win-x64.zip",
+            "sha256": "bfc70bd655dc0403b7a9e2d68103e1053a1a414654e38dd8632b7e564a8cd249"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "tgit": "tgit.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/MarkJamesHoward/TGit/releases/download/v1.6.1/TGit-1.6.1-win-arm64.zip",
+            "sha256": "520a441cae18faba4431e205254a8e8f857c08cc8e68747f616a0f8ef34206a3"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "tgit": "tgit.exe"
+          }
+        }
+      }
+    }
+  }
+}

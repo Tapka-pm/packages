@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "tailwindcss",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "4.3.5"
+    },
+    "4.3.5": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/tailwindlabs/tailwindcss/releases/download/v4.3.5/tailwindcss-windows-x64.exe",
+            "sha256": "2803583268c53f4713e89943e211081fddb186c0a4a7d07b5c342c6ae853ec95"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "tailwindcss": "tailwindcss-windows-x64.exe"
+          }
+        }
+      }
+    }
+  }
+}

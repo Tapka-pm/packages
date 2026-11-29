@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "eza",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.23.5"
+    },
+    "0.23.5": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/eza-community/eza/releases/download/v0.23.5/eza.exe_x86_64-pc-windows-gnu.zip",
+            "sha256": "c830638c844a5b89d39ba662b5549903a71fa539018e813880f5b8afa77bac2e"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "eza": "eza.exe"
+          }
+        }
+      }
+    }
+  }
+}

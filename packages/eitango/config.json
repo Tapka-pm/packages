@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "eitango",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.8.0"
+    },
+    "0.8.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/harumiWeb/eitango/releases/download/v0.8.0/eitango_0.8.0_windows_x86_64.zip",
+            "sha256": "d559764b618ac103a562b870c847ceb1d28a7183893d8cb0e9c836bd44c15518"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "eitango": "eitango.exe"
+          }
+        }
+      }
+    }
+  }
+}

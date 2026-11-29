@@ -1,0 +1,46 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "xgo",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.8.0"
+    },
+    "1.8.0": {
+      "type": "package",
+      "dependencies": [
+        "go"
+      ],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/goplus/xgo/releases/download/v1.8.0/xgo1.8.0.windows-amd64.zip",
+            "sha256": "8dfc0f5d2853975c8b84b62e18da067595e199fb2bb96c3763e3d9c1617f5188"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "gop": "bin/gop.exe",
+            "xgo": "bin/xgo.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/goplus/xgo/releases/download/v1.8.0/xgo1.8.0.windows-arm64.zip",
+            "sha256": "bdbecd820ca09f2f7c5179b15671c6a34c20280ad387f4bf2a0e55db59f17409"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "gop": "bin/gop.exe",
+            "xgo": "bin/xgo.exe"
+          }
+        }
+      }
+    }
+  }
+}

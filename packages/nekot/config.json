@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "nekot",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.8.5"
+    },
+    "0.8.5": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/BalanceBalls/nekot/releases/download/v0.8.5/nekot_0.8.5_windows_amd64.zip",
+            "sha256": "ff5d9c64b7a4794085645998bc79bc9f693fe6ea6f070ed5711e05a76b292041"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "nekot": "nekot.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/BalanceBalls/nekot/releases/download/v0.8.5/nekot_0.8.5_windows_arm64.zip",
+            "sha256": "64b63d9c9b25e4aa97ce9f26e4b7595af1b43ee0d16aeecb8a7a1221068a6016"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "nekot": "nekot.exe"
+          }
+        }
+      }
+    }
+  }
+}

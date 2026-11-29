@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "rapidofs",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.2.0"
+    },
+    "0.2.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/elclaudioabierto/rapido-fs/releases/download/v0.2.0/rao-windows-x64.zip",
+            "sha256": "1179fcebe73246b3a429acfd6ec0b6a4496c37935eee9ed319096e6dde60a59b"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "rao": "rao.exe"
+          }
+        }
+      }
+    }
+  }
+}

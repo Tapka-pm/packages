@@ -1,0 +1,44 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "python-3-15",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "3.15.2"
+    },
+    "3.15.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://www.python.org/ftp/python/3.15.2/python-3.15.2-amd64.zip",
+            "sha256": "d6da9c33a32cf111e1d52b91392c83ea6a808545b646e0557f66cb6d9ee76785"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "python": "python.exe",
+            "pythonw": "pythonw.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://www.python.org/ftp/python/3.15.2/python-3.15.2-arm64.zip",
+            "sha256": "0dcecbb1ae24ff604cb89c761ff881e87575771525135e12eef6982f5dac054b"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "python": "python.exe",
+            "pythonw": "pythonw.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "mfcmapi",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "26.0.26322.02"
+    },
+    "26.0.26322.02": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/microsoft/mfcmapi/releases/download/26.0.26322.02/MFCMAPI.x64.exe.26.0.26322.02.zip",
+            "sha256": "9b4f274dfd3b9d93bf110960e4332d6e1ff507e9397e51803662566cd3581fd5"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "mfcmapi": "MFCMapi.exe"
+          }
+        }
+      }
+    }
+  }
+}

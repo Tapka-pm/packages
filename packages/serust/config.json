@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "serust",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.0.3"
+    },
+    "0.0.3": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/thewh1teagle/serust/releases/download/v0.0.3/serust-x86_64-pc-windows-msvc.zip",
+            "sha256": "286d0cbaa8717908f5cb61a49f7623f70aa55f5367e253108204de38a2ef2f02"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "serust": "serust.exe"
+          }
+        }
+      }
+    }
+  }
+}

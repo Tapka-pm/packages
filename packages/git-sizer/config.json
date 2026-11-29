@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "git-sizer",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.6.0"
+    },
+    "1.6.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/github/git-sizer/releases/download/v1.6.0/git-sizer-1.6.0-windows-amd64.zip",
+            "sha256": "f730701270ef9a16cc9f3bd27074f80e517d10e88f50493f643abad8415352c0"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "git-sizer": "git-sizer.exe"
+          }
+        }
+      }
+    }
+  }
+}

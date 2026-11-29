@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "xnconnect",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.0.9"
+    },
+    "1.0.9": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/MAINER4IK/xn-connect-cli/releases/download/1.0.9/xn-connect-windows-amd64.exe",
+            "sha256": "91526f261fa10ff9369de70a6786773d7780a6357d87d22d47c3dee7dcb9f799"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "xn-connect": "xn-connect-windows-amd64.exe"
+          }
+        }
+      }
+    }
+  }
+}

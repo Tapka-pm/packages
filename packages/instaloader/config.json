@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "instaloader",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "4.16"
+    },
+    "4.16": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/instaloader/instaloader/releases/download/v4.16/instaloader-v4.16-windows-standalone.zip",
+            "sha256": "75d2e8fd0d0e4bcec117921889edd578ee368f60afbb8f940512fdba90f43933"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "instaloader": "instaloader.exe"
+          }
+        }
+      }
+    }
+  }
+}

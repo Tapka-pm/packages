@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "upcloud-cli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "3.37.0"
+    },
+    "3.37.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/UpCloudLtd/upcloud-cli/releases/download/v3.37.0/upcloud-cli_3.37.0_windows_x86_64.zip",
+            "sha256": "02b6c2afb03cdb23d9481ee74c62185612cb5267ab53ccfd86e91c0d4b7d3960"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "upctl": "upctl.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/UpCloudLtd/upcloud-cli/releases/download/v3.37.0/upcloud-cli_3.37.0_windows_arm64.zip",
+            "sha256": "fc12d1de5ce1af59ce503d25a1f9352ff4f5bfe40118eb919fa59dd433e275a3"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "upctl": "upctl.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "cloud-cli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.16.1"
+    },
+    "2.16.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://download.clis.cloud.ibm.com/ibm-cloud-cli/2.16.1/binaries/IBM_Cloud_CLI_2.16.1_windows_amd64.zip",
+            "sha256": "07a27c4af96ace65465cdc18f6b11ffaea794d1b9a1c65225326ba3907ca47f9"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "ibmcloud": "IBM_Cloud_CLI/ibmcloud.exe"
+          }
+        }
+      }
+    }
+  }
+}

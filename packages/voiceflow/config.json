@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "voiceflow",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.37.6"
+    },
+    "1.37.6": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/xavidop/voiceflow-cli/releases/download/v1.37.6/voiceflow_Windows_x86_64.zip",
+            "sha256": "125d80f79a166782bab0f4c7f3c87951fc9a7dad5bc21dbdcadaab9571969b00"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "voiceflow": "voiceflow.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/xavidop/voiceflow-cli/releases/download/v1.37.6/voiceflow_Windows_arm64.zip",
+            "sha256": "94a49dfae09df8356f9710a5d2e2b7fcbdcabc84fcc4f0470294b6c646a0b68c"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "voiceflow": "voiceflow.exe"
+          }
+        }
+      }
+    }
+  }
+}

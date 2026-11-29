@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "msstyleeditor",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.1.2.0"
+    },
+    "2.1.2.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/nptr/msstyleEditor/releases/download/2.1.2.0/msstyleEditor.zip",
+            "sha256": "a08d8316b40f52bd880272daec449a47a01cc98dd7ef35cafcfb35ce72e080a4"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "msstyleeditor": "msstyleEditor.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "sox-ng",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "14.8.1"
+    },
+    "14.8.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://codeberg.org/sox_ng/sox_ng/releases/download/sox_ng-14.8.1/sox_ng-4.8.1-win64-exe.zip",
+            "sha256": "2df0feb097ab9d61d97193bef5cabad1dc10ce8b6f1d5b4aaec8d90bd59e2e85"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "sox_ng": "sox_ng.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "relay-baton",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.7.0"
+    },
+    "1.7.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/dgl1231/relay-baton/releases/download/v1.7.0/relay-baton-windows-x64.exe",
+            "sha256": "07845eb396b5843984dd81f1d5dd248c5ff527630a5f512b0fd9c00a63ead7e6"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "relay-baton": "relay-baton-windows-x64.exe"
+          }
+        }
+      }
+    }
+  }
+}

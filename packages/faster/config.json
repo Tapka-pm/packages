@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "faster",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.9g"
+    },
+    "1.9g": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Foxlider/FASTER/releases/download/1.9g_102/Release_x64.zip",
+            "sha256": "5d6ec7c0e5bf27b512e1e0c5411f334a55db138ca05b6286c23c1ded8ec0cf4c"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "faster": "FASTER.exe"
+          }
+        }
+      }
+    }
+  }
+}

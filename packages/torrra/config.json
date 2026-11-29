@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "torrra",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.6.1"
+    },
+    "2.6.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/stabldev/torrra/releases/download/v2.6.1/torrra_v2.6.1_windows_x86_64.exe",
+            "sha256": "dd6bace601d7b2a08f449885c046a59edd93e364cdeda6593c9f339abfd89253"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "torrra": "torrra_v2.6.1_windows_x86_64.exe"
+          }
+        }
+      }
+    }
+  }
+}

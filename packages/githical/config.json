@@ -1,0 +1,31 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "githical",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.5"
+    },
+    "0.1.5": {
+      "type": "package",
+      "dependencies": [
+        "git"
+      ],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/essenciary/githical/releases/download/v0.1.5/githical_v0.1.5_windows_amd64.zip",
+            "sha256": "97b399078c61e3c6fc3ec2a7b05f986b35991d611883eed4392c0c26fec15f00"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "githical": "githical_v0.1.5_windows_amd64/githical.exe"
+          }
+        }
+      }
+    }
+  }
+}

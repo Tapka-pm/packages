@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "pcremotecontrol",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.0.0"
+    },
+    "1.0.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/I-develop-bugs-for-a-living/Windows-Remote-Control/releases/download/v1.0.0/RemoteControlBridge-windows-x64.zip",
+            "sha256": "c9904ec4453032f6f7312c99039369f828699d594c4c3bf6fa20619b20762b56"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "remotecontrolbridge": "RemoteControlBridge.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "windowtop",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "5.31.2"
+    },
+    "5.31.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/WindowTop/WindowTop-App/releases/download/5.31/WindowTop.v5.31.2.Portable.zip",
+            "sha256": "c5325d7298a29f3db1503c36415fc46178a42fcc5ce90dfe99b41668f0eb3ca0"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "windowtop": "WindowTop.exe"
+          }
+        }
+      }
+    }
+  }
+}

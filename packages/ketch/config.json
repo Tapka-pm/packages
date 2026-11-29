@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "ketch",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.20.1"
+    },
+    "0.20.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/1broseidon/ketch/releases/download/v0.20.1/ketch_0.20.1_windows_x86_64.zip",
+            "sha256": "44c19bc2a18da00d55b3ff33cf2754eae997775018f31a55f211974538509a8c"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "ketch": "ketch.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/1broseidon/ketch/releases/download/v0.20.1/ketch_0.20.1_windows_arm64.zip",
+            "sha256": "e4ebeeb507a1b76301d39c18b111b71cf75bdadbb8a7726b758fe3a6c424ad8a"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "ketch": "ketch.exe"
+          }
+        }
+      }
+    }
+  }
+}

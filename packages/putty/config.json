@@ -1,0 +1,52 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "putty",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.85"
+    },
+    "0.85": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://the.earth.li/~sgtatham/putty/0.85/w64/putty.zip",
+            "sha256": "e0b36e5381ecc78dd06a291bab25fb9d95bc991d0d864cf2741a5bde82816668"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "putty": "putty.exe",
+            "plink": "plink.exe",
+            "pscp": "pscp.exe",
+            "psftp": "psftp.exe",
+            "pageant": "pageant.exe",
+            "puttygen": "puttygen.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://the.earth.li/~sgtatham/putty/0.85/wa64/putty.zip",
+            "sha256": "bd3a8e6eb9d7d14e0a7d7e9b461a1fca70211f032c2b5ff2b16e5952867930f6"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "putty": "putty.exe",
+            "plink": "plink.exe",
+            "pscp": "pscp.exe",
+            "psftp": "psftp.exe",
+            "pageant": "pageant.exe",
+            "puttygen": "puttygen.exe"
+          }
+        }
+      }
+    }
+  }
+}

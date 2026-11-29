@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "af",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.2.1"
+    },
+    "1.2.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/altfins-com/altfins-cli/releases/download/v1.2.1/af_1.2.1_windows_amd64.zip",
+            "sha256": "03743ecd08eb833220c832cf332f961e556b0c970925a623e38bb3baa2bface1"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "af": "af.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/altfins-com/altfins-cli/releases/download/v1.2.1/af_1.2.1_windows_arm64.zip",
+            "sha256": "36493e991195ceec07fa2177543d69f1893a857505bc9d2eca0632f81af29312"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "af": "af.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "chromium-clang-avx",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "148.0.7759.0"
+    },
+    "148.0.7759.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/RobRich999/Chromium_Clang/releases/download/v148.0.7759.0-r1606362-win64-avx/mini_installer.exe",
+            "sha256": "daed80468bdd0c382b893df3f74b6e82255dd69463e95242ddf17e93f4a520d9"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "mini_installer": "mini_installer.exe"
+          }
+        }
+      }
+    }
+  }
+}

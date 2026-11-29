@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "beads",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.3.4"
+    },
+    "1.3.4": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/gastownhall/beads/releases/download/v1.3.4/beads_1.3.4_windows_amd64.zip",
+            "sha256": "e66e7b66c0d1ac6a878951462edddb4a177532aff3fc22989daac115feaaef11"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "bd": "bd.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/gastownhall/beads/releases/download/v1.3.4/beads_1.3.4_windows_arm64.zip",
+            "sha256": "51de3ebe5b60e7dc6d4fe2817c7085cd593a33ad78d8dae9ce0f054457d80547"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "bd": "bd.exe"
+          }
+        }
+      }
+    }
+  }
+}

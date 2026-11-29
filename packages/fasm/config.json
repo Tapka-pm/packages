@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "fasm",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.73.32"
+    },
+    "1.73.32": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://flatassembler.net/fasmw17332.zip",
+            "sha256": "d8fe204aab01046ffab3651ef9ff6f1ab72ea907cc2ab2b34fefd774e5814948"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "fasm": "FASM.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "gitversion",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "7.0.1"
+    },
+    "7.0.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/GitTools/GitVersion/releases/download/7.0.1/gitversion-win-x64-7.0.1.zip",
+            "sha256": "cd36b85f02a47a96fe3399091dfb3e042e3a31b6db1a74adacd9372735278d51"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "gitversion": "gitversion.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/GitTools/GitVersion/releases/download/7.0.1/gitversion-win-arm64-7.0.1.zip",
+            "sha256": "47da643e283a556c816f9f9a90bf7de8c7b348140a951ff887797214d970475f"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "gitversion": "gitversion.exe"
+          }
+        }
+      }
+    }
+  }
+}

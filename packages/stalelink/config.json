@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "stalelink",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.0"
+    },
+    "0.1.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/jishnuteegala/stalelink/releases/download/v0.1.0/stalelink-x86_64-pc-windows-msvc.zip",
+            "sha256": "cfaa75b5c29e8695a00dbcf71293ddb43e6a5528ce904cfe09e8383111273213"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "stalelink": "stalelink.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/jishnuteegala/stalelink/releases/download/v0.1.0/stalelink-aarch64-pc-windows-msvc.zip",
+            "sha256": "2d7db46a5124cd1fd0245bd1b46b1c505da946c23eee03f0bd892dcb79c041f7"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "stalelink": "stalelink.exe"
+          }
+        }
+      }
+    }
+  }
+}

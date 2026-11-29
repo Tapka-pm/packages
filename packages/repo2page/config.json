@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "repo2page",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.0.7"
+    },
+    "1.0.7": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/imsncht/repo2page/releases/download/v1.0.7/repo2page_1.0.7_windows_amd64.zip",
+            "sha256": "685042a9de1abc350d4dfabe79b93cb17cd4af53f68dad71ed7f3b498273a40b"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "repo2page": "repo2page.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/imsncht/repo2page/releases/download/v1.0.7/repo2page_1.0.7_windows_arm64.zip",
+            "sha256": "6ba75dff227ab72155c9a04f7a36ff0c583e910938f2ebb98227553776e4d7cf"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "repo2page": "repo2page.exe"
+          }
+        }
+      }
+    }
+  }
+}

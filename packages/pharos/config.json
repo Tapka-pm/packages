@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "pharos",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.13.0"
+    },
+    "0.13.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/udit-001/pharos/releases/download/v0.13.0/pharos_0.13.0_windows_amd64.exe",
+            "sha256": "a84ed02aa76fe8e3ad871ac9e38e1d1d51596714cf045553e154cc21c6355a12"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "pharos": "pharos_0.13.0_windows_amd64.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/udit-001/pharos/releases/download/v0.13.0/pharos_0.13.0_windows_arm64.exe",
+            "sha256": "c5ce585a572b5da8adf702763bda9101d68f2b1fc3b8843ac6e632f85a5a86bc"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "pharos": "pharos_0.13.0_windows_arm64.exe"
+          }
+        }
+      }
+    }
+  }
+}

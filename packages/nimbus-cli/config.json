@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "nimbus-cli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "162.0"
+    },
+    "162.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://archive.mozilla.org/pub/app-services/releases/162.0/nimbus-cli-x86_64-pc-windows-gnu.zip",
+            "sha256": "bb7f743cae4526d128f6499e3ad24be80438dc5256b347944005a5af608bafb7"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "nimbuscli": "x86_64-pc-windows-gnu/release/nimbus-cli.exe"
+          }
+        }
+      }
+    }
+  }
+}

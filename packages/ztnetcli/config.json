@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "ztnetcli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.20"
+    },
+    "0.1.20": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/JKamsker/ztnet-cli/releases/download/v0.1.20/ztnet-0.1.20-x86_64-pc-windows-msvc.zip",
+            "sha256": "5a882f04d8d79fd2cc75439d56939a85683b025b417d563758db9d626c91bd31"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "ztnet": "ztnet.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "maximizetovirtualdesktop",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.1"
+    },
+    "0.1.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/shanselman/MaximizeToVirtualDesktop/releases/download/v0.1.1/MaximizeToVirtualDesktop-v0.1.1-win-x64.zip",
+            "sha256": "1e470e3b9c906c1f8f58f32754fbc3d3f8c2133c6d7c7f1d608554a847b38670"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "maximizetovirtualdesktop": "MaximizeToVirtualDesktop.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/shanselman/MaximizeToVirtualDesktop/releases/download/v0.1.1/MaximizeToVirtualDesktop-v0.1.1-win-arm64.zip",
+            "sha256": "026c8b739594228217bc4f29b0b95842b37c1c602198c73f58c594b1ea94f967"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "maximizetovirtualdesktop": "MaximizeToVirtualDesktop.exe"
+          }
+        }
+      }
+    }
+  }
+}

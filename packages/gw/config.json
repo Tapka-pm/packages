@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "gw",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.2.14"
+    },
+    "0.2.14": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/AndVl1/gw/releases/download/v0.2.14/gw-0.2.14-x86_64-pc-windows-msvc-winget.zip",
+            "sha256": "ba7cc56b2ef100f445700a9b6ba581d49988fa7fc6a80635b4a7481b920a780c"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "gw": "gw.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/AndVl1/gw/releases/download/v0.2.14/gw-0.2.14-aarch64-pc-windows-msvc-winget.zip",
+            "sha256": "4c60db2abf97806a23e78311b465e3bbc6972825e7102dcffb74c97e7d6fb0a2"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "gw": "gw.exe"
+          }
+        }
+      }
+    }
+  }
+}

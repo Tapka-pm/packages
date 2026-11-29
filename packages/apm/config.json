@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "apm",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.39.1"
+    },
+    "0.39.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/microsoft/apm/releases/download/v0.39.1/apm-windows-x86_64.zip",
+            "sha256": "b1376a71f1e31499feaf2ce850fb0b511d7fcea20842204588d742b9020c460f"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "apm": "apm-windows-x86_64/apm.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "natsauthors-cli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.5.2"
+    },
+    "0.5.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/nats-io/natscli/releases/download/v0.5.2/nats-0.5.2-windows-amd64.zip",
+            "sha256": "ac16f6e4ce9a2c48c0a8a18d0053c4e4acf5cfafc1dd35ed41587f20a07e92e4"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "nats": "nats-0.5.2-windows-amd64/nats.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/nats-io/natscli/releases/download/v0.5.2/nats-0.5.2-windows-arm64.zip",
+            "sha256": "db3490f046f58c4b9ff8f1064f38ccc70ef97b9b4e840f3c78b670e46a385457"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "nats": "nats-0.5.2-windows-arm64/nats.exe"
+          }
+        }
+      }
+    }
+  }
+}

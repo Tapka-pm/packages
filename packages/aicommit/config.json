@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "aicommit",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.2"
+    },
+    "0.1.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/russmckendrick/aicommit/releases/download/v0.1.2/aic-windows-amd64.exe",
+            "sha256": "5dc46fcc86216956e2104b076d2a4a5cc17331fdb9a326565959b8cf15b23543"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "aic": "aic-windows-amd64.exe"
+          }
+        }
+      }
+    }
+  }
+}

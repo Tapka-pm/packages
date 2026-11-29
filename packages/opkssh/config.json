@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "opkssh",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.20.0"
+    },
+    "0.20.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/openpubkey/opkssh/releases/download/v0.20.0/opkssh-windows-amd64.exe",
+            "sha256": "96c1ef2bb17aa5254a3a2c2f4a2418682ebbeaef54c346b8deaa6deec5dd189e"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "opkssh": "opkssh-windows-amd64.exe"
+          }
+        }
+      }
+    }
+  }
+}

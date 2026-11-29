@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "anchors",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.2.23"
+    },
+    "0.2.23": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/co2-lab/anchors/releases/download/v0.2.23/anchors_0.2.23_windows_amd64.zip",
+            "sha256": "9ec40d747d0638a89b2c5677b7e1d99a9a7eea79e2797eebce605ef57edf3b6c"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "anchors": "anchors.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/co2-lab/anchors/releases/download/v0.2.23/anchors_0.2.23_windows_arm64.zip",
+            "sha256": "0cd9499d4fa711b9179cc79591176e6610f1ed967cffb3962be072602464b09e"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "anchors": "anchors.exe"
+          }
+        }
+      }
+    }
+  }
+}

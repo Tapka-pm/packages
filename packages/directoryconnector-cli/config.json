@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "directoryconnector-cli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2026.11.0"
+    },
+    "2026.11.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/bitwarden/directory-connector/releases/download/v2026.11.0/bwdc-windows-2026.11.0.zip",
+            "sha256": "fbaf7d273065ddae853e6c66da8783e13fd1983f4bf2bd748e209648fce2b85b"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "bwdc": "bwdc.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "mihomo-goamd64v2",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.19.34"
+    },
+    "1.19.34": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-windows-amd64-v2-v1.19.34.zip",
+            "sha256": "25f0d3444631c68cf8fcec7a81a65d5e3cba77cfe3554d92f9609c6e2c1285bb"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "mihomo": "mihomo-windows-amd64-v2.exe"
+          }
+        }
+      }
+    }
+  }
+}

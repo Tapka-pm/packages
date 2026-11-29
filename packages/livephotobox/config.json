@@ -1,0 +1,32 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "livephotobox",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.2.1"
+    },
+    "2.2.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/LengxiQwQ/live-photo-box/releases/download/v2.2.1/Live-Photo-Box-v2.2.1-x64-cli.zip",
+            "sha256": "fb5ad91e3daf5499f3f273670228901d3a08ead0d68ae8a8c050483375ce33f5"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "livebox": "livebox.exe",
+            "livephoto": "livephoto.exe",
+            "livephotobox": "livephotobox.exe",
+            "lpb": "lpb.exe"
+          }
+        }
+      }
+    }
+  }
+}

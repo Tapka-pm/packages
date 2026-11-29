@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "ente-cli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.2.3"
+    },
+    "0.2.3": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/ente-io/ente/releases/download/cli-v0.2.3/ente-cli-v0.2.3-windows-amd64.zip",
+            "sha256": "d54cf6d16b7954cc9e2fab4366a0453f40845c746a189543a912907e6225686e"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "ente": "ente.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/ente-io/ente/releases/download/cli-v0.2.3/ente-cli-v0.2.3-windows-arm64.zip",
+            "sha256": "a057320578c30365b9176050f7d66721d535b03401e575a14b823a156884f6d0"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "ente": "ente.exe"
+          }
+        }
+      }
+    }
+  }
+}

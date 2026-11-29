@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "imagot",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.2.18"
+    },
+    "0.2.18": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/mlm-games/imagot/releases/download/0.2.18/imagot.exe",
+            "sha256": "03d99ace060de84dc54bc4bcc6396e66135af2a870eb5f8fbecd58192c5fccd8"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "imagot": "imagot.exe"
+          }
+        }
+      }
+    }
+  }
+}

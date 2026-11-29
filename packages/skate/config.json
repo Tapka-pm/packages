@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "skate",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.1.0"
+    },
+    "1.1.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/charmbracelet/skate/releases/download/v1.1.0/skate_1.1.0_Windows_x86_64.zip",
+            "sha256": "c7378f0192c0cb0aaa07cd1057453e644d0be2101139d66ae20d28b48b6b8b52"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "skate": "skate_1.1.0_Windows_x86_64/skate.exe"
+          }
+        }
+      }
+    }
+  }
+}

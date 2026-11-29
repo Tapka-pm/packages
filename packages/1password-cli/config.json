@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "1password-cli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.42.0"
+    },
+    "2.42.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://cache.agilebits.com/dist/1P/op2/pkg/v2.42.0/op_windows_amd64_v2.42.0.zip",
+            "sha256": "8c457a0dc852c15beb35af77717ed32294345a300e15c444ed42c79ebc4330e9"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "op": "op.exe"
+          }
+        }
+      }
+    }
+  }
+}

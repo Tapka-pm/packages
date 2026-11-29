@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "rufus",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "4.16"
+    },
+    "4.16": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/pbatard/rufus/releases/download/v4.16/rufus-4.16.exe",
+            "sha256": "8351a56c134aa6dd26a930d702cc3fd57f11ef90b17e55a8de960d5a73d46cfc"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "rufus": "rufus-4.16.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/pbatard/rufus/releases/download/v4.16/rufus-4.16_arm64.exe",
+            "sha256": "301e7bfe41d7fa15bf75da189302eb797986a77629ea4e41b172431beef2744c"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "rufus": "rufus-4.16_arm64.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "packer",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.16.3"
+    },
+    "1.16.3": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://releases.hashicorp.com/packer/1.16.3/packer_1.16.3_windows_amd64.zip",
+            "sha256": "257bb1af9ff9771aaa5542ee764c439d0983b6e28d6ae2f6e0e3b586489bc108"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "packer": "packer.exe"
+          }
+        }
+      }
+    }
+  }
+}

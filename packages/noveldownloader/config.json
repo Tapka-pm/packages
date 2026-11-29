@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "noveldownloader",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.2.0"
+    },
+    "2.2.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/kurokeita/novel-downloader/releases/download/v2.2.0/novel-downloader-windows-x86_64.zip",
+            "sha256": "5dcca5e50fbb19d233aee4ca2c6391cfdd9f61c1aeef4212abe1a35242b315d2"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "novel-downloader": "novel-downloader.exe"
+          }
+        }
+      }
+    }
+  }
+}

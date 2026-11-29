@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "salesforce-cli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.12"
+    },
+    "0.1.12": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/open-cli-collective/salesforce-cli/releases/download/v0.1.12/sfdc_0.1.12_windows_amd64.zip",
+            "sha256": "826122bf7cc7e8e5182db308e4ae50da59feca1918d80ddf6cd477ee577e8ef8"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "sfdc": "sfdc.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/open-cli-collective/salesforce-cli/releases/download/v0.1.12/sfdc_0.1.12_windows_arm64.zip",
+            "sha256": "82cdd257cc14c5b4985071e99f8cb5195a517a07a9f527e5826b641b19182b1f"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "sfdc": "sfdc.exe"
+          }
+        }
+      }
+    }
+  }
+}

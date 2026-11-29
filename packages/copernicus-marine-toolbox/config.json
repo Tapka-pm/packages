@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "copernicus-marine-toolbox",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.4.1"
+    },
+    "2.4.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/mercator-ocean/copernicus-marine-toolbox/releases/download/v2.4.1/copernicusmarine.exe",
+            "sha256": "a7867809f615ea4eaaa2ab7d8d654ce370abb5cc720f94b274a3930f242dea17"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "copernicusmarine": "copernicusmarine.exe"
+          }
+        }
+      }
+    }
+  }
+}

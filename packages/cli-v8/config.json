@@ -1,0 +1,30 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "cli-v8",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "8.7.11"
+    },
+    "8.7.11": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://s3-us-west-1.amazonaws.com/v8-cf-cli-releases/releases/v8.7.11/cf8-cli_8.7.11_winx64.zip",
+            "sha256": "16255a5dbf99bf1583e4e2817332f68d2f39636c21ff6de3fc28312eb7ced698"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "cf": "cf.exe",
+            "cf8": "cf8.exe"
+          }
+        }
+      }
+    }
+  }
+}

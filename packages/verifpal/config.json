@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "verifpal",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.6.9"
+    },
+    "1.6.9": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/symbolicsoft/verifpal/releases/download/v1.6.9/verifpal_1.6.9_windows_amd64.zip",
+            "sha256": "9651b275fcbe9c551927ad954761bdd614a7dd1aa224f033822dbf33d0fda993"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "verifpal": "verifpal.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "azahar-msys2",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2126.2"
+    },
+    "2126.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/azahar-emu/azahar/releases/download/2126.2/azahar-windows-msys2-2126.2.zip",
+            "sha256": "aa6d4c631c883355e50f5f62fd26a0e053d63e4cc29b8ded6b3b7d175ec3864e"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "azahar-room": "azahar-windows-msys2-2126.2/azahar-room.exe",
+            "azahar": "azahar-windows-msys2-2126.2/azahar.exe"
+          }
+        }
+      }
+    }
+  }
+}

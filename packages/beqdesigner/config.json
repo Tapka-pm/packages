@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "beqdesigner",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.1.5"
+    },
+    "2.1.5": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/3ll3d00d/beqdesigner/releases/download/2.1.5/beqdesigner_2022Server.exe",
+            "sha256": "688004e3714e3bbf56eef9370fe458656bd751b0241138fd14cd0878ec39bc4f"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "beqdesigner_2022server": "beqdesigner_2022Server.exe"
+          }
+        }
+      }
+    }
+  }
+}

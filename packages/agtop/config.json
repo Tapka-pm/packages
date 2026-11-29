@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "agtop",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.5.0"
+    },
+    "2.5.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/MBrassey/agtop/releases/download/v2.5.0/agtop-windows-x86_64.zip",
+            "sha256": "a7dd310c032ab2650c3f4642da0d7d3e69356a75ad1ef89fabc8b2a85cf14ce5"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "agtop": "agtop-windows-x86_64/agtop.exe"
+          }
+        }
+      }
+    }
+  }
+}

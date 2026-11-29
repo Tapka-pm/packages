@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "hexyl",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.17.0"
+    },
+    "0.17.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/sharkdp/hexyl/releases/download/v0.17.0/hexyl-v0.17.0-x86_64-pc-windows-msvc.zip",
+            "sha256": "ab5c3442cff63f585553d4fce330eaa1ef1bd2584643f1a0e29ab7c13fc9566d"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "hexyl": "hexyl-v0.17.0-x86_64-pc-windows-msvc/hexyl.exe"
+          }
+        }
+      }
+    }
+  }
+}

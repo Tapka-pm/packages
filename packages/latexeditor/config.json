@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "latexeditor",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.2.7"
+    },
+    "1.2.7": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/s-balli/latex-editor/releases/download/v1.2.7/LaTeX_Editor_v1.2.7_Windows.exe",
+            "sha256": "98b4ad5f54f3a95c3d8898ef31a0dd7943fbc508d50c45d0aaca67b54b58aea7"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "latex-editor": "LaTeX_Editor_v1.2.7_Windows.exe"
+          }
+        }
+      }
+    }
+  }
+}

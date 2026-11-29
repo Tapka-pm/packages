@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "lait",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.4.4"
+    },
+    "0.4.4": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Nixie-Tech-LLC/lait/releases/download/v0.4.4/lait-x86_64-pc-windows-msvc.zip",
+            "sha256": "dcfdc586ab0227065d83682dd5affc8246bd1496970e91b6169a0a258b08cc54"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "lait": "lait.exe"
+          }
+        }
+      }
+    }
+  }
+}

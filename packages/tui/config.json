@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "tui",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.0"
+    },
+    "0.1.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/nettracex/nettracex-tui/releases/download/v0.1.0/nettracex-v0.1.0-windows-amd64.exe",
+            "sha256": "35c8353897fad18833a226300cf91494ca669b3b460a25d0419cea467edea949"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "nettracex": "nettracex-v0.1.0-windows-amd64.exe"
+          }
+        }
+      }
+    }
+  }
+}

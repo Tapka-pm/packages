@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "mrcpdfkompressor",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "4.8.0"
+    },
+    "4.8.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://kreutzweb.de/dl/mrc-pdf-kompressor-4.8.0.zip",
+            "sha256": "f1fa4cfd7b65d79cd7026944cd65f454f307d22ff16179b84a9955cfd6cd4f16"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "mrc-pdf-kompressor": "mrc-pdf-kompressor/MrcCompressor.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "aiusagemonitor",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.7.2"
+    },
+    "1.7.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/hadufer/ai-usage-monitor/releases/download/v1.7.2/ai-usage-monitor.exe",
+            "sha256": "5a72264ef1bb5ae5f2547106224a1b2f3653edd7fd340e33bc2adf15eedbc2c7"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "ai-usage-monitor": "ai-usage-monitor.exe"
+          }
+        }
+      }
+    }
+  }
+}

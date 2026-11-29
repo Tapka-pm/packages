@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "git-crypt",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.7.0"
+    },
+    "0.7.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/AGWA/git-crypt/releases/download/0.7.0/git-crypt-0.7.0-x86_64.exe",
+            "sha256": "8c54a3b583cd4fc1483c952480116a9c86f771b02d4403fc6d3627b26cf146e2"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "git-crypt": "git-crypt-0.7.0-x86_64.exe"
+          }
+        }
+      }
+    }
+  }
+}

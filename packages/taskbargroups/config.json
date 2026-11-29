@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "taskbargroups",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.2.2.0"
+    },
+    "0.2.2.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/PikeNote/taskbar-groups-pike-beta/releases/download/v0.2.2.0/Taskbar.Groups.exe",
+            "sha256": "98458bbdeb188d10aac1de0004ab7ceb529e9517717c01074ee8439dd191ac21"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "taskbar.groups": "Taskbar.Groups.exe"
+          }
+        }
+      }
+    }
+  }
+}

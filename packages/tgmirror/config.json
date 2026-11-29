@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "tgmirror",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.1"
+    },
+    "0.1.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/tamvcspk/tgmirror/releases/download/v0.1.1/tgmirror-0.1.1-windows-x64.zip",
+            "sha256": "465e0f38a283e7024dc20403010492d20586099ba0b87795dd3d78ded28658dc"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "tgmirror": "tgmirror/tgmirror.exe"
+          }
+        }
+      }
+    }
+  }
+}

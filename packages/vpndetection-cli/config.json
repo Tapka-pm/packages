@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "vpndetection-cli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.0.0"
+    },
+    "2.0.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/vpndetection-io/cli/releases/download/v2.0.0/vpndetection_2.0.0_windows_amd64.zip",
+            "sha256": "a7fcf7f0ae2b3c628c2f9f5fb474a540165bbcea6d8225aa429ddb24ba2f5dd2"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "vpndetection": "vpndetection.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/vpndetection-io/cli/releases/download/v2.0.0/vpndetection_2.0.0_windows_arm64.zip",
+            "sha256": "7f46ff06beb208f24f188d1831405e092d913a88a915a2036882fcc04681700d"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "vpndetection": "vpndetection.exe"
+          }
+        }
+      }
+    }
+  }
+}

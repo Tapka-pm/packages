@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "fafclient",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2026.11.0"
+    },
+    "2026.11.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/FAForever/downlords-faf-client/releases/download/v2026.11.0/faf_windows-x64_2026_11_0.exe",
+            "sha256": "0cc4b35d56094c6c387e53ff8363c6552bfcfd7af6c9de7f7d0561e1fdd0202c"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "faf_windows-x64_2026_11_0": "faf_windows-x64_2026_11_0.exe"
+          }
+        }
+      }
+    }
+  }
+}

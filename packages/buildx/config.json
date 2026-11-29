@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "buildx",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.39.1"
+    },
+    "0.39.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/docker/buildx/releases/download/v0.39.1/buildx-v0.39.1.windows-amd64.exe",
+            "sha256": "4a665d2c71f6f87a42313cb8847b8e834e2dfb1626a1b57fcdbaacf41a6c8387"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "docker-buildx": "buildx-v0.39.1.windows-amd64.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/docker/buildx/releases/download/v0.39.1/buildx-v0.39.1.windows-arm64.exe",
+            "sha256": "2edf4093a6eefc56c140a00b781c332e0654591e5952d7f13a8dd8353a9a57e1"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "docker-buildx": "buildx-v0.39.1.windows-arm64.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "jolta",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.9.0"
+    },
+    "0.9.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/OneAppPlatform/jolta/releases/download/v0.9.0/jolta-x86_64-pc-windows-msvc.zip",
+            "sha256": "25964a3f0c16b42ba079887779890a51000f44e4f4f1524ca537f5e3ef852550"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "jolta": "jolta.exe"
+          }
+        }
+      }
+    }
+  }
+}

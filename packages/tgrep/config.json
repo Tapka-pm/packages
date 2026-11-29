@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "tgrep",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.2.9"
+    },
+    "1.2.9": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/microsoft/tgrep/releases/download/v1.2.9/tgrep-v1.2.9-x86_64-pc-windows-msvc.zip",
+            "sha256": "b379df3b162b68b4a2ea0ab22a79ee1bf203fd3b67c0fde65569c94667568683"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "tgrep": "tgrep.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/microsoft/tgrep/releases/download/v1.2.9/tgrep-v1.2.9-aarch64-pc-windows-msvc.zip",
+            "sha256": "1c38454e346481fdf5157ebdf564b3bdc12d134ca59efb407038d52127a71a30"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "tgrep": "tgrep.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "servicebusexplorer",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "6.3.1"
+    },
+    "6.3.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/paolosalvatori/ServiceBusExplorer/releases/download/6.3.1/ServiceBusExplorer-6.3.1.zip",
+            "sha256": "a4952e84d009afac0828b0569a3481b4f7b443cf0037d42d7c48fe1d68cd3110"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "servicebusexplorer": "ServiceBusExplorer.exe"
+          }
+        }
+      }
+    }
+  }
+}

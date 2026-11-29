@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "ocsysinfo",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.1.0"
+    },
+    "1.1.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/KernelWanderers/OCSysInfo/releases/download/v1.1.0/ocsysinfo_win_x86_64-RELEASE.exe",
+            "sha256": "0530e07986a95d7539f1f501b980ca6634b7b6c5e82308ebffb7dba6b5cb32b5"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "ocsysinfo": "ocsysinfo_win_x86_64-RELEASE.exe"
+          }
+        }
+      }
+    }
+  }
+}

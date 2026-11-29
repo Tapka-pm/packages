@@ -1,0 +1,45 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "opsly-cli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.0.1-alpha.35"
+    },
+    "0.0.1-alpha.35": {
+      "type": "package",
+      "dependencies": [
+        "dockercli",
+        "dockercompose"
+      ],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Opsly/homebrew-cli/releases/download/v0.0.1-alpha.35/opsly_Windows_x86_64.exe",
+            "sha256": "25cbb84729d019d86fcb94255e07a474d35e0c691e1fdca69b56c3bdeb998557"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "opsly": "opsly_Windows_x86_64.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/Opsly/homebrew-cli/releases/download/v0.0.1-alpha.35/opsly_Windows_arm64.exe",
+            "sha256": "051625a55d8b8096befdc1ff4ac33a81048542570f32be418b85abaeb346edbc"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "opsly": "opsly_Windows_arm64.exe"
+          }
+        }
+      }
+    }
+  }
+}

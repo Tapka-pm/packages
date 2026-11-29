@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "clifton",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.3.0"
+    },
+    "0.3.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/isambard-sc/clifton/releases/download/0.3.0/clifton-windows-x86_64.zip",
+            "sha256": "073bbdadee4fd31fd93e996442c704fa8134f729e39a7beea95ee8268d8d644b"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "clifton": "clifton.exe"
+          }
+        }
+      }
+    }
+  }
+}

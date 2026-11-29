@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "merge360",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.3.1"
+    },
+    "0.3.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Volko61/Merge360-Vibecoded-Inspired-Fusion360/releases/download/v0.3.1/merge360-0.3.1-x86_64-pc-windows-msvc.zip",
+            "sha256": "f9e44f265348957540b819b7b561bab1e4b57e9f0d63726b117e31c70949264b"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "merge360": "merge360.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/Volko61/Merge360-Vibecoded-Inspired-Fusion360/releases/download/v0.3.1/merge360-0.3.1-aarch64-pc-windows-msvc.zip",
+            "sha256": "c235703eb423a1419c3eb76ebee9ff14003bcccfd21ea97836b5292e41a35301"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "merge360": "merge360.exe"
+          }
+        }
+      }
+    }
+  }
+}

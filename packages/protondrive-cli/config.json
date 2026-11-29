@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "protondrive-cli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.9.0"
+    },
+    "0.9.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://proton.me/download/drive/cli/0.9.0/windows-x64/proton-drive.exe",
+            "sha256": "33e2bc6f6be313ea2ed275e2ef37670d1a80e30a86425bcff4cafe40bd22c066"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "proton-drive": "proton-drive.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://proton.me/download/drive/cli/0.9.0/windows-arm64/proton-drive.exe",
+            "sha256": "e83d5518251c56f1e59690e71ea914ebed1b6e081957860ec413af3da6a7be8a"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "proton-drive": "proton-drive.exe"
+          }
+        }
+      }
+    }
+  }
+}

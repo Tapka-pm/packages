@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "wexond",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "5.2.0"
+    },
+    "5.2.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/wexond/browser-base/releases/download/v5.2.0/Wexond-5.2.0-win.zip",
+            "sha256": "decdb7dc66d4879edacc25b5a3fda328009a174bff03ad8713fd74d9df65e595"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "wexond": "Wexond.exe"
+          }
+        }
+      }
+    }
+  }
+}

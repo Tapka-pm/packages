@@ -1,0 +1,46 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "aplexica",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.0.74"
+    },
+    "1.0.74": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Aplexica/Aplexica/releases/download/v1.0.74/aplexica-1.0.74-windows-amd64.zip",
+            "sha256": "1b92f625447ca7302e5f1198f6050eff1fbc582266a9d7e37ca7092543bac205"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "aplexica": "aplexica.exe",
+            "aplexica-status": "aplexica-status.exe",
+            "aplexicatray": "aplexicatray.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/Aplexica/Aplexica/releases/download/v1.0.74/aplexica-1.0.74-windows-arm64.zip",
+            "sha256": "20cd0a38ae6fc43b25157064b8dbf7940d8c38ac5d2f62525b901868a38cb58f"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "aplexica": "aplexica.exe",
+            "aplexica-status": "aplexica-status.exe",
+            "aplexicatray": "aplexicatray.exe"
+          }
+        }
+      }
+    }
+  }
+}

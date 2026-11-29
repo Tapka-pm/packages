@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "proxer",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.15.0"
+    },
+    "0.15.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/tinyrack-net/proxer/releases/download/v0.15.0/proxer-win-x64.exe",
+            "sha256": "7798d5550d8aab2a6d13ccb06f2550d2f57a95481c07ba1fc9d0d037f10c6978"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "proxer": "proxer-win-x64.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/tinyrack-net/proxer/releases/download/v0.15.0/proxer-win-arm64.exe",
+            "sha256": "078d428a13d40d83e22928b62f8a2cbf8bc5a71fa4a61244e550e540766e7b6b"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "proxer": "proxer-win-arm64.exe"
+          }
+        }
+      }
+    }
+  }
+}

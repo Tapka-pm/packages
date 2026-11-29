@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "cftunnel",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.8.1"
+    },
+    "0.8.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/qingchencloud/cftunnel/releases/download/v0.8.1/cftunnel_windows_amd64.zip",
+            "sha256": "006e8059c6f86da2c709eb2bfec48885ebf9a9ce28aac6668ef6abd1e956a294"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "cftunnel": "cftunnel.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/qingchencloud/cftunnel/releases/download/v0.8.1/cftunnel_windows_arm64.zip",
+            "sha256": "a863f114dc20f918d7c185542dc76f1e019023691ea98f8e6e2f9884bfa21b01"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "cftunnel": "cftunnel.exe"
+          }
+        }
+      }
+    }
+  }
+}

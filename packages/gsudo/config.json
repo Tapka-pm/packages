@@ -1,0 +1,44 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "gsudo",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.6.1"
+    },
+    "2.6.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/gerardog/gsudo/releases/download/v2.6.1/gsudo.portable.zip",
+            "sha256": "21130bf178d7b9891207f00bff56f05b6b363ce9cec7b2d084e45fb12ee51f44"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "gsudo": "x64/gsudo.exe",
+            "sudo": "x64/gsudo.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/gerardog/gsudo/releases/download/v2.6.1/gsudo.portable.zip",
+            "sha256": "21130bf178d7b9891207f00bff56f05b6b363ce9cec7b2d084e45fb12ee51f44"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "gsudo": "arm64/gsudo.exe",
+            "sudo": "arm64/gsudo.exe"
+          }
+        }
+      }
+    }
+  }
+}

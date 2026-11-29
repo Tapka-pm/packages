@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "picfetch",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.1.11"
+    },
+    "1.1.11": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/frathe/picfetch/releases/download/v1.1.11/picfetch-windows-amd64.zip",
+            "sha256": "5f1a73c56a9876dd7c1116d0e50af057a3ebd5eb4cdc8b9ddda702d6e1659827"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "picfetch": "picfetch.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/frathe/picfetch/releases/download/v1.1.11/picfetch-windows-arm64.zip",
+            "sha256": "f0d4ae912bba6893b289025bae26d628d1870728d2d1257c28a163eacd1ae1fc"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "picfetch": "picfetch.exe"
+          }
+        }
+      }
+    }
+  }
+}

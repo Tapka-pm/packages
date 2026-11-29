@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "optiscalerclient",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.0.6.1"
+    },
+    "1.0.6.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Optiscaler-Client/Optiscaler-Client/releases/download/OptiscalerClient-1.0.6.1/OptiscalerClient-1.0.6.1-win-x64.zip",
+            "sha256": "78781880822fae472409bf59eeb060d4d77bf38e17cad5b5bb675d0acf9a3ef6"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "optiscaler-client": "OptiscalerClient.exe"
+          }
+        }
+      }
+    }
+  }
+}

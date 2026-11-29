@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "smartcopy",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.1.6"
+    },
+    "2.1.6": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/machinewrapped/SmartCopy2026/releases/download/v2.1.6/SmartCopy-2.1.6-win-x64.zip",
+            "sha256": "01dfc0fef3958c1a053df91dec3b69773ef83b6ff33f97904dc85fe71ae1a1bc"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "smartcopy": "SmartCopy.exe"
+          }
+        }
+      }
+    }
+  }
+}

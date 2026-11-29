@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "sikalabs-kubernetes-oidc-login",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.2.0"
+    },
+    "0.2.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/sikalabs/sikalabs-kubernetes-oidc-login/releases/download/v0.2.0/sikalabs-kubernetes-oidc-login.exe",
+            "sha256": "51efc820a7cc222fd4027d7027dede840cadd5ac40b5be4af84171e3de2dfdd5"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "sikalabs-kubernetes-oidc-login": "sikalabs-kubernetes-oidc-login.exe"
+          }
+        }
+      }
+    }
+  }
+}

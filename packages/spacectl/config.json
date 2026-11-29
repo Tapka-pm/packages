@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "spacectl",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.30.0"
+    },
+    "1.30.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/spacelift-io/spacectl/releases/download/v1.30.0/spacectl_1.30.0_windows_amd64.zip",
+            "sha256": "7d9a6b019ccf856bf2828d498dff169d8e746e27343fb2569f94696b484ac9ad"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "spacectl": "spacectl.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/spacelift-io/spacectl/releases/download/v1.30.0/spacectl_1.30.0_windows_arm64.zip",
+            "sha256": "987106bb4f931ff8033630306c6aadd11abe544c582fbad642b9d85436b334c5"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "spacectl": "spacectl.exe"
+          }
+        }
+      }
+    }
+  }
+}

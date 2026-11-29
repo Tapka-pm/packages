@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "winbox-beta",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "4.5rc1"
+    },
+    "4.5rc1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://download.mikrotik.com/routeros/winbox/4.5rc1/WinBox_Windows.zip",
+            "sha256": "d275eb76be96a47ab2428d399388fd3c60d6fd18d2b50de7f422e892e9a13b53"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "winbox": "WinBox.exe"
+          }
+        }
+      }
+    }
+  }
+}

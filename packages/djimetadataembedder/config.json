@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "djimetadataembedder",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.19.0"
+    },
+    "2.19.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/CallMarcus/dji-drone-metadata-embedder/releases/download/v2.19.0/dji-embed.exe",
+            "sha256": "2894ecb9a9d6c81ad28897f664e334a098cdae014208270d22f062e14dc357d7"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "dji-embed": "dji-embed.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "discordchatexporter-gui",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.48"
+    },
+    "2.48": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Tyrrrz/DiscordChatExporter/releases/download/2.48/DiscordChatExporter.win-x64.zip",
+            "sha256": "8952ec09078964220b24b23485fdcb1d2b1975d0bbcfccf8775affad12c42c89"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "discordchatexporter": "DiscordChatExporter.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/Tyrrrz/DiscordChatExporter/releases/download/2.48/DiscordChatExporter.win-arm64.zip",
+            "sha256": "88843c079159189aabbcbab8ef198e11ff61cd41499e841fe05d102b6240c245"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "discordchatexporter": "DiscordChatExporter.exe"
+          }
+        }
+      }
+    }
+  }
+}

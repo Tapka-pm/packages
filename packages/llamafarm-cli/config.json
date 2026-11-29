@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "llamafarm-cli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.0.30"
+    },
+    "0.0.30": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/llama-farm/llamafarm/releases/download/v0.0.30/lf-windows-amd64.exe",
+            "sha256": "8d82808fa7570f5327a64f4fc931d46c561fb9160bc8ed508ee6bb304b72f393"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "lf": "lf-windows-amd64.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/llama-farm/llamafarm/releases/download/v0.0.30/lf-windows-arm64.exe",
+            "sha256": "dff20e10ba3597c584db8f1c16ffa2f5fe59233f1486bed1fd79e363ba0730ef"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "lf": "lf-windows-arm64.exe"
+          }
+        }
+      }
+    }
+  }
+}

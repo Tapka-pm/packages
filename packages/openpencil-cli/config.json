@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "openpencil-cli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.8.6"
+    },
+    "0.8.6": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/ZSeven-W/openpencil/releases/download/v0.8.6/op-cli-windows-x86_64.zip",
+            "sha256": "02269da1d7e8015cdc24d32d73a79d728b68da8dc050b8cffa7a4a2184b2b807"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "op": "op.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/ZSeven-W/openpencil/releases/download/v0.8.6/op-cli-windows-aarch64.zip",
+            "sha256": "c838f40617fd86621ac5eca6e1330a1cf19bba06b510895948271f1271b16e56"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "op": "op.exe"
+          }
+        }
+      }
+    }
+  }
+}

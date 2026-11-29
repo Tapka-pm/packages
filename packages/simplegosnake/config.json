@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "simplegosnake",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "4.4.1"
+    },
+    "4.4.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/XPLassal/simple-go-snake/releases/download/v4.4.1/snake-windows-amd64.exe",
+            "sha256": "64aa7d9101f7e96b6d7f37da14ec43783bc7b91b02abfa936310642eb45bad30"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "simplegosnake": "snake-windows-amd64.exe"
+          }
+        }
+      }
+    }
+  }
+}

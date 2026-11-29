@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "itun2socks",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.36.5"
+    },
+    "1.36.5": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/igoogolx/itun2socks/releases/download/v1.36.5/itun2socks_1.36.5_windows_amd64.zip",
+            "sha256": "c714ebf8317faa15f89daf8f8dea2ce90eee954ce361063e778b39324c25b209"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "itun2socks": "itun2socks.exe"
+          }
+        }
+      }
+    }
+  }
+}

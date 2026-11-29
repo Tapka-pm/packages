@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "mpwt",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.1.0"
+    },
+    "1.1.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/songlim327/mpwt/releases/download/1.1.0/mpwt_Windows_x86_64.zip",
+            "sha256": "7249e463287255886f1874441acf826fac14215b94d9e018adbc04b3b8d65d06"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "mpwt": "mpwt.exe"
+          }
+        }
+      }
+    }
+  }
+}

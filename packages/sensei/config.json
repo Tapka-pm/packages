@@ -1,0 +1,30 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "sensei",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.6.1"
+    },
+    "1.6.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/globulario/sensei/releases/download/v1.6.1/sensei-windows-amd64.zip",
+            "sha256": "96a12f0a788f76c2afd54ad0473c734a1a7fa36537c0547ab1624afb4a94119b"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "awareness-mcp": "sensei-windows-amd64/bin/awareness-mcp.exe",
+            "sensei": "sensei-windows-amd64/bin/sensei.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "bun-baselineprofile",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.4.5"
+    },
+    "1.4.5": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/oven-sh/bun/releases/download/bun-v1.4.5/bun-windows-x64-baseline-profile.zip",
+            "sha256": "89b996dea8e06065f5aad7da14c41ecceb8cb1a74543218912b2b2a03499e1c5"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "bun": "bun-windows-x64-baseline-profile/bun-profile.exe",
+            "bunx": "bun-windows-x64-baseline-profile/bunx.exe"
+          }
+        }
+      }
+    }
+  }
+}

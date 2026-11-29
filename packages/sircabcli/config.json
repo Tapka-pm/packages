@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "sircabcli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2025.1.110"
+    },
+    "2025.1.110": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/massimopaganigh/SirCab/releases/download/2025.1.110/SirCab.CLI_fat.zip",
+            "sha256": "a62148ef067e27dbee6ddb29f50039367956692aaccb957bcfd32a2b326cbfe9"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "sircabcli": "SirCab.exe"
+          }
+        }
+      }
+    }
+  }
+}

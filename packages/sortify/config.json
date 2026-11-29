@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "sortify",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.0.0"
+    },
+    "2.0.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/ahmedthebest31/sortify/releases/download/v2.0.0/sortify_Windows_x86_64.exe",
+            "sha256": "7cb5444082a186434c27cbff2a77ac9a074c0c710856d12d2f95109bc13c2f93"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "sortify": "sortify_Windows_x86_64.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/ahmedthebest31/sortify/releases/download/v2.0.0/sortify_Windows_arm64.exe",
+            "sha256": "9c0edaa79dc1140fd5c5df66ddb4ed28ca1c9c61cad750b4aff0cafde71d2d40"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "sortify": "sortify_Windows_arm64.exe"
+          }
+        }
+      }
+    }
+  }
+}

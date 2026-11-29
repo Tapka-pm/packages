@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "asc",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "7.8.0"
+    },
+    "7.8.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/rorkai/App-Store-Connect-CLI/releases/download/7.8.0/asc_7.8.0_windows_amd64.exe",
+            "sha256": "6f3680e4e7116048a55d637d776c513836a26dc48e23a2808f5b6336335b4bba"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "asc": "asc_7.8.0_windows_amd64.exe"
+          }
+        }
+      }
+    }
+  }
+}

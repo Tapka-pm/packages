@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "spancopy",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.0.4"
+    },
+    "0.0.4": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/iamazeem/spancopy/releases/download/v0.0.4/spancopy-0.0.4-amd64-windows.zip",
+            "sha256": "704f9fc7d09c342ba25ef05a95683f0af23163b9af9b155a12e0516d4c72633a"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "spancopy": "spancopy.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "copyparty",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.20.28"
+    },
+    "1.20.28": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/9001/copyparty/releases/download/v1.20.28/copyparty.exe",
+            "sha256": "e75799c29d51eb1872a0e9e05f5616cfc26a9f686ba4f649eabca799f4836932"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "copyparty": "copyparty.exe"
+          }
+        }
+      }
+    }
+  }
+}

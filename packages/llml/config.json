@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "llml",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.8.1"
+    },
+    "0.8.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/flyingnobita/llml/releases/download/v0.8.1/llml_0.8.1_Windows_x86_64.zip",
+            "sha256": "09e4293ac53f650bee1a5e0da3f9eca674ca4f76014c0cf9c5e9cd14ada20bc4"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "llml": "llml.exe"
+          }
+        }
+      }
+    }
+  }
+}

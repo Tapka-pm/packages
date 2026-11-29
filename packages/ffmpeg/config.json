@@ -1,0 +1,31 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "ffmpeg",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "9.1"
+    },
+    "9.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/GyanD/codexffmpeg/releases/download/9.1/ffmpeg-9.1-full_build.zip",
+            "sha256": "f9a83be8f97b8989a223a15e4af234accd0842bacf7c126af5a3aae759785e48"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "ffmpeg": "ffmpeg-9.1-full_build/bin/ffmpeg.exe",
+            "ffplay": "ffmpeg-9.1-full_build/bin/ffplay.exe",
+            "ffprobe": "ffmpeg-9.1-full_build/bin/ffprobe.exe"
+          }
+        }
+      }
+    }
+  }
+}

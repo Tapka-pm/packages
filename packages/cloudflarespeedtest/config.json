@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "cloudflarespeedtest",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.3.5"
+    },
+    "2.3.5": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/XIU2/CloudflareSpeedTest/releases/download/v2.3.5/cfst_windows_amd64.zip",
+            "sha256": "67d06a0c68b7fd6998d5e6abea1dbf850cac2c19c5d8c5980aa32fc7aba1ff5f"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "cfst": "cfst.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/XIU2/CloudflareSpeedTest/releases/download/v2.3.5/cfst_windows_arm64.zip",
+            "sha256": "84db1fd918fbc4e6fc1fc127681b24810dfdb4b31aa22374e5e129c6ec529573"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "cfst": "cfst.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "qmcli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.2.2"
+    },
+    "0.2.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/tobylaifun/QMCLI/releases/download/v0.2.2/qmcli-windows-x64-v0.2.2.zip",
+            "sha256": "574aed98dc205f372cc0dcf6272fa3d567568b5c7fc2c6a38c634cecdfe63c7b"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "qmcli": "qmcli.exe"
+          }
+        }
+      }
+    }
+  }
+}

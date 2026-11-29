@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "create-tauri-app",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "4.5.10"
+    },
+    "4.5.10": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/tauri-apps/create-tauri-app/releases/download/create-tauri-app-v4.5.10/create-tauri-app-x86_64-pc-windows-msvc.exe",
+            "sha256": "80b4858dd10da5fcada3defa7c9a13cc37ba504eddec5889f17c5ff9c288fee7"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "create-tauri-app": "create-tauri-app-x86_64-pc-windows-msvc.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/tauri-apps/create-tauri-app/releases/download/create-tauri-app-v4.5.10/create-tauri-app-aarch64-pc-windows-msvc.exe",
+            "sha256": "00ef421fa5e1e988e464ac9901312f2aad9372a3d31f3e78db3fa8dc1077a6c1"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "create-tauri-app": "create-tauri-app-aarch64-pc-windows-msvc.exe"
+          }
+        }
+      }
+    }
+  }
+}

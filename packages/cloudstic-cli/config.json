@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "cloudstic-cli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.18.0"
+    },
+    "1.18.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Cloudstic/cli/releases/download/v1.18.0/cloudstic_1.18.0_windows_amd64.zip",
+            "sha256": "da3967fb7bd2be29607e7b2c6ea933488d1f1952d1dec89f942fb7185c795b61"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "cloudstic": "cloudstic.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/Cloudstic/cli/releases/download/v1.18.0/cloudstic_1.18.0_windows_arm64.zip",
+            "sha256": "e2274718008cf7934fd09c343f379729db8b2e01e266805331f89e09406882a4"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "cloudstic": "cloudstic.exe"
+          }
+        }
+      }
+    }
+  }
+}

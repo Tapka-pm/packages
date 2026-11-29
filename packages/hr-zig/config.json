@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "hr-zig",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.1.2"
+    },
+    "1.1.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/djmattyg007/hr-zig/releases/download/v1.1.2/hr-zig_Windows_x86_64.zip",
+            "sha256": "6b9271320b0346e84154728149311a660bfded863bde08940646ea01da6fd9eb"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "hr": "hr.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/djmattyg007/hr-zig/releases/download/v1.1.2/hr-zig_Windows_arm64.zip",
+            "sha256": "cf595bd510b76910ca23e62e2d6aa90a5d779de72b79df9bc226ce4bff035556"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "hr": "hr.exe"
+          }
+        }
+      }
+    }
+  }
+}

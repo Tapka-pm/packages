@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "git-credential-azure",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.3.1"
+    },
+    "0.3.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/hickford/git-credential-azure/releases/download/v0.3.1/git-credential-azure_0.3.1_windows_amd64.zip",
+            "sha256": "d5794c8637828c6706d4a21f292b9d7c41fc887cbad6bef1e26832d31b49eebb"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "git-credential-azure": "git-credential-azure.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/hickford/git-credential-azure/releases/download/v0.3.1/git-credential-azure_0.3.1_windows_arm64.zip",
+            "sha256": "a6d318b1c353b0ac0c5be82f47d7aa050bf2045c4a2537c6d0b52d4945c0128d"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "git-credential-azure": "git-credential-azure.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "cosine-cli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.0.33"
+    },
+    "2.0.33": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/CosineAI/cli/releases/download/2.0.33/cos-windows-amd64.zip",
+            "sha256": "3d9f1b8d890a5daf9bb6bfc4c53f78a446924e12c6eff3ccebf29fa2de9e4d82"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "cos": "cos.exe"
+          }
+        }
+      }
+    }
+  }
+}

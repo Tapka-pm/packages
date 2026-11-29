@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "unifocl",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "3.19.1"
+    },
+    "3.19.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Kiankinakomochi/unifocl/releases/download/v3.19.1/unifocl-3.19.1-win-x64.zip",
+            "sha256": "4fd0a0044d6eac1e17b203ed5925102bdb7a146ee05fe2200f8a6e8321239d57"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "unifocl": "unifocl.exe"
+          }
+        }
+      }
+    }
+  }
+}

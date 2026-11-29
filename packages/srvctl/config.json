@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "srvctl",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.5.0"
+    },
+    "1.5.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/serverscom/srvctl/releases/download/v1.5.0/srvctl_1.5.0_windows_amd64.zip",
+            "sha256": "4c859c27868ce6b10f386eb088a899ed453995d0cf977e7d50becb5b188feae5"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "srvctl": "srvctl.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/serverscom/srvctl/releases/download/v1.5.0/srvctl_1.5.0_windows_arm64.zip",
+            "sha256": "b7f8a062a859b0862a69908a4a642094559ccdc94f8191502b49a723527854c8"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "srvctl": "srvctl.exe"
+          }
+        }
+      }
+    }
+  }
+}

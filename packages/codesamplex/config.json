@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "codesamplex",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.2.23"
+    },
+    "0.2.23": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/r2cuerdame/CodeSampleX/releases/download/v0.2.23/csx-windows-amd64.exe",
+            "sha256": "68087ccd98715fe844a827bb0b280e0e9789d0092cb6cf444663f4859fbf03a8"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "csx": "csx-windows-amd64.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/r2cuerdame/CodeSampleX/releases/download/v0.2.23/csx-windows-arm64.exe",
+            "sha256": "b9c3a8d9a45338f4c807fb83d0d33cd5e2d55b1c7a5bb4436c43c41961765b0b"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "csx": "csx-windows-arm64.exe"
+          }
+        }
+      }
+    }
+  }
+}

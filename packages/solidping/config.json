@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "solidping",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.42.1"
+    },
+    "0.42.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/fclairamb/solidping/releases/download/v0.42.1/solidping-windows-amd64.zip",
+            "sha256": "73b72f5c44d9b4d2a5449bfaa3c27c52e4244d3dc5d202867dde2f76a88b92cc"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "solidping": "solidping.exe"
+          }
+        }
+      }
+    }
+  }
+}

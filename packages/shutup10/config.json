@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "shutup10",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "3.7.1143"
+    },
+    "3.7.1143": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://package.oo-software.com/winget/shutup10/3.7.1143/ooshutup10_3.7.1143_x64.exe",
+            "sha256": "ea2790422aa81d62f22ae93e995c205d4d7a6ac9825877cf34ad4e65a8253ece"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "shutup10": "ooshutup10_3.7.1143_x64.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://package.oo-software.com/winget/shutup10/3.7.1143/ooshutup10_3.7.1143_arm64.exe",
+            "sha256": "5c6918ab3bed2c9a1c0cb9b73c882a367d03da93fd43477f459938f238a98a16"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "shutup10": "ooshutup10_3.7.1143_arm64.exe"
+          }
+        }
+      }
+    }
+  }
+}

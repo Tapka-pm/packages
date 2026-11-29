@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "ragel",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "6.10"
+    },
+    "6.10": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/PolarGoose/Ragel-for-Windows/releases/download/ragel-6.10/Ragel.zip",
+            "sha256": "35a3690badcef862a209096140437cb81e0a9df257078e3c42d9203042f3902c"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "ragel": "Ragel.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "pathdoc",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.1"
+    },
+    "0.1.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/chamal-code/pathdoc/releases/download/v0.1.1/pathdoc-0.1.1-x86_64-pc-windows-msvc.zip",
+            "sha256": "fe7f7bbc9da3cbad43e6411f7994ad87b9f09cf819303ae89af304b5d499a4c7"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "pathdoc": "pathdoc-0.1.1-x86_64-pc-windows-msvc/pathdoc.exe"
+          }
+        }
+      }
+    }
+  }
+}

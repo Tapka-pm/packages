@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "natsauthors-nsc",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.15.1"
+    },
+    "2.15.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/nats-io/nsc/releases/download/v2.15.1/nsc-windows-amd64.zip",
+            "sha256": "6bdeac54da91374fdeccdf875ed2ba3d50501c2b8e82943a168032a2c9c0adaf"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "nsc": "nsc.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "cf-dlp-decode",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.3.0"
+    },
+    "2.3.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Devolvio-B-V/cloudflare-dlp-forensic-copy-decoder/releases/download/v2.3.0/cf-dlp-decode-windows-amd64.exe",
+            "sha256": "70908d619035a3e5b24cf5d33b9d26778a32d51b0ec480fcbfc59c5ece325d82"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "cf-dlp-decode": "cf-dlp-decode-windows-amd64.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/Devolvio-B-V/cloudflare-dlp-forensic-copy-decoder/releases/download/v2.3.0/cf-dlp-decode-windows-arm64.exe",
+            "sha256": "bf44402caf60811f2c7266fd36990fd330edcf337f99a4c3eebdbb491a64ebd5"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "cf-dlp-decode": "cf-dlp-decode-windows-arm64.exe"
+          }
+        }
+      }
+    }
+  }
+}

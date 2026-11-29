@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "gitflownext",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.0.0"
+    },
+    "2.0.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/gittower/git-flow-next/releases/download/v2.0.0/git-flow-next-v2.0.0-windows-amd64.zip",
+            "sha256": "66d8808f977c498d505841ade0c44c3aae6256419c0e06f3afd82cb38f573b7f"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "git-flow": "git-flow.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/gittower/git-flow-next/releases/download/v2.0.0/git-flow-next-v2.0.0-windows-arm64.zip",
+            "sha256": "607a767131c3b60f7798f14801223805a34cb17232fed8cf464c9bc6933ba784"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "git-flow": "git-flow.exe"
+          }
+        }
+      }
+    }
+  }
+}

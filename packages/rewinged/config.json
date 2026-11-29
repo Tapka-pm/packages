@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "rewinged",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.15.0"
+    },
+    "0.15.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/jantari/rewinged/releases/download/v0.15.0/rewinged_0.15.0_windows_amd64.zip",
+            "sha256": "7210ccc8e7e25535c06253bcd9741ec4fed1c3fb842b8d474b84c9c6b9feefbb"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "rewinged": "rewinged.exe"
+          }
+        }
+      }
+    }
+  }
+}

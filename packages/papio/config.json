@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "papio",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.22.1"
+    },
+    "0.22.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/OrgMentem/papio/releases/download/v0.22.1/papio_0.22.1_windows_amd64.zip",
+            "sha256": "81f854c22b71000477755760ffe2ef616e523c8596ee9e87e13941f9bcea9a54"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "papio": "papio.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/OrgMentem/papio/releases/download/v0.22.1/papio_0.22.1_windows_arm64.zip",
+            "sha256": "c18cb097ce1aa7c4b58e0aa2ed0f232dac277cf1eb19104bd2f2a2814aacd790"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "papio": "papio.exe"
+          }
+        }
+      }
+    }
+  }
+}

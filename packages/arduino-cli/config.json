@@ -1,0 +1,28 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "arduino-cli",
+  "get_version": "msi.ps1",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.6.0"
+    },
+    "1.6.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/arduino/arduino-cli/releases/download/v1.6.0/arduino-cli_1.6.0_Windows_64bit.msi",
+            "sha256": "fe89bcfbbfe30a9f179cb6fd0fb4a9ebd2fb6d1f57348d8f7c37e8c16c6118b6"
+          },
+          "install": {
+            "type": "msi",
+            "uninstall": "msi.ps1"
+          },
+          "commands": {}
+        }
+      }
+    }
+  }
+}

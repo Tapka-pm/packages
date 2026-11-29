@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "claude-primer",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.9.0"
+    },
+    "1.9.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/limaronaldo/claude-toolkit/releases/download/primer-v1.9.0/claude-primer-windows-x86_64.exe",
+            "sha256": "0eafd4365097f8872fcd15f6fe66f518ee0b3c865e3f050dd244cc5f65baedfe"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "claude-primer": "claude-primer-windows-x86_64.exe"
+          }
+        }
+      }
+    }
+  }
+}

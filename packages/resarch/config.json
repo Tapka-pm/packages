@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "resarch",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "26.10.102"
+    },
+    "26.10.102": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/owayo/re-sar-ch/releases/download/v26.10.102/resarch-x86_64-pc-windows-msvc.zip",
+            "sha256": "6496505c7e8b1c5917dcae2bc017d996ae78e60a3a15c5f407adbe59de644c80"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "resarch": "resarch.exe"
+          }
+        }
+      }
+    }
+  }
+}

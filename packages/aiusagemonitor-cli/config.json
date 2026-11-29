@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "aiusagemonitor-cli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.7.0"
+    },
+    "0.7.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/coldhighsun/AIUsageMonitor/releases/download/v0.7.0/aimon-cli-v0.7.0-win-x64.zip",
+            "sha256": "46054dc5e43b6b54e86d125bfbce262724e4784864aa51932336b404dc5cc5d5"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "aimon": "aimon.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "jboxtransfercli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.1.4"
+    },
+    "1.1.4": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Okabe-Rintarou-0/JboxTransferCLI/releases/download/v1.1.4/jtrans-v1.1.4-windows-amd64.zip",
+            "sha256": "a5fdfa7085f389e0ec9f25dfcdf5f6f51e46cef161a1552777a1b36fcec4393f"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "jtrans": "jtrans.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "multiterm",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.1.0"
+    },
+    "1.1.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/idk-arsh/multiterm/releases/download/v1.1.0/MultiTerm.exe",
+            "sha256": "8ae2d02c5a09a674092d402b71fa540f58f0e003e920a19b2fb71520f6511b60"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "multiterm": "MultiTerm.exe"
+          }
+        }
+      }
+    }
+  }
+}

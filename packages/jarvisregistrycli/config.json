@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "jarvisregistrycli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.10.0"
+    },
+    "0.10.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/ascending-llc/jarvis-registry-cli/releases/download/v0.10.0/jarvis-registry_0.10.0_windows_amd64.zip",
+            "sha256": "71318a2f4816691205bc3cbe1f1f57c9c8aa2b3bbf53a18e313ffb8734fae85a"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "jarvis-registry": "jarvis-registry.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/ascending-llc/jarvis-registry-cli/releases/download/v0.10.0/jarvis-registry_0.10.0_windows_arm64.zip",
+            "sha256": "3652d849433bbfd346d65a14e525cb4b0f88f2840154faa6046a14d4fbf01ea5"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "jarvis-registry": "jarvis-registry.exe"
+          }
+        }
+      }
+    }
+  }
+}

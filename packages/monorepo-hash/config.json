@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "monorepo-hash",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.2.0"
+    },
+    "2.2.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/EDM115/monorepo-hash/releases/download/2.2.0/monorepo-hash-windows-x64.exe",
+            "sha256": "7f44b2000b6dc98379d2f7e39935234b1e73b50426d8083db85382b9641870ff"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "monorepo-hash": "monorepo-hash-windows-x64.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/EDM115/monorepo-hash/releases/download/2.2.0/monorepo-hash-windows-arm64.exe",
+            "sha256": "e78341be31f82d14f1aa16643dad7661114f3568fe9623652fb27e091e070899"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "monorepo-hash": "monorepo-hash-windows-arm64.exe"
+          }
+        }
+      }
+    }
+  }
+}

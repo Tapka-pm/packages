@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "leteo",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.5.0"
+    },
+    "0.5.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/asanabrial/leteo/releases/download/v0.5.0/leteo-v0.5.0-x86_64-pc-windows-msvc.zip",
+            "sha256": "f222f4b82fb17dec1ee07f3e86120196dab84cead08ffed896fe9f093d741bd4"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "leteo": "leteo-v0.5.0-x86_64-pc-windows-msvc/leteo.exe"
+          }
+        }
+      }
+    }
+  }
+}

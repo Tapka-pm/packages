@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "utox",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.18.1"
+    },
+    "0.18.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/uTox/uTox/releases/download/v0.18.1/utox_x86_64.exe",
+            "sha256": "d7bd224b2ef0014c679046c917becfface5f5aba2fbdb7dd3c17fe964c3cee97"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "utox": "utox_x86_64.exe"
+          }
+        }
+      }
+    }
+  }
+}

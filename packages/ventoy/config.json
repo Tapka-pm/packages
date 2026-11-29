@@ -1,0 +1,46 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "ventoy",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.1.18"
+    },
+    "1.1.18": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/ventoy/Ventoy/releases/download/v1.1.18/ventoy-1.1.18-windows.zip",
+            "sha256": "082c478e8c432e1ac653899fcf50e3a4077a2851bc6112b5ddd30545962164a9"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "ventoyvlnk": "ventoy-1.1.18/VentoyVlnk.exe",
+            "ventoy2disk": "ventoy-1.1.18/altexe/Ventoy2Disk_X64.exe",
+            "ventoyplugson": "ventoy-1.1.18/altexe/VentoyPlugson_X64.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/ventoy/Ventoy/releases/download/v1.1.18/ventoy-1.1.18-windows.zip",
+            "sha256": "082c478e8c432e1ac653899fcf50e3a4077a2851bc6112b5ddd30545962164a9"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "ventoyplugson": "ventoy-1.1.18/VentoyPlugson.exe",
+            "ventoyvlnk": "ventoy-1.1.18/VentoyVlnk.exe",
+            "ventoy2disk": "ventoy-1.1.18/altexe/Ventoy2Disk_ARM64.exe"
+          }
+        }
+      }
+    }
+  }
+}

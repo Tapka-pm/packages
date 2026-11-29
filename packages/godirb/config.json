@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "godirb",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.5.6"
+    },
+    "1.5.6": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/MyCode83/godirb/releases/download/v1.5.6/godirb_1.5.6_windows_amd64.zip",
+            "sha256": "b3e7cb74d0bf6480e79d87a5cdef2428f5ff8cd7dac8219c260429cbaa8b4f84"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "godirb": "godirb.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/MyCode83/godirb/releases/download/v1.5.6/godirb_1.5.6_windows_arm64.zip",
+            "sha256": "a7d3d885ceb24f5abbcd3e6ae447c88416265b527926ff2872a2d268365daabe"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "godirb": "godirb.exe"
+          }
+        }
+      }
+    }
+  }
+}

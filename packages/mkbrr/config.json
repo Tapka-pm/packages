@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "mkbrr",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.29.0"
+    },
+    "1.29.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/autobrr/mkbrr/releases/download/v1.29.0/mkbrr_1.29.0_windows_x86_64.zip",
+            "sha256": "74e8e8a621efe25137ac08d0f8ee33d83ceea1813ba8af165d1fdf258e1ccdc5"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "mkbrr": "mkbrr.exe"
+          }
+        }
+      }
+    }
+  }
+}

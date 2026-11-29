@@ -1,0 +1,43 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "vice-gtk3",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "3.10"
+    },
+    "3.10": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/VICE-Team/svn-mirror/releases/download/3.10.0/GTK3VICE-3.10-win64.zip",
+            "sha256": "beb3791d90e98f7e012c0028f26fbaa6545c8fce676f852a67f8ad893dee9d08"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "c1541": "GTK3VICE-3.10-win64/bin/c1541.exe",
+            "cartconv": "GTK3VICE-3.10-win64/bin/cartconv.exe",
+            "gspawn-win64-helper-console": "GTK3VICE-3.10-win64/bin/gspawn-win64-helper-console.exe",
+            "gspawn-win64-helper": "GTK3VICE-3.10-win64/bin/gspawn-win64-helper.exe",
+            "petcat": "GTK3VICE-3.10-win64/bin/petcat.exe",
+            "vsid": "GTK3VICE-3.10-win64/bin/vsid.exe",
+            "x128": "GTK3VICE-3.10-win64/bin/x128.exe",
+            "x64dtv": "GTK3VICE-3.10-win64/bin/x64dtv.exe",
+            "x64sc": "GTK3VICE-3.10-win64/bin/x64sc.exe",
+            "xcbm2": "GTK3VICE-3.10-win64/bin/xcbm2.exe",
+            "xcbm5x0": "GTK3VICE-3.10-win64/bin/xcbm5x0.exe",
+            "xpet": "GTK3VICE-3.10-win64/bin/xpet.exe",
+            "xplus4": "GTK3VICE-3.10-win64/bin/xplus4.exe",
+            "xscpu64": "GTK3VICE-3.10-win64/bin/xscpu64.exe",
+            "xvic": "GTK3VICE-3.10-win64/bin/xvic.exe"
+          }
+        }
+      }
+    }
+  }
+}

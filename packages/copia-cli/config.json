@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "copia-cli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.2.0"
+    },
+    "1.2.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/qubernetic/copia-cli/releases/download/v1.2.0/copia-cli_1.2.0_windows_amd64.zip",
+            "sha256": "068a812cb6d45126d8a24bcac79b5c1600852e6069530989db4aa8ae0b620267"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "copia-cli": "copia-cli.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/qubernetic/copia-cli/releases/download/v1.2.0/copia-cli_1.2.0_windows_arm64.zip",
+            "sha256": "28d71b44d6a8176aeae179e86b0c39482339d742e8f7bea10e7a4ae0dcb7ab7f"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "copia-cli": "copia-cli.exe"
+          }
+        }
+      }
+    }
+  }
+}

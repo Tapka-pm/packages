@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "access",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.10.13"
+    },
+    "0.10.13": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/indentapis/access/releases/download/v0.10.13/access_0.10.13_windows_amd64.zip",
+            "sha256": "89f2d231b3f7c4410ef91082eea1158f305bbd96e52ba410788003635187b2ff"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "access": "access.exe"
+          }
+        }
+      }
+    }
+  }
+}

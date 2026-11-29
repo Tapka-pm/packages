@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "bgraster",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.2.6"
+    },
+    "1.2.6": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/gameshowpro/BgRaster/releases/download/v1.2.6/BgRaster.zip",
+            "sha256": "8b8cbb1bc044a261c4db7ec21c0bbef4d0edcccbd142e82db33e2d8a5213d9b6"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "bgraster": "BgRaster.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "skim",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "5.9.0"
+    },
+    "5.9.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/skim-rs/skim/releases/download/v5.9.0/skim-x86_64-pc-windows-msvc.zip",
+            "sha256": "12ffcb2568b070d3337aeb00c9eafb84fab63b76f00dc709ab9e0079ee1e1e27"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "sk": "sk.exe"
+          }
+        }
+      }
+    }
+  }
+}

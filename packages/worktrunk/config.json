@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "worktrunk",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.5.0"
+    },
+    "0.5.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/max-sixty/worktrunk/releases/download/v0.5.0/worktrunk-x86_64-pc-windows-msvc.zip",
+            "sha256": "3188c8464234ec4be89d773353170479c55708bbef8bb977184dd7b8b5ec0609"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "wt": "wt.exe"
+          }
+        }
+      }
+    }
+  }
+}

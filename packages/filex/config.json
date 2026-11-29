@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "filex",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.62.1"
+    },
+    "0.62.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/BRF-Tech/filex/releases/download/v0.62.1/filex_0.62.1_windows_x86_64.zip",
+            "sha256": "50bafa60e50c8044c22c0e4131c43103c6656874f11519d4ba6db24f7fa71661"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "filex": "filex.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/BRF-Tech/filex/releases/download/v0.62.1/filex_0.62.1_windows_arm64.zip",
+            "sha256": "e3333177424fba3310800ad3e359b63e366c6ee02d300ba78838813a4c4a21e4"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "filex": "filex.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "renderdoc",
+  "get_version": "msi.ps1",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.47.0"
+    },
+    "1.47.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://renderdoc.org/stable/1.47/RenderDoc_1.47_64.msi",
+            "sha256": "240e12535dd52c44e05bc134526bbb7e06390ae8e1fba8104e881c9998397725"
+          },
+          "install": {
+            "type": "msi",
+            "uninstall": "msi.ps1"
+          },
+          "commands": {}
+        }
+      }
+    }
+  }
+}

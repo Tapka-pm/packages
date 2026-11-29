@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "86box",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "6.0"
+    },
+    "6.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/86Box/86Box/releases/download/v6.0/86Box-Windows-64-b9001.zip",
+            "sha256": "b86722ed547089f095e8875805411f83c76aafd7d318f67286a5a69aecdd7644"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "86box": "86Box.exe"
+          }
+        }
+      }
+    }
+  }
+}

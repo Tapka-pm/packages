@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "fls",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.4.2-core"
+    },
+    "0.4.2-core": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/flint-lang/flintc/releases/download/v0.4.2-core/fls.exe",
+            "sha256": "fdcd3c16e729e31fbf4bfca2655ca95f6599dce922c8bfa9311e9fdc045471ac"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "fls": "fls.exe"
+          }
+        }
+      }
+    }
+  }
+}

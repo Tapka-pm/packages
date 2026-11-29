@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "mergiraf",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.16.3"
+    },
+    "0.16.3": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://codeberg.org/mergiraf/mergiraf/releases/download/v0.16.3/mergiraf_x86_64-pc-windows-gnu.zip",
+            "sha256": "f29da2de294dcc99982de623a32234821681554ee6785edfb67e20c692bd2099"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "mergiraf": "mergiraf.exe"
+          }
+        }
+      }
+    }
+  }
+}

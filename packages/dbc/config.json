@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "dbc",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.3.1"
+    },
+    "0.3.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/columnar-tech/dbc/releases/download/v0.3.1/dbc-windows-amd64-0.3.1.zip",
+            "sha256": "873eed805cce64a94f991436c4513052f1a5ff56eb1cfbf97e68d0ccde638763"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "dbc": "dbc.exe"
+          }
+        }
+      }
+    }
+  }
+}

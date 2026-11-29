@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "telegraf",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.36.3"
+    },
+    "1.36.3": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://dl.influxdata.com/telegraf/releases/telegraf-1.36.3_windows_amd64.zip",
+            "sha256": "94178e3104a16d77c39ffd1149d2868e9d635aa38b8d5d95948f8aaf0b2f6d07"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "telegraf": "telegraf-1.36.3/telegraf.exe"
+          }
+        }
+      }
+    }
+  }
+}

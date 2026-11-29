@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "xray",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.6.1"
+    },
+    "0.6.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/excelano/xray/releases/download/v0.6.1/x-ray-x86_64-pc-windows-msvc.zip",
+            "sha256": "6b1bd847a8731813f1f77c5b4e3bbc9614141b03ca6000ce9e2614aac82e0bdd"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "xray": "xray.exe"
+          }
+        }
+      }
+    }
+  }
+}

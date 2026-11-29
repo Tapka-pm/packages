@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "saml2aws",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.36.19"
+    },
+    "2.36.19": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Versent/saml2aws/releases/download/v2.36.19/saml2aws_2.36.19_windows_amd64.zip",
+            "sha256": "739bd99db011825521cf7adb15c205e7aac6570f8b74cd0afc5bedbb0804a0eb"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "saml2aws": "saml2aws.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/Versent/saml2aws/releases/download/v2.36.19/saml2aws_2.36.19_windows_arm64.zip",
+            "sha256": "7872b44600b1e3b03c1a1d82216f4dcca9a632ecfce8af43076d3bfb88616295"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "saml2aws": "saml2aws.exe"
+          }
+        }
+      }
+    }
+  }
+}

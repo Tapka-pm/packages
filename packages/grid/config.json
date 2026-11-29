@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "grid",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.3.5"
+    },
+    "0.3.5": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/The-AI-Grid/grid-cli/releases/download/v0.3.5/grid_0.3.5_windows_amd64.zip",
+            "sha256": "2f5c68af7442f7b326dd497043899523c9ed7bb3b62113c00059bdc277e68618"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "grid": "grid.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/The-AI-Grid/grid-cli/releases/download/v0.3.5/grid_0.3.5_windows_arm64.zip",
+            "sha256": "90f1dd723c99c669b4ad43c321ffd117b6da46423483009024202c818c54088f"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "grid": "grid.exe"
+          }
+        }
+      }
+    }
+  }
+}

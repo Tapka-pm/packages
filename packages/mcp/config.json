@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "mcp",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.8.0"
+    },
+    "0.8.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/goreleaser/mcp/releases/download/v0.8.0/goreleaser-mcp_Windows_x86_64.zip",
+            "sha256": "3aa379c6e3bf81fd8ac14cf201cc9761a2cb471432ceffad895367b40ce2af1e"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "goreleaser-mcp": "goreleaser-mcp.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/goreleaser/mcp/releases/download/v0.8.0/goreleaser-mcp_Windows_arm64.zip",
+            "sha256": "ddc026fced4366afac4f5ae52f1f051ddfeae33579eee307e925cd19ad1e640a"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "goreleaser-mcp": "goreleaser-mcp.exe"
+          }
+        }
+      }
+    }
+  }
+}

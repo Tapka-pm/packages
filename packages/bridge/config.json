@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "bridge",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.0"
+    },
+    "0.1.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/HawkSP/dedai-bridge/releases/download/v0.1.0/DedAI-Bridge-Simple-windows-x86_64.exe",
+            "sha256": "6c750ef3b6ff40b4298bdc985ece105c26c8f14a4e00f5200b3b839225803861"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "dedai-bridge": "DedAI-Bridge-Simple-windows-x86_64.exe"
+          }
+        }
+      }
+    }
+  }
+}

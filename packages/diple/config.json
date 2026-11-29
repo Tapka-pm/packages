@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "diple",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.2.1"
+    },
+    "0.2.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/jhao0413/diple/releases/download/v0.2.1/diple-x86_64-pc-windows-msvc.zip",
+            "sha256": "0450fd9e0461ab5b0812895c5e69156a9756de68bdc91a54d89089b4358c1ba6"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "diple": "diple.exe"
+          }
+        }
+      }
+    }
+  }
+}

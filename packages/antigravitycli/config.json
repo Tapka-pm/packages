@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "antigravitycli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.5.20"
+    },
+    "1.5.20": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://storage.googleapis.com/antigravity-public/antigravity-cli/1.5.20-6722198040346624/windows-x64/cli_windows_x64.exe",
+            "sha256": "60c16388d756f661f0286eef2a1911bda8d6e4ed82e810eee528803b2fed709d"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "agy": "cli_windows_x64.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://storage.googleapis.com/antigravity-public/antigravity-cli/1.5.20-6722198040346624/windows-arm/cli_windows_arm64.exe",
+            "sha256": "efddd31017646d3249ca9aff33878122076bb3380ce14692055bf2574e2ab13a"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "agy": "cli_windows_arm64.exe"
+          }
+        }
+      }
+    }
+  }
+}

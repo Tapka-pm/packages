@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "tina4",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "3.8.115"
+    },
+    "3.8.115": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/tina4stack/tina4/releases/download/v3.8.115/tina4-windows-amd64.exe",
+            "sha256": "97696b080ce5b54c1e1b983241072e8eb23fab6b87416cbb36d512eda8c0a75f"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "tina4-windows-amd64": "tina4-windows-amd64.exe"
+          }
+        }
+      }
+    }
+  }
+}

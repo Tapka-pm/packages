@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "transifex-cli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.6.17"
+    },
+    "1.6.17": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/transifex/cli/releases/download/v1.6.17/tx-windows-amd64.zip",
+            "sha256": "41ee29302f063b28e6f5724c7a690c158880b674f7b69aac08550f4de209626a"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "tx": "tx.exe"
+          }
+        }
+      }
+    }
+  }
+}

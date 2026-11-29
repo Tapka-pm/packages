@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "smartlog",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.6.4"
+    },
+    "0.6.4": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/felipemorandini/smartlog/releases/download/v0.6.4/smartlog-x86_64-pc-windows-msvc.zip",
+            "sha256": "04ffddbb184877ceb280f577e236705b3773e70bcce1ab893c9e14433c72921f"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "smartlog": "smartlog.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/felipemorandini/smartlog/releases/download/v0.6.4/smartlog-aarch64-pc-windows-msvc.zip",
+            "sha256": "e672f76d869e67643edc44d0f7811d2ee02c1c14987ddb39128cbd3f336d8248"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "smartlog": "smartlog.exe"
+          }
+        }
+      }
+    }
+  }
+}

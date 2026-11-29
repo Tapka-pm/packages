@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "mkp224o",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.7.0"
+    },
+    "1.7.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/cathugger/mkp224o/releases/download/v1.7.0/mkp224o-1.7.0-w64.zip",
+            "sha256": "406b37ce331768a53051a050a84c18289ecbbf762fafaa28cd2a41dc95e55115"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "mkp224o": "mkp224o-1.7.0-w64/mkp224o.exe"
+          }
+        }
+      }
+    }
+  }
+}

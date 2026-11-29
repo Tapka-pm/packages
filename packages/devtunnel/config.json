@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "devtunnel",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.0.2115+e16833f284"
+    },
+    "1.0.2115+e16833f284": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://tunnelsassetsprod.blob.core.windows.net/cli/1.0.2115+e16833f284/devtunnel.exe",
+            "sha256": "f11c797e90397a0a8e9bee711d500473632be27839deeb4fb3d0f5dbc6ffd2dc"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "devtunnel": "devtunnel.exe"
+          }
+        }
+      }
+    }
+  }
+}

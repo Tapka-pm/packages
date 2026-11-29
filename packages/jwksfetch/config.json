@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "jwksfetch",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.2.2"
+    },
+    "1.2.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/ShikeChen-MS/JwtDecoder_local_cli/releases/download/v1.2.2/jwksfetch-1.2.2-win-x64.exe",
+            "sha256": "ffbe92ad58a2d1877df919c20b5d2792c0cd88768dcdea7f05de51b69aca4c84"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "jwksfetch": "jwksfetch-1.2.2-win-x64.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/ShikeChen-MS/JwtDecoder_local_cli/releases/download/v1.2.2/jwksfetch-1.2.2-win-arm64.exe",
+            "sha256": "5922d64bae9c9cd9c77632e3beb001375b116d39db403e217f6516291a5add06"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "jwksfetch": "jwksfetch-1.2.2-win-arm64.exe"
+          }
+        }
+      }
+    }
+  }
+}

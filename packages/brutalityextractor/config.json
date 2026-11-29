@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "brutalityextractor",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.2.1"
+    },
+    "1.2.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/hxz393/BrutalityExtractor/releases/download/v1.2.1/BrutalityExtractor.exe",
+            "sha256": "ae9f5a8f30a1a5c8873ac51ad0ba9f132dba9b77d6845651aafa5d5f0d0b8d10"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "brutalityextractor": "BrutalityExtractor.exe"
+          }
+        }
+      }
+    }
+  }
+}

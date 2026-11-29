@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "gitlab-runner",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "19.6.0"
+    },
+    "19.6.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://s3.dualstack.us-east-1.amazonaws.com/gitlab-runner-downloads/v19.6.0/binaries/gitlab-runner-windows-amd64.exe",
+            "sha256": "7958b5ec07738fe4c6cba9e63fd5d93891f0a5e49ed00a5651e1924a23882ad6"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "gitlab-runner": "gitlab-runner-windows-amd64.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://s3.dualstack.us-east-1.amazonaws.com/gitlab-runner-downloads/v19.6.0/binaries/gitlab-runner-windows-arm64.exe",
+            "sha256": "e69986ffd5c21bd35049def88a634870bdbe4ff839dd08cb6875d01b12316f1c"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "gitlab-runner": "gitlab-runner-windows-arm64.exe"
+          }
+        }
+      }
+    }
+  }
+}

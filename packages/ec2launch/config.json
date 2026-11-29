@@ -1,0 +1,28 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "ec2launch",
+  "get_version": "msi.ps1",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.5.3"
+    },
+    "2.5.3": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://s3.amazonaws.com/amazon-ec2launch-v2/windows/amd64/2.5.3/AmazonEC2Launch.msi",
+            "sha256": "8d1d9818bf80ad9600024cd9acec9f32d182cb2960bc590deb869a35ec47f6d2"
+          },
+          "install": {
+            "type": "msi",
+            "uninstall": "msi.ps1"
+          },
+          "commands": {}
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "ltsampling",
+  "get_version": "msi.ps1",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.5.2"
+    },
+    "1.5.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://lt-sampling.kuracloud.com/win/1.5.2/lt-sampling-1.5.1-9-g2f8db4c.msi",
+            "sha256": "e2039b6412fe04b1f3a6cdef1066237471b483b4a92bec8c3aa215b887adca18"
+          },
+          "install": {
+            "type": "msi",
+            "uninstall": "msi.ps1"
+          },
+          "commands": {}
+        }
+      }
+    }
+  }
+}

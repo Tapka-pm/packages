@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "optimuscli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.289.3"
+    },
+    "0.289.3": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/brightbraincoder/optimus-releases/releases/download/v0.289.3/optimus-cli-v0.289.3-windows-x64.exe",
+            "sha256": "def9966d92d9c3a000c877407e4fbe5332c4d424672f3cf8d274b5edf46aa8eb"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "optimus": "optimus-cli-v0.289.3-windows-x64.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/brightbraincoder/optimus-releases/releases/download/v0.289.3/optimus-cli-v0.289.3-windows-arm64.exe",
+            "sha256": "4703cc52839fd94c7123a3d9a8f7638ede7dc944d59346e58c60aefbadacb8db"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "optimus": "optimus-cli-v0.289.3-windows-arm64.exe"
+          }
+        }
+      }
+    }
+  }
+}

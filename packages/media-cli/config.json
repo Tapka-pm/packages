@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "media-cli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.0"
+    },
+    "0.1.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/louisjrdev/media-cli/releases/download/v0.1.0/media-cli.exe",
+            "sha256": "34504493dd53a53f988f194e43b1c79ad43bb64d17b745224a3515d2076e4e74"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "media-cli": "media-cli.exe"
+          }
+        }
+      }
+    }
+  }
+}

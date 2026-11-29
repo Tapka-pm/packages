@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "terraform-rc",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.8.0-rc1"
+    },
+    "1.8.0-rc1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://releases.hashicorp.com/terraform/1.8.0-rc1/terraform_1.8.0-rc1_windows_amd64.zip",
+            "sha256": "2c98affd2e8395c49156725864bed5c043aaff69c72ea6331bf16c60779ebe9d"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "terraform": "terraform.exe"
+          }
+        }
+      }
+    }
+  }
+}

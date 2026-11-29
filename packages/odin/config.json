@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "odin",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.13.1"
+    },
+    "0.13.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/AsimAftab/Project-Odin/releases/download/v0.13.1/odin.exe",
+            "sha256": "a956db5e2b57f4659d535ccc209c90288361e886af25098419e1a39d98007bbf"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "odin": "odin.exe"
+          }
+        }
+      }
+    }
+  }
+}

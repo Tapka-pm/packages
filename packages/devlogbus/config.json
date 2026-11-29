@@ -1,0 +1,46 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "devlogbus",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.4.0"
+    },
+    "1.4.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/dan-sherwin/DevLogBus/releases/download/v1.4.0/devlogbus_v1.4.0_windows_amd64.zip",
+            "sha256": "dfcf21d5d4ccfd958e0c74d68b965f834008f975d102c6227c2994f988b9427f"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "devlogbus-journal-bridge": "devlogbus_v1.4.0_windows_amd64/devlogbus-journal-bridge.exe",
+            "devlogbus": "devlogbus_v1.4.0_windows_amd64/devlogbus.exe",
+            "devlogbusd": "devlogbus_v1.4.0_windows_amd64/devlogbusd.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/dan-sherwin/DevLogBus/releases/download/v1.4.0/devlogbus_v1.4.0_windows_arm64.zip",
+            "sha256": "2e35ab9004f4e1159716428a0940d3990b23d5573c7e4c0f26a187b2afcfb8df"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "devlogbus-journal-bridge": "devlogbus_v1.4.0_windows_arm64/devlogbus-journal-bridge.exe",
+            "devlogbus": "devlogbus_v1.4.0_windows_arm64/devlogbus.exe",
+            "devlogbusd": "devlogbus_v1.4.0_windows_arm64/devlogbusd.exe"
+          }
+        }
+      }
+    }
+  }
+}

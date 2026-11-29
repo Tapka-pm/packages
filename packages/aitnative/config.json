@@ -1,0 +1,46 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "aitnative",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.2.0"
+    },
+    "1.2.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/weita2026/ait-native/releases/download/v1.2.0/ait-native-1.2.0-x86_64-pc-windows-msvc.zip",
+            "sha256": "09619799561c5f3f722de79bf1d1d28d415b0dc087c7d34263a1f0f96d1b9f04"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "ait": "ait.exe",
+            "ait-server": "ait-server.exe",
+            "ait-runner": "ait-runner.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/weita2026/ait-native/releases/download/v1.2.0/ait-native-1.2.0-aarch64-pc-windows-msvc.zip",
+            "sha256": "f14905a5a80ba5ce4784e646e27c48078978df0eac59375a91cec86bcb09c996"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "ait": "ait.exe",
+            "ait-server": "ait-server.exe",
+            "ait-runner": "ait-runner.exe"
+          }
+        }
+      }
+    }
+  }
+}

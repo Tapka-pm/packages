@@ -1,0 +1,44 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "gopass-jsonapi",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.17.4"
+    },
+    "1.17.4": {
+      "type": "package",
+      "dependencies": [
+        "gopass"
+      ],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/gopasspw/gopass-jsonapi/releases/download/v1.17.4/gopass-jsonapi-1.17.4-windows-amd64.zip",
+            "sha256": "24d1ffb3fb6f790709db2e59f45f82af2dbd36ccf5417a63fe4e048e303f1d7a"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "gopass-jsonapi": "gopass-jsonapi.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/gopasspw/gopass-jsonapi/releases/download/v1.17.4/gopass-jsonapi-1.17.4-windows-arm64.zip",
+            "sha256": "48aac006960194fab88a67fb9ed8f53a69156315f5e0ef8c43bb2549cb8e590c"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "gopass-jsonapi": "gopass-jsonapi.exe"
+          }
+        }
+      }
+    }
+  }
+}

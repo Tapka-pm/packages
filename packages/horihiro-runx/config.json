@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "horihiro-runx",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.0.4"
+    },
+    "0.0.4": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/horihiro/runx/releases/download/v0.0.4/runx-windows-amd64-v0.0.4.exe",
+            "sha256": "51f64fde0a55f8fab7b5ecc146ffa21f1ef1ddbd21253f63a15b7cd1507495bd"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "runx": "runx-windows-amd64-v0.0.4.exe"
+          }
+        }
+      }
+    }
+  }
+}

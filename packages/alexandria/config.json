@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "alexandria",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.13.2"
+    },
+    "0.13.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/btpf/Alexandria/releases/download/v0.13.2/Alexandria_0.13.2_x64-Portable.exe",
+            "sha256": "48d6c82a81018316123c5456d44dd98d8a6419d3a71600e7358e9eae61016c0c"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "alexandria_0.13.2_x64-portable": "Alexandria_0.13.2_x64-Portable.exe"
+          }
+        }
+      }
+    }
+  }
+}

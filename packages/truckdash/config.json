@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "truckdash",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.5.20"
+    },
+    "1.5.20": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Nethercap/truck-companion/releases/download/v1.5.20/TruckDash-windows.zip",
+            "sha256": "941c81d49976b7a2d62d712988b3f8d9589bc2aa9c53771aac7d046354eca244"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "truckdash": "TruckDash.exe"
+          }
+        }
+      }
+    }
+  }
+}

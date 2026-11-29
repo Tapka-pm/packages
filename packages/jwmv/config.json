@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "jwmv",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.1.0"
+    },
+    "1.1.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/stescobedo92/jwmv/releases/download/v1.1.0/jwmv-win-x64.zip",
+            "sha256": "eb712bfe07cb718e69ab617e7893dfa7517905573f7a2f13acd4c80de5f3d85c"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "jwmv": "jwmv.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/stescobedo92/jwmv/releases/download/v1.1.0/jwmv-win-arm64.zip",
+            "sha256": "c94c5e87070ee52da14bb330d370525eea1219ed0cadfe24827d27dabd460441"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "jwmv": "jwmv.exe"
+          }
+        }
+      }
+    }
+  }
+}

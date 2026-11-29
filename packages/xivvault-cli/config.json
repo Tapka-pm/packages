@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "xivvault-cli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.0.1"
+    },
+    "1.0.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/hazeliscoding/xiv-vault/releases/download/v1.0.1/xiv-vault-cli-win-x64.zip",
+            "sha256": "3e2c20e7117a8543dba5bebc5d16104f15be377ec4b68e40790c487d9854fd02"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "xiv-vault": "xiv-vault.exe"
+          }
+        }
+      }
+    }
+  }
+}

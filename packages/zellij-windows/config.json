@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "zellij-windows",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.43.1-win32.5"
+    },
+    "0.43.1-win32.5": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/arndawg/zellij-windows/releases/download/v0.43.1-win32.5/zellij-windows-v0.43.1-win32.5.zip",
+            "sha256": "b76ef7293077ecb04298682d953e2075aaf449b48810e4d39423ceffea033b88"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "zellij": "zellij.exe"
+          }
+        }
+      }
+    }
+  }
+}

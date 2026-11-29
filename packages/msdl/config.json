@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "msdl",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.3.8"
+    },
+    "0.3.8": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/starkSV/windows-iso-downloader/releases/download/cli/v0.3.8/msdl-windows-amd64.exe",
+            "sha256": "8a68c49912df53756724b43214d161e3e21681b43485053ed582f4925cdeffce"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "msdl": "msdl-windows-amd64.exe"
+          }
+        }
+      }
+    }
+  }
+}

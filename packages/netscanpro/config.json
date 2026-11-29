@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "netscanpro",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "v1.0.0"
+    },
+    "v1.0.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Buffer124/netscan-pro/releases/download/V1.0.0/NetScanPro.exe",
+            "sha256": "ebd6a5eeb6e6ca93841e93cc17d40a6885caa554c28a900976d6d7e86ff5a591"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "netscan": "NetScanPro.exe"
+          }
+        }
+      }
+    }
+  }
+}

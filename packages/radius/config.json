@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "radius",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.62.0"
+    },
+    "0.62.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/radius-project/radius/releases/download/v0.62.0/rad_windows_amd64.exe",
+            "sha256": "431e5d16a6cda68d2eef3344734c4c6e0a5d6281f09face4f505149dc62d73fe"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "rad": "rad_windows_amd64.exe"
+          }
+        }
+      }
+    }
+  }
+}

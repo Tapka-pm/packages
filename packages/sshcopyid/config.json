@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "sshcopyid",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.1.1"
+    },
+    "1.1.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/axeprpr/ssh-copy-id-windows/releases/download/v1.1.1/ssh-copy-id.exe",
+            "sha256": "efac21163534cc65c177da82eddfc13eb82649fb3a3c8dfb12e36cd59077df2a"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "ssh-copy-id": "ssh-copy-id.exe"
+          }
+        }
+      }
+    }
+  }
+}

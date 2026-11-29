@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "yt-dlp",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2026.11.23"
+    },
+    "2026.11.23": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/yt-dlp/yt-dlp/releases/download/2026.11.23/yt-dlp.exe",
+            "sha256": "622ed48023cac1daa52a3bf3a6ac38f03514de214b5f0fa069389fd0f6d17e5c"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "yt-dlp": "yt-dlp.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/yt-dlp/yt-dlp/releases/download/2026.11.23/yt-dlp_arm64.exe",
+            "sha256": "9bb324203d02970b70dab6c9f6a48bd5ff185db7859d562cdacd1dc655ccb72a"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "yt-dlp": "yt-dlp_arm64.exe"
+          }
+        }
+      }
+    }
+  }
+}

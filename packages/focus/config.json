@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "focus",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.4.3"
+    },
+    "1.4.3": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/ayoisaiah/focus/releases/download/v1.4.3/focus_1.4.3_windows_amd64.zip",
+            "sha256": "530c8d5797a2ef51fae3d79bd6ebbc841ad217ff8d5bec269f174dd815fb99bd"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "focus": "focus.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/ayoisaiah/focus/releases/download/v1.4.3/focus_1.4.3_windows_arm64.zip",
+            "sha256": "6a5566d5b646313bf386725d4d5fdee14fc1a6b7fb08a3608eb6c6dd21f27801"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "focus": "focus.exe"
+          }
+        }
+      }
+    }
+  }
+}

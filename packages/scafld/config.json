@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "scafld",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.5.11"
+    },
+    "2.5.11": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/auscaster/scafld/releases/download/v2.5.11/scafld_2.5.11_windows_amd64.exe",
+            "sha256": "174f85af79ff6e86120e4edbc46cf01c48693fcb36be6f27275f39580446952f"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "scafld": "scafld_2.5.11_windows_amd64.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/auscaster/scafld/releases/download/v2.5.11/scafld_2.5.11_windows_arm64.exe",
+            "sha256": "b6da4a58ad60c6aecd5e31ae484bd56d576ac17ee2bd3fdcb8547a0ef72f4925"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "scafld": "scafld_2.5.11_windows_arm64.exe"
+          }
+        }
+      }
+    }
+  }
+}

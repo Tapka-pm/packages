@@ -1,0 +1,39 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "pdf-xchangelite",
+  "get_version": "msi.ps1",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "11.1.2"
+    },
+    "11.1.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://downloads.pdf-xchange.com/11.1.2.0/LiteV11.x64.msi",
+            "sha256": "03950c868bd3ce2dce4d019a44eadd514885b358b13091fc36835324606f726a"
+          },
+          "install": {
+            "type": "msi",
+            "uninstall": "msi.ps1"
+          },
+          "commands": {}
+        },
+        "arm64": {
+          "download": {
+            "url": "https://downloads.pdf-xchange.com/11.1.2.0/LiteV11.ARM64.msi",
+            "sha256": "ae15fcacc9a6b2ac2a85519564ac1e14e97717950570fb6fc395202faa784eab"
+          },
+          "install": {
+            "type": "msi",
+            "uninstall": "msi.ps1"
+          },
+          "commands": {}
+        }
+      }
+    }
+  }
+}

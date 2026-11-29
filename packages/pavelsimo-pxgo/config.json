@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "pavelsimo-pxgo",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.4.0"
+    },
+    "0.4.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/pavelsimo/pxgo/releases/download/v0.4.0/pxgo_windows_amd64.zip",
+            "sha256": "4cca793aa3de7ade4eaf75d9825d6db6a02f9b71eb4959f676bdd2dc75771f95"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "pxgo": "pxgo.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/pavelsimo/pxgo/releases/download/v0.4.0/pxgo_windows_arm64.zip",
+            "sha256": "245794455838b72d2bbbf6eaaf50e157cb67e8408aae3b23aee7d383a78cea0b"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "pxgo": "pxgo.exe"
+          }
+        }
+      }
+    }
+  }
+}

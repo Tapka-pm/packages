@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "kcl",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.13.3"
+    },
+    "0.13.3": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/kcl-lang/cli/releases/download/v0.13.3/kcl-v0.13.3-windows-amd64.zip",
+            "sha256": "a88be63f2e18ca75423436d9ab6ad0bfe3f6f10708b646230976c2b677d55892"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "kcl": "kcl.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/kcl-lang/cli/releases/download/v0.13.3/kcl-v0.13.3-windows-arm64.zip",
+            "sha256": "eb1b3884fbb4462c78c893045c65cca957973cf3d9b72e7f3e75c578403f6cb8"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "kcl": "kcl.exe"
+          }
+        }
+      }
+    }
+  }
+}

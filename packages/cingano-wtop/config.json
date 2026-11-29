@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "cingano-wtop",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.2.0"
+    },
+    "1.2.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/lorenzo-cingano/wtop/releases/download/v1.2.0/wtop.exe",
+            "sha256": "f7d645c110c6ca7a3b493da0eb945b1cbb27fc75cd8a0f558a2c6d15935d9130"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "wtop": "wtop.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "photohome",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.1"
+    },
+    "1.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/RobertasTa/foto-namai/releases/download/v1.1/PhotoHome-1.1-win64.zip",
+            "sha256": "7c9a95ce6728180bd6bd59b93b02e74fe8e9743b006d2c6e580d501d382d78e4"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "photohome": "PhotoHome/PhotoHome.exe"
+          }
+        }
+      }
+    }
+  }
+}

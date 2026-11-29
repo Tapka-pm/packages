@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "wintui",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.12.1"
+    },
+    "2.12.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/kts982/wintui/releases/download/v2.12.1/wintui_2.12.1_windows_amd64.exe",
+            "sha256": "d1e3985756bfba184eb914db23a49b73fe65997f9f56eae04e7bf9ccca688f75"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "wintui": "wintui_2.12.1_windows_amd64.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/kts982/wintui/releases/download/v2.12.1/wintui_2.12.1_windows_arm64.exe",
+            "sha256": "b30714212fff229362a181678c3de5764e70c2270eede4d58948295f16b4d354"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "wintui": "wintui_2.12.1_windows_arm64.exe"
+          }
+        }
+      }
+    }
+  }
+}

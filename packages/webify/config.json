@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "webify",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.10"
+    },
+    "0.1.10": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/ananthakumaran/webify/releases/download/0.1.10.0/webify-windows-amd64.exe",
+            "sha256": "23bace2929705b59750ca97d6f364c634fbcd270b2a4d6ca11ace36b78bdcdaf"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "webify": "webify-windows-amd64.exe"
+          }
+        }
+      }
+    }
+  }
+}

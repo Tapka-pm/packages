@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "electron-35",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "35.7.5"
+    },
+    "35.7.5": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/electron/electron/releases/download/v35.7.5/electron-v35.7.5-win32-x64.zip",
+            "sha256": "b87b2d6167845ece1d373eb37f5ce49868a07ec90203de44b6bd415d6c673c6d"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "electron": "electron.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/electron/electron/releases/download/v35.7.5/electron-v35.7.5-win32-arm64.zip",
+            "sha256": "0e0a58ecdb3baeb1c1ca372f809f304aab0988030eb5e0b9e4003d73677d7627"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "electron": "electron.exe"
+          }
+        }
+      }
+    }
+  }
+}

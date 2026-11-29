@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "glsl-analyzer",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.7.1"
+    },
+    "1.7.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/nolanderc/glsl_analyzer/releases/download/v1.7.1/x86_64-windows.zip",
+            "sha256": "117604ba20860abf0808fc5551a6e06d305066c1f4296d81a51f175a2cf2a38c"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "glsl_analyzer": "bin/glsl_analyzer.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/nolanderc/glsl_analyzer/releases/download/v1.7.1/aarch64-windows.zip",
+            "sha256": "762c396b77f1756237587f64bf25ecefe4e1ad79145a9507a58db7e82a6395c7"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "glsl_analyzer": "bin/glsl_analyzer.exe"
+          }
+        }
+      }
+    }
+  }
+}

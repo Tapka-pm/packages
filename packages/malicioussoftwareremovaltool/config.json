@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "malicioussoftwareremovaltool",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "5.146"
+    },
+    "5.146": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://download.microsoft.com/download/2/c/5/2c563b99-54d9-4d85-a82b-45d3cd2f53ce/Windows-KB890830-x64-V2/c/5/2c563b99-54d9-4d85-a82b-45d3cd2f53ce/Windows-KB890830-x64-V5.146.exe",
+            "sha256": "621be47cb74e8c96eb1d9e1e4b415ece771e28278d7422b514b9ef57f43bb606"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "msrt": "Windows-KB890830-x64-V5.146.exe"
+          }
+        }
+      }
+    }
+  }
+}

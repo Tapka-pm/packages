@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "portreleasor",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.2.0-alpha"
+    },
+    "0.2.0-alpha": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/sean908/PortReleasor/releases/download/v0.2.0-alpha/prls-windows-amd64.exe",
+            "sha256": "d50362f54742e85726d8c159497c169dedf3c80e7928312e4df1a7a26869950f"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "prls": "prls-windows-amd64.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/sean908/PortReleasor/releases/download/v0.2.0-alpha/prls-windows-arm64.exe",
+            "sha256": "aa962499f106a85c48f7de4d550628fac4f5dee06fdaf8e30af96dae1781eaee"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "prls": "prls-windows-arm64.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "kutta",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.11"
+    },
+    "0.1.11": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/crgimenes/kutta/releases/download/v0.1.11/kutta-windows-amd64.exe",
+            "sha256": "efea77603413bfdf9b554c3f811319561ed5c41549b4e7f666d95b88815f87ec"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "kutta": "kutta-windows-amd64.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/crgimenes/kutta/releases/download/v0.1.11/kutta-windows-arm64.exe",
+            "sha256": "06864f76ba8551ef78d3a17f0e84d6a2d5a25b7ba35e7d41f643dd6a948932b8"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "kutta": "kutta-windows-arm64.exe"
+          }
+        }
+      }
+    }
+  }
+}

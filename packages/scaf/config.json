@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "scaf",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.0.1"
+    },
+    "2.0.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/TerraFaster/scaf/releases/download/v2.0.1/scaf-windows-amd64.exe",
+            "sha256": "af7ffd8a8c60fc83361ba25444a8415d3e798442c5baca742538f6b85cdddfc8"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "scaf": "scaf-windows-amd64.exe"
+          }
+        }
+      }
+    }
+  }
+}

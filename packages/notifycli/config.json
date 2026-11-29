@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "notifycli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.2.0"
+    },
+    "0.2.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/ZNotify/cli/releases/download/0.2.0/znotify-x86_64-pc-windows-msvc.exe",
+            "sha256": "08e4f949822a3323a2bb1b122cd7a844f1571b299e142e89026977b6966e816c"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "znotify": "znotify-x86_64-pc-windows-msvc.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/ZNotify/cli/releases/download/0.2.0/znotify-aarch64-pc-windows-msvc.exe",
+            "sha256": "ce9650652996f6d6f58dad6e97dd3783c9828c8e015a1cda926fa576f1623b28"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "znotify": "znotify-aarch64-pc-windows-msvc.exe"
+          }
+        }
+      }
+    }
+  }
+}

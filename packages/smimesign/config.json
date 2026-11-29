@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "smimesign",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.2.0"
+    },
+    "0.2.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/github/smimesign/releases/download/v0.2.0/smimesign-windows-amd64-v0.2.0.zip",
+            "sha256": "e6ccd16f61b5d3405836168acf782d4e52164bafae35004329bba41a94cd8329"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "smimesign": "smimesign.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "sauceconnect",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "5.5.7"
+    },
+    "5.5.7": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://saucelabs.com/downloads/sauce-connect/5.5.7/sauce-connect-5.5.7_windows.x86_64.zip",
+            "sha256": "0ff0b8b1b74c473e1d706b4e978481d3ded2f82268f1231bbfe0eff983ca8b5a"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "sauce-connect": "sauce-connect.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://saucelabs.com/downloads/sauce-connect/5.5.7/sauce-connect-5.5.7_windows.aarch64.zip",
+            "sha256": "5aea60f211ca75417e047180f907a39f12844b1bf735490ed97b19a05c0f82da"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "sauce-connect": "sauce-connect.exe"
+          }
+        }
+      }
+    }
+  }
+}

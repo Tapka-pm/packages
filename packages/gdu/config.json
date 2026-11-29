@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "gdu",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "5.38.0"
+    },
+    "5.38.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/dundee/gdu/releases/download/v5.38.0/gdu_windows_amd64.exe.zip",
+            "sha256": "22e6616e0bdc25d8d803934b4d3189996ebf74de8ac9b3635a4e4e079c3d7f8a"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "gdu": "gdu_windows_amd64.exe"
+          }
+        }
+      }
+    }
+  }
+}

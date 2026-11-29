@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "quicktext",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.4.2"
+    },
+    "1.4.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/rockbenben/QuickText/releases/download/v1.4.2/QuickText-v1.4.2-win-x64.zip",
+            "sha256": "f8dabe51e7f8c02cb113fd520fc3a6f6e8132fc97b8104c1f99a6d49204f078d"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "quicktext": "QuickText.exe"
+          }
+        }
+      }
+    }
+  }
+}

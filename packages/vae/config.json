@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "vae",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "3.0"
+    },
+    "3.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/t4h4-05/AutoVideoEnhancer/releases/download/v3.0/vae.exe",
+            "sha256": "1c94c1689b8840ad76efe00d1e2c83f169a2db7d331785ecf28a262e128c0c0a"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "vae": "vae.exe"
+          }
+        }
+      }
+    }
+  }
+}

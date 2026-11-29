@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "ui",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "10.12.6.0"
+    },
+    "10.12.6.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/massimopaganigh/Sirstrap/releases/download/v10.12.6.0-beta/Sirstrap.UI_fat.zip",
+            "sha256": "66d76e4ffdf1cbcc61170409705eae12a3a9d2c94aad95f04456c3bc2ffab363"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "sirstrap.ui": "Sirstrap.exe"
+          }
+        }
+      }
+    }
+  }
+}

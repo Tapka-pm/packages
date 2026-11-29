@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "discrawl",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.21.0"
+    },
+    "0.21.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/openclaw/discrawl/releases/download/v0.21.0/discrawl_0.21.0_windows_amd64.zip",
+            "sha256": "7df2de031b1c5bd451405f021243c396347ef958c540b13d4dc5ac5586e134e0"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "discrawl": "discrawl.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/openclaw/discrawl/releases/download/v0.21.0/discrawl_0.21.0_windows_arm64.zip",
+            "sha256": "dc32479ee27852a07608e343836f868814925c1cdebba94bc0ac94bd5ce205da"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "discrawl": "discrawl.exe"
+          }
+        }
+      }
+    }
+  }
+}

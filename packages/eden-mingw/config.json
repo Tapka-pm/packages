@@ -1,0 +1,44 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "eden-mingw",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.2.1"
+    },
+    "0.2.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://stable.eden-emu.dev/v0.2.1/Eden-Windows-v0.2.1-amd64-gcc-standard.zip",
+            "sha256": "b9824ee73d0aa16e783d52c4d1772a84003133fa30cd8968c5edbe4ea435c32f"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "edenm": "eden.exe",
+            "edenclim": "eden-cli.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://stable.eden-emu.dev/v0.2.1/Eden-Windows-v0.2.1-arm64-clang-standard.zip",
+            "sha256": "7df16b64bb0a0225acddcb498e524aa7854c24708022ecbea599cc1aebf010dc"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "edenmarm64": "eden.exe",
+            "edenclimarm64": "eden-cli.exe"
+          }
+        }
+      }
+    }
+  }
+}

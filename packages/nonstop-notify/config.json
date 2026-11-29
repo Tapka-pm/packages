@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "nonstop-notify",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.2"
+    },
+    "0.1.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/quangnv13/nonstop-notify/releases/download/v0.1.2/nonstop-notify.exe",
+            "sha256": "f526500949c85812f581f5a3c140c6ed7a7dc97bc45945d09075d853c75510e9"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "nonstop-notify": "nonstop-notify.exe"
+          }
+        }
+      }
+    }
+  }
+}

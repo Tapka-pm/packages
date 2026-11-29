@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "kustomize",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "5.8.3"
+    },
+    "5.8.3": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/kubernetes-sigs/kustomize/releases/download/kustomize/v5.8.3/kustomize_v5.8.3_windows_amd64.zip",
+            "sha256": "763c4040ff01435bfce39661072452ebdf1cf2808bb91f5708ab4420834fbd42"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "kustomize": "kustomize.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/kubernetes-sigs/kustomize/releases/download/kustomize/v5.8.3/kustomize_v5.8.3_windows_arm64.zip",
+            "sha256": "b86236917e649e2f9531899c519f333e554cd1fc0c87132b86b885bf315735dc"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "kustomize": "kustomize.exe"
+          }
+        }
+      }
+    }
+  }
+}

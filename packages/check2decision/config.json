@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "check2decision",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.0"
+    },
+    "0.1.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/aserto-dev/check2decision/releases/download/v0.1.0/check2decision-windows-amd64.zip",
+            "sha256": "fea8a57bba9035ec83968269c18d228f3dbe4c52c4c0262d3d26c7f1b62f0e9d"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "check2decision": "check2decision.exe"
+          }
+        }
+      }
+    }
+  }
+}

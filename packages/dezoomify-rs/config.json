@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "dezoomify-rs",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.20.0"
+    },
+    "2.20.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/lovasoa/dezoomify-rs/releases/download/v2.20.0/dezoomify-rs.exe",
+            "sha256": "85401a4ff4b9f00b17a10847443a381afa5ea54acc2adf36acf6dd9d44de7e40"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "dezoomify-rs": "dezoomify-rs.exe"
+          }
+        }
+      }
+    }
+  }
+}

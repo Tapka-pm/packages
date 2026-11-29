@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "meowcli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.5.5"
+    },
+    "1.5.5": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/nekohy/MeowCLI/releases/download/v1.5.5/meowcli-windows-amd64.exe",
+            "sha256": "6ca3870e6ca2c5c592028a3677215a8da2b97d1c3c90d2269e82ab7500879027"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "meowcli": "meowcli-windows-amd64.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/nekohy/MeowCLI/releases/download/v1.5.5/meowcli-windows-arm64.exe",
+            "sha256": "95df990577cc692868a9be82f42e96972b4d5ffec0565a7cb293494c486c1f71"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "meowcli": "meowcli-windows-arm64.exe"
+          }
+        }
+      }
+    }
+  }
+}

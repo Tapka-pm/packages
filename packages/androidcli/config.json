@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "androidcli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.1.16919734"
+    },
+    "1.1.16919734": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://dl.google.com/android/cli/1.1.16919734/windows_x86_64/android.exe",
+            "sha256": "a236aa879f63ee7f2e4267047b2fcdc2fa09cd56024803e3844df67ff1789636"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "android": "android.exe"
+          }
+        }
+      }
+    }
+  }
+}

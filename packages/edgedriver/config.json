@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "edgedriver",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "158.0.4370.33"
+    },
+    "158.0.4370.33": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://msedgedriver.microsoft.com/158.0.4370.33/edgedriver_win64.zip",
+            "sha256": "4f4f28dfef2dd5a5560fd8863948ce4744f6c72a801d09e78283099c67b30324"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "msedgedriver": "msedgedriver.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://msedgedriver.microsoft.com/158.0.4370.33/edgedriver_arm64.zip",
+            "sha256": "a8c96c048d3d5744aabfa8fc1299b9b33dcf579d4ea3fc149744d255fa6916cb"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "msedgedriver": "msedgedriver.exe"
+          }
+        }
+      }
+    }
+  }
+}

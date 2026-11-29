@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "imagefiles",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.9.4"
+    },
+    "0.9.4": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/EvanRaeder/image_files/releases/download/0.9.4/image_files.exe",
+            "sha256": "686b370e03bca31e78265b559b868e4caadd289e049942eacdde8c4332a5f6d1"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "image_files": "image_files.exe"
+          }
+        }
+      }
+    }
+  }
+}

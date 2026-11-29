@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "mikusays",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.5"
+    },
+    "0.1.5": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/xxanqw/mikusays/releases/download/v0.1.5/mikusays-windows-x86_64-0.1.5.exe",
+            "sha256": "98b7f99c4330adf8998a7219b5db51aae403b6b8b84f5484eff76d487d3ddbe3"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "mikusays": "mikusays-windows-x86_64-0.1.5.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/xxanqw/mikusays/releases/download/v0.1.5/mikusays-windows-aarch64-0.1.5.exe",
+            "sha256": "b1b93a3e8fd7d39015f82314523c21e9140395214b775ea9eea258dc75b974c4"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "mikusays": "mikusays-windows-aarch64-0.1.5.exe"
+          }
+        }
+      }
+    }
+  }
+}

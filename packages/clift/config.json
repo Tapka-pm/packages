@@ -1,0 +1,30 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "clift",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.2"
+    },
+    "0.1.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/leazoot/clift/releases/download/v0.1.2/clift-0.1.2-x86_64-pc-windows-msvc.zip",
+            "sha256": "788a309d3f887746274350506ec051240d2939141f61c09084e0e5d325493fb4"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "clift": "clift-0.1.2-x86_64-pc-windows-msvc/clift.exe",
+            "clift-relayd": "clift-0.1.2-x86_64-pc-windows-msvc/clift-relayd.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "zread",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.2.13"
+    },
+    "0.2.13": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/ZreadAI/zread_cli/releases/download/v0.2.13/zread-windows-x64.exe",
+            "sha256": "4710779231ae3549f2e56e824d4b3b6b5fc9c02099fa49f6b56fbb5345377f49"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "zread": "zread-windows-x64.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/ZreadAI/zread_cli/releases/download/v0.2.13/zread-windows-arm64.exe",
+            "sha256": "c5e64028323d9f17001d1c19c86140258f239ff218b072ba97942bd4c39dcacb"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "zread": "zread-windows-arm64.exe"
+          }
+        }
+      }
+    }
+  }
+}

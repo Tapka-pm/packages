@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "kubefwd",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.25.18"
+    },
+    "1.25.18": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/txn2/kubefwd/releases/download/v1.25.18/kubefwd_Windows_x86_64.zip",
+            "sha256": "fa156f4d46c8a4672b2ad862b89d40e02afa4c0d08e3cc193524fb9b05aefe60"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "kubefwd": "kubefwd.exe"
+          }
+        }
+      }
+    }
+  }
+}

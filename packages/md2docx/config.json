@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "md2docx",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "3.5"
+    },
+    "3.5": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/jairslima/md2docx/releases/download/v3.5/md2docx.exe",
+            "sha256": "f0d4ab44e6617a3900ba2bd79e26453c26e757d96b0c5a570f310d291b5ad028"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "md2docx": "md2docx.exe"
+          }
+        }
+      }
+    }
+  }
+}

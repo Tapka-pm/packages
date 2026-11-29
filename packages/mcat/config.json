@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "mcat",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.4.6"
+    },
+    "0.4.6": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Skardyy/mcat/releases/download/v0.4.6/mcat-x86_64-pc-windows-msvc.zip",
+            "sha256": "04233ab8c09c6df7fc02fb2c40b8e1ebd0eb3a5f4466f5446ffc07ad84c37c04"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "mcat": "mcat.exe"
+          }
+        }
+      }
+    }
+  }
+}

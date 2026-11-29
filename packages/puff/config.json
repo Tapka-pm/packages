@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "puff",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.1.2"
+    },
+    "1.1.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/marcinjahn/puff/releases/download/v1.1.2/puff-v1.1.2-x86_64-pc-windows-msvc.zip",
+            "sha256": "ae91db284fac00bf47f874ece96bd5fd9f16b387508ca2ccd91a53d5cad00a2f"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "puff": "puff-v1.1.2-x86_64-pc-windows-msvc/puff.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/marcinjahn/puff/releases/download/v1.1.2/puff-v1.1.2-aarch64-pc-windows-msvc.zip",
+            "sha256": "50031f061e5a3e62d3050a967675733f5de1aee9bf14b6edee89ddeb9f13be5c"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "puff": "puff-v1.1.2-aarch64-pc-windows-msvc/puff.exe"
+          }
+        }
+      }
+    }
+  }
+}

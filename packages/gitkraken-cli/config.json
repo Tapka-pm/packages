@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "gitkraken-cli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "3.1.77"
+    },
+    "3.1.77": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/gitkraken/gk-cli/releases/download/v3.1.77/gk_3.1.77_windows_amd64.zip",
+            "sha256": "c5f5e3e1ff819bfffba3520f4f4357012d64b324ccbb984a1c1aaf9df305f90c"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "gk": "gk.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/gitkraken/gk-cli/releases/download/v3.1.77/gk_3.1.77_windows_arm64.zip",
+            "sha256": "c33927c35509e9e2808bf9a932454d81928eac6619c19439ac47c29e01c75334"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "gk": "gk.exe"
+          }
+        }
+      }
+    }
+  }
+}

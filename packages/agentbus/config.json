@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "agentbus",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.22.0"
+    },
+    "1.22.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/ericfitz/agentbus/releases/download/v1.22.0/agentbus-v1.22.0-windows-amd64.zip",
+            "sha256": "5a9af71908b807f8c4fd48a1bb0c8ab7445b0091f56873891e07c313210a1375"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "agentbus": "agentbus.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/ericfitz/agentbus/releases/download/v1.22.0/agentbus-v1.22.0-windows-arm64.zip",
+            "sha256": "ab52887a8ce4e13136863261abe2db290571c8904ac90ecce65366d24d271d3d"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "agentbus": "agentbus.exe"
+          }
+        }
+      }
+    }
+  }
+}

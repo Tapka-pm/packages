@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "ani",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.4.0"
+    },
+    "0.4.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/pavelsimo/ani/releases/download/v0.4.0/ani_windows_amd64.zip",
+            "sha256": "a4460caf8cd3b132df0cf6a79f3221c74f98820d5ebc2491bcff46f21a5c6a98"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "ani": "ani.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/pavelsimo/ani/releases/download/v0.4.0/ani_windows_arm64.zip",
+            "sha256": "ae5967f2597d4ca0448703bf0324b42013d1a97e833d741343ae8d2ce26fa5b5"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "ani": "ani.exe"
+          }
+        }
+      }
+    }
+  }
+}

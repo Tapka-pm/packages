@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "renpysdk",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "8.3.7"
+    },
+    "8.3.7": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://www.renpy.org/dl/8.3.7/renpy-8.3.7-sdk.zip",
+            "sha256": "7722e17aed8c174307c1e69d087d74ef009bc164a4de4830149794f8da3f7ecf"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "renpy": "renpy-8.3.7-sdk/renpy.exe"
+          }
+        }
+      }
+    }
+  }
+}

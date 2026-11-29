@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "nitui",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.1.0"
+    },
+    "1.1.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/ShifuRain/Nitrado-TUI/releases/download/v1.1.0/nitui_1.1.0_windows_amd64.zip",
+            "sha256": "b2a24b420c32642d894bbb05e9d723de78928232a5be92c1c2f9815801fc0d86"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "nitui": "nitui.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/ShifuRain/Nitrado-TUI/releases/download/v1.1.0/nitui_1.1.0_windows_arm64.zip",
+            "sha256": "0c507d2a36b31dbaaaa673e0b94148adc5887a962207f4781290990806f0839b"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "nitui": "nitui.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "subkit",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.0"
+    },
+    "0.1.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/andrerfcsantos/subkit/releases/download/v0.1.0/subkit_0.1.0_windows_amd64.zip",
+            "sha256": "0e0a26130683b75decc42e336b16dd44a1fb7db367e54dd2380de22570ab7103"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "subkit": "subkit_0.1.0_windows_amd64/subkit.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/andrerfcsantos/subkit/releases/download/v0.1.0/subkit_0.1.0_windows_arm64.zip",
+            "sha256": "e5edb20631c16a323cb15ef932086a9dd30028d1ab333be22276530f4e1668c7"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "subkit": "subkit_0.1.0_windows_arm64/subkit.exe"
+          }
+        }
+      }
+    }
+  }
+}

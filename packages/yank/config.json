@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "yank",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.0.3"
+    },
+    "1.0.3": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/nasiridrishi/yank/releases/download/v1.0.3/yank-windows.exe",
+            "sha256": "08d7a15d7c55ca56d220ab343e18fcc445d664af106c1b41284cf4a0b4b4f7fb"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "yank": "yank-windows.exe"
+          }
+        }
+      }
+    }
+  }
+}

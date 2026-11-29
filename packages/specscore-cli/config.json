@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "specscore-cli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.53.1"
+    },
+    "0.53.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/specscore/specscore-cli/releases/download/v0.53.1/specscore_0.53.1_windows_amd64.zip",
+            "sha256": "c20d6e0e5907655b798b29df0367717f8f320a8fc42d579252586c9bae2dfc87"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "specscore": "specscore.exe"
+          }
+        }
+      }
+    }
+  }
+}

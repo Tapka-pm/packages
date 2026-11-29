@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "trayqs",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.0.26259.1"
+    },
+    "1.0.26259.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/PatrickMenne/TrayQS/releases/download/TrayQS_v1.0.26259.1/TrayQS_v1.0.26259.1.zip",
+            "sha256": "d2646b57889eb0637f7487145807b719ca09546495421934ae930535de1272d2"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "trayqs.app": "TrayQS.App.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "grimoire",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.9.0"
+    },
+    "0.9.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/kelsierbot/GrimoireTUI/releases/download/v0.9.0/grimoire-tui-x86_64-pc-windows-msvc.zip",
+            "sha256": "a851d3d0972266335661df1946d069af60bfd0d584c907f6f771de1737e8663e"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "grimoire": "grimoire.exe"
+          }
+        }
+      }
+    }
+  }
+}

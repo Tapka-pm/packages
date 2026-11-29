@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "zmanagercli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.3.0"
+    },
+    "2.3.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/tzap-org/zmanager/releases/download/v2.3.0/zm-x86_64-pc-windows-msvc.zip",
+            "sha256": "3aa3274e4e8d35e226485dc963a3de4631186fd495671938b09ec7823e3941cb"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "zm": "zm.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/tzap-org/zmanager/releases/download/v2.3.0/zm-aarch64-pc-windows-msvc.zip",
+            "sha256": "3b50f93510ef2e75364d801d7aeb74158f5e95df3d5e783fd74ed8a6262fec69"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "zm": "zm.exe"
+          }
+        }
+      }
+    }
+  }
+}

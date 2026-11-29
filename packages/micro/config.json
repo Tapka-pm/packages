@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "micro",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.0.15"
+    },
+    "2.0.15": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/zyedidia/micro/releases/download/v2.0.15/micro-2.0.15-win64.zip",
+            "sha256": "90635c53c11aa2a0d997f5e3ed43528877740725500207640b29551cef18479b"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "micro": "micro-2.0.15/micro.exe"
+          }
+        }
+      }
+    }
+  }
+}

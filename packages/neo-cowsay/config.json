@@ -1,0 +1,44 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "neo-cowsay",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.1.0"
+    },
+    "2.1.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Code-Hex/Neo-cowsay/releases/download/v2.1.0/cowsay_2.1.0_Windows_x86_64.zip",
+            "sha256": "883216084736fccedc6eeaea16b65865e6ac6df6b6c828b5b07823c44313b7a0"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "cowsay": "cowsay.exe",
+            "cowthink": "cowthink.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/Code-Hex/Neo-cowsay/releases/download/v2.1.0/cowsay_2.1.0_Windows_arm64.zip",
+            "sha256": "81e8c93377b61e9d319ce18679d3ff31c7ce3af3fa299d63559fd3b5bbb810d1"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "cowsay": "cowsay.exe",
+            "cowthink": "cowthink.exe"
+          }
+        }
+      }
+    }
+  }
+}

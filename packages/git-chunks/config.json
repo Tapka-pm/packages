@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "git-chunks",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.3.0"
+    },
+    "0.3.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/jishnuteegala/git-chunks/releases/download/v0.3.0/git-chunks_0.3.0_windows_amd64.zip",
+            "sha256": "2b79bc1b7d9faad5ff26ceb98195c273166cfb53d9eff0c0b897fb2437e75a85"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "git-chunks": "git-chunks.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/jishnuteegala/git-chunks/releases/download/v0.3.0/git-chunks_0.3.0_windows_arm64.zip",
+            "sha256": "f95527cccb70be21457c55c9cb055edf9218808c14a0a30cf8a1429156204616"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "git-chunks": "git-chunks.exe"
+          }
+        }
+      }
+    }
+  }
+}

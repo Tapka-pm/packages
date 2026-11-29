@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "cargo-nextest",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.9.152"
+    },
+    "0.9.152": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/nextest-rs/nextest/releases/download/cargo-nextest-0.9.152/cargo-nextest-0.9.152-x86_64-pc-windows-msvc.zip",
+            "sha256": "cc6bf4b6a7ac18e462cd6c9bae67e26921b888249c2988c6acabf3df387ed9d6"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "cargo-nextest": "cargo-nextest.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/nextest-rs/nextest/releases/download/cargo-nextest-0.9.152/cargo-nextest-0.9.152-aarch64-pc-windows-msvc.zip",
+            "sha256": "89a3a53f81da769d9e67bee6c537bee2be668d2dec4084f3cb0dcfb615b063e8"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "cargo-nextest": "cargo-nextest.exe"
+          }
+        }
+      }
+    }
+  }
+}

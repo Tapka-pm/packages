@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "scrcpy",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "5.0.1"
+    },
+    "5.0.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Genymobile/scrcpy/releases/download/v5.0.1/scrcpy-win64-v5.0.1.zip",
+            "sha256": "b12a2c4ee8be317422451fc7dcf8ee20a71b5ea7ef9ad73ddd825a25316227a5"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "scrcpy": "scrcpy-win64-v5.0.1/scrcpy.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/Genymobile/scrcpy/releases/download/v5.0.1/scrcpy-winarm64-v5.0.1.zip",
+            "sha256": "16c3fc2068df64946f670e3504b4752073ebae47a416a45b46e79a5ab19c689b"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "scrcpy": "scrcpy-winarm64-v5.0.1/scrcpy.exe"
+          }
+        }
+      }
+    }
+  }
+}

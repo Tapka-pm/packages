@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "gmsh",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "4.13.1"
+    },
+    "4.13.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://gmsh.info/bin/Windows/gmsh-4.13.1-Windows64.zip",
+            "sha256": "2a98173869aa2bab77b19be361cfa371f6e4e826535e6386768c1b34ba30cd2e"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "gmsh": "gmsh-4.13.1-Windows64/gmsh.exe"
+          }
+        }
+      }
+    }
+  }
+}

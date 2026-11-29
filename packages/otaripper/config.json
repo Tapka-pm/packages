@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "otaripper",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "3.6.0"
+    },
+    "3.6.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/syedinsaf/otaripper/releases/download/v3.6.0/otaripper-3.6.0-windows-msvc-x86_64.zip",
+            "sha256": "fae0e571c8996e9d3dbc2d33c649bf9888f5998aeeb6cec0fccc6e283228f4ce"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "otaripper": "otaripper.exe"
+          }
+        }
+      }
+    }
+  }
+}

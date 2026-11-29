@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "socialbucli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.10"
+    },
+    "0.1.10": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/socialbu/socialbu-cli/releases/download/v0.1.10/socialbu_0.1.10_windows_amd64.zip",
+            "sha256": "90a6e3e3ee04b9736291af931f8ad320e70993e2e95eede6be1345beef0ad1f0"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "socialbu": "socialbu.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/socialbu/socialbu-cli/releases/download/v0.1.10/socialbu_0.1.10_windows_arm64.zip",
+            "sha256": "8d2cb1bf7d01a875e7c339d3ebca947468b9789b80a40604908d003eea905b45"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "socialbu": "socialbu.exe"
+          }
+        }
+      }
+    }
+  }
+}

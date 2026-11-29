@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "amulet",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.21.11"
+    },
+    "1.21.11": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/ianmaclarty/amulet/releases/download/v1.21.11/amulet-v1.21.11-windows.zip",
+            "sha256": "1b62e2e20e5a76df4c35203ef3aa728c6868d5408a7758fede32504f50d18b26"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "amulet": "amulet-v1.21.11/amulet.exe"
+          }
+        }
+      }
+    }
+  }
+}

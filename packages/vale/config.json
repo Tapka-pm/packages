@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "vale",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "3.29.0"
+    },
+    "3.29.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/vale-cli/vale/releases/download/v3.29.0/vale_3.29.0_Windows_64-bit.zip",
+            "sha256": "5977efcb833248b69c870759c74d368cdaf8845103ac59b986cad1467affc1a0"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "vale": "vale.exe"
+          }
+        }
+      }
+    }
+  }
+}

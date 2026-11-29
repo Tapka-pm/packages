@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "pinesam",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.2.16"
+    },
+    "2.2.16": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/builder555/PineSAM/releases/download/v2.2.16/PineSAM-Windows-x64-v2.2.16.zip",
+            "sha256": "a5f95b63eb5bffe26157756aaeff91958425653c9431e93b481c85bba0d55518"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "pinesam": "PineSAM.exe"
+          }
+        }
+      }
+    }
+  }
+}

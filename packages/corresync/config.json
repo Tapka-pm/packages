@@ -1,0 +1,44 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "corresync",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.10.2"
+    },
+    "0.10.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/nkiyohara/corresync/releases/download/v0.10.2/corresync_0.10.2_windows_amd64.zip",
+            "sha256": "d5cb331bc633c385dc41676a39d6a597f831e51f54df7a2081985ecf67821c9e"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "corr": "corr.exe",
+            "corresync": "corresync.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/nkiyohara/corresync/releases/download/v0.10.2/corresync_0.10.2_windows_arm64.zip",
+            "sha256": "e3f31d9ec5491037f5d536e265947710c970a45dc7ab20b4f3d575d7d45a00ae"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "corr": "corr.exe",
+            "corresync": "corresync.exe"
+          }
+        }
+      }
+    }
+  }
+}

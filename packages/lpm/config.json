@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "lpm",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.4.0"
+    },
+    "1.4.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/lite-xl/lite-xl-plugin-manager/releases/download/v1.4.0/lpm.x86_64-windows.exe",
+            "sha256": "b9d8e7867800b79b8524f3d29bae538a2213f275df560b6a63c4eeecd9ced557"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "lpm": "lpm.x86_64-windows.exe"
+          }
+        }
+      }
+    }
+  }
+}

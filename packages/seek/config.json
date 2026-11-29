@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "seek",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.2.1"
+    },
+    "1.2.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/dusrdev/Seek/releases/download/1.2.1/seek-win-x64.exe",
+            "sha256": "296dc4bb1b2d8453d4babe0456948c935ab68e038b82c1089fd1a14cd6346b99"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "seek": "seek-win-x64.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/dusrdev/Seek/releases/download/1.2.1/seek-win-arm64.exe",
+            "sha256": "49d2be3d5c599d2376ebc94099d9e1a333e8b0cc97b45293dad5036b4d26ae19"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "seek": "seek-win-arm64.exe"
+          }
+        }
+      }
+    }
+  }
+}

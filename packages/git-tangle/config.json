@@ -1,0 +1,31 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "git-tangle",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.0.3"
+    },
+    "1.0.3": {
+      "type": "package",
+      "dependencies": [
+        "git"
+      ],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/taygunsavas/git-tangle/releases/download/1.0.3/git-tangle_1.0.3_windows_x64.zip",
+            "sha256": "cefae2ea1c43deb8c93d9dff176c7276b32548d73d6a0dfcf22d35bb8d1f31ce"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "git-tangle": "git-tangle.exe"
+          }
+        }
+      }
+    }
+  }
+}

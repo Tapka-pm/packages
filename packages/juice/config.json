@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "juice",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.4.0"
+    },
+    "0.4.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Atticus64/juice/releases/download/v0.4.0/juice.exe",
+            "sha256": "9808b307f56701791f5838943d772c77a6b234f4fc8247074ad9f1c1f19c09cc"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "juice": "juice.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "ogcode",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.60.0"
+    },
+    "0.60.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/prasenjeet-symon/ogcode/releases/download/v0.60.0/ogcode_0.60.0_windows_x86_64.zip",
+            "sha256": "5710589816f6100705898d3ede47ea9f88253d74768eaf79976fc6c334271c63"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "ogcode": "ogcode.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/prasenjeet-symon/ogcode/releases/download/v0.60.0/ogcode_0.60.0_windows_arm64.zip",
+            "sha256": "8d706a6d1982d1d86574b11cab416986efa30e3051cb62f1b495c81c936aa34f"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "ogcode": "ogcode.exe"
+          }
+        }
+      }
+    }
+  }
+}

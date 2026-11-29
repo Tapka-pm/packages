@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "anyquery",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.5.1"
+    },
+    "0.5.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/julien040/anyquery/releases/download/0.5.1/anyquery_0.5.1_windows_amd64.zip",
+            "sha256": "3aee57fdd4ea3b77dcb5642d7db49d4a26daeec5faa74eb410f154406f94b696"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "anyquery": "anyquery.exe"
+          }
+        }
+      }
+    }
+  }
+}

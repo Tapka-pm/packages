@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "s3pr",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.0.0"
+    },
+    "2.0.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/OhRudi/Sims-3-Package-Reducer-S3PR-by-OhRudi/releases/download/v2.0.0/S3PR.exe",
+            "sha256": "6d5ceb9d2c877ac4fd4b1cadab5526eb55dcdfd3cab5913f38148e7ca65284b9"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "s3pr": "S3PR.exe"
+          }
+        }
+      }
+    }
+  }
+}

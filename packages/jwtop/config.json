@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "jwtop",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.10.1"
+    },
+    "0.10.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/cerberauth/jwtop/releases/download/v0.10.1/jwtop_Windows_x86_64.zip",
+            "sha256": "17257d0558f9b733675bc36efd6e43719d6e6410c9218f36ac8283039f85bf1e"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "jwtop": "jwtop.exe"
+          }
+        }
+      }
+    }
+  }
+}

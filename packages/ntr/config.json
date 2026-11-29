@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "ntr",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.7.6"
+    },
+    "1.7.6": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/nxtrace/NTrace-core/releases/download/v1.7.6/ntr_windows_amd64.exe",
+            "sha256": "cb55fbc4bf5964c5e61d2d16f0bc514fa98955ebe2efa1109b9fc9b5af9a2bce"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "ntr": "ntr_windows_amd64.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/nxtrace/NTrace-core/releases/download/v1.7.6/ntr_windows_arm64.exe",
+            "sha256": "de4f0dc01766846607c523e095163a6dd2e9fe928a53fd2b9d5d2fb73758196d"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "ntr": "ntr_windows_arm64.exe"
+          }
+        }
+      }
+    }
+  }
+}

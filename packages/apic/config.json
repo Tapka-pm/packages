@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "apic",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.2.0"
+    },
+    "1.2.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/rizukirr/apic/releases/download/v1.2.0/apic-v1.2.0-x86_64-pc-windows-msvc.zip",
+            "sha256": "6dc4ee6921c1eebe2ce0085a0cebc01552502b6bb5b84f6bbdfa5057c3f2c19c"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "apic": "apic.exe"
+          }
+        }
+      }
+    }
+  }
+}

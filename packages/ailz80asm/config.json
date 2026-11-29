@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "ailz80asm",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.0.31"
+    },
+    "1.0.31": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/AILight/AILZ80ASM/releases/download/v1.0.31/AILZ80ASM.win-x64.v1.0.31.zip",
+            "sha256": "40fe78818e10b779d85d4adc39695d349198fef98c07b0a6fdbcba469c45f485"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "ailz80asm": "AILZ80ASM.exe"
+          }
+        }
+      }
+    }
+  }
+}

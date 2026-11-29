@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "beszel-agent",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.21.2"
+    },
+    "0.21.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/henrygd/beszel/releases/download/v0.21.2/beszel-agent_windows_amd64.zip",
+            "sha256": "34fd3ee015009fb511eb32c155082b03f76c50da71ca9a7daed161925894e0e0"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "beszel-agent": "beszel-agent.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/henrygd/beszel/releases/download/v0.21.2/beszel-agent_windows_arm64.zip",
+            "sha256": "9429bb9e1a40ab0faf0c72fbcbe663dc8d2b0f9bf388c5b788adfcc8eae7ee8a"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "beszel-agent": "beszel-agent.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "stt-cli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.0.0"
+    },
+    "2.0.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Mantej-Singh/stt-cli/releases/download/v2.0.0/speech-to-text-cli.exe",
+            "sha256": "c3f2051b6cb2c8d844b81a6cb9bcf618dfc3dd148d96aebc4f34b4db7035c005"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "speech-to-text-cli": "speech-to-text-cli.exe"
+          }
+        }
+      }
+    }
+  }
+}

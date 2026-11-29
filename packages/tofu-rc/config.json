@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "tofu-rc",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.8.0-rc1"
+    },
+    "1.8.0-rc1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/opentofu/opentofu/releases/download/v1.8.0-rc1/tofu_1.8.0-rc1_windows_amd64.zip",
+            "sha256": "a8f81446163f3e48cab67e855660097642789af931d1ba0f0de3213da91fb0f8"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "tofu": "tofu.exe"
+          }
+        }
+      }
+    }
+  }
+}

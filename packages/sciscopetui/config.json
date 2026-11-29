@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "sciscopetui",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.2.1"
+    },
+    "0.2.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Timcai06/SciScope/releases/download/v0.2.1/sciscope-tui_windows_amd64.zip",
+            "sha256": "2d55ba70e18124effb19af7feff0ad3fff7273783e449f996c254d427a369e85"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "sciscope-tui": "sciscope-tui.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/Timcai06/SciScope/releases/download/v0.2.1/sciscope-tui_windows_arm64.zip",
+            "sha256": "44276d9f89ccfaf607a08bcb893806af7531f193730a9490bf3fce1998ff4c10"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "sciscope-tui": "sciscope-tui.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "flip",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.1"
+    },
+    "0.1.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/HoijunKim/flip/releases/download/v0.1.1/flip-v0.1.1-windows-amd64.zip",
+            "sha256": "c0a107984036bd15b07af4f1c3ef5f6dc6bdd875c65925bd996a94717905084f"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "flip": "flip.exe"
+          }
+        }
+      }
+    }
+  }
+}

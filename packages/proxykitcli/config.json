@@ -1,0 +1,46 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "proxykitcli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.2.0"
+    },
+    "1.2.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://release.proxykit.net/v1.2.0/cli/windows-amd64/proxykit-cli-1.2.0-windows-amd64.zip",
+            "sha256": "849a08cd2d474f66db06a0a9b20427b601c1254bbbcd1ee3f0e29360a43e3678"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "proxykit": "bin/proxykit.exe",
+            "proxy-engine": "bin/proxy-engine.exe",
+            "proxykit-mcp": "bin/proxykit-mcp.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://release.proxykit.net/v1.2.0/cli/windows-arm64/proxykit-cli-1.2.0-windows-arm64.zip",
+            "sha256": "55c692483414ed03d82f08e82853032bde48bd0a548264bfa21806f095b6e17b"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "proxykit": "bin/proxykit.exe",
+            "proxy-engine": "bin/proxy-engine.exe",
+            "proxykit-mcp": "bin/proxykit-mcp.exe"
+          }
+        }
+      }
+    }
+  }
+}

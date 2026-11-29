@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "hadufer-claudecodeusagemonitor",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.6.0"
+    },
+    "1.6.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/hadufer/Claude-Code-Usage-Monitor/releases/download/v1.6.0/claude-code-usage-monitor.exe",
+            "sha256": "68afcda986181ddd1cf797f0b5ffcda7bcb0cb9f9437581b4deed860abb551d4"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "claude-code-usage-monitor": "claude-code-usage-monitor.exe"
+          }
+        }
+      }
+    }
+  }
+}

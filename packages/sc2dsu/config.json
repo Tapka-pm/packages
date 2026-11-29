@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "sc2dsu",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.3.2"
+    },
+    "0.3.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/KillerPixelCrew/sc2dsu/releases/download/v0.3.2/sc2dsu-v0.3.2-windows-x86_64.exe",
+            "sha256": "27e0c37af6d0202cf58185ca01772f3fadb15e2c83ae8568f395f2f5150280dd"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "sc2dsu": "sc2dsu-v0.3.2-windows-x86_64.exe"
+          }
+        }
+      }
+    }
+  }
+}

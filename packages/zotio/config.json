@@ -1,0 +1,44 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "zotio",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.32.0"
+    },
+    "0.32.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/OrgMentem/zotio/releases/download/v0.32.0/zotio_0.32.0_windows_amd64.zip",
+            "sha256": "1a9eba277d6a2679e62541512afd00fb6bb48377458042f2e788c6b973bb967d"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "zotio": "zotio.exe",
+            "zotio-mcp": "zotio-mcp.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/OrgMentem/zotio/releases/download/v0.32.0/zotio_0.32.0_windows_arm64.zip",
+            "sha256": "e9fa3822526281fdfe19395a46df1dc11b8b2686857e52a9f1da1c6b7ee03633"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "zotio": "zotio.exe",
+            "zotio-mcp": "zotio-mcp.exe"
+          }
+        }
+      }
+    }
+  }
+}

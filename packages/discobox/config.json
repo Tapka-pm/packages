@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "discobox",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.6.0"
+    },
+    "0.6.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/discobox-ai/discobox/releases/download/v0.6.0/discobox-windows-amd64.zip",
+            "sha256": "5915fa9f31d4003272c414db0679b8f095452592b959728f6f0028bec21d63f6"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "discobox": "discobox.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/discobox-ai/discobox/releases/download/v0.6.0/discobox-windows-arm64.zip",
+            "sha256": "10b9c4a9aae14c53c1091835e43c0449466142874fbcf99a10c719e9e58aa61b"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "discobox": "discobox.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "faster-dooit",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.5.1"
+    },
+    "0.5.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/XiaTian-AC/faster-dooit/releases/download/v0.5.1/faster-dooit-windows-amd64.zip",
+            "sha256": "2901bd9c4e5bc27b6a654b661e8730878090077fdb73da533a9f4650352d3279"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "fdooit": "fdooit.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "robloxstudiomodmanager",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2026.09.02"
+    },
+    "2026.09.02": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/MaximumADHD/Roblox-Studio-Mod-Manager/releases/download/v2026.09.02/RobloxStudioModManager.exe",
+            "sha256": "045ad6b4cd80e823c38e5a129b84bfd45e8c70eb01bdc0e821bb6f20552fa2eb"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "robloxstudiomodmanager": "RobloxStudioModManager.exe"
+          }
+        }
+      }
+    }
+  }
+}

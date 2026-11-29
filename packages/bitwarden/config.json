@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "bitwarden",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2026.11.0"
+    },
+    "2026.11.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.0/bit-Bitwarden-Portable-2026.11.0.exe",
+            "sha256": "33c1e3e348065a68ac8d123b4878248d09b431b75f3034d7246bcd09e8e45dde"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "bitwarden": "bit-Bitwarden-Portable-2026.11.0.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.0/bit-Bitwarden-Portable-2026.11.0.exe",
+            "sha256": "33c1e3e348065a68ac8d123b4878248d09b431b75f3034d7246bcd09e8e45dde"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "bitwarden": "bit-Bitwarden-Portable-2026.11.0.exe"
+          }
+        }
+      }
+    }
+  }
+}

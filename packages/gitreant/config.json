@@ -1,0 +1,31 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "gitreant",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.4.0"
+    },
+    "0.4.0": {
+      "type": "package",
+      "dependencies": [
+        "git"
+      ],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/ShortArrow/gitreant/releases/download/v0.4.0/gitreant-x86_64-pc-windows-msvc.zip",
+            "sha256": "088463171d35ceb59c372ac53e28b64806e9aca23be0a7fd3e89bb056e638534"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "gitreant": "gitreant.exe"
+          }
+        }
+      }
+    }
+  }
+}

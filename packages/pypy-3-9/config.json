@@ -1,0 +1,33 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "pypy-3-9",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "7.3.16"
+    },
+    "7.3.16": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://downloads.python.org/pypy/pypy3.9-v7.3.16-win64.zip",
+            "sha256": "06ec12a5e964dc0ad33e6f380185a4d295178dce6d6df512f508e7aee00a1323"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "pypy": "pypy3.9-v7.3.16-win64/pypy.exe",
+            "pypy3.9": "pypy3.9-v7.3.16-win64/pypy3.9.exe",
+            "pypy3.9w": "pypy3.9-v7.3.16-win64/pypy3.9w.exe",
+            "pypy3": "pypy3.9-v7.3.16-win64/pypy3.exe",
+            "pypyw": "pypy3.9-v7.3.16-win64/pypyw.exe"
+          }
+        }
+      }
+    }
+  }
+}

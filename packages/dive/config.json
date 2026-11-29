@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "dive",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.13.1"
+    },
+    "0.13.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/wagoodman/dive/releases/download/v0.13.1/dive_0.13.1_windows_amd64.zip",
+            "sha256": "3e764ff28c7b89f4da679deac80483249fbbae3a1d512c103d54609eec09086a"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "dive": "dive.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/wagoodman/dive/releases/download/v0.13.1/dive_0.13.1_windows_arm64.zip",
+            "sha256": "de298f2edeffeac3e4c715eb516eab8075b50a7c8fce28194f730f2a384d4dc9"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "dive": "dive.exe"
+          }
+        }
+      }
+    }
+  }
+}

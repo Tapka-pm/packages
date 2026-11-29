@@ -1,0 +1,54 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "tenv",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "4.16.7"
+    },
+    "4.16.7": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/tofuutils/tenv/releases/download/v4.16.7/tenv_v4.16.7_Windows_x86_64.zip",
+            "sha256": "008e636d0dd948652aa5fb1fe4c42a533f8f9505153b99d4abf99cb1ab091255"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "tenv": "tenv.exe",
+            "tofu": "tofu.exe",
+            "terraform": "terraform.exe",
+            "terragrunt": "terragrunt.exe",
+            "terramate": "terramate.exe",
+            "tf": "tf.exe",
+            "atmos": "atmos.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/tofuutils/tenv/releases/download/v4.16.7/tenv_v4.16.7_Windows_arm64.zip",
+            "sha256": "48881ab5e3e12e0e54f61642d79817d62c0006206a9c79e169e7f6e8798a892b"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "tenv": "tenv.exe",
+            "tofu": "tofu.exe",
+            "terraform": "terraform.exe",
+            "terragrunt": "terragrunt.exe",
+            "terramate": "terramate.exe",
+            "tf": "tf.exe",
+            "atmos": "atmos.exe"
+          }
+        }
+      }
+    }
+  }
+}

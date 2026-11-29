@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "soundkeeper",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.0.0"
+    },
+    "1.0.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Deimz/SoundKeeper/releases/download/1.0.0/SoundKeeper.exe",
+            "sha256": "8a40a8afb6e6354d29f303364060c58fa2912483660f72d7327475de52f16963"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "soundkeeper": "SoundKeeper.exe"
+          }
+        }
+      }
+    }
+  }
+}

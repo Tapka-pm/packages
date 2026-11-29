@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "pullwatch",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.8.1"
+    },
+    "1.8.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/ship-digital/pull-watch/releases/download/v1.8.1/pull-watch_Windows_x86_64.zip",
+            "sha256": "a606990dc81a3f929baa2abd3fade24da45e92ac5e36eece0a9e5e294f4c22f2"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "pull-watch": "pull-watch.exe"
+          }
+        }
+      }
+    }
+  }
+}

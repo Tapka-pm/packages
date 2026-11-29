@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "labctl",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.112-win.2"
+    },
+    "0.1.112-win.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/rodolphobrock/labctl/releases/download/v0.1.112-win.2/labctl_windows_amd64.zip",
+            "sha256": "b94604ce389ad4c8c739ed9ee3ef370b8e0da5653662a3084049a8858e3b86c3"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "labctl": "labctl.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/rodolphobrock/labctl/releases/download/v0.1.112-win.2/labctl_windows_arm64.zip",
+            "sha256": "b4700f812ee435dc1ae48fa36cbdce81a6b9924ed7c4b997c044af1bc495843d"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "labctl": "labctl.exe"
+          }
+        }
+      }
+    }
+  }
+}

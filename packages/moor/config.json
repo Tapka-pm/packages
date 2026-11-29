@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "moor",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.19.8"
+    },
+    "2.19.8": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/walles/moor/releases/download/v2.19.8/moor-v2.19.8-windows-amd64.exe",
+            "sha256": "6a44196d88f6de22013bf7c5c330f238451155cd8d171513388e1743263f6412"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "moor": "moor-v2.19.8-windows-amd64.exe"
+          }
+        }
+      }
+    }
+  }
+}

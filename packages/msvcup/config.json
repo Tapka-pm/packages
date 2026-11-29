@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "msvcup",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2026_11_19"
+    },
+    "2026_11_19": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/marler8997/msvcup/releases/download/v2026_11_19/msvcup-x86_64-windows.zip",
+            "sha256": "15112ef51b47ee15e90e30203fe76cfa6198bab4e1c2ae135b6616a3b67c07bf"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "msvcup": "msvcup.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/marler8997/msvcup/releases/download/v2026_11_19/msvcup-aarch64-windows.zip",
+            "sha256": "78fa1ad41fc8828a7bd06180c3fa88707d5354541c374071fe465037d85edbc8"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "msvcup": "msvcup.exe"
+          }
+        }
+      }
+    }
+  }
+}

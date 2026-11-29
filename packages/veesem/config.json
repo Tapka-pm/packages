@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "veesem",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.2"
+    },
+    "0.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/sp1187/veesem/releases/download/v0.2/veesem-0.2-windows.zip",
+            "sha256": "f0ec12e69a7ff32ad90d23d82d2a893c8884dbe50529242a331f92af95f2d6e3"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "veesem": "veesem.exe"
+          }
+        }
+      }
+    }
+  }
+}

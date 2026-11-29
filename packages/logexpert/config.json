@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "logexpert",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.50.0"
+    },
+    "1.50.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/LogExperts/LogExpert/releases/download/v1.50.0/LogExpert.1.50.0.zip",
+            "sha256": "b21ef5e61a53b250456536bab32f3ab833332c99bb99f73fa2647ccd825f8d01"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "logexpert": "LogExpert.exe"
+          }
+        }
+      }
+    }
+  }
+}

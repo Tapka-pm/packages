@@ -1,0 +1,31 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "omega",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.0-alpha.3"
+    },
+    "0.1.0-alpha.3": {
+      "type": "package",
+      "dependencies": [
+        "git"
+      ],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/CathedralOS/Omega/releases/download/v0.1.0-alpha.3/omega-0.1.0-alpha.3-x86_64-pc-windows-msvc.zip",
+            "sha256": "7616a3ab929d86f7d5f1cbbacf9fe7e85f5ecc55013652759167778001957883"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "omega": "omega-0.1.0-alpha.3-x86_64-pc-windows-msvc/bin/omega.exe"
+          }
+        }
+      }
+    }
+  }
+}

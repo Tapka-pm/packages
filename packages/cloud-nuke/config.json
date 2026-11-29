@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "cloud-nuke",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.53.0"
+    },
+    "0.53.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/gruntwork-io/cloud-nuke/releases/download/v0.53.0/cloud-nuke_windows_amd64.exe",
+            "sha256": "b9a91bc5b8c710916a82b359623934c3535113f798e93481a67f125c83dd8269"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "cloud-nuke": "cloud-nuke_windows_amd64.exe"
+          }
+        }
+      }
+    }
+  }
+}

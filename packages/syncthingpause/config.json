@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "syncthingpause",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "3.2.18"
+    },
+    "3.2.18": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/itsnateai/syncthingpause/releases/download/v3.2.18/SyncthingPause.exe",
+            "sha256": "a7433063a3a354e3ca753a44a3275689773780ce3baae8f67070c0dee649c0cd"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "syncthingpause": "SyncthingPause.exe"
+          }
+        }
+      }
+    }
+  }
+}

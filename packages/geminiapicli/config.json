@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "geminiapicli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.5.0"
+    },
+    "0.5.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/google-gemini/gemini-api-cli/releases/download/v0.5.0/gemini-api_Windows_x86_64.zip",
+            "sha256": "d2bc738fb8c83f663e1fca5e3382876dcbde54880c7375cfcb49351298b264ec"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "gemini-api": "gemini-api.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/google-gemini/gemini-api-cli/releases/download/v0.5.0/gemini-api_Windows_arm64.zip",
+            "sha256": "a64df8f4b0ec394de4a42b8be96831942ec850463aacc77d41c6b04f07af2963"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "gemini-api": "gemini-api.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "beehiivcli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.2.1"
+    },
+    "0.2.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/deldrid1/beehiiv-cli/releases/download/v0.2.1/beehiiv_0.2.1_windows_x86_64.zip",
+            "sha256": "743231d2ae3c64047e7a60a82ef6afc8c8fb450635f57d63edd5372efdf73f21"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "beehiiv": "beehiiv.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/deldrid1/beehiiv-cli/releases/download/v0.2.1/beehiiv_0.2.1_windows_arm64.zip",
+            "sha256": "3b8cb78221013da6cdc02ff79e34b4a0943f71ea2638c4ee9f38075cc3887892"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "beehiiv": "beehiiv.exe"
+          }
+        }
+      }
+    }
+  }
+}

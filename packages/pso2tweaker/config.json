@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "pso2tweaker",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "6.2.1.7"
+    },
+    "6.2.1.7": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Aida-Enna/PSO2TweakerReleases/raw/7e93140aa384cf7469c7113bfda75f4dcbbc6d44/6.2.1.7/PSO2%20Tweaker.exe",
+            "sha256": "f37c70c5d1721647e140b9dfabc21b27376a1507827a4972691d1b1d241d6b88"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "pso2-tweaker": "PSO2 Tweaker.exe"
+          }
+        }
+      }
+    }
+  }
+}

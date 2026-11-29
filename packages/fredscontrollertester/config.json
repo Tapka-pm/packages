@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "fredscontrollertester",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.1.0"
+    },
+    "1.1.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/fredemmott/Freds-Controller-Tester/releases/download/v1.1.0/Freds-Controller-Tester-v1.1.0.35.zip",
+            "sha256": "a08624e82fc255194482931267272fdb8eabb1053b8de69fb9c862356f47b64a"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "freds-controller-tester": "freds-controller-tester.exe"
+          }
+        }
+      }
+    }
+  }
+}

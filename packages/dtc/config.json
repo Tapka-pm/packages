@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "dtc",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.6.1"
+    },
+    "1.6.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/oss-winget/oss-winget-storage/raw/96ea1b934342f45628a488d3b50d0c37cf06012c/packages/dtc/1.6.1/dtc-msys2-1.6.1-x86_64.zip",
+            "sha256": "7aac366f989fd2450d5e641e118734653ea29d0ddb7dbfa33521d57afe852ae3"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "dtc": "usr/bin/dtc.exe"
+          }
+        }
+      }
+    }
+  }
+}

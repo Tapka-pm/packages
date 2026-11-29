@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "vygrant",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.6.6"
+    },
+    "0.6.6": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/vybraan/vygrant/releases/download/v0.6.6/vygrant_Windows_x86_64.zip",
+            "sha256": "e738171fcadcd35567d8269c52b13f3febc3b73f10c84cf27c7c39a653f78179"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "vygrant": "vygrant.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/vybraan/vygrant/releases/download/v0.6.6/vygrant_Windows_arm64.zip",
+            "sha256": "a23b6c8097626b4cb0e954419f738e0e34aa469416111651076d37430f22fa9f"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "vygrant": "vygrant.exe"
+          }
+        }
+      }
+    }
+  }
+}

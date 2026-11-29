@@ -1,0 +1,44 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "wamr",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "3.0.0-dev.14"
+    },
+    "3.0.0-dev.14": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/cataggar/wamr/releases/download/v3.0.0-dev.14/wamr-3.0.0-dev.14-windows-x64.zip",
+            "sha256": "c2058f640c45aca74f22faf7875a5276c883ccdde9df0e688d9fc7abb43b2cc4"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "wamr": "wamr-3.0.0-dev.14-windows-x64/bin/wamr.exe",
+            "wamrc": "wamr-3.0.0-dev.14-windows-x64/bin/wamrc.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/cataggar/wamr/releases/download/v3.0.0-dev.14/wamr-3.0.0-dev.14-windows-arm64.zip",
+            "sha256": "a51429a08d14b45fe4027ac54e297d93ace118748b72f30d59c1df26ab8f7170"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "wamr": "wamr-3.0.0-dev.14-windows-arm64/bin/wamr.exe",
+            "wamrc": "wamr-3.0.0-dev.14-windows-arm64/bin/wamrc.exe"
+          }
+        }
+      }
+    }
+  }
+}

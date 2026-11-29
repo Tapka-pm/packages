@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "reg-macros",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.0"
+    },
+    "0.1.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/nosoogja/reg-macros/releases/download/v0.1.0/reg-macros.exe",
+            "sha256": "3181034a749de6a0dc4e719f215bbd46a1833b51a6c5c1d6426e2dd9ff95e997"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "reg-macros": "reg-macros.exe"
+          }
+        }
+      }
+    }
+  }
+}

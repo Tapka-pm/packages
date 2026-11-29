@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "when",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.4.0"
+    },
+    "0.4.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Yortw/winix/releases/download/v0.4.0/when-win-x64.zip",
+            "sha256": "d5a2be3f8dbd4b1bbe361f5f39f8c295f6e728d9b736501f9b9889e45a13bd5a"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "when": "when.exe"
+          }
+        }
+      }
+    }
+  }
+}

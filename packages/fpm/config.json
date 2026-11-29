@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "fpm",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.14.0"
+    },
+    "0.14.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/fortran-lang/fpm/releases/download/v0.14.0/fpm-0.14.0-windows-x86_64-gcc-14.exe",
+            "sha256": "d6028f732093e64fc8d16939ed5d9ec71adf25ea89a74dfe2540238366f3769e"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "fpm": "fpm-0.14.0-windows-x86_64-gcc-14.exe"
+          }
+        }
+      }
+    }
+  }
+}

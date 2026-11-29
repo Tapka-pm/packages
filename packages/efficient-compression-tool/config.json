@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "efficient-compression-tool",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.9.5"
+    },
+    "0.9.5": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/fhanau/Efficient-Compression-Tool/releases/download/v0.9.5/ect-0.9.5-win64.zip",
+            "sha256": "9218661a91fd939668e2033f77eddb7db513286e1c91e6fe62013a40c27c21ba"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "ect": "ect.exe"
+          }
+        }
+      }
+    }
+  }
+}

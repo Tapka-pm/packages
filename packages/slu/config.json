@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "slu",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.105.0"
+    },
+    "0.105.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/sikalabs/slu/releases/download/v0.105.0/slu.exe",
+            "sha256": "3911582c6726960a4d63464340b24c60896dcb78f56eaafa5a801739564e76b0"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "slu": "slu.exe"
+          }
+        }
+      }
+    }
+  }
+}

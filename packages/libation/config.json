@@ -1,0 +1,44 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "libation",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "14.2.5"
+    },
+    "14.2.5": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/rmcrackan/Libation/releases/download/v14.2.5/Libation.14.2.5-windows-chardonnay-x64.zip",
+            "sha256": "f1d16acb044c026c2c2f2c029ee5bd8577795e1fa89df08f0f4f5da29e76d705"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "libation": "Libation.exe",
+            "libationcli": "LibationCli.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/rmcrackan/Libation/releases/download/v14.2.5/Libation.14.2.5-windows-chardonnay-arm64.zip",
+            "sha256": "6429bd44691a5f196d9f627401c71eda54bd8f8eb161d9ffe9bd93ad288f02f0"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "libation": "Libation.exe",
+            "libationcli": "LibationCli.exe"
+          }
+        }
+      }
+    }
+  }
+}

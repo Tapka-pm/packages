@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "pinget",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.14.1"
+    },
+    "0.14.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Devolutions/pinget/releases/download/v0.14.1/pinget-windows-x64.zip",
+            "sha256": "81f0780cd64a42d0f03369169941ebc70d61c4abedd7a3fe95f2d42894311bab"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "pinget": "pinget.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/Devolutions/pinget/releases/download/v0.14.1/pinget-windows-arm64.zip",
+            "sha256": "a22e09ab3d55cd3ba2288c376a2aa3d4616bf664b177f42fdc199f7e4545b38c"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "pinget": "pinget.exe"
+          }
+        }
+      }
+    }
+  }
+}

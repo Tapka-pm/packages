@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "offgitx64",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.1"
+    },
+    "1.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/NuggiDev/OffGit/releases/download/v1.1/OffGitx64.exe",
+            "sha256": "9c1c34ccad3014358bcf0cb227412e2ec9b6b37bb56f729e42d55ab8bc40770d"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "offgit": "OffGitx64.exe"
+          }
+        }
+      }
+    }
+  }
+}

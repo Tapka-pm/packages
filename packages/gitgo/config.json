@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "gitgo",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.11.0"
+    },
+    "1.11.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Huerte/GitGo/releases/download/v1.11.0/gitgo.exe",
+            "sha256": "33c08b7cdbfdbe8f96a62d80d8da8902b5634f77c3966f858ed52999a3613da9"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "gitgo": "gitgo.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "msxcp",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.5.2"
+    },
+    "0.5.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/jaimecartodb/msxcp-installer/releases/download/v0.5.2/MSXCP-0.5.2.zip",
+            "sha256": "b2a46fbbb6ec56b0945172a226c27ef40a97b544d880fdd3c7dae77f068fd5e0"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "msxcp": "MSXCP-0.5.2/msxcp.exe"
+          }
+        }
+      }
+    }
+  }
+}

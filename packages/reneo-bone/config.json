@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "reneo-bone",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.6.0"
+    },
+    "1.6.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Rojetto/ReNeo/releases/download/v1.6.0/ReNeo_Bone.zip",
+            "sha256": "38decb58a1bcf8048dd71cbcbdc7b738de12927b287075b07b8722eafa6b4816"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "reneo": "ReNeo/reneo.exe"
+          }
+        }
+      }
+    }
+  }
+}

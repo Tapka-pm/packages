@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "depup",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "26.11.108"
+    },
+    "26.11.108": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/owayo/depup/releases/download/v26.11.108/depup-x86_64-pc-windows-msvc.zip",
+            "sha256": "8ad2a370902c7d5cbaa714cab7248231362cb1018fdc20ce78608f54c24c47ee"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "depup": "depup.exe"
+          }
+        }
+      }
+    }
+  }
+}

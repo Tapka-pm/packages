@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "dra",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.10.3"
+    },
+    "0.10.3": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/devmatteini/dra/releases/download/0.10.3/dra-0.10.3-x86_64-pc-windows-msvc.zip",
+            "sha256": "396c44d18a92fe5584e42417f218a312cf6df856a9d966c162466c85de4b1359"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "dra": "dra-0.10.3-x86_64-pc-windows-msvc/dra.exe"
+          }
+        }
+      }
+    }
+  }
+}

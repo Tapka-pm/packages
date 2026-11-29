@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "romarr",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.16.1"
+    },
+    "1.16.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/BlizzHacker/romarr/releases/download/v1.16.1/ROMarr-1.16.1-win-x64.zip",
+            "sha256": "61385c9752f59445af520f3351aee1ceb5c10bb4bbc9c5ca1f940b9ef61defcd"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "romarr": "ROMarr-1.16.1-win-x64/ROMarr.exe"
+          }
+        }
+      }
+    }
+  }
+}

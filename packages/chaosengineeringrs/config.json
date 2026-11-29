@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "chaosengineeringrs",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.4.2"
+    },
+    "0.4.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Ninian-Lemain/chaos-engineering-rs/releases/download/v0.4.2/chaos-v0.4.2-x86_64-pc-windows-msvc.zip",
+            "sha256": "1a9a17dc6d49c2823454309ea4147201e365c4dd22e0eee7f9403b362816bf8e"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "chaos": "chaos.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "veracode-cli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.57.0"
+    },
+    "2.57.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://tools.veracode.com/veracode-cli/veracode-cli_2.57.0_windows_x86.zip",
+            "sha256": "a648888b3c460796c7aacc2ea6bed983aa9a4fec483b8b2e692fc8320e399ce4"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "veracode": "veracode-cli_2.57.0_windows_x86/veracode.exe"
+          }
+        }
+      }
+    }
+  }
+}

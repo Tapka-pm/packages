@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "localstack-cli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2026.8.2"
+    },
+    "2026.8.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/localstack/localstack-cli/releases/download/v2026.8.2/localstack-cli-2026.8.2-windows-amd64-onefile.zip",
+            "sha256": "43c491efb938d96f6d5d7554b222a491ab4256ab309ae763252dbee1adc23699"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "localstack": "localstack.exe"
+          }
+        }
+      }
+    }
+  }
+}

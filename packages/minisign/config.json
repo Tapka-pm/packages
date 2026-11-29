@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "minisign",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.12"
+    },
+    "0.12": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/jedisct1/minisign/releases/download/0.12/minisign-0.12-win64.zip",
+            "sha256": "37b600344e20c19314b2e82813db2bfdcc408b77b876f7727889dbd46d539479"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "minisign": "minisign-win64/x86_64/minisign.exe"
+          }
+        }
+      }
+    }
+  }
+}

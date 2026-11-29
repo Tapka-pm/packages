@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "losslesscut",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "3.70.2"
+    },
+    "3.70.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/chrishuan9/LosslessCut-winget-rls/releases/download/losslesscut-v3.70.2/losslesscut-v3.70.2.zip",
+            "sha256": "a804a7d466b91561bb62f894cdd9848ad0f1a0082d76529e1d3dd80d20549d54"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "losslesscut": "LosslessCut.exe"
+          }
+        }
+      }
+    }
+  }
+}

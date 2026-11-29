@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "2faguard",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.8.4"
+    },
+    "1.8.4": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/timokoessler/2FAGuard/releases/download/v1.8.4/2FAGuard-Portable-1.8.4.zip",
+            "sha256": "65f8f01c81e11f263cc580eafa3d4d6fe4f87545dc106ebf94bb6833c95eb9c2"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "2faguard-portable": "2FAGuard-Portable.exe"
+          }
+        }
+      }
+    }
+  }
+}

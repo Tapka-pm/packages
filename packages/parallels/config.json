@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "parallels",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "21.0.26250"
+    },
+    "21.0.26250": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://download.parallels.com/ras/v21/21.0.0.26250/RASClient_Basic-x64-21.0.26250.zip",
+            "sha256": "323fb91659708f690ebbb61244ed70927a1abcf67a40af88ad28f9dfd60f655e"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "tsclient": "TSClient.exe"
+          }
+        }
+      }
+    }
+  }
+}

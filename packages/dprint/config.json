@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "dprint",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.65.0"
+    },
+    "0.65.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/dprint/dprint/releases/download/0.65.0/dprint-x86_64-pc-windows-msvc.zip",
+            "sha256": "83bc6c5df42d6001062a71ac475ceb5be119472af6afb3fce52ff13ed042db77"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "dprint": "dprint.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/dprint/dprint/releases/download/0.65.0/dprint-aarch64-pc-windows-msvc.zip",
+            "sha256": "350e2e9c021f5f034796de9330a665346d50b72de892d04bb85db0d073b39112"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "dprint": "dprint.exe"
+          }
+        }
+      }
+    }
+  }
+}

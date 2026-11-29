@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "ngraph-gtk",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "6.10.00"
+    },
+    "6.10.00": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/htrb/ngraph-gtk/releases/download/v6.10.00/ngraph-gtk-6.10.00-win64.zip",
+            "sha256": "19c2882e4ac8c67f354832d8cc2bc2e0117b1705fbb25f5bd3cd9a126be2aab0"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "ngraph": "ngraph-gtk/bin/ngraph.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/htrb/ngraph-gtk/releases/download/v6.10.00/ngraph-gtk-6.10.00-winarm64.zip",
+            "sha256": "a74e61aeb04267289700432a85a786dcdc9d7ca0ea0b6f3bd01ee0c634bd2441"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "ngraph": "ngraph-gtk/bin/ngraph.exe"
+          }
+        }
+      }
+    }
+  }
+}

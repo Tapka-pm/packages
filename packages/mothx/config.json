@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "mothx",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.3.108"
+    },
+    "1.3.108": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/oschina/mothx/releases/download/v1.3.108/mothx-1.3.108-windows-amd64.zip",
+            "sha256": "23d7a3d97aebf8f9a124d65b428e9cd91ec52d17fdfc50e354820eb04e8663a7"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "mothx": "mothx-1.3.108-windows-amd64/mothx.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/oschina/mothx/releases/download/v1.3.108/mothx-1.3.108-windows-arm64.zip",
+            "sha256": "cff9d3712807293c8030bc01d9099aeaa41ec5116dc918acf5452ca9442a780d"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "mothx": "mothx-1.3.108-windows-arm64/mothx.exe"
+          }
+        }
+      }
+    }
+  }
+}

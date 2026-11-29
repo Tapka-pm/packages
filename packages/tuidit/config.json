@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "tuidit",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.0"
+    },
+    "0.1.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Shrey-raj-singh/tuidit/releases/download/v0.1.0/tuidit.exe",
+            "sha256": "03349043ec16dba1dd7da88beadeeedc51a0084b104697e51c52a088eb5d6334"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "tuidit": "tuidit.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "cvecli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.4.0"
+    },
+    "1.4.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/DebaA17/CVE-scanner-cli/releases/download/v1.4.0/cvecli-1.4.0-windows.zip",
+            "sha256": "358236c9df74bfe02d184337de52ba4c149f68bb3dfaf2c6d311095a2226c342"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "cvecli": "cvecli.exe"
+          }
+        }
+      }
+    }
+  }
+}

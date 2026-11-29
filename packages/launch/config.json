@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "launch",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.2.0"
+    },
+    "0.2.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/aaditya19saini/calamitus-/releases/download/v0.2.0/launch.exe",
+            "sha256": "957b0ab238cfa73a88bd90f7d5aeede37f730ae54a30913cb86e0ebe725edfef"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "launch": "launch.exe"
+          }
+        }
+      }
+    }
+  }
+}

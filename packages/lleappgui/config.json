@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "lleappgui",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.2"
+    },
+    "1.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/markmckinnon/lLeapp/releases/download/V1.2/lleappGUI.exe",
+            "sha256": "285f4f596afc9a3cd015f459ed28640b83d6fcf5e2782f2b22e153776c6dd69e"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "lleapp-gui": "lleappGUI.exe"
+          }
+        }
+      }
+    }
+  }
+}

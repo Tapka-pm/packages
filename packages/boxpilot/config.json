@@ -1,0 +1,28 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "boxpilot",
+  "get_version": "msi.ps1",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.13.5"
+    },
+    "1.13.5": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Glide01/BoxPilot/releases/download/v1.13.5/box_pilot_gui-1.13.5-x86_64.msi",
+            "sha256": "c79041fd6791703ed53e3ab28b27b6c51136393b80534596707dff9f4b45451a"
+          },
+          "install": {
+            "type": "msi",
+            "uninstall": "msi.ps1"
+          },
+          "commands": {}
+        }
+      }
+    }
+  }
+}

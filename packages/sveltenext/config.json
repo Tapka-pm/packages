@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "sveltenext",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.0.3"
+    },
+    "1.0.3": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/shinokada/svelte-next/releases/download/v1.0.3/svelte-next_1.0.3_windows_amd64.zip",
+            "sha256": "3ce62cfee70e0f24bae35117c78524a8b2582eb17094563fbd5874bd0ee355c5"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "svelte-next": "svelte-next.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/shinokada/svelte-next/releases/download/v1.0.3/svelte-next_1.0.3_windows_arm64.zip",
+            "sha256": "343b8304e50662ba65276bdac07bd8d47b914cf00f5f392ff46c7c135ac9bdba"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "svelte-next": "svelte-next.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "siftagent",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.1"
+    },
+    "0.1.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/cleverdatagr/sift-agent/releases/download/v0.1.1/sift.exe",
+            "sha256": "f8b85fee3fbf53a6e114f8097e450788f6319516ac697692ebaaffcdc3849989"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "sift": "sift.exe"
+          }
+        }
+      }
+    }
+  }
+}

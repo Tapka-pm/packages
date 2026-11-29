@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "elyprismlauncher-msvc",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "11.1.2"
+    },
+    "11.1.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "arm64": {
+          "download": {
+            "url": "https://github.com/ElyPrismLauncher/Launcher/releases/download/11.1.2/PineconeMC-Windows-MSVC-arm64-Portable-11.1.2.zip",
+            "sha256": "b9fc2ef8d558d8d58e5f5d482e761477f95219d14b03f1427198376e71497121"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "elyprismlauncher": "elyprismlauncher.exe"
+          }
+        }
+      }
+    }
+  }
+}

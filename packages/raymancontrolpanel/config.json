@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "raymancontrolpanel",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "14.5.0"
+    },
+    "14.5.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/RayCarrot/RaymanControlPanel/releases/download/14.5.0/RaymanControlPanel.exe",
+            "sha256": "119d9fbd8a2586585b5ba5c5c6394c8c9c2e8e0a7b32b1fa92fab798333117e0"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "rayman-control-panel": "RaymanControlPanel.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "souko",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.4.5"
+    },
+    "0.4.5": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/gifnksm/souko/releases/download/v0.4.5/souko-v0.4.5-x86_64-pc-windows-msvc.zip",
+            "sha256": "fe5d0d31ec69855bed2ddc1a34fe4e3b8cab56ea943f6393faeb0ec66013e637"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "souko": "souko.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/gifnksm/souko/releases/download/v0.4.5/souko-v0.4.5-aarch64-pc-windows-msvc.zip",
+            "sha256": "58b87e4956afa23557062761f28fa80ac7d039ee729146475e5e3c6daba32723"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "souko": "souko.exe"
+          }
+        }
+      }
+    }
+  }
+}

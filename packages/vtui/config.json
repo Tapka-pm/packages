@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "vtui",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.2.10"
+    },
+    "0.2.10": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/noclue/vtui/releases/download/v0.2.10/vtui-x86_64-pc-windows-msvc.zip",
+            "sha256": "4b373897526102d87d7684f054bd5c975734b8e96e73cb510507900a3c26f2da"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "vtui": "vtui.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/noclue/vtui/releases/download/v0.2.10/vtui-aarch64-pc-windows-msvc.zip",
+            "sha256": "3adfea2afe11eedfa7d3d9cc594902d2bfab350a3d9632b072aa715f24c97d93"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "vtui": "vtui.exe"
+          }
+        }
+      }
+    }
+  }
+}

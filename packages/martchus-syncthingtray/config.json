@@ -1,0 +1,44 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "martchus-syncthingtray",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.1.9"
+    },
+    "2.1.9": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Martchus/syncthingtray/releases/download/v2.1.9/syncthingtray-2.1.9-x86_64-w64-mingw32.exe.zip",
+            "sha256": "c20d74998cb84980b07cb00eca4c38d26643eaa69b8bef94f6841ded6c752cc5"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "syncthingtray-cli": "syncthingtray-cli.exe",
+            "syncthingtray": "syncthingtray.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/Martchus/syncthingtray/releases/download/v2.1.9/syncthingtray-2.1.9-aarch64-w64-mingw32.exe.zip",
+            "sha256": "dbe3fd7b90e9bee17ddd2f39d3cdcdfc3821519d88f29a45385f7b5094adffb4"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "syncthingtray-cli": "syncthingtray-cli.exe",
+            "syncthingtray": "syncthingtray.exe"
+          }
+        }
+      }
+    }
+  }
+}

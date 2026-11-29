@@ -1,0 +1,28 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "hopsmd",
+  "get_version": "msi.ps1",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.4.0"
+    },
+    "1.4.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/lootwitch/HopsMD/releases/download/v1.4.0/HopsMD_1.4.0_x64_en-US.msi",
+            "sha256": "655f9c89d3c82ccb6bbe6facd82f53f231159b43aef8db5d77f826660ae89aa4"
+          },
+          "install": {
+            "type": "msi",
+            "uninstall": "msi.ps1"
+          },
+          "commands": {}
+        }
+      }
+    }
+  }
+}

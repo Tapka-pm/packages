@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "neohtop",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.2.0"
+    },
+    "1.2.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Abdenasser/neohtop/releases/download/v1.2.0/NeoHtop_1.2.0_x64.exe",
+            "sha256": "e7930797eb8bcafbb22aecfefdf01a77527ec46069b8a8491215d33dabb9c2db"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "neohtop": "NeoHtop_1.2.0_x64.exe"
+          }
+        }
+      }
+    }
+  }
+}

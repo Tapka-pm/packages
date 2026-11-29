@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "pingt",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.0.0.18"
+    },
+    "1.0.0.18": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://www.speed-soft.de/files/pingt/1.0.0.18/pingt.exe",
+            "sha256": "049e0c2e99e384844b7c10a0a01b04ef97635aecca9634dcc15b20d452167f8c"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "pingt": "pingt.exe"
+          }
+        }
+      }
+    }
+  }
+}

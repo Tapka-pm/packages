@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "taskmanagerplus",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.5.1"
+    },
+    "1.5.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/tombanaszek1-sketch/TaskManagerPlus/releases/download/v1.5.1/TaskManagerPlus-1.5.1-win-x64.exe",
+            "sha256": "f570b0f76d4871d51b57efbe7f739bff082de2606527bac552d7e94212b6d1d2"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "taskmanagerplus": "TaskManagerPlus-1.5.1-win-x64.exe"
+          }
+        }
+      }
+    }
+  }
+}

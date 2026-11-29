@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "terraform-alpha",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.10.0-alpha20240828"
+    },
+    "1.10.0-alpha20240828": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://releases.hashicorp.com/terraform/1.10.0-alpha20240828/terraform_1.10.0-alpha20240828_windows_amd64.zip",
+            "sha256": "c772e53c98ae3f65fad86b6bbf2dd1d91987bf42f550dac0fa1cd2f9b89bfe5e"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "terraform": "terraform.exe"
+          }
+        }
+      }
+    }
+  }
+}

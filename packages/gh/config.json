@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "gh",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.106.0"
+    },
+    "2.106.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/cli/cli/releases/download/v2.106.0/gh_2.106.0_windows_amd64.zip",
+            "sha256": "d406f442ca0baa3d3e9c695e9cded1aa48e67dad3294b8947e5ab84f980b4844"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "gh": "bin/gh.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/cli/cli/releases/download/v2.106.0/gh_2.106.0_windows_arm64.zip",
+            "sha256": "6099b15d88eb96b7955050e84bd002432f9572857402d7f342c87cfaeaa83082"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "gh": "bin/gh.exe"
+          }
+        }
+      }
+    }
+  }
+}

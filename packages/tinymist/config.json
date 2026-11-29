@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "tinymist",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.15.12"
+    },
+    "0.15.12": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Myriad-Dreamin/tinymist/releases/download/v0.15.12/tinymist-x86_64-pc-windows-msvc.zip",
+            "sha256": "7dfa68a764363bf825871c7d0ea302b6590a33b5b3ae43585e34d04296e987b1"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "tinymist": "tinymist.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/Myriad-Dreamin/tinymist/releases/download/v0.15.12/tinymist-aarch64-pc-windows-msvc.zip",
+            "sha256": "c97b019b99be096000352975fff5ac5e7d6c58c31b63af3712091768f9dec455"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "tinymist": "tinymist.exe"
+          }
+        }
+      }
+    }
+  }
+}

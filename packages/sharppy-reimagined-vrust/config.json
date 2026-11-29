@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "sharppy-reimagined-vrust",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.3.2"
+    },
+    "0.3.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/FahrenheitResearch/SHARPpy-Reimagined-vRust/releases/download/v0.3.2/SHARPpy-Reimagined-vRust-v0.3.2-windows-x64.exe",
+            "sha256": "6077a1b54af89192f90b381f175957fd536731f45a63da910bb812e7fe38b4d2"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "sharppy-reimagined-vrust": "SHARPpy-Reimagined-vRust-v0.3.2-windows-x64.exe"
+          }
+        }
+      }
+    }
+  }
+}

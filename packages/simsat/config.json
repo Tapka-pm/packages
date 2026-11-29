@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "simsat",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.3.0"
+    },
+    "0.3.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/FahrenheitResearch/simsat/releases/download/v0.3.0/simsat-studio-v0.3.0-windows-x86_64.exe",
+            "sha256": "430df6d4a222a10d07e78df7eff2c4074de0832900c404076fa5894ab05e7d9a"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "simsat-studio": "simsat-studio-v0.3.0-windows-x86_64.exe"
+          }
+        }
+      }
+    }
+  }
+}

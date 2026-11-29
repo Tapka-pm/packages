@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "shipofharkinian",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "9.2.3"
+    },
+    "9.2.3": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/HarbourMasters/Shipwright/releases/download/9.2.3/SoH-Ackbar-Delta-Win64.zip",
+            "sha256": "cc7bd5ada1332be50013976fc3db3289cacde1df57e7e6cf73d4a1df81313e30"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "soh": "soh.exe"
+          }
+        }
+      }
+    }
+  }
+}

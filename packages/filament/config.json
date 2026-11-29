@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "filament",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.8.5"
+    },
+    "0.8.5": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Abdk4Moura/filament/releases/download/cli-v0.8.5/filament-x86_64-pc-windows-msvc.zip",
+            "sha256": "4c2889f5d6421ad17b6c0af3d9feaf9ef18bfd5e7ebdbbcb899e515ec5405dd7"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "filament": "filament.exe"
+          }
+        }
+      }
+    }
+  }
+}

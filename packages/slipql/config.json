@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "slipql",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.3.0"
+    },
+    "0.3.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/excelano/slipql/releases/download/v0.3.0/slipql-x86_64-pc-windows-msvc.zip",
+            "sha256": "dd5d47eb67d80248a6078d26ca5b74a82664a656f94de4f6b10e042c0a737819"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "slipql": "slipql.exe"
+          }
+        }
+      }
+    }
+  }
+}

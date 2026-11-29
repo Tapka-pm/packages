@@ -1,0 +1,30 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "ragdollmail",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.11.1"
+    },
+    "0.11.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/erict16/ragdoll-mail/releases/download/v0.11.1/ragdoll-mail-windows.zip",
+            "sha256": "3fea64cab106abfe5684ee25c336fe08ba2847cfcb6a5e676c539cebf3df8dd2"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "ragdoll-mail": "Ragdoll Mail.exe",
+            "ragdoll": "ragdoll.exe"
+          }
+        }
+      }
+    }
+  }
+}

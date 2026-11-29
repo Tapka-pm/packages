@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "wgcf",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.3.1"
+    },
+    "2.3.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/ViRb3/wgcf/releases/download/v2.3.1/wgcf_2.3.1_windows_amd64.exe",
+            "sha256": "e222fd9443d7cb3264d825a3e86967797fc9c938507c5d93e3cc21e4aed11dcc"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "wgcf": "wgcf_2.3.1_windows_amd64.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/ViRb3/wgcf/releases/download/v2.3.1/wgcf_2.3.1_windows_arm64.exe",
+            "sha256": "e1775f9ec51127155fb8fbcf21b33a59249cda88cbf120c2ad9ca76acf5d3206"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "wgcf": "wgcf_2.3.1_windows_arm64.exe"
+          }
+        }
+      }
+    }
+  }
+}

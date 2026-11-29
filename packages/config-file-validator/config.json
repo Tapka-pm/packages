@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "config-file-validator",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.3.0"
+    },
+    "2.3.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Boeing/config-file-validator/releases/download/v2.3.0/validator-v2.3-windows-amd64.zip",
+            "sha256": "69e5dde23c034bdc5a938a133bcb8baae5652bbeb88f6d52c2aa7ca0738638ec"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "validator": "validator.exe"
+          }
+        }
+      }
+    }
+  }
+}

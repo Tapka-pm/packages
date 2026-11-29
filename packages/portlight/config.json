@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "portlight",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.0"
+    },
+    "0.1.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/tudiapps/portlight-cli/releases/download/v0.1.0/portlight_0.1.0_windows_amd64.zip",
+            "sha256": "163958f540cf6c892c0701087f7cdb969bd91b2c2e0da693584ce3072ae8a6ae"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "portlight": "portlight.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/tudiapps/portlight-cli/releases/download/v0.1.0/portlight_0.1.0_windows_arm64.zip",
+            "sha256": "e573df8dbb3adf544c89c81ed68fc173ba2cd81ec8d4a604bc9b8881a6287198"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "portlight": "portlight.exe"
+          }
+        }
+      }
+    }
+  }
+}

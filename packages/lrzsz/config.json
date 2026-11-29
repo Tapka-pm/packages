@@ -1,0 +1,30 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "lrzsz",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.12.21rc"
+    },
+    "0.12.21rc": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/trzsz/lrzsz-win32/releases/download/v0.12.21rc/lrzsz_0.12.21rc_windows_x86_64.zip",
+            "sha256": "dace2db172b1b5a1e5998692760a75355b254e1826718d88bae7fa3a6de3c325"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "rz": "lrzsz_0.12.21rc_windows_x86_64/rz.exe",
+            "sz": "lrzsz_0.12.21rc_windows_x86_64/sz.exe"
+          }
+        }
+      }
+    }
+  }
+}

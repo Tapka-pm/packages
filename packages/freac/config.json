@@ -1,0 +1,60 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "freac",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.1.7"
+    },
+    "1.1.7": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/enzo1982/freac/releases/download/v1.1.7/freac-1.1.7-windows-x64.zip",
+            "sha256": "ef45665aae6c1c0eb4c0ecd8ecc6bed24f02f3cddf6cfd72d8e5c9bc858bf110"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "freac": "freac-1.1.7-x64/freac.exe",
+            "freaccmd": "freac-1.1.7-x64/freaccmd.exe",
+            "translator": "freac-1.1.7-x64/translator.exe",
+            "ffmpeg": "freac-1.1.7-x64/codecs/cmdline/ffmpeg.exe",
+            "mpcdec": "freac-1.1.7-x64/codecs/cmdline/mpcdec.exe",
+            "mpcenc": "freac-1.1.7-x64/codecs/cmdline/mpcenc.exe",
+            "ofr": "freac-1.1.7-x64/codecs/cmdline/ofr.exe",
+            "takc": "freac-1.1.7-x64/codecs/cmdline/takc.exe",
+            "wavpack": "freac-1.1.7-x64/codecs/cmdline/wavpack.exe",
+            "wvunpack": "freac-1.1.7-x64/codecs/cmdline/wvunpack.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/enzo1982/freac/releases/download/v1.1.7/freac-1.1.7-windows-arm64.zip",
+            "sha256": "6676071b504e904d7d86a0a09aed9e2be79b09e7a6ca8c4c8bbc3cba3c7e8154"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "freac": "freac-1.1.7-x64/freac.exe",
+            "freaccmd": "freac-1.1.7-x64/freaccmd.exe",
+            "translator": "freac-1.1.7-x64/translator.exe",
+            "ffmpeg": "freac-1.1.7-x64/codecs/cmdline/ffmpeg.exe",
+            "mpcdec": "freac-1.1.7-x64/codecs/cmdline/mpcdec.exe",
+            "mpcenc": "freac-1.1.7-x64/codecs/cmdline/mpcenc.exe",
+            "ofr": "freac-1.1.7-x64/codecs/cmdline/ofr.exe",
+            "takc": "freac-1.1.7-x64/codecs/cmdline/takc.exe",
+            "wavpack": "freac-1.1.7-x64/codecs/cmdline/wavpack.exe",
+            "wvunpack": "freac-1.1.7-x64/codecs/cmdline/wvunpack.exe"
+          }
+        }
+      }
+    }
+  }
+}

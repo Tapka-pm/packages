@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "netcoredbg",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "3.2.0-1092"
+    },
+    "3.2.0-1092": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Samsung/netcoredbg/releases/download/3.2.0-1092/netcoredbg-win64.zip",
+            "sha256": "3c410a45fa502415203a94fcb88654af65bf8e3dac158a5527a722e7a6b9274a"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "netcoredbg": "netcoredbg/netcoredbg.exe"
+          }
+        }
+      }
+    }
+  }
+}

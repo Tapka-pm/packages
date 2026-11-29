@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "diode",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.19.0"
+    },
+    "0.19.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/diode-editor/diode/releases/download/v0.19.0/diode-windows-x64.exe",
+            "sha256": "0829c27af34d482bb71189ba8cd4e04578605c29b9b394a2a7c793ed73058172"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "diode": "diode-windows-x64.exe"
+          }
+        }
+      }
+    }
+  }
+}

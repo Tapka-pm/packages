@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "yutu",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.11.1"
+    },
+    "0.11.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/eat-pray-ai/yutu/releases/download/v0.11.1/yutu-windows-amd64.exe",
+            "sha256": "ded898f192cfbdea8a9e8c61be63824e05572162bf4f2825588599310d6580c8"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "yutu": "yutu-windows-amd64.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/eat-pray-ai/yutu/releases/download/v0.11.1/yutu-windows-arm64.exe",
+            "sha256": "84898f46c605e2a5374eb3e034ba6282c0248a0435987d52c474a964c447e2bb"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "yutu": "yutu-windows-arm64.exe"
+          }
+        }
+      }
+    }
+  }
+}

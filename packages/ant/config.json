@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "ant",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.14.0"
+    },
+    "2.14.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/anthropics/anthropic-cli/releases/download/v2.14.0/ant_2.14.0_windows_amd64.zip",
+            "sha256": "1222cc17a05fa907b9ba6a97f1321e59a0b1d45afd20f10ca8f8f7ac68657001"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "ant": "ant.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/anthropics/anthropic-cli/releases/download/v2.14.0/ant_2.14.0_windows_arm64.zip",
+            "sha256": "5ff6e7c797e39cf33b82873eec5139c4b39bad7372e9eb5bb4e29de02ad954cd"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "ant": "ant.exe"
+          }
+        }
+      }
+    }
+  }
+}

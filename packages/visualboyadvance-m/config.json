@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "visualboyadvance-m",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.2.3"
+    },
+    "2.2.3": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/visualboyadvance-m/visualboyadvance-m/releases/download/v2.2.3/visualboyadvance-m-Win-x86_64.zip",
+            "sha256": "ad2def2d99b1bf07bd194a40f574ee3eb15401c7a7182507771bfa4d00435fc3"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "visualboyadvance-m": "visualboyadvance-m.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/visualboyadvance-m/visualboyadvance-m/releases/download/v2.2.3/visualboyadvance-m-Win-ARM64.zip",
+            "sha256": "db1c56cff8b19d1e673246cd6f49f9561ae269088406aae50a0b924ba77a7c0d"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "visualboyadvance-m": "visualboyadvance-m.exe"
+          }
+        }
+      }
+    }
+  }
+}

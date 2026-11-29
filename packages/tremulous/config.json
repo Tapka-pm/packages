@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "tremulous",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.3.0-alpha.0.15.2"
+    },
+    "1.3.0-alpha.0.15.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/GrangerHub/tremulous/releases/download/v1.3.0-alpha.0.15.2/tremulous-v1.3.0-alpha.0.15.2-Windows32.zip",
+            "sha256": "59aa519cbab962d32c28903bf7213387f2bb1ba13a2eb0f71955b577e22fde48"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "granger": "tremulous-v1.3.0-alpha.0.15_candidate-Windows32/granger.exe"
+          }
+        }
+      }
+    }
+  }
+}

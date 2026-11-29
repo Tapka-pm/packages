@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "openjazz",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "20260301"
+    },
+    "20260301": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/AlisterT/openjazz/releases/download/20260301/openjazz-windows-mingw-x86_64.zip",
+            "sha256": "554761696456a20c1bfc5ebe43bad8537a439d5a00150e4d0bcf9ebcba64a2f5"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "openjazz": "OJ-20260301/OpenJazz.exe"
+          }
+        }
+      }
+    }
+  }
+}

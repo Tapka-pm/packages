@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "cygwinsetup",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.941"
+    },
+    "2.941": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://cygwin.com/setup/setup-2.941.x86_64.exe",
+            "sha256": "9d31ffc08b14eaaf5ddf15799a934f6bc1be3d87ed986736cb1980c508ed9502"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "cygwinsetup": "setup-2.941.x86_64.exe"
+          }
+        }
+      }
+    }
+  }
+}

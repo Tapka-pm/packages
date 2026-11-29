@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "az-loadenv-cli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.0.2"
+    },
+    "1.0.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/curiousdev/az-loadenv/releases/download/v1.0.2/az-loadenv-windows-amd64.zip",
+            "sha256": "d7539b8c2f81fa4fbe95e9d7a0f616409105b754b6f5bff5104ac7d73ede0919"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "az-loadenv": "az-loadenv.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "kalink0-crush",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.26.0"
+    },
+    "0.26.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/kalink0/crush-forensics/releases/download/v0.26.0/crush-windows-v0.26.0.zip",
+            "sha256": "08d55e45e9a8ffb94481979ae42eb0780f4ec274141d65a16ac220f27369c3d0"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "crush": "crush.exe"
+          }
+        }
+      }
+    }
+  }
+}

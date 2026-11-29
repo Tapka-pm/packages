@@ -1,0 +1,48 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "mingit-busybox",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.56.0.4"
+    },
+    "2.56.0.4": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/git-for-windows/git/releases/download/v2.56.0.windows.4/MinGit-2.56.0.4-busybox-64-bit.zip",
+            "sha256": "c4f27d9356ef471dd9fea1f89e5c176cfff7c85b29912a00f3cc7fb59197a39f"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "git-receive-pack": "cmd/git-receive-pack.exe",
+            "git-upload-pack": "cmd/git-upload-pack.exe",
+            "git": "cmd/git.exe",
+            "scalar": "cmd/scalar.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/git-for-windows/git/releases/download/v2.56.0.windows.4/MinGit-2.56.0.4-busybox-arm64.zip",
+            "sha256": "90f882fd91398dc2bd00f91af32401425815dd2f049a95fee68c9e783c311c7a"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "git-receive-pack": "cmd/git-receive-pack.exe",
+            "git-upload-pack": "cmd/git-upload-pack.exe",
+            "git": "cmd/git.exe",
+            "scalar": "cmd/scalar.exe"
+          }
+        }
+      }
+    }
+  }
+}

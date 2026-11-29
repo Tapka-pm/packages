@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "azure-functionscoretools",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "4.17.0"
+    },
+    "4.17.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Azure/azure-functions-core-tools/releases/download/4.17.0/Azure.Functions.Cli.win-x64.4.17.0.zip",
+            "sha256": "ef359eabe676d72544d3a729949697266f4fc63a9fd5681093eb09199c9f339b"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "func": "func.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/Azure/azure-functions-core-tools/releases/download/4.17.0/Azure.Functions.Cli.win-arm64.4.17.0.zip",
+            "sha256": "b08f2175990e5c6cc52508ae0dfe39aa6315751151b43b908e6e435a54477699"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "func": "func.exe"
+          }
+        }
+      }
+    }
+  }
+}

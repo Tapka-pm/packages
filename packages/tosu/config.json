@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "tosu",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "4.26.3"
+    },
+    "4.26.3": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/tosuapp/tosu/releases/download/v4.26.3/tosu-windows-v4.26.3.zip",
+            "sha256": "700063da6377c5f69985e09b0d30d575d27653519d7a3b1154bc11f1f9bd5752"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "tosu": "tosu.exe"
+          }
+        }
+      }
+    }
+  }
+}

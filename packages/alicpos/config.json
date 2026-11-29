@@ -1,0 +1,39 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "alicpos",
+  "get_version": "msi.ps1",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "3.4.0"
+    },
+    "3.4.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://prenos-amebis.b-cdn.net/ALicPos/3.4.0/ALicPos.x64.En.msi",
+            "sha256": "b1fa0b6d51f07789920502928dcffdaf2b16fd2f725ab8c2221d51a388a4d6ac"
+          },
+          "install": {
+            "type": "msi",
+            "uninstall": "msi.ps1"
+          },
+          "commands": {}
+        },
+        "arm64": {
+          "download": {
+            "url": "https://prenos-amebis.b-cdn.net/ALicPos/3.4.0/ALicPos.ARM64.En.msi",
+            "sha256": "27835a7eac9bc51af72027507e299d673578925dfba4c4b36ee3fbeafa319135"
+          },
+          "install": {
+            "type": "msi",
+            "uninstall": "msi.ps1"
+          },
+          "commands": {}
+        }
+      }
+    }
+  }
+}

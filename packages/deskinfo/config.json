@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "deskinfo",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.0.1033"
+    },
+    "2.0.1033": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://package.oo-software.com/winget/deskinfo/2.0.1033/oodeskinfo_2.0.1033_x64.exe",
+            "sha256": "17d9fb578808517d0c0473522cf3c6e856637ecd424d5f1e4c0f0c4ec0d3df22"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "deskinfo": "oodeskinfo_2.0.1033_x64.exe"
+          }
+        }
+      }
+    }
+  }
+}

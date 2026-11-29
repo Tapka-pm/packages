@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "tofu-beta",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.10.0-beta2"
+    },
+    "1.10.0-beta2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/opentofu/opentofu/releases/download/v1.10.0-beta2/tofu_1.10.0-beta2_windows_amd64.zip",
+            "sha256": "519849ae8e3aad291c574f0f38561a980a79dfcf159446cfc7ad0514cebe976b"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "tofu": "tofu.exe"
+          }
+        }
+      }
+    }
+  }
+}

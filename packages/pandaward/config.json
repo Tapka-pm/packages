@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "pandaward",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.2.18"
+    },
+    "0.2.18": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/ratomirjovanovic/pandaward/releases/download/v0.2.18/pandaward-windows-amd64.exe",
+            "sha256": "0a64ef90b407aecd4b8bae2865e6185fa73912fbcee93105ccee832d5b63fc64"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "pandaward": "pandaward-windows-amd64.exe"
+          }
+        }
+      }
+    }
+  }
+}

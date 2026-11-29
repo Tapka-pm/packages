@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "install-nothing",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.5.0"
+    },
+    "0.5.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/buyukakyuz/install-nothing/releases/download/v0.5.0/install-nothing-windows-x86_64.exe",
+            "sha256": "312ff862e1fa405eaa576bd49b0cd3ab8b5a58234fe57b8e36c909c40fc8c229"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "install-nothing": "install-nothing-windows-x86_64.exe"
+          }
+        }
+      }
+    }
+  }
+}

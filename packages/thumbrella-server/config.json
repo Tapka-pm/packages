@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "thumbrella-server",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.5.1"
+    },
+    "2.5.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/thumbrella-dev/thumbrella/releases/download/v2.5.1/thumbrella-v2.5.1-windows-x86_64.zip",
+            "sha256": "2c57d6057d6b45e04f7f6412e6f7a365db17ad29eeee73dbbe7bd01927d0efca"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "thumbrella": "thumbrella.exe"
+          }
+        }
+      }
+    }
+  }
+}

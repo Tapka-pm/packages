@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "newreleasescli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.16"
+    },
+    "0.1.16": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/newreleasesio/cli-go/releases/download/v0.1.16/newreleases-windows-amd64.exe",
+            "sha256": "7a2aae18a86823ba06aaa4c7976bfc9a7d5415ed4fdc3ffba5859f86c1850b18"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "newreleases": "newreleases-windows-amd64.exe"
+          }
+        }
+      }
+    }
+  }
+}

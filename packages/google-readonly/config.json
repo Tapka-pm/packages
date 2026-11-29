@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "google-readonly",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.0.20"
+    },
+    "2.0.20": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/open-cli-collective/google-cli/releases/download/v2.0.20/gro_v2.0.20_windows_amd64.zip",
+            "sha256": "990204e0b436187ef9f35a38a0b1a9b981c8b1a2b4fb684e67a63a3560004575"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "gro": "gro.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/open-cli-collective/google-cli/releases/download/v2.0.20/gro_v2.0.20_windows_arm64.zip",
+            "sha256": "fb8106e950f7a0987ad645e73f1feda300b0e0083a6d981ae6b020e97ea9c0f5"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "gro": "gro.exe"
+          }
+        }
+      }
+    }
+  }
+}

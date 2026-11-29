@@ -1,0 +1,28 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "wireshark",
+  "get_version": "msi.ps1",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "4.6.10"
+    },
+    "4.6.10": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://2.na.dl.wireshark.org/win64/all-versions/Wireshark-4.6.10-x64.msi",
+            "sha256": "dbcfc374215c48f12f16bf059943be59d1f17c68a22e58f7ab6d84c131b42006"
+          },
+          "install": {
+            "type": "msi",
+            "uninstall": "msi.ps1"
+          },
+          "commands": {}
+        }
+      }
+    }
+  }
+}

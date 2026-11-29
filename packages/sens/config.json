@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "sens",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.3.0"
+    },
+    "2.3.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/junapur/sens/releases/download/v2.3.0/sens_2.3.0_windows_amd64.zip",
+            "sha256": "db8f35bb6abb24c6d74b847ece41a9eba7fd060a7168f095aa9334429bebc4e9"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "sens": "sens.exe"
+          }
+        }
+      }
+    }
+  }
+}

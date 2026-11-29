@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "noesis",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "4473"
+    },
+    "4473": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://www.richwhitehouse.com/filemirror/noesisv4473.zip",
+            "sha256": "36425d6fdf04dcafb65886f2d5fd0ec7e066c162894d77d298dd3ed1ede7fedd"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "noesis64": "Noesis64.exe"
+          }
+        }
+      }
+    }
+  }
+}

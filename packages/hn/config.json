@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "hn",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.0.6"
+    },
+    "0.0.6": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/heartleo/hn-cli/releases/download/v0.0.6/hn_0.0.6_windows_x86_64.zip",
+            "sha256": "1267892643800474e600f99618db8ba0807402cba218cc50ba9bb91853c7646c"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "hn": "hn.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/heartleo/hn-cli/releases/download/v0.0.6/hn_0.0.6_windows_arm64.zip",
+            "sha256": "e9040e32ee3c24a9d7aac87bcd24e2eb0436836698b1f36ca92cf1f36e02f914"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "hn": "hn.exe"
+          }
+        }
+      }
+    }
+  }
+}

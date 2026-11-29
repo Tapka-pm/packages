@@ -1,0 +1,31 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "gh-wanted",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.1"
+    },
+    "0.1.1": {
+      "type": "package",
+      "dependencies": [
+        "gh"
+      ],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/cyprx/gh-wanted/releases/download/v0.1.1/gh-wanted-v0.1.1-x86_64-pc-windows-msvc.zip",
+            "sha256": "7b47894eca3d56b74a846a2f25eaf5753e36cf1436be9ea412001073a0aced97"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "gh-wanted": "gh-wanted.exe"
+          }
+        }
+      }
+    }
+  }
+}

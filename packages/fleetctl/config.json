@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "fleetctl",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "4.96.0"
+    },
+    "4.96.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/fleetdm/fleet/releases/download/fleet-v4.96.0/fleetctl_v4.96.0_windows_amd64.zip",
+            "sha256": "812efdf76a22fcfae883e13fee95e5df810f88dd819c13b0945248a20b3494c2"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "fleetctl": "fleetctl_v4.96.0_windows_amd64/fleetctl.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/fleetdm/fleet/releases/download/fleet-v4.96.0/fleetctl_v4.96.0_windows_arm64.zip",
+            "sha256": "76e8aff62054e830226d0e23ddad30ca568b4a850442542049dd5d668503df00"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "fleetctl": "fleetctl_v4.96.0_windows_arm64/fleetctl.exe"
+          }
+        }
+      }
+    }
+  }
+}

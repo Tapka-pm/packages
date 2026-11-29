@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "cv",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.3.1"
+    },
+    "0.3.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/cvfile/cv/releases/download/v0.3.1/cv_0.3.1_windows_x86_64.zip",
+            "sha256": "7458f4076f2ff642fa82aa19541faf82462807151b1281cdec0c9d9a54458d39"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "cv": "cv.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/cvfile/cv/releases/download/v0.3.1/cv_0.3.1_windows_arm64.zip",
+            "sha256": "98f9600a9fddd287fcd28de5548d0b62eec15af813e3f04e3310daa52f5c3a57"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "cv": "cv.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "ocm-cli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.55.0"
+    },
+    "0.55.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/open-component-model/ocm/releases/download/v0.55.0/ocm-0.55.0-windows-amd64.zip",
+            "sha256": "aa0c26672ce7558fec0cd7578dce5ae29641d81b8bee5c91df668c5d90c85349"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "ocm": "ocm.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/open-component-model/ocm/releases/download/v0.55.0/ocm-0.55.0-windows-arm64.zip",
+            "sha256": "d40d83bb03d489eff839f39b7d5a2974cc504b9840e0cc4991d52905a7139783"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "ocm": "ocm.exe"
+          }
+        }
+      }
+    }
+  }
+}

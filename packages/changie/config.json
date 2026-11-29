@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "changie",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.26.0"
+    },
+    "1.26.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/miniscruff/changie/releases/download/v1.26.0/changie_1.26.0_windows_amd64.zip",
+            "sha256": "86b1e2851d78be2b52b04c8129442d4fcc8b29edd839bcc893fe66486d72ae72"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "changie": "changie.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/miniscruff/changie/releases/download/v1.26.0/changie_1.26.0_windows_arm64.zip",
+            "sha256": "c908e6afa5e355eef571c402a365735846445583d7f56a46d213104e60139d81"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "changie": "changie.exe"
+          }
+        }
+      }
+    }
+  }
+}

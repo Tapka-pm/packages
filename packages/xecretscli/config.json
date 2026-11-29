@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "xecretscli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.3.1872"
+    },
+    "2.3.1872": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/xecrets/xecrets-cli/releases/download/v2.3.1872/XecretsCli-Win-x64-2.3.1872.zip",
+            "sha256": "53cc9f1892ab2912827601449ec4f4537af2e57b91cd537e6067746205c9a80f"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "xecretscli": "XecretsCli.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/xecrets/xecrets-cli/releases/download/v2.3.1872/XecretsCli-Win-arm64-2.3.1872.zip",
+            "sha256": "ed3db09df16cbe1c8850022233efde31c3d61815ac51e4fe9b4948472096d586"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "xecretscli": "XecretsCli.exe"
+          }
+        }
+      }
+    }
+  }
+}

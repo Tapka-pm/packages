@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "windowsmaintenancetool",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "6.11"
+    },
+    "6.11": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Chaython/Windows-Maintenance-Tool/releases/download/v6.11/WindowsMaintenanceTool.exe",
+            "sha256": "699aab265af8bfe4dc4a0a5c2cfed34ca35b170b5f3a14e34aef0a945cc1720f"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "wmt": "WindowsMaintenanceTool.exe"
+          }
+        }
+      }
+    }
+  }
+}

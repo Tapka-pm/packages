@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "fluentbit",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "5.2.0"
+    },
+    "5.2.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://packages.fluentbit.io/windows/fluent-bit-5.2.0-win64.zip",
+            "sha256": "998f81f7eb76366ec7472168bafc3f97fe07e877a6f8b3f879d45ac947c044b3"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "fluent-bit": "fluent-bit-5.2.0-win64/bin/fluent-bit.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://packages.fluentbit.io/windows/fluent-bit-5.2.0-winarm64.zip",
+            "sha256": "c285d21e1fc66655f830bbc78aeda26a3148182959d85d79adb3ebb670006757"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "fluent-bit": "fluent-bit-5.2.0-winarm64/bin/fluent-bit.exe"
+          }
+        }
+      }
+    }
+  }
+}

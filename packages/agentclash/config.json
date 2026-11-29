@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "agentclash",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "3.0.0"
+    },
+    "3.0.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/agentclash/agentclash/releases/download/v3.0.0/agentclash_windows_amd64.zip",
+            "sha256": "b068da943b8985e8a9cf72a9ee5ad1a263d759f1cb8578317ce0f5abecf3d3df"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "agentclash": "agentclash.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/agentclash/agentclash/releases/download/v3.0.0/agentclash_windows_arm64.zip",
+            "sha256": "f6179d86a3b596be397cd622b4d7b6a743cda06fa0225ea4aa063c97145c95a1"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "agentclash": "agentclash.exe"
+          }
+        }
+      }
+    }
+  }
+}

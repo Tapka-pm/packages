@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "hyalo",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.26.1"
+    },
+    "0.26.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/ractive/hyalo/releases/download/v0.26.1/hyalo-v0.26.1-x86_64-pc-windows-msvc.zip",
+            "sha256": "81c5f0d57415efd390e03001ba6eda11978ee263126099a6583730f66a8e7503"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "hyalo": "hyalo.exe"
+          }
+        }
+      }
+    }
+  }
+}

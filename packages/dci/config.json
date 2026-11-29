@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "dci",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.9.0"
+    },
+    "2.9.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/doitintl/dci-cli/releases/download/v2.9.0/dci_2.9.0_windows_amd64.zip",
+            "sha256": "b07d5a7c864674c15a82c6fa4e5a7cea531da30ebe6d5650c27d02161ce4a173"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "dci": "dci.exe"
+          }
+        }
+      }
+    }
+  }
+}

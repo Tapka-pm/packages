@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "puro",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.5.0"
+    },
+    "1.5.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://puro.dev/builds/1.5.0/windows-x64/puro.exe",
+            "sha256": "d376d2eb270f476eacd68fa05b35fd53cc9308faca0148f346f152b25e714ccf"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "puro": "puro.exe"
+          }
+        }
+      }
+    }
+  }
+}

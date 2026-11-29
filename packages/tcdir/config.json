@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "tcdir",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "5.7.0"
+    },
+    "5.7.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/relmer/TCDir/releases/download/v5.7.0/TCDir.exe",
+            "sha256": "35b10b96a1d6569ae65c4733bfecac910a0a6984b7918c06c43663cd597215c6"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "tcdir": "TCDir.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/relmer/TCDir/releases/download/v5.7.0/TCDir-ARM64.exe",
+            "sha256": "90567aca4382ecc2e73b7c4a593a711bdd12df0723697085265f201420f986fc"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "tcdir": "TCDir-ARM64.exe"
+          }
+        }
+      }
+    }
+  }
+}

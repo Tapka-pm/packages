@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "cv4pve-botgram",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.0.0"
+    },
+    "2.0.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Corsinvest/cv4pve-botgram/releases/download/v2.0.0/cv4pve-botgram.exe-win-x64.zip",
+            "sha256": "a6287a20b707036a3826ea8db2327bde570ca88d5f510c61f193e91dfca17666"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "cv4pve-botgram": "cv4pve-botgram.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/Corsinvest/cv4pve-botgram/releases/download/v2.0.0/cv4pve-botgram.exe-win-arm64.zip",
+            "sha256": "620a60ee4cd4586960a98f6a1d902d9f1f3c8c95287b6cb8351d5acfb3995ed8"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "cv4pve-botgram": "cv4pve-botgram.exe"
+          }
+        }
+      }
+    }
+  }
+}

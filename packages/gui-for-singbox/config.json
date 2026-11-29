@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "gui-for-singbox",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.29.0"
+    },
+    "1.29.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/GUI-for-Cores/GUI.for.SingBox/releases/download/v1.29.0/GUI.for.SingBox-windows-amd64.zip",
+            "sha256": "8af71af43e25ddfe5e4f60e264efa46e94968d84ff9fbf81e477e746e03d2a95"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "gui.for.singbox": "GUI.for.SingBox.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/GUI-for-Cores/GUI.for.SingBox/releases/download/v1.29.0/GUI.for.SingBox-windows-arm64.zip",
+            "sha256": "16d882c0219383cd50b42b69bce2f6fb072009b81f5610c48504a8f3beda3131"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "gui.for.singbox": "GUI.for.SingBox.exe"
+          }
+        }
+      }
+    }
+  }
+}

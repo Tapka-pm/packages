@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "winvitals",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.4.1"
+    },
+    "0.4.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/mark-alexander-hub/winvitals/releases/download/v0.4.1/WinVitals.exe",
+            "sha256": "987a86c97690638695f72122dee3c0c0b77ba866e1c98c836516641c9bf8b8af"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "winvitals": "WinVitals.exe"
+          }
+        }
+      }
+    }
+  }
+}

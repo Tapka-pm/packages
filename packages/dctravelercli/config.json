@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "dctravelercli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.0.1"
+    },
+    "1.0.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Cookiekira/DCTravelerCli/releases/download/v1.0.1/DCTravelerCli-v1.0.1-win-x64-aot.zip",
+            "sha256": "8c24f71aa91d1aa4926d2e685c6a5e7fa2b0624d8e96a446696abf1d9698a54b"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "dctravelercli": "DCTravelerCli.exe"
+          }
+        }
+      }
+    }
+  }
+}

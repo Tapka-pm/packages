@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "flux",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.10.1"
+    },
+    "2.10.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/fluxcd/flux2/releases/download/v2.10.1/flux_2.10.1_windows_amd64.zip",
+            "sha256": "acb91b95222166bf0f2f62f81ea0bbbe7f271732700f5db164de306dd4efbdf3"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "flux": "flux.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/fluxcd/flux2/releases/download/v2.10.1/flux_2.10.1_windows_arm64.zip",
+            "sha256": "95bfc91322caa740cac418880252d2d889e527cd6a506d3de7d065f3be73ba4f"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "flux": "flux.exe"
+          }
+        }
+      }
+    }
+  }
+}

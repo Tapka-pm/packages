@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "sentype",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.2.1"
+    },
+    "0.2.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Rumyp/sentype/releases/download/0.2.1/sentype-0.2.1-windows-x64.exe",
+            "sha256": "5ce5cbd650358235ef37a172b5ca2b18aba43984a841d8f03991182542db5137"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "sentype": "sentype-0.2.1-windows-x64.exe"
+          }
+        }
+      }
+    }
+  }
+}

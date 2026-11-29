@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "impulsar",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.19.16"
+    },
+    "0.19.16": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/aimotrens/impulsar/releases/download/v0.19.16/impulsar_windows_amd64.zip",
+            "sha256": "2aea84501bc5beca988bc21ad1188513e36174052d53fd4adb672891edc161ab"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "impulsar": "impulsar.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/aimotrens/impulsar/releases/download/v0.19.16/impulsar_windows_arm64.zip",
+            "sha256": "5e048978c471b1758b8f22677b9c9c2d96bddb4950aada36ad6e8288d555997e"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "impulsar": "impulsar.exe"
+          }
+        }
+      }
+    }
+  }
+}

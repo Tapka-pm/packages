@@ -1,0 +1,33 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "zevria",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.6.0"
+    },
+    "0.6.0": {
+      "type": "package",
+      "dependencies": [
+        "git",
+        "ripgrep",
+        "rtk"
+      ],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/liukaizheng/zevria/releases/download/v0.6.0/zevria-v0.6.0-x86_64-pc-windows-msvc.zip",
+            "sha256": "9b0197b5f80bf23410fc782f0c5dd5b7dab0e1d2a9fdced7f9c8cb0e179afae9"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "zevria": "zevria.exe"
+          }
+        }
+      }
+    }
+  }
+}

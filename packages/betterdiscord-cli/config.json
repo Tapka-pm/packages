@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "betterdiscord-cli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.0.0"
+    },
+    "1.0.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/BetterDiscord/cli/releases/download/v1.0.0/bdcli_1.0.0_windows_amd64.zip",
+            "sha256": "4cc9ebf30c99311caf72ba2fad90d6c4a5ce2b77be4b83f7de8589d5de023b80"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "bdcli": "bdcli.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/BetterDiscord/cli/releases/download/v1.0.0/bdcli_1.0.0_windows_arm64.zip",
+            "sha256": "60838d7f7e4d6a70c76dedeee1e84bd551f3e32691cad8a690d6c08661131769"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "bdcli": "bdcli.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "gittuf",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.18.0"
+    },
+    "0.18.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/gittuf/gittuf/releases/download/v0.18.0/gittuf_0.18.0_windows_amd64.exe",
+            "sha256": "de1e53c2d22a3177ebede3a829247bca1e469df89e8cc7c32a0bab677b677d23"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "gittuf": "gittuf_0.18.0_windows_amd64.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/gittuf/gittuf/releases/download/v0.18.0/gittuf_0.18.0_windows_arm64.exe",
+            "sha256": "a4e30f29cacafab793da569fe1aac47214697a0e88d4538b934fef11b6dfd1f8"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "gittuf": "gittuf_0.18.0_windows_arm64.exe"
+          }
+        }
+      }
+    }
+  }
+}

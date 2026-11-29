@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "panjie-mods",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "5.2.0"
+    },
+    "5.2.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/panjie/mods/releases/download/v5.2.0/mods_5.2.0_Windows_x86_64.zip",
+            "sha256": "de0e3a0f4a57de9d7071df7def96546c44c13eda675e6f14de7e8e04b490efcc"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "mods": "mods_5.2.0_Windows_x86_64/mods.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/panjie/mods/releases/download/v5.2.0/mods_5.2.0_Windows_arm64.zip",
+            "sha256": "7cddcb54a70db655025efb99eda88e5c930dd1fd594099e7580a8a6a073cb637"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "mods": "mods_5.2.0_Windows_arm64/mods.exe"
+          }
+        }
+      }
+    }
+  }
+}

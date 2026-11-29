@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "rave",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.0.1"
+    },
+    "1.0.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Scripter2104/RavePublished/releases/download/v1.0.1/New.Rave.Publish.zip",
+            "sha256": "9b75c6b06f31b0bd4d045983387bcd3078cb521c8b6b4f30bb1832bb301e8012"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "rave": "WpfApp2.exe"
+          }
+        }
+      }
+    }
+  }
+}

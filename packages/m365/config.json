@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "m365",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.1"
+    },
+    "0.1.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/masonhuemmer/m365/releases/download/v0.1.1/m365_0.1.1_windows_amd64.zip",
+            "sha256": "0fd00d5e81e463cfe6551a822ecd0178466b80fde634d624e4049ebbdbf7d5cb"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "m365": "m365.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/masonhuemmer/m365/releases/download/v0.1.1/m365_0.1.1_windows_arm64.zip",
+            "sha256": "1432b7f68a3c4e09a6992759f3045478ce3c91bdae145006c8f966f4e2c2c6c8"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "m365": "m365.exe"
+          }
+        }
+      }
+    }
+  }
+}

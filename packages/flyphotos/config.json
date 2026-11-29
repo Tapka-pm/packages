@@ -1,0 +1,39 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "flyphotos",
+  "get_version": "msi.ps1",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.8.0"
+    },
+    "2.8.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/riyasy/FlyPhotos/releases/download/v2.8.0/FlyPhotosInstaller_2.8.0_x64.msi",
+            "sha256": "4d0d1d4dca5d1534ed81e8dfad002f680059ca68aac9a3887bc3c69c577af9ba"
+          },
+          "install": {
+            "type": "msi",
+            "uninstall": "msi.ps1"
+          },
+          "commands": {}
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/riyasy/FlyPhotos/releases/download/v2.8.0/FlyPhotosInstaller_2.8.0_ARM64.msi",
+            "sha256": "b7a611ada16d07cec49d5378460b3d94aa2b563f50515df3a9f7f24a176b2ecd"
+          },
+          "install": {
+            "type": "msi",
+            "uninstall": "msi.ps1"
+          },
+          "commands": {}
+        }
+      }
+    }
+  }
+}

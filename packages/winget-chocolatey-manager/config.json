@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "winget-chocolatey-manager",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.1"
+    },
+    "1.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/peterandree/winget-chocolatey-manager/releases/download/v1.1.0/winget-choco-manager.exe",
+            "sha256": "65340a1f7d7111a6c82623cceca19961ef16180f5d61a3afb678cf6970a6de25"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "winget-choco-manager": "winget-choco-manager.exe"
+          }
+        }
+      }
+    }
+  }
+}

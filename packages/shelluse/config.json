@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "shelluse",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.1"
+    },
+    "0.1.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/microsoft/tui-test/releases/download/0.1.1/tui-test-x86_64-pc-windows-msvc.zip",
+            "sha256": "1dfdc80c6394bb723c9f3e3cb919db5138f72c75855b8fba2051dadf89663856"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "tui-test": "tui-test.exe"
+          }
+        }
+      }
+    }
+  }
+}

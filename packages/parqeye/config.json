@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "parqeye",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.2.0"
+    },
+    "0.2.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/kaushiksrini/parqeye/releases/download/v0.2.0/parqeye-x86_64-pc-windows-msvc.zip",
+            "sha256": "d613e4819721de8f0415e3ced8df60912508ac9d9b0c940a30413f53e17fe52f"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "parqeye": "parqeye.exe"
+          }
+        }
+      }
+    }
+  }
+}

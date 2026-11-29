@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "changerig",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.29.0"
+    },
+    "1.29.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/rigsmith/rigsmith/releases/download/v1.29.0/changerig_1.29.0_windows_amd64.zip",
+            "sha256": "ca0c6796cb99eb78962e6df8bdbc0ad88feb567a1cf3595d7862537546a4405c"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "changerig": "changerig.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/rigsmith/rigsmith/releases/download/v1.29.0/changerig_1.29.0_windows_arm64.zip",
+            "sha256": "e6225910806671c2ccee7ce35cac93f58ec0fd5db226fdf9f04f2c4a1a0b96b9"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "changerig": "changerig.exe"
+          }
+        }
+      }
+    }
+  }
+}

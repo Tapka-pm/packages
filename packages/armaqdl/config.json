@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "armaqdl",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.1.0"
+    },
+    "1.1.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/jonpas/ArmaQDL/releases/download/v1.1.0/armaqdl.exe",
+            "sha256": "67ae23ea477aecd82a8ab57e22e5a55107ee7275eb828bc579c2eb8e53a49676"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "armaqdl": "armaqdl.exe"
+          }
+        }
+      }
+    }
+  }
+}

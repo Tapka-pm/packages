@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "ytarchive",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.5.0"
+    },
+    "0.5.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Kethsar/ytarchive/releases/download/v0.5.0/ytarchive_windows_amd64.zip",
+            "sha256": "769b4d18bc9f8c432245b5a9d4d368d0d65e08c1cfe772e7c17b55bcc6dd25fa"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "ytarchive": "ytarchive.exe"
+          }
+        }
+      }
+    }
+  }
+}

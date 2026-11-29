@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "cgedownload",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.0.0.1"
+    },
+    "1.0.0.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Lupeydev/cge-ripper/releases/download/1.0.01/directmap.exe",
+            "sha256": "273c3a0dcb206730e4753f233d43b70fb25b92c5e0efef19ce37bc80ef72e41f"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "cge-download": "directmap.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "migrato",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.9.0"
+    },
+    "0.9.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/miragecze/migrato/releases/download/v0.9.0/Migrato.exe",
+            "sha256": "bb06593bb61f9d5982bf0c809d9012d2da02432d0683d18ca3defb6749e9727a"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "migrato": "Migrato.exe"
+          }
+        }
+      }
+    }
+  }
+}

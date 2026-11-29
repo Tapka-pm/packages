@@ -1,0 +1,46 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "trzsz",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.2.0"
+    },
+    "1.2.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/trzsz/trzsz-go/releases/download/v1.2.0/trzsz_1.2.0_windows_x86_64.zip",
+            "sha256": "0b46318a0fc7e39beaf97e6f07ab257f5b36fdffc3304118b6f72412dbbb52ca"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "trz": "trzsz_1.2.0_windows_x86_64/trz.exe",
+            "trzsz": "trzsz_1.2.0_windows_x86_64/trzsz.exe",
+            "tsz": "trzsz_1.2.0_windows_x86_64/tsz.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/trzsz/trzsz-go/releases/download/v1.2.0/trzsz_1.2.0_windows_aarch64.zip",
+            "sha256": "ed2d96019f7c3eeca63203b1e1725808a0a894dbbd3a26f8d9abec1d0852b1ec"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "trz": "trzsz_1.2.0_windows_aarch64/trz.exe",
+            "trzsz": "trzsz_1.2.0_windows_aarch64/trzsz.exe",
+            "tsz": "trzsz_1.2.0_windows_aarch64/tsz.exe"
+          }
+        }
+      }
+    }
+  }
+}

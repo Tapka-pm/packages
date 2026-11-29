@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "elesync",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.17.0"
+    },
+    "1.17.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/darknodebros/EleSync/releases/download/v1.17.0/ele-windows.exe",
+            "sha256": "20824398817eafc5c41e33760cdfce379ddaa7fd2994fc7b564c1c93e3d26757"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "ele": "ele-windows.exe"
+          }
+        }
+      }
+    }
+  }
+}

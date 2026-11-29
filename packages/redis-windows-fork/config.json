@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "redis-windows-fork",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "8.10.3"
+    },
+    "8.10.3": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/taizod1024/redis-windows-fork/releases/download/8.10.3/Redis-8.10.3-Windows-x64-msys2.zip",
+            "sha256": "af95f20d99afaf9db6e5dce97c8d23101e35f33220b9bb4b2e6e2d8c2ff28c2a"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "redis-server": "redis-server.exe"
+          }
+        }
+      }
+    }
+  }
+}

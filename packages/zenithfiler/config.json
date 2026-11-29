@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "zenithfiler",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.6.0"
+    },
+    "2.6.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/sulkyjp/zenithFiler_update/releases/download/v2.6.0/ZenithFiler_v2.6.0.zip",
+            "sha256": "ea0c63a0c5f6e69a844ff52f9a0ec36e705827910f786c6a966978a39f44f808"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "zenithfiler": "ZenithFiler.exe"
+          }
+        }
+      }
+    }
+  }
+}

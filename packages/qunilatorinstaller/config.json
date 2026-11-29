@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "qunilatorinstaller",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.5.2"
+    },
+    "0.5.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/QUniBone/qunilator-installer/releases/download/v0.5.2/qunilator-installer-windows-amd64.exe",
+            "sha256": "396c426776338dc850b5fac43dc1ec95caa8a05b3d96e892e1514b26f59bec69"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "qunilator-installer": "qunilator-installer-windows-amd64.exe"
+          }
+        }
+      }
+    }
+  }
+}

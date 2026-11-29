@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "floe",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.12.8"
+    },
+    "1.12.8": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/jannskiee/floe/releases/download/v1.12.8/floe_1.12.8_windows_amd64.zip",
+            "sha256": "03c8ae4b0ca168b3b2717b384e13b6beda86042589588a9584de688ee9fdde2a"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "floe": "floe.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/jannskiee/floe/releases/download/v1.12.8/floe_1.12.8_windows_arm64.zip",
+            "sha256": "f0bae6cb58628bb2ec456478fce2c44e3b16082f162b5fbca3185da467b5a8ed"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "floe": "floe.exe"
+          }
+        }
+      }
+    }
+  }
+}

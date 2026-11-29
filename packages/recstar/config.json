@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "recstar",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.2.0"
+    },
+    "1.2.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/sdercolin/recstar/releases/download/1.2.0/recstar-1.2.0-win64.zip",
+            "sha256": "644e66f44bd89681376d00007fd68d0ff5fb7934424eb8dd41a7d76b005045e1"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "recstar": "RecStar.exe"
+          }
+        }
+      }
+    }
+  }
+}

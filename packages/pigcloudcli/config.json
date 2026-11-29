@@ -1,0 +1,44 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "pigcloudcli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "3.5.0"
+    },
+    "3.5.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/pigtech-de/pigcloud-cli/releases/download/v3.5.0/pigcloud-3.5.0-windows-amd64.zip",
+            "sha256": "427b27d46785b28bd00be1c490f2c2eeea2aed1aee910853a92dec3f0250c61d"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "pc": "pc.exe",
+            "pigcloud": "pigcloud.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/pigtech-de/pigcloud-cli/releases/download/v3.5.0/pigcloud-3.5.0-windows-arm64.zip",
+            "sha256": "16bcd69e46bf0f2ed58262f0375838a57fdfb4cff817d4b676e1758759216ad7"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "pc": "pc.exe",
+            "pigcloud": "pigcloud.exe"
+          }
+        }
+      }
+    }
+  }
+}

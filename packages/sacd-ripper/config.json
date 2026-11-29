@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "sacd-ripper",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.3.9.3-107"
+    },
+    "0.3.9.3-107": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/sacd-ripper/sacd-ripper/releases/download/0.3.9.3/sacd_extract-0.3.9.3-107-win64.zip",
+            "sha256": "c75f5596070f9fee4f0869cf3d4ebc778ed839c25a4627c17b75feb2c1e860b3"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "sacd_extract": "sacd_extract.exe"
+          }
+        }
+      }
+    }
+  }
+}

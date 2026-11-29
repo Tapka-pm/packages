@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "thorium",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "156.0.8078.28"
+    },
+    "156.0.8078.28": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/gz83/thorium/releases/download/M156.0.8078.28/Thorium_SSE3_156.0.8078.28.zip",
+            "sha256": "9fc0a97c24f666a45686b8452a8b848c62fbb7557e4559643005b1943ff80083"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "thorium": "BIN/thorium.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "arcacli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.0.1"
+    },
+    "0.0.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/adryledo/arca-cli/releases/download/v0.0.1/arca-windows-amd64.zip",
+            "sha256": "3b12d329b503d2e435356a3c7bfce7066ec8d26597d83e8fc520948cd8665799"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "arca": "arca.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/adryledo/arca-cli/releases/download/v0.0.1/arca-windows-arm64.zip",
+            "sha256": "8fa0c47c65133b9925715aca6b1c2301d90fd44348aa70edaf93c192d86dbe9d"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "arca": "arca.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "truyenazzcrawler",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.1.0"
+    },
+    "1.1.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/kurokeita/truyenazz-crawler/releases/download/v1.1.0/truyenazz-crawl-windows-x86_64.zip",
+            "sha256": "facbd29e8ec63c2a559d02025be657bbf388bb0996ba8deb5913646f38427ef7"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "truyenazz-crawl": "truyenazz-crawl.exe"
+          }
+        }
+      }
+    }
+  }
+}

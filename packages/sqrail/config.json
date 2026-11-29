@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "sqrail",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.4.0"
+    },
+    "0.4.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/yhay81/sqrail/releases/download/v0.4.0/sqrail-v0.4.0-windows-x86_64.zip",
+            "sha256": "bfd5a32edab4b6e390b15daa1131e7867c32337f53d5df429fa94cb7b8504972"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "sqrail": "sqrail-v0.4.0-windows-x86_64/bin/sqrail.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/yhay81/sqrail/releases/download/v0.4.0/sqrail-v0.4.0-windows-arm64.zip",
+            "sha256": "a1c39f60e5ef41a85719446c54bcc558a48e1d21b920838e2a0f71deb1605eae"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "sqrail": "sqrail-v0.4.0-windows-arm64/bin/sqrail.exe"
+          }
+        }
+      }
+    }
+  }
+}

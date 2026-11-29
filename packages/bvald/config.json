@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "bvald",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.2.1"
+    },
+    "0.2.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Blobst/bVald/releases/download/0.2.1/bvald.exe",
+            "sha256": "5907b4e37beda549f57a61caea3c67ffa9fb273ba8c2f4f16f9cbd5753f74b66"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "bvald": "bvald.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "reneo-neoqwertz",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.6.0"
+    },
+    "1.6.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Rojetto/ReNeo/releases/download/v1.6.0/ReNeo_NeoQwertz.zip",
+            "sha256": "aa18097995996d79811dbcc7b6adc47252dbaae81a5f3a8c796317c56a9bd98e"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "reneo": "ReNeo/reneo.exe"
+          }
+        }
+      }
+    }
+  }
+}

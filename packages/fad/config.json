@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "fad",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.3.0"
+    },
+    "0.3.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Divya-Darshan/fad/releases/download/v0.3.0/fad.exe",
+            "sha256": "c318b330d25ffd6711303c41bc8de98aca68678ecab98b7b08d6063f64382f24"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "fad": "fad.exe"
+          }
+        }
+      }
+    }
+  }
+}

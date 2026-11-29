@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "quick-lint-js",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "3.2.0"
+    },
+    "3.2.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://c.quick-lint-js.com/releases/3.2.0/manual/windows.zip",
+            "sha256": "aaf429fb9de9135b7f5f78e113fca6c6806617ec0015e107c97cfc1e062e7e87"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "quick-lint-js": "bin/quick-lint-js.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://c.quick-lint-js.com/releases/3.2.0/manual/windows-arm64.zip",
+            "sha256": "a31a10e6c983337a314d5ba8705a19d8cb5d206a061bc23d26e72713e8cf3474"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "quick-lint-js": "bin/quick-lint-js.exe"
+          }
+        }
+      }
+    }
+  }
+}

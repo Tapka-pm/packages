@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "aserto-cli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.32.58-1"
+    },
+    "0.32.58-1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/aserto-dev/aserto/releases/download/v0.32.58-1/aserto_windows_x86_64.zip",
+            "sha256": "cd158987f4a79d66be707c2e29ee19003d315e8a8a7961272e485e82da2e40bc"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "aserto": "aserto.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "cleanmind",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.2.3"
+    },
+    "1.2.3": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/MS-Teja/clean-mind/releases/download/v1.2.3/CleanMind-1.2.3-windows-x64.zip",
+            "sha256": "ef5ef1ea4d44cba4fcb6af59e40d792cc6cf58e70054f88f11a827ccf8f7bbff"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "clean-mind": "clean-mind.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/MS-Teja/clean-mind/releases/download/v1.2.3/CleanMind-1.2.3-windows-arm64.zip",
+            "sha256": "7a781a9114c4e236ba391d7f4889b9002e5644f1b5df556f5106f14bde923d66"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "clean-mind": "clean-mind.exe"
+          }
+        }
+      }
+    }
+  }
+}

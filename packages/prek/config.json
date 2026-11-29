@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "prek",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.5.11"
+    },
+    "0.5.11": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/j178/prek/releases/download/v0.5.11/prek-x86_64-pc-windows-msvc.zip",
+            "sha256": "6b396f6e369832b2458ac95e2e169536d64be4941b48fe116af21df7e1e9aea6"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "prek": "prek.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/j178/prek/releases/download/v0.5.11/prek-aarch64-pc-windows-msvc.zip",
+            "sha256": "7917f97dbc2e5873b0e944e515ead2ce4d2c541030d8fd00054e768e3f96812e"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "prek": "prek.exe"
+          }
+        }
+      }
+    }
+  }
+}

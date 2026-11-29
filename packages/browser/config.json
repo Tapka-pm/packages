@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "browser",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "115.0.5790.110"
+    },
+    "115.0.5790.110": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/0xGingi/0xgingi-browser-windows/releases/download/115.0.5790.110/0xgingi-browser_115.0.5790.110-1.1_windows.zip",
+            "sha256": "df54da3c0c03103875c1eaa418580b9faabfe3cdee2c3baedbe768105072ab55"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "chrome": "chrome.exe"
+          }
+        }
+      }
+    }
+  }
+}

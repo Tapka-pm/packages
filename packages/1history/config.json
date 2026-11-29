@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "1history",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.4.1"
+    },
+    "0.4.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/localfirstapp/1History/releases/download/v0.4.1/onehistory-v0.4.1-x86_64-pc-windows-msvc.zip",
+            "sha256": "f4cba1d76d789ed6ca30cd339289e121b4b1f72205b79b131fdbec62e676bf89"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "onehistory": "onehistory.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/localfirstapp/1History/releases/download/v0.4.1/onehistory-v0.4.1-aarch64-pc-windows-msvc.zip",
+            "sha256": "dddbe5de490a5acf6caf29003b5ee3f4187fc71096feafd20b895e3ef6e4655f"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "onehistory": "onehistory.exe"
+          }
+        }
+      }
+    }
+  }
+}

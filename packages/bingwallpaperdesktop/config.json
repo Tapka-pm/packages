@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "bingwallpaperdesktop",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.1.0"
+    },
+    "1.1.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Oryan-Hassidim/BingWallpaperDesktop/releases/download/v1.1.0/BingWallpaperDesktop.exe",
+            "sha256": "f24b444c7991a26a8fbb9fd97e24305e84c2e15c05e261d7c1745526546a1248"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "bingwallpaperdesktop": "BingWallpaperDesktop.exe"
+          }
+        }
+      }
+    }
+  }
+}

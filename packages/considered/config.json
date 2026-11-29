@@ -1,0 +1,44 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "considered",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.16"
+    },
+    "0.1.16": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/quitepicky/considered/releases/download/v0.1.16/considered_v0.1.16_windows_amd64.zip",
+            "sha256": "97106e924af79793364c9bbb2854a6429833134f7a926a272369874dbb4ba891"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "considered": "considered_v0.1.16_windows_amd64/considered.exe",
+            "considered-scc": "considered_v0.1.16_windows_amd64/considered-scc.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/quitepicky/considered/releases/download/v0.1.16/considered_v0.1.16_windows_arm64.zip",
+            "sha256": "3898898f4ec58cdeb224d8a1caea6f82b694548de94bb980e3b691d5a58da362"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "considered": "considered_v0.1.16_windows_arm64/considered.exe",
+            "considered-scc": "considered_v0.1.16_windows_arm64/considered-scc.exe"
+          }
+        }
+      }
+    }
+  }
+}

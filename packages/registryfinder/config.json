@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "registryfinder",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.62"
+    },
+    "2.62": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://registry-finder.com/bin/2.62.0.0/RegistryFinder64.zip",
+            "sha256": "886731ba7c86e28273910397cdc882c151a8d069c57338b4a2eb7ae4d41239b1"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "registryfinder": "RegistryFinder.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "javascriptobfuscator",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "3.4.5"
+    },
+    "3.4.5": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://javascriptobfuscator.com/download/javascriptobfuscator-3.4.5.zip",
+            "sha256": "e693523c9bc8d84becc67820404dc166915d24b23e3c12dd504669353c84d8bd"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "javascriptobfuscator": "javascriptobfuscator.exe",
+            "jso-local": "cli/jso-local.exe"
+          }
+        }
+      }
+    }
+  }
+}

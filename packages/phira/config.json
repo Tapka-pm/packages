@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "phira",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.8.3"
+    },
+    "0.8.3": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/TeamFlos/phira/releases/download/v0.8.3/Phira-windows-x86_64-v0.8.3.zip",
+            "sha256": "50e67cdfa31d3b6acbe53b5098f1e0b1754f834b7841652a6f61bfb1d4f16e9d"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "phira-main": "phira-main.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/TeamFlos/phira/releases/download/v0.8.3/Phira-windows-aarch64-v0.8.3.zip",
+            "sha256": "195b691646df186e00590a3bd21a40fa931f816aff182d3d2b9aa116dab90347"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "phira-main": "phira-main.exe"
+          }
+        }
+      }
+    }
+  }
+}

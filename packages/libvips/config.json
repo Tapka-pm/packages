@@ -1,0 +1,46 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "libvips",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "8.18.7"
+    },
+    "8.18.7": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/libvips/build-win64-mxe/releases/download/v8.18.7/vips-dev-x64-all-8.18.7.zip",
+            "sha256": "78e56ba30c267ba32ff965200534bd5721364cadbead8c4d595e44b58dfeff15"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "vips": "vips-dev-8.18/bin/vips.exe",
+            "vipsheader": "vips-dev-8.18/bin/vipsheader.exe",
+            "vipsthumbnail": "vips-dev-8.18/bin/vipsthumbnail.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/libvips/build-win64-mxe/releases/download/v8.18.7/vips-dev-arm64-all-8.18.7.zip",
+            "sha256": "8f2d3a94bbc485a8226cdea012d3a76ac660a373a154fabcd772226978e56f4a"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "vips": "vips-dev-8.18/bin/vips.exe",
+            "vipsheader": "vips-dev-8.18/bin/vipsheader.exe",
+            "vipsthumbnail": "vips-dev-8.18/bin/vipsthumbnail.exe"
+          }
+        }
+      }
+    }
+  }
+}

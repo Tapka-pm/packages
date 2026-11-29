@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "gaming-tak-cli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "11.42.0"
+    },
+    "11.42.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/microsoft/xbox-game-streaming-tools/releases/download/tak-cli-v11.42.0/tak.exe",
+            "sha256": "e77d73baa3c78e2dfe7c365322121ecf1eaff05fbc5a356471c31ee15416cb92"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "tak": "tak.exe"
+          }
+        }
+      }
+    }
+  }
+}

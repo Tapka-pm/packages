@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "itsnateai-syncthingtray",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.3.11"
+    },
+    "2.3.11": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/itsnateai/synctray/releases/download/v2.3.11/SyncthingTray.exe",
+            "sha256": "425e49ee2e7ae84a70d3845363a22b1ce3d87fb442050148ffbc0fd011272187"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "syncthingtray": "SyncthingTray.exe"
+          }
+        }
+      }
+    }
+  }
+}

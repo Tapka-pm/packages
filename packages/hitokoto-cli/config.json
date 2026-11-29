@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "hitokoto-cli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.2.0"
+    },
+    "0.2.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/xiSage/hitokoto-cli/releases/download/v0.2.0/hitokoto-win-x64.zip",
+            "sha256": "62f48b2309713d5e33057a7cfccad15eb90738bdf9b5c45f3d77d94924453f32"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "hitokoto": "hitokoto.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/xiSage/hitokoto-cli/releases/download/v0.2.0/hitokoto-win-arm64.zip",
+            "sha256": "9d588e86666d0a7e26a37354e60428508b3cab18eedb112cbd41c0239e569759"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "hitokoto": "hitokoto.exe"
+          }
+        }
+      }
+    }
+  }
+}

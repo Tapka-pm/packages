@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "oxidecli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.18.0"
+    },
+    "0.18.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/oxidecomputer/oxide.rs/releases/download/v0.18.0+2026073100.0.0/oxide-cli-x86_64-pc-windows-msvc.zip",
+            "sha256": "5ea35e0bf4b95951d60ac67c1175ac28fdce672cb28abaa455d23abf123c5cb4"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "oxide": "oxide.exe"
+          }
+        }
+      }
+    }
+  }
+}

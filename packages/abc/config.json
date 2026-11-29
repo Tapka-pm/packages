@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "abc",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.0.0"
+    },
+    "1.0.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/appbaseio/abc/releases/download/1.0.0/abc-windows-1.0.0.zip",
+            "sha256": "4f8500a7a8d6e4b924f9bf719f0f623d66141ef89c57353787511c262ce04745"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "abc": "abc-1.0.0.exe"
+          }
+        }
+      }
+    }
+  }
+}

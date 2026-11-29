@@ -1,0 +1,31 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "eim-cli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.23.0"
+    },
+    "0.23.0": {
+      "type": "package",
+      "dependencies": [
+        "git"
+      ],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/espressif/idf-im-ui/releases/download/v0.23.0/eim-cli-windows-x64.exe",
+            "sha256": "9df628feb65ff3a54e79c854ec069fefcc20f2599eaa5561879a019d286678b6"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "eim": "eim-cli-windows-x64.exe"
+          }
+        }
+      }
+    }
+  }
+}

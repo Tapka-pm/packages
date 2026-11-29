@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "xrmghost-cli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.8.2"
+    },
+    "1.8.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/xrmghost/xrmghost/releases/download/v1.8.2/xrmghost-cli-1.8.2-full.zip",
+            "sha256": "fe76f6eb9cd448c7aa8ae756292035c78e6715ad6e9cc1b6d28db2b30584b080"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "xg": "xg.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "cospace",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.4.2"
+    },
+    "0.4.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/JingxuanKang/cospace/releases/download/v0.4.2/cospace_windows_amd64.zip",
+            "sha256": "e98dcab1dbd7f4c9ed1a2d39b1a874633837ff0c12589623ec4d842dc9f439eb"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "cospace": "cospace.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/JingxuanKang/cospace/releases/download/v0.4.2/cospace_windows_arm64.zip",
+            "sha256": "87fe662a1a2d845b91be660146ef0d82e921f83b63469ca64df6c42cffe16869"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "cospace": "cospace.exe"
+          }
+        }
+      }
+    }
+  }
+}

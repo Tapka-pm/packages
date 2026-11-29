@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "hister",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.22.0"
+    },
+    "0.22.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/asciimoo/nogon/releases/download/v0.22.0/nogon_0.22.0_windows_amd64.exe",
+            "sha256": "104a7706255746cb184c4359933729799a37f1f5636380ca7c37a8704eb1fa92"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "hister": "nogon_0.22.0_windows_amd64.exe"
+          }
+        }
+      }
+    }
+  }
+}

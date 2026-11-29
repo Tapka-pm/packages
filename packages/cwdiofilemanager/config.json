@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "cwdiofilemanager",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.7"
+    },
+    "0.1.7": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/cwdio/cwdio/releases/download/v0.1.7/cwdio-0.1.7-win32-x64-portable.zip",
+            "sha256": "2e0ec379a21e1354708c6460246004e1c569afcab358c90530483d14094967f2"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "cwdio": "Cwdio File Manager-win32-x64/cwdio.exe"
+          }
+        }
+      }
+    }
+  }
+}

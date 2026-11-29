@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "networkdoctor",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.1.1"
+    },
+    "2.1.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/heymaikol/network-doctor/releases/download/v2.1.1/netdoc_2.1.1_windows_amd64.zip",
+            "sha256": "0eed73102030e4c7e748d960fd5705a9d8a4e8343a422234c915779f139dc42b"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "netdoc": "netdoc.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/heymaikol/network-doctor/releases/download/v2.1.1/netdoc_2.1.1_windows_arm64.zip",
+            "sha256": "cd028e988b86174aba2a160786ad86260f0868d0d25caa029eccae826f6bbe0f"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "netdoc": "netdoc.exe"
+          }
+        }
+      }
+    }
+  }
+}

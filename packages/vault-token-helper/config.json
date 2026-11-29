@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "vault-token-helper",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.3.7"
+    },
+    "0.3.7": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/joemiller/vault-token-helper/releases/download/v0.3.7/vault-token-helper_0.3.7_windows_amd64.exe",
+            "sha256": "d21f7fc26b0d714d3610c06fac798b1dfc6d8add79eedbf536a652b3eaba8114"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "vault-token-helper": "vault-token-helper_0.3.7_windows_amd64.exe"
+          }
+        }
+      }
+    }
+  }
+}

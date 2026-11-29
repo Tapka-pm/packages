@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "infisical",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.45.15"
+    },
+    "0.45.15": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Infisical/cli/releases/download/v0.45.15/cli_0.45.15_windows_amd64.zip",
+            "sha256": "27dcf296e2ef29220aaedbe7278a05465c689bcf5be17f67fdbdb815d30440f8"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "infisical": "infisical.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/Infisical/cli/releases/download/v0.45.15/cli_0.45.15_windows_arm64.zip",
+            "sha256": "30528e8a2b3745e997ccb20cbca8c2191c739c12967de1e26e55468d2e24fde4"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "infisical": "infisical.exe"
+          }
+        }
+      }
+    }
+  }
+}

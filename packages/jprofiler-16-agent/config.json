@@ -1,0 +1,31 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "jprofiler-16-agent",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "16.3.1"
+    },
+    "16.3.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://download.ej-technologies.com/jprofiler/jprofiler_agent_windows-x64_16_3_1.zip",
+            "sha256": "1e985d4c0013e0c0473ccc3edb8e2761f083bc50346084c175a813d99d073998"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "jpcontroller": "jprofiler16/bin/jpcontroller.exe",
+            "jpdump": "jprofiler16/bin/jpdump.exe",
+            "jpenable": "jprofiler16/bin/jpenable.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "wt",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.4.0"
+    },
+    "0.4.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/timvw/wt/releases/download/v0.4.0/wt_0.4.0_windows_amd64.zip",
+            "sha256": "cc79bbef7837ae2767214d8384262ee9d808762d4f912a979ae949fd201912d9"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "wt": "wt.exe"
+          }
+        }
+      }
+    }
+  }
+}

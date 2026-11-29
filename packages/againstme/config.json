@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "againstme",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.5.122"
+    },
+    "0.5.122": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/JohnPitter/againstme-oficial/releases/download/v0.5.122/againstme-app.exe",
+            "sha256": "979fc1c57d710a4e62317bcac7381b8d797b626cc84d1fa100299b2364b007c8"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "againstme": "againstme-app.exe"
+          }
+        }
+      }
+    }
+  }
+}

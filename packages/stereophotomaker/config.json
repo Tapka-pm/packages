@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "stereophotomaker",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "6.41"
+    },
+    "6.41": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://stereo.jpn.org/eng/stphmkr/file/stphmkrpro_e_641.zip",
+            "sha256": "f00a53963f3510b2f5c825121768d7ea4a49e555965f95e772fc228db6c16cda"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "stereophotomaker": "stphmkrpro_e.exe"
+          }
+        }
+      }
+    }
+  }
+}

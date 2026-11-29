@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "git-rain",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.9.2"
+    },
+    "0.9.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/git-fire/git-rain/releases/download/v0.9.2/git-rain_0.9.2_windows_amd64.zip",
+            "sha256": "a63aab7e0c32aa5388b9a4ebe8d0b58b113a8afaa11b8a953a7a01e2ddc56eae"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "git-rain": "git-rain.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/git-fire/git-rain/releases/download/v0.9.2/git-rain_0.9.2_windows_arm64.zip",
+            "sha256": "b2df25b30e066768bd496f216120e0149cb7550fedf3a62b7493b1891ac9fcb9"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "git-rain": "git-rain.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "gitea-runner",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "6.1.0"
+    },
+    "6.1.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://gitea.com/gitea/runner/releases/download/v6.1.0/gitea-runner-6.1.0-windows-amd64.exe",
+            "sha256": "e6c948954e28d4b69ac9cca5d0e3c83da55df0f5b276159efd06f8cc6cf9d9a2"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "gitea-runner": "gitea-runner-6.1.0-windows-amd64.exe"
+          }
+        }
+      }
+    }
+  }
+}

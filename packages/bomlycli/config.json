@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "bomlycli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.30.1"
+    },
+    "0.30.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/bomly-dev/bomly-cli/releases/download/v0.30.1/bomly_0.30.1_windows_amd64.zip",
+            "sha256": "3cc8dc18af63ceda14c64969aff561a8432fc31829e2b33cce783bb7e341db9d"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "bomly": "bomly.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/bomly-dev/bomly-cli/releases/download/v0.30.1/bomly_0.30.1_windows_arm64.zip",
+            "sha256": "57616eb2a6c1f5c4c9dac496e287241004ad51a5b4d1099e68f79dae7665917d"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "bomly": "bomly.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "tr2rl",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.1.17"
+    },
+    "1.1.17": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/cytificlabs/tr2rl/releases/download/v1.1.17/tr2rl_1.1.17_Windows_x86_64.zip",
+            "sha256": "7ff3033cbdfec9cdba6063943956e6b91ca3ff74c29273e2081c00f5c35ede43"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "tr2rl": "tr2rl.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "oledshift",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.1.5"
+    },
+    "1.1.5": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Marko19907/OLEDShift/releases/download/v1.1.5/OLEDShift_1.1.5_x64.exe",
+            "sha256": "4c72506ccfeb1cd73a621f4886ae83b1552dcba3347010e2190377d26f4b462d"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "oledshift": "OLEDShift_1.1.5_x64.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/Marko19907/OLEDShift/releases/download/v1.1.5/OLEDShift_1.1.5_arm64.exe",
+            "sha256": "de7932031751809d9a390001d44ad534a4a39eae3976e48cdd62014dce704ff8"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "oledshift": "OLEDShift_1.1.5_arm64.exe"
+          }
+        }
+      }
+    }
+  }
+}

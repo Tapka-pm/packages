@@ -1,0 +1,32 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "testdisk",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "7.3"
+    },
+    "7.3": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://www.cgsecurity.org/testdisk-7.3-WIP.win64.zip",
+            "sha256": "d96e326be57eaea5408ae6ead59802890632b76e4eb82298cf2f9854b7702cc4"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "fidentify_win": "testdisk-7.3-WIP/fidentify_win.exe",
+            "photorec_win": "testdisk-7.3-WIP/photorec_win.exe",
+            "qphotorec_win": "testdisk-7.3-WIP/qphotorec_win.exe",
+            "testdisk_win": "testdisk-7.3-WIP/testdisk_win.exe"
+          }
+        }
+      }
+    }
+  }
+}

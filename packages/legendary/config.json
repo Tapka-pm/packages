@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "legendary",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.21.1"
+    },
+    "0.21.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/legendary-gl/legendary/releases/download/0.21.1/legendary_windows_x64.exe",
+            "sha256": "6be77857dc0a6dd33ea7442ce8b5291944ec6da53757f81ca95b57ce794baf5b"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "legendary": "legendary_windows_x64.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/legendary-gl/legendary/releases/download/0.21.1/legendary_windows_arm64.exe",
+            "sha256": "5ca178d75713cb92ee24daa5df1905c75f05b8b403383669ca7aa32a5809fba3"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "legendary": "legendary_windows_arm64.exe"
+          }
+        }
+      }
+    }
+  }
+}

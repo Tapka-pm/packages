@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "zap",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.11.1"
+    },
+    "0.11.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Zaptronics/zap/releases/download/v0.11.1/zap_windows_amd64.zip",
+            "sha256": "86e7f1375dba32bbfae5e4f6499767fbf7f344d09b7ca2fcfcd92b70d4d67a0f"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "zap": "zap.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/Zaptronics/zap/releases/download/v0.11.1/zap_windows_arm64.zip",
+            "sha256": "aabf1cc897c567016fcbae61aaa1a322e5458dc6dfcde1fe4630ef70f01fd793"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "zap": "zap.exe"
+          }
+        }
+      }
+    }
+  }
+}

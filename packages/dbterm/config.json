@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "dbterm",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.11.2"
+    },
+    "0.11.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/shreyam1008/dbterm/releases/download/v0.11.2/dbterm-windows-amd64.exe",
+            "sha256": "44a0c16e5b6ee46a4d6e574baf8ab36e6c9c2b50189d19246d47661d7aa23161"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "dbterm": "dbterm-windows-amd64.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/shreyam1008/dbterm/releases/download/v0.11.2/dbterm-windows-arm64.exe",
+            "sha256": "f1b66f4fb543afed33e91f332d559543b16be3d217142a347c1ea5f926396ac5"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "dbterm": "dbterm-windows-arm64.exe"
+          }
+        }
+      }
+    }
+  }
+}

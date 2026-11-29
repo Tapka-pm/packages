@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "dirloom",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.3.3"
+    },
+    "0.3.3": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/dirloom/dirloom/releases/download/v0.3.3/dirloom_Windows_x86_64.zip",
+            "sha256": "d0f26468a225750b49a391d98aebd376c988d06ad349b06844600bf44f44b3ed"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "dirloom": "dirloom.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/dirloom/dirloom/releases/download/v0.3.3/dirloom_Windows_arm64.zip",
+            "sha256": "7017dc229dbffbe8794e164b358047813352fdcef4a6a5920199c52725eaf2cd"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "dirloom": "dirloom.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "sttr",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.2.30"
+    },
+    "0.2.30": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/abhimanyu003/sttr/releases/download/v0.2.30/sttr_Windows_x86_64.zip",
+            "sha256": "3f15bd8c7801fd2c5b10b86129e636bf1d39a1521229c285f01492c1145c21a1"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "sttr": "sttr.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/abhimanyu003/sttr/releases/download/v0.2.30/sttr_Windows_arm64.zip",
+            "sha256": "0d14e1a39dc3312bff3497bf2ec7097fb32327e6e9382ccb6f9601f3eede9ba9"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "sttr": "sttr.exe"
+          }
+        }
+      }
+    }
+  }
+}

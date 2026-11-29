@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "transcriber",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.0.0"
+    },
+    "2.0.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/augchan42/transcriber/releases/download/v2.0.0/TranscriberPortable.zip",
+            "sha256": "64bfa21bf91c5147421fb6b9058c271877d4bd7bac7b262a34ca01c66115393c"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "transcriber": "transcriber.exe"
+          }
+        }
+      }
+    }
+  }
+}

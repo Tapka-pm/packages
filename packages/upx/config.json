@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "upx",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "5.3.1"
+    },
+    "5.3.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/upx/upx/releases/download/v5.3.1/upx-5.3.1-win64.zip",
+            "sha256": "9ff51d1646153b33e8c595b02a4f042fe76be6e7f0abcb752918373ac1f9af04"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "upx": "upx-5.3.1-win64/upx.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "dos2unix",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "7.5.7"
+    },
+    "7.5.7": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://waterlander.net/dos2unix/files/dos2unix-7.5.7-win64-nls.zip",
+            "sha256": "5ddbffb00655ffa36c5ca32021c7957c52476a538cb5b39d803c9e6f7b62412a"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "dos2unix": "bin/dos2unix.exe",
+            "mac2unix": "bin/mac2unix.exe",
+            "unix2dos": "bin/unix2dos.exe",
+            "unix2mac": "bin/unix2mac.exe"
+          }
+        }
+      }
+    }
+  }
+}

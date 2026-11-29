@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "freakjs",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.0"
+    },
+    "0.1.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/lucas-s-santos/FreakJS/releases/download/v0.1.0/freakjs-windows-x64.exe",
+            "sha256": "3ca9e0aa0aca82b6aec1bf2433084a23b2465691b100b11c3f4e51683f37a565"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "freakjs-windows-x64": "freakjs-windows-x64.exe"
+          }
+        }
+      }
+    }
+  }
+}

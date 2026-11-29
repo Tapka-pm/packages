@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "azure-kubelogin",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.2.22"
+    },
+    "0.2.22": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Azure/kubelogin/releases/download/v0.2.22/kubelogin-win-amd64.zip",
+            "sha256": "62839abfdaddc35dc460bfe1d40f2c569c168b7aa090e2c831776e84f95402b9"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "kubelogin": "bin/windows_amd64/kubelogin.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/Azure/kubelogin/releases/download/v0.2.22/kubelogin-win-arm64.zip",
+            "sha256": "c978ec3db0f040bcc30fe7f89b995c7b4a27f677e0f893ba6e92d84c5313ec11"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "kubelogin": "bin/windows_arm64/kubelogin.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "looptroop",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.6.5"
+    },
+    "0.6.5": {
+      "type": "package",
+      "dependencies": [
+        "gh",
+        "git"
+      ],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/looptroop-ai/LoopTroop/releases/download/v0.6.5/looptroop-0.6.5-win-x64.zip",
+            "sha256": "8b0658dfd44e00e9dc2ef2a49eb4bf05cbd3dcff5089de6e72c599693c2ec7e9"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "looptroop": "looptroop-0.6.5-win-x64/looptroop.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "typlite",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.15.12"
+    },
+    "0.15.12": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Myriad-Dreamin/tinymist/releases/download/v0.15.12/typlite-x86_64-pc-windows-msvc.zip",
+            "sha256": "66f2aba364752bc215bac596852fd2c0d533fd1e6c0118f38795c57dcc262e85"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "typlite": "typlite.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/Myriad-Dreamin/tinymist/releases/download/v0.15.12/typlite-aarch64-pc-windows-msvc.zip",
+            "sha256": "2ed269c538727adff67785706377ab9b4d97d71eed290888324fcec350b5abb0"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "typlite": "typlite.exe"
+          }
+        }
+      }
+    }
+  }
+}

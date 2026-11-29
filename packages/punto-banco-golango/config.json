@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "punto-banco-golango",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.0.2"
+    },
+    "1.0.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/adequatica/punto-banco-golango/releases/download/v1.0.2/punto-banco-windows-amd64.exe",
+            "sha256": "2f88ae665a7fc1e249a13aa0eed0d316fa0ea98992e85ff573d79bdb1b3c0317"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "puntobanco": "punto-banco-windows-amd64.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "marksman",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2026-02-08"
+    },
+    "2026-02-08": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/artempyanykh/marksman/releases/download/2026-02-08/marksman.exe",
+            "sha256": "a6d05beb08ebe41b0a9f09c98a438540421436fa5531424c22e0bb1d22529705"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "marksman": "marksman.exe"
+          }
+        }
+      }
+    }
+  }
+}

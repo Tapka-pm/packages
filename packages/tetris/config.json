@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "tetris",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.5.0"
+    },
+    "2.5.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/DarkFlame774/Tetris/releases/download/v2.5.0/Tetris-2.5.0.exe",
+            "sha256": "2af49b0014798490bb081c1ae971449d5b4c2125c8287a9442cd6d4439c25401"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "tetris": "Tetris-2.5.0.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "hiztesti",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.2.4"
+    },
+    "0.2.4": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/netmetrik/hiztesti-cli/releases/download/v0.2.4/hiztesti-windows-x86_64.zip",
+            "sha256": "c918fb1fc6bbe29c42a239a060fe82d93eac18be1d6268e763083d4451f14ac5"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "hiztesti": "hiztesti.exe"
+          }
+        }
+      }
+    }
+  }
+}

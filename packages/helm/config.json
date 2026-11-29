@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "helm",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "4.3.2"
+    },
+    "4.3.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://get.helm.sh/helm-v4.3.2-windows-amd64.zip",
+            "sha256": "77c5c782aaef1abbfafe75b88412d2b6df8e4a36d14522273397f0d02c6ecc29"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "helm": "windows-amd64/helm.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://get.helm.sh/helm-v4.3.2-windows-arm64.zip",
+            "sha256": "eedb67c7838fdc266b4f33650ccab88052e9e7ec476ea180d7f0728381a26b09"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "helm": "windows-arm64/helm.exe"
+          }
+        }
+      }
+    }
+  }
+}

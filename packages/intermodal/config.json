@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "intermodal",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.16"
+    },
+    "0.1.16": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/casey/intermodal/releases/download/v0.1.16/imdl-v0.1.16-x86_64-pc-windows-msvc.zip",
+            "sha256": "2de80aadb9c558b542feae7ec676e0bbe0c3d3582a571dafc100df1543601581"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "imdl": "imdl.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/casey/intermodal/releases/download/v0.1.16/imdl-v0.1.16-aarch64-pc-windows-msvc.zip",
+            "sha256": "633c89295a39cce65fb6c292044bfdfb446f965f7437abaa0c32ae3f672836f4"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "imdl": "imdl.exe"
+          }
+        }
+      }
+    }
+  }
+}

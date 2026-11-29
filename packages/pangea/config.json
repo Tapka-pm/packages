@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "pangea",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.0.0"
+    },
+    "2.0.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/pangeacyber/pangea-cli/releases/download/v2.0.0/pangea-windows-amd64.zip",
+            "sha256": "57e07ba8d73a3d21937dd54d8ab41432aa1d5e8cfd2cf0a8eccdc2eb6c2354da"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "pangea": "pangea.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/pangeacyber/pangea-cli/releases/download/v2.0.0/pangea-windows-arm64.zip",
+            "sha256": "1e60895627f4d1d68fe72aad891d8afc2373dee08c13427048640c032d6bf7c6"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "pangea": "pangea.exe"
+          }
+        }
+      }
+    }
+  }
+}

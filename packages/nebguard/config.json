@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "nebguard",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "5.45.0"
+    },
+    "5.45.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/nebinfra/nebguard-dist/releases/download/v5.45.0/nebguard_5.45.0_windows_amd64.zip",
+            "sha256": "77aca74f55dc2bb1a53deb604d7978884ee12aacaf96f9a264822f9e2a93d64d"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "nebguard": "nebguard.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/nebinfra/nebguard-dist/releases/download/v5.45.0/nebguard_5.45.0_windows_arm64.zip",
+            "sha256": "1e8612323cce8c62fc0f965d94772f7e1d6bd0aea94d7b4c2b404854f87fa426"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "nebguard": "nebguard.exe"
+          }
+        }
+      }
+    }
+  }
+}

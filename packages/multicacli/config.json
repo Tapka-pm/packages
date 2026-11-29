@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "multicacli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.13.0"
+    },
+    "0.13.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/multica-ai/multica/releases/download/v0.13.0/multica-cli-0.13.0-windows-amd64.zip",
+            "sha256": "124dfac7af0a96871287414a43727f8feaeedb4269f40a4c93fcb04f46fc61af"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "multica": "multica.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/multica-ai/multica/releases/download/v0.13.0/multica-cli-0.13.0-windows-arm64.zip",
+            "sha256": "7a2075c69db22b991e33ee502919330ef14a8048c70e1fd3d53d7da2922625ac"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "multica": "multica.exe"
+          }
+        }
+      }
+    }
+  }
+}

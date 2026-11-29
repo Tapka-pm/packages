@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "goreleaser-testing",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.37.0"
+    },
+    "0.37.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/robinovitch61/goreleaser-testing/releases/download/v0.37.0/goreleaser-testing_0.37.0_Windows_x86_64.zip",
+            "sha256": "d43e999b67d11950f93b30eb6997ebd9c93193b20491534c9a64a9b5306f82f2"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "goreleaser-testing": "goreleaser-testing.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/robinovitch61/goreleaser-testing/releases/download/v0.37.0/goreleaser-testing_0.37.0_Windows_arm64.zip",
+            "sha256": "67a54d317d97744e78a1d604108efcb3aafb5060736704131ac458a9e5877663"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "goreleaser-testing": "goreleaser-testing.exe"
+          }
+        }
+      }
+    }
+  }
+}

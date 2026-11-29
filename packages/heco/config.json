@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "heco",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.0"
+    },
+    "0.1.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/heco-cli/HecO/releases/download/v0.1.0/heco-v0.1.0-x86_64-pc-windows-msvc.zip",
+            "sha256": "69a557cafb4da2561aca2b2fa2c66604a83e4feec4c6d2a0d2b8ac45f4c71a24"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "heco": "heco.exe"
+          }
+        }
+      }
+    }
+  }
+}

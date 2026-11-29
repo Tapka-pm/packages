@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "alice",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.6.0"
+    },
+    "0.6.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/alicecaml/alice/releases/download/0.6.0/alice-0.6.0-x86_64-windows.zip",
+            "sha256": "ec81dfb0213c7beb18dd0c8c6e8ab3fd0e88cbff0234391c79510faaacab7f01"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "alice": "alice.exe"
+          }
+        }
+      }
+    }
+  }
+}

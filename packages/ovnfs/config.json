@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "ovnfs",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.11.0"
+    },
+    "0.11.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/stencil-hq/ovnfs/releases/download/v0.11.0/ovnfs_0.11.0_windows_amd64.zip",
+            "sha256": "6138e66f2f303000d2aceefa12a0d4dee3a3b8a10048345565338dfe95f3d069"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "ovnfs": "ovnfs.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/stencil-hq/ovnfs/releases/download/v0.11.0/ovnfs_0.11.0_windows_arm64.zip",
+            "sha256": "6dc8d9a2000d8c5806a86045e55f2ae676e6e087b4ca605e0ae1e8ae088fbdf4"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "ovnfs": "ovnfs.exe"
+          }
+        }
+      }
+    }
+  }
+}

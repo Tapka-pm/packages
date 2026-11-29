@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "shiori",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.8.0"
+    },
+    "1.8.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/go-shiori/shiori/releases/download/v1.8.0/shiori_Windows_x86_64_1.8.0.zip",
+            "sha256": "f980aad5fde0571476babbca6563eed7d057b4f34b4b86d1adc3b756fa3572ef"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "shiori": "shiori.exe"
+          }
+        }
+      }
+    }
+  }
+}

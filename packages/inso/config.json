@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "inso",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2023.5.8"
+    },
+    "2023.5.8": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Kong/insomnia/releases/download/lib@2023.5.8/inso-windows-2023.5.8.zip",
+            "sha256": "161f0ebba8d5f175a01b1ef0088b05f075bee24de0981e647e353e7e9694d07a"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "inso": "inso.exe"
+          }
+        }
+      }
+    }
+  }
+}

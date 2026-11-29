@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "okane",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2024.9.11"
+    },
+    "2024.9.11": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Paulanerus/Okane/releases/download/2024.9.11/Okane.exe",
+            "sha256": "d78c982b12ac95286871030ca2729300f30fb415542d0c39898b4e1b7781fe0e"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "okane": "Okane.exe"
+          }
+        }
+      }
+    }
+  }
+}

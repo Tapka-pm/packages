@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "capsnumtray",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.4.13"
+    },
+    "2.4.13": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/itsnateai/CaplockNumlock/releases/download/v2.4.13/CapsNumTray.exe",
+            "sha256": "b09f52fea04dc0687a336c9e35fe53e030596b3dc698982f62fb75e74034ac41"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "capsnumtray": "CapsNumTray.exe"
+          }
+        }
+      }
+    }
+  }
+}

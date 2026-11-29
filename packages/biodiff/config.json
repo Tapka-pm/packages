@@ -1,0 +1,30 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "biodiff",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.2.1"
+    },
+    "1.2.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/8051Enthusiast/biodiff/releases/download/v1.2.1/biodiff-windows-1.2.1.zip",
+            "sha256": "51b23a190a21e089a5108b1ed72b04c8c45222bed1934b259d4d2a6355f1bbc3"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "biodiff": "biodiff.exe",
+            "git-biodiff": "git-biodiff.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "llrt",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.10.0-beta"
+    },
+    "0.10.0-beta": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/awslabs/llrt/releases/download/v0.10.0-beta/llrt-windows-x64.zip",
+            "sha256": "e8722768f63d143f26749e6d7bb4927eab3fdd8b43f9908e4f1d5388b29db1a8"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "llrt": "llrt.exe"
+          }
+        }
+      }
+    }
+  }
+}

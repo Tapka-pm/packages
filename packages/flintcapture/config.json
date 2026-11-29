@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "flintcapture",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.0.3"
+    },
+    "2.0.3": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Kos256/FlintCapture2/releases/download/FlintCapture-v2.0.3/FlintCapture-2.0.3.exe",
+            "sha256": "15d8e3714ba20e355d7cb0caba96a870976d7b997a219317880b83b64602d70c"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "flintcapture": "FlintCapture-2.0.3.exe"
+          }
+        }
+      }
+    }
+  }
+}

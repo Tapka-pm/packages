@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "aishell",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.0.0-preview.8"
+    },
+    "1.0.0-preview.8": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/PowerShell/AIShell/releases/download/v1.0.0-preview.8/AIShell-1.0.0-preview.8-win-x64.zip",
+            "sha256": "83e80f047a908e2c19378ddc91b125687271c0f05dbe313ddccc48d85a07ca15"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "aish": "aish.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/PowerShell/AIShell/releases/download/v1.0.0-preview.8/AIShell-1.0.0-preview.8-win-arm64.zip",
+            "sha256": "bee4b939ab1da791c4f5ca2a1282e2fcc1592405bf8506d7dca381fa238237f5"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "aish": "aish.exe"
+          }
+        }
+      }
+    }
+  }
+}

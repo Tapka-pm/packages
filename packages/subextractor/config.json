@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "subextractor",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.0.1"
+    },
+    "2.0.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/daisy-the-rabbit/SubExtractor/releases/download/v2.0.1/SubExtractor-v2.0.1.zip",
+            "sha256": "4326e53cf237e717d4c29da7d4fa81e267487411de1228ef32d935e5e7ecb493"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "subextractor": "DvdSubExtractor.exe"
+          }
+        }
+      }
+    }
+  }
+}

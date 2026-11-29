@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "devkill",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.1.0"
+    },
+    "1.1.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/andybochmann/DevKill/releases/download/v1.1.0/devkill.exe",
+            "sha256": "904bd85b7f821b6890af3a6e3f6ec78994fdcb0c5738e602610412cead352af5"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "devkill": "devkill.exe"
+          }
+        }
+      }
+    }
+  }
+}

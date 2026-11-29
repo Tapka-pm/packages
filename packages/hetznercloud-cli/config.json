@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "hetznercloud-cli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.71.0"
+    },
+    "1.71.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/hetznercloud/cli/releases/download/v1.71.0/hcloud-windows-amd64.zip",
+            "sha256": "91f8299a5497805de42485b1a42226cfc3a8b9186a426bc7cd77697e61bb15a0"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "hcloud": "hcloud.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/hetznercloud/cli/releases/download/v1.71.0/hcloud-windows-arm64.zip",
+            "sha256": "617bfacd4d6a2ef82da6bc871560c5ea54f4e22cbc648855e2e5190f923dce43"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "hcloud": "hcloud.exe"
+          }
+        }
+      }
+    }
+  }
+}

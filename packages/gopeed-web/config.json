@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "gopeed-web",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.0.0"
+    },
+    "2.0.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/GopeedLab/gopeed/releases/download/v2.0.0/gopeed-web-v2.0.0-windows-amd64.zip",
+            "sha256": "6c0399d34416b67044dbdd03c486efb19b6b93255202c427663f6a08438a3cc5"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "gopeed": "gopeed-web-v2.0.0-windows-amd64/gopeed.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/GopeedLab/gopeed/releases/download/v2.0.0/gopeed-web-v2.0.0-windows-arm64.zip",
+            "sha256": "51dc0b7cca9ed1b5c72cf04b3e5bf59f01002a90a025a0879bdb25a1d14e3dd4"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "gopeed": "gopeed-web-v2.0.0-windows-arm64/gopeed.exe"
+          }
+        }
+      }
+    }
+  }
+}

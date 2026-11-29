@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "ripgrep-gnu",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "16.0.0"
+    },
+    "16.0.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/BurntSushi/ripgrep/releases/download/16.0.0/ripgrep-16.0.0-x86_64-pc-windows-gnu.zip",
+            "sha256": "4167eae8ee118ac3b16e95685cdce1f2d90f4f1e30110685c15310d63cf32144"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "rg": "ripgrep-16.0.0-x86_64-pc-windows-gnu/rg.exe"
+          }
+        }
+      }
+    }
+  }
+}

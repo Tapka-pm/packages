@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "hdrview",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "3.1.0"
+    },
+    "3.1.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/wkjarosz/hdrview/releases/download/v3.1.0/HDRView-3.1.0-windows-x86_64.zip",
+            "sha256": "cb750d0899095b9c339259b1272d25f13b59c41fbab38bc36e72bc5a02c7f575"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "hdrview": "HDRView.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "windows11contextmenumanager",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.0.1"
+    },
+    "1.0.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/branhill/windows-11-context-menu-manager/releases/download/v1.0.1/release_win-x64.zip",
+            "sha256": "147015346f27d182248f6aa76679abead297de096f76f83fafcd844a592e29aa"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "windows11contextmenumanager": "Windows11ContextMenuManager.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/branhill/windows-11-context-menu-manager/releases/download/v1.0.1/release_win-arm64.zip",
+            "sha256": "715b91419559e0aa1bd3b28b6c6fb0b43e50133c1d324e83472b05eb36975b11"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "windows11contextmenumanager": "Windows11ContextMenuManager.exe"
+          }
+        }
+      }
+    }
+  }
+}

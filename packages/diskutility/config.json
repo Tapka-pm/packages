@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "diskutility",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.4.8"
+    },
+    "0.4.8": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/viorizz/diskutility/releases/download/v0.4.8/diskutility.exe",
+            "sha256": "633faecc5020eeba6fc605dba2d8cec496aa75f917425766003fb5c9b1e0f07a"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "diskutility": "diskutility.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "tailscale",
+  "get_version": "msi.ps1",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.104.7"
+    },
+    "1.104.7": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://pkgs.tailscale.com/stable/tailscale-setup-1.104.7-amd64.msi",
+            "sha256": "676b5b32fdd1aeaee90d8e8f38e222635b216fbdfbf877bf01cb1d7cda330ec5"
+          },
+          "install": {
+            "type": "msi",
+            "uninstall": "msi.ps1"
+          },
+          "commands": {}
+        },
+        "arm64": {
+          "download": {
+            "url": "https://pkgs.tailscale.com/stable/tailscale-setup-1.104.7-arm64.msi",
+            "sha256": "904c4d877e306d601ac6dc1216091064769be9c942a2a1acc0cd98ffc6ee9191"
+          },
+          "install": {
+            "type": "msi",
+            "uninstall": "msi.ps1"
+          },
+          "commands": {}
+        }
+      }
+    }
+  }
+}

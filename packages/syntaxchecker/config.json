@@ -1,0 +1,30 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "syntaxchecker",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.3.0"
+    },
+    "0.3.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/elguala9/SyntaxChecker/releases/download/v0.3.0/syntaxchecker-v0.3.0-windows-amd64.zip",
+            "sha256": "3d0156d6dbad986b8d1931cc4ed43a441434416fee23ca6e4137e1a569c12502"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "syntax-checker": "syntaxchecker-v0.3.0-windows-amd64/syntax-checker.exe",
+            "syntaxchecker-mcp": "syntaxchecker-v0.3.0-windows-amd64/syntaxchecker-mcp.exe"
+          }
+        }
+      }
+    }
+  }
+}

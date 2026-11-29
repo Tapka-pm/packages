@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "whatthefile",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "v1.0.1"
+    },
+    "v1.0.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/UsernameIsNotAvailiable/whatthefile/releases/download/v1.0.1/whatthefile.exe",
+            "sha256": "291c767c4adda6ae547ed676084580e96b50725dd580657856a5d221c1b94d45"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "whatthefile": "whatthefile.exe"
+          }
+        }
+      }
+    }
+  }
+}

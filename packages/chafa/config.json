@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "chafa",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.18.3"
+    },
+    "1.18.3": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://hpjansson.org/chafa/releases/static/chafa-1.18.3-1-x86_64-windows.zip",
+            "sha256": "3d7b43cab1c9d9116024ab48664db8910e3eabf0912720828d5e7ad1b80194fa"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "chafa": "chafa-1.18.3-1-x86_64-win/Chafa.exe"
+          }
+        }
+      }
+    }
+  }
+}

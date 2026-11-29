@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "commitspark",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.3.0"
+    },
+    "0.3.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/nuitsjp/commit-spark/releases/download/v0.3.0/commit-spark_windows_amd64.zip",
+            "sha256": "c5bb3c3d088d7429f2a98d510588c3b955b41a4099f9514e9b3b9323a07ddaa0"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "csp": "csp.exe"
+          }
+        }
+      }
+    }
+  }
+}

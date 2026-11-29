@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "kyverno",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.20.0"
+    },
+    "1.20.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/kyverno/kyverno/releases/download/v1.20.0/kyverno-cli_v1.20.0_windows_x86_64.zip",
+            "sha256": "8f90ecd540b87252eb6d43702bdf2543f7fd026043b4b28de4540338cf247725"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "kyverno": "kyverno.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/kyverno/kyverno/releases/download/v1.20.0/kyverno-cli_v1.20.0_windows_arm64.zip",
+            "sha256": "16ded7c9e013778974451fcb966e5e16c52c4928fb45bc08e564fdd4cb4f68b9"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "kyverno": "kyverno.exe"
+          }
+        }
+      }
+    }
+  }
+}

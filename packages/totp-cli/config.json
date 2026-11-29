@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "totp-cli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.9.2"
+    },
+    "1.9.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/yitsushi/totp-cli/releases/download/v1.9.2/totp-cli_Windows_x86_64.zip",
+            "sha256": "878b88a10a350d070965fe77784ba391e7c014ca01c7d31d40dd467face3fa95"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "totp-cli": "totp-cli.exe"
+          }
+        }
+      }
+    }
+  }
+}

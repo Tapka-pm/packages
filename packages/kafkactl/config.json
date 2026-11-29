@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "kafkactl",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "5.21.0"
+    },
+    "5.21.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/deviceinsight/kafkactl/releases/download/v5.21.0/kafkactl_5.21.0_windows_amd64.zip",
+            "sha256": "445510ce7cc6855228866a4d99d6c90e01c4df28812c54e820a987a89be7b8ea"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "kafkactl": "kafkactl.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/deviceinsight/kafkactl/releases/download/v5.21.0/kafkactl_5.21.0_windows_arm64.zip",
+            "sha256": "a31187f1b46f11666f6a61d9680b9ab73257629733a11aff723455d1537a2519"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "kafkactl": "kafkactl.exe"
+          }
+        }
+      }
+    }
+  }
+}

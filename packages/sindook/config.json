@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "sindook",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.11.1"
+    },
+    "0.11.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/ruddro-roy/sindook/releases/download/v0.11.1/sindook_0.11.1_windows_amd64.zip",
+            "sha256": "2e1716cbaaa370be18492785af0d6247ac7089f26dd9dfc550ace1a22f39e33a"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "sindook": "sindook.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/ruddro-roy/sindook/releases/download/v0.11.1/sindook_0.11.1_windows_arm64.zip",
+            "sha256": "2bb296c02aa81daff0b332ab447063e3b7ade31b9b561cad7d440d452ec2e963"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "sindook": "sindook.exe"
+          }
+        }
+      }
+    }
+  }
+}

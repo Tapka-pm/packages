@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "relaypublisher",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.1.2"
+    },
+    "1.1.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/kkamegawa/Relaypublisher/releases/download/v1.1.2/relaypublisher-1.1.2-win-x64.zip",
+            "sha256": "c71df69a715304168a503937de82d232a9dcb2a46cae90f32ef1df4a75e29011"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "relaypublisher": "relaypublisher.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/kkamegawa/Relaypublisher/releases/download/v1.1.2/relaypublisher-1.1.2-win-arm64.zip",
+            "sha256": "35194f9c2cbbedb4fe2a8e723d1903648da9583e795ae6472a520be179550724"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "relaypublisher": "relaypublisher.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "dmeter",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.2.0"
+    },
+    "0.2.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/dramxx/dMeter/releases/download/v0.2.0/dmeter-0.2.0-windows-x64.zip",
+            "sha256": "fab40ad8d3e7a1eafbe2e33a538906d01e07dcfc0d8f85d11670b78d36e32ad2"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "dmeter": "dmeter.exe"
+          }
+        }
+      }
+    }
+  }
+}

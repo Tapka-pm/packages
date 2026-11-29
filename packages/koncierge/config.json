@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "koncierge",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.4.2"
+    },
+    "1.4.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/davidemaggi/koncierge-ui/releases/download/v1.4.2/Koncierge-cli-win-1.4.2-1.zip",
+            "sha256": "b4b5af6f6f80db647e04e5990d232fd70fa91bcf4c1d61040baccdc1cc707df9"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "koncierge": "Koncierge.exe"
+          }
+        }
+      }
+    }
+  }
+}

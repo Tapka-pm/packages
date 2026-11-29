@@ -1,0 +1,32 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "customresolutionutility",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.5.3"
+    },
+    "1.5.3": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://www.monitortests.com/download/cru/cru-1.5.3.zip",
+            "sha256": "9201e9770b4d3d2512ee7f7f979127e4a73e8f6bf77865a8570d662ba72f88c8"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "cru": "CRU.exe",
+            "crurestart64": "restart64.exe",
+            "crurestart": "restart.exe",
+            "cruresetall": "reset-all.exe"
+          }
+        }
+      }
+    }
+  }
+}

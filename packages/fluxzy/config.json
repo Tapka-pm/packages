@@ -1,0 +1,44 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "fluxzy",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.39.48.18975"
+    },
+    "1.39.48.18975": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/haga-rak/fluxzy.core/releases/download/v1.39.48.18975/fluxzy-cli-1.39.48.18975-win-x64.zip",
+            "sha256": "a9daa80949c682d081800b10dc0bbf4468ab3f85dc30450c981d73b9b95cd74e"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "fluxzy": "fluxzy.exe",
+            "fluxzynetcap": "fluxzynetcap.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/haga-rak/fluxzy.core/releases/download/v1.39.48.18975/fluxzy-cli-1.39.48.18975-win-arm64.zip",
+            "sha256": "a6ba41d13be1df53bfc25c6ca6e9615ce4c1a6d286870ae00a1756afdc06397c"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "fluxzy": "fluxzy.exe",
+            "fluxzynetcap": "fluxzynetcap.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "zstandard",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.6.0"
+    },
+    "1.6.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/meta/zstd/releases/download/v1.6.0/zstd-v1.6.0-win64.zip",
+            "sha256": "d1b4337932739f4dca65c9e98517d1dc6724d6f378dfff2ebb0ead81b9e6d4f2"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "zstd": "zstd-v1.6.0-win64/zstd.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/meta/zstd/releases/download/v1.6.0/zstd-v1.6.0-win-arm64.zip",
+            "sha256": "e9c300262f6c37a7540713c99f032a6b85b6899b52d5c1ca785c1cfd8759b510"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "zstd": "zstd-v1.6.0-win-arm64/zstd.exe"
+          }
+        }
+      }
+    }
+  }
+}

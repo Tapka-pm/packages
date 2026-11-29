@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "jirac",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "3.2.0"
+    },
+    "3.2.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/mulhamna/jira-commands/releases/download/v3.2.0/jirac-windows-x86_64.zip",
+            "sha256": "12f2c529fa4b34524e3e75a4158274bbe53f9c045293e5ffab04c49abb405feb"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "jirac": "jirac-windows-x86_64.exe"
+          }
+        }
+      }
+    }
+  }
+}

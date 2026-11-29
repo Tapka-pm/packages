@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "windowpin",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "3.1.2"
+    },
+    "3.1.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://dl.windowpin.com/stable/3.1.2/WindowPin-3.1.2-win-x64.exe",
+            "sha256": "325face4e560a209f5ef125aef3db9761f7f236a73d5c779dc077eadd186eaf1"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "windowpin": "WindowPin-3.1.2-win-x64.exe"
+          }
+        }
+      }
+    }
+  }
+}

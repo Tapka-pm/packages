@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "loadbearer",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.11.0"
+    },
+    "1.11.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/issinoho/loadbearer/releases/download/v1.11.0/loadbearer-1.11.0-x86_64-pc-windows-msvc.zip",
+            "sha256": "9f9538cf3eca36d0eb418f40879168fe62dcf89e2911bffacd9dfd5219198f79"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "loadbearer": "loadbearer-1.11.0-x86_64-pc-windows-msvc/loadbearer.exe"
+          }
+        }
+      }
+    }
+  }
+}

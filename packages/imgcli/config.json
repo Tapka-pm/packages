@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "imgcli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.5.0"
+    },
+    "0.5.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/swperb/imgcli/releases/download/v0.5.0/imgcli-windows-x86_64.zip",
+            "sha256": "9113bdca6d3f3be1763390a69631179aac6eabe0c598e04f38363762aa22866c"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "imgcli": "imgcli/imgcli.exe"
+          }
+        }
+      }
+    }
+  }
+}

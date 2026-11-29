@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "ocauxiliarytools",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "20250001"
+    },
+    "20250001": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/ic005k/OCAuxiliaryTools/releases/download/20250001/OCAT-Win64.zip",
+            "sha256": "1752a53ed1d781fb815209362704210bb728a6831082aa15f37d71591859add4"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "ocat": "OCAT-Win64/OCAuxiliaryTools.exe"
+          }
+        }
+      }
+    }
+  }
+}

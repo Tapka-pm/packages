@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "ja3proxy",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.6.0"
+    },
+    "0.6.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/LyleMi/ja3proxy/releases/download/v0.6.0/ja3proxy-v0.6.0-windows-amd64.zip",
+            "sha256": "97443bf5334bda71e8a9cf3757aae52e8bc9080c6a28dc2afdd70444266ce2ff"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "ja3proxy": "ja3proxy.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/LyleMi/ja3proxy/releases/download/v0.6.0/ja3proxy-v0.6.0-windows-arm64.zip",
+            "sha256": "6adb52e6f624c3d90f1e83241405762983d6128a430473c57209ffa4c46c70b1"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "ja3proxy": "ja3proxy.exe"
+          }
+        }
+      }
+    }
+  }
+}

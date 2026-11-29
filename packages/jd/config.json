@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "jd",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.5.0"
+    },
+    "2.5.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/josephburnett/jd/releases/download/v2.5.0/jd-amd64-windows.exe",
+            "sha256": "08e078258477b3d981bdfc40987f824f825135d612c90c4f5fdce63fc69f949d"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "jd": "jd-amd64-windows.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/josephburnett/jd/releases/download/v2.5.0/jd-arm64-windows.exe",
+            "sha256": "e6da231d4c3bf4df14cfefe153d5765553cc3a2efe3efaebbe4c2a8820d8c4e5"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "jd": "jd-arm64-windows.exe"
+          }
+        }
+      }
+    }
+  }
+}

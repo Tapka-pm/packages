@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "nexabeepd",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.1.0"
+    },
+    "1.1.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/SosomLab/nexa-beep/releases/download/beepd-v1.1.0/nexa-beepd-1.1.0-windows-x64.zip",
+            "sha256": "e413906c9f001bb157bc19a621fbddee57e6b9d7f94cf089ed0835df467cb390"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "nexa-beepd": "nexa-beepd-1.1.0-windows-x64/nexa-beepd.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "multidrive",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.5.0"
+    },
+    "1.5.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://dl.atola.com/multidrive/MultiDrive_1.5.0.zip",
+            "sha256": "62dfbf7937c40b4bdfb67875e1008100ffd264eca983d886e6b8a5dd97eda661"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "multidrive": "MultiDrive.exe",
+            "mdcli": "mdcli.exe",
+            "mdupdater": "mdupdater.exe"
+          }
+        }
+      }
+    }
+  }
+}

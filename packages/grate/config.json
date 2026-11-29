@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "grate",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.3.0"
+    },
+    "2.3.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/grate-devs/grate/releases/download/2.3.0/grate-win-x64-self-contained-2.3.0.zip",
+            "sha256": "81cc739f570472d45ece4e9a6e4ecd9e79f72f63ec7689e480f6dbd2d2682a39"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "grate": "grate.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/grate-devs/grate/releases/download/2.3.0/grate-win-arm64-self-contained-2.3.0.zip",
+            "sha256": "2d1fd8a8d3aa3499a2a73a659d663bfdd83079d55221ed880d064d9ad0149314"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "grate": "grate.exe"
+          }
+        }
+      }
+    }
+  }
+}

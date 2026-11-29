@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "twitchcli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.1.24"
+    },
+    "1.1.24": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/twitchdev/twitch-cli/releases/download/v1.1.24/twitch-cli_1.1.24_Windows_x86_64.zip",
+            "sha256": "6053f3fab02aa1349f25efa550d14e11033c10c775787367ca4fd88d96b1ce70"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "twitch": "twitch-cli_1.1.24_Windows_x86_64/twitch.exe"
+          }
+        }
+      }
+    }
+  }
+}

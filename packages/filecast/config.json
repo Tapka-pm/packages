@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "filecast",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.2.0"
+    },
+    "1.2.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/gistrec/filecast/releases/download/v1.2.0/filecast-windows-x86_64.exe",
+            "sha256": "8ca03a5d21b64b4d77ebbf57e65c8ec70e881209948234ebbe2df976ab00d034"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "filecast": "filecast-windows-x86_64.exe"
+          }
+        }
+      }
+    }
+  }
+}

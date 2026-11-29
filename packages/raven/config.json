@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "raven",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.1.2.1"
+    },
+    "1.1.2.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/mjishnu/Raven/releases/download/v1.1.2.1/Raven-v1.1.2.1-win-x64-self-contained.zip",
+            "sha256": "56a57095d71000f95315a7641e484d344f2c91afab08f4b4e9e1872a1c699767"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "raven": "Raven.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/mjishnu/Raven/releases/download/v1.1.2.1/Raven-v1.1.2.1-win-arm64-self-contained.zip",
+            "sha256": "1a1cfb8a81653e000878cca4cb9107e1bfed4a5b611bf933c91082136642ac53"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "raven": "Raven.exe"
+          }
+        }
+      }
+    }
+  }
+}

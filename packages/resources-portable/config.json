@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "resources-portable",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.5.1"
+    },
+    "0.5.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/opendsc/opendsc/releases/download/v0.5.1/OpenDSC.Resources.Windows.Portable-0.5.1.zip",
+            "sha256": "91b5c65d56c1a092e86521ad09aa18d7cc269e1932f69ead177dedc4c7d3d362"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "opendsc.resources": "OpenDsc.Resources.exe"
+          }
+        }
+      }
+    }
+  }
+}

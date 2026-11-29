@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "khanhkit-pxgo",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.9.1"
+    },
+    "0.9.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/khanhkit/pxgo/releases/download/v0.9.1/pxgo_windows_amd64.zip",
+            "sha256": "27f93e1c81d4f142bb2d344eb10e9171fd5102a4418a94186816930c1d845361"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "pxgo": "pxgo.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/khanhkit/pxgo/releases/download/v0.9.1/pxgo_windows_arm64.zip",
+            "sha256": "423b626a6685af38e46383762453b1fee5719929a01f282521517b70a11b9958"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "pxgo": "pxgo.exe"
+          }
+        }
+      }
+    }
+  }
+}

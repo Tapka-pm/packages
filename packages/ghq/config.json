@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "ghq",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.12.0"
+    },
+    "1.12.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/x-motemen/ghq/releases/download/v1.12.0/ghq_windows_amd64.zip",
+            "sha256": "1525c69728ced46ccf7ed364c8daf7ea12b25b3ee63881e6da0e8584c8ca3159"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "ghq": "ghq_windows_amd64/ghq.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/x-motemen/ghq/releases/download/v1.12.0/ghq_windows_arm64.zip",
+            "sha256": "8ce738041c0022c4b1a27808a2306ed508ccf7bd351344d48fe397d1a5678a28"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "ghq": "ghq_windows_arm64/ghq.exe"
+          }
+        }
+      }
+    }
+  }
+}

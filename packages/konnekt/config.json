@@ -1,0 +1,39 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "konnekt",
+  "get_version": "msi.ps1",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.12.1"
+    },
+    "2.12.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://trial.konnekt.io/releases/Konnekt-X64-2.12.1.0.Msi",
+            "sha256": "b49bada22d94df4548c491dffc6d082bd065965ee0e408b58431b55fc072dbab"
+          },
+          "install": {
+            "type": "msi",
+            "uninstall": "msi.ps1"
+          },
+          "commands": {}
+        },
+        "arm64": {
+          "download": {
+            "url": "https://trial.konnekt.io/releases/Konnekt-Arm64-2.12.1.0.Msi",
+            "sha256": "8547c0a798ff66074ab1021e3d0a60ab33e4ee88eeed36674c546e22da2529f8"
+          },
+          "install": {
+            "type": "msi",
+            "uninstall": "msi.ps1"
+          },
+          "commands": {}
+        }
+      }
+    }
+  }
+}

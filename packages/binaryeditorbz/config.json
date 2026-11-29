@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "binaryeditorbz",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.9.8.7"
+    },
+    "1.9.8.7": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://gitlab.com/devill.tamachan/binaryeditorbz/uploads/da22779e33bcec39cbe8b6bddfacef4f/Bz1987Portable.zip",
+            "sha256": "558e7af597b8d56321a351bfd3561c945edd917783a1ab2cae34e0fb3ec3892b"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "bz": "Bz1987Portable/Bz64.exe"
+          }
+        }
+      }
+    }
+  }
+}

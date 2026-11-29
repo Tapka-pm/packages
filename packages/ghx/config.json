@@ -1,0 +1,44 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "ghx",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.8.0"
+    },
+    "1.8.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/brunoborges/ghx/releases/download/v1.8.0/ghx-windows-amd64.zip",
+            "sha256": "0efce3d31ba55cb0c342dd164d6a9f9e75ddf8240580c013fe29f4316e92bfe2"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "ghx": "ghx.exe",
+            "ghxd": "ghxd.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/brunoborges/ghx/releases/download/v1.8.0/ghx-windows-arm64.zip",
+            "sha256": "5c897b80e7c14ed4e1feaf9f8b5e40f9d42056e3dc0388e50095747fcfaebd99"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "ghx": "ghx.exe",
+            "ghxd": "ghxd.exe"
+          }
+        }
+      }
+    }
+  }
+}

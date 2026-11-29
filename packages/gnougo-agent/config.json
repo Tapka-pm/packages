@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "gnougo-agent",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.20.0"
+    },
+    "0.20.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/GnouGo/GnouGo/releases/download/v0.20.0/gnougo-win-x64.zip",
+            "sha256": "a89b35f23a280112ca980b477997c33d823c32e234cda4b714ffdeabcd2614e8"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "gnougo": "GnOuGo.Agent.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/GnouGo/GnouGo/releases/download/v0.20.0/gnougo-win-arm64.zip",
+            "sha256": "c1fb445e2b50b503e94912969a96482b8618220c71904f1d2cdeac865920daf2"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "gnougo": "GnOuGo.Agent.exe"
+          }
+        }
+      }
+    }
+  }
+}

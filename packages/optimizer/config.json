@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "optimizer",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.2.8.433"
+    },
+    "1.2.8.433": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/EvolveOS-Software/EvolveOS_Optimizer_V3.0/releases/download/1.2.8.433/EvolveOS_Optimizer.exe",
+            "sha256": "e89c5f13544291e2bd6b0779b3f38e6c4285001aa403289c8b9a01bd7a18ee97"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "evolveos": "EvolveOS_Optimizer.exe"
+          }
+        }
+      }
+    }
+  }
+}

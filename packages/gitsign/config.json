@@ -1,0 +1,31 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "gitsign",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.18.0"
+    },
+    "0.18.0": {
+      "type": "package",
+      "dependencies": [
+        "git"
+      ],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/sigstore/gitsign/releases/download/v0.18.0/gitsign_0.18.0_windows_amd64.exe",
+            "sha256": "e94d5e98377397253470b51810e75e1ac2fe1ce6d980848b55efbc393ec91cff"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "gitsign": "gitsign_0.18.0_windows_amd64.exe"
+          }
+        }
+      }
+    }
+  }
+}

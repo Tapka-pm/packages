@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "go-musicfox",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "5.1.0"
+    },
+    "5.1.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/go-musicfox/go-musicfox/releases/download/v5.1.0/go-musicfox_5.1.0_windows_amd64.zip",
+            "sha256": "a931153dfbe7eb90493a3980094a68485ce131edc2e2893d5431b139c3b34be3"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "musicfox": "go-musicfox_5.1.0_windows_amd64/musicfox.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/go-musicfox/go-musicfox/releases/download/v5.1.0/go-musicfox_5.1.0_windows_arm64.zip",
+            "sha256": "e6a8d61053a1f94028c49b4daae062d8739ac8d375c98fcf8cb0e912e202e4af"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "musicfox": "go-musicfox_5.1.0_windows_arm64/musicfox.exe"
+          }
+        }
+      }
+    }
+  }
+}

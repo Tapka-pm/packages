@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "broot",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.62.0"
+    },
+    "1.62.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Canop/broot/releases/download/v1.62.0/broot_1.62.0.zip",
+            "sha256": "13630ae5d3b011ddc81fca05cb80dbee6189dad3ba393dd477f5f687c7b5106d"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "broot": "x86_64-pc-windows-gnu/broot.exe"
+          }
+        }
+      }
+    }
+  }
+}

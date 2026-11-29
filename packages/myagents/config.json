@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "myagents",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.2"
+    },
+    "0.1.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/miguelangelxramirez/MyAgents/releases/download/v0.1.2/MyAgents.exe",
+            "sha256": "0d2a29398693b6eab4edb9ea55600580d985551cf4e9bf43a3040c5176d7e404"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "myagents": "MyAgents.exe"
+          }
+        }
+      }
+    }
+  }
+}

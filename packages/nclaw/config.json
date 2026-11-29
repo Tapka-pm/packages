@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "nclaw",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.17.0"
+    },
+    "0.17.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/nickalie/nclaw/releases/download/v0.17.0/nclaw_0.17.0_windows_amd64.zip",
+            "sha256": "6c060cae5f2f585798a0bc1a3801bede182aa550a0d2e44744b747ef6b689b68"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "nclaw": "nclaw.exe"
+          }
+        }
+      }
+    }
+  }
+}

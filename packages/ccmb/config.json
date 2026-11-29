@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "ccmb",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.6.1"
+    },
+    "0.6.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/jonas-lesage-be/ccmb/releases/download/v0.6.1/ccmb_0.6.1_windows_amd64.zip",
+            "sha256": "de600262ea133b4fefdc335d75a931029cec842ab0ea4d19bedb3591d34355dd"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "ccmb": "ccmb.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/jonas-lesage-be/ccmb/releases/download/v0.6.1/ccmb_0.6.1_windows_arm64.zip",
+            "sha256": "f5980d80a87b487f30525482a27c9ab99e6ff9a65cb83a750e6a8fd8aa9287c9"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "ccmb": "ccmb.exe"
+          }
+        }
+      }
+    }
+  }
+}

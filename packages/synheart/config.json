@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "synheart",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.39.1"
+    },
+    "0.39.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://dist.synheart.ai/synheart-cli/v0.39.1/synheart_0.39.1_windows_amd64.zip",
+            "sha256": "408adf37327cebe551e16b11a18091d6d162c453fa3cb1b4727df7a46086b834"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "synheart": "synheart.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://dist.synheart.ai/synheart-cli/v0.39.1/synheart_0.39.1_windows_arm64.zip",
+            "sha256": "1acbbe776f39e32583f8f64a70316331046dfb1d4df84d2250a46df3c27a7075"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "synheart": "synheart.exe"
+          }
+        }
+      }
+    }
+  }
+}

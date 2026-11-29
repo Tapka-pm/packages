@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "conduitai",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.9.3"
+    },
+    "0.9.3": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/conduit-technologies/conduitai-cli/releases/download/cli-v0.9.3/conduitai-win-x64.exe",
+            "sha256": "3d320bfa6c9d2c3a46c5fd8ba894145712165a0ff5c1e78771f59220f03e91c5"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "conduitai": "conduitai.exe"
+          }
+        }
+      }
+    }
+  }
+}

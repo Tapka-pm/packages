@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "docimagedownload",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.0.0"
+    },
+    "1.0.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/itldg/DocImageDownload/releases/download/v1.0.0/DocImageDownload.zip",
+            "sha256": "ac70e68a98bcfbe32b30e064225cb78c947337fe305cf4df1222fd15e4091391"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "docimagedownload": "DocImageDownload.exe"
+          }
+        }
+      }
+    }
+  }
+}

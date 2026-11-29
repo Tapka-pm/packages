@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "winaskpass",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.4.0"
+    },
+    "0.4.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/ilpianista/winaskpass/releases/download/v0.4.0/winaskpass.exe",
+            "sha256": "8bb2196371b83361942046c41164940dc3412e01653edf900931b29e9b744053"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "winaskpass": "winaskpass.exe"
+          }
+        }
+      }
+    }
+  }
+}

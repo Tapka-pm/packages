@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "fission-cli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.27.0"
+    },
+    "1.27.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/fission/fission/releases/download/v1.27.0/fission-v1.27.0-windows-amd64.exe",
+            "sha256": "4b06bffa713eaef73b169b79acb5f55092e068eb7c3253440ab8001ed9bef8a8"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "fission": "fission-v1.27.0-windows-amd64.exe"
+          }
+        }
+      }
+    }
+  }
+}

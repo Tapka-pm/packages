@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "uzdoom",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "5.0.3"
+    },
+    "5.0.3": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/UZDoom/UZDoom/releases/download/5.0.3/Windows-UZDoom-Release-x86_64.zip",
+            "sha256": "3a41131845415bc4bb5474f8de301a77736bd858e2ab489926325a2675e8263f"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "uzdoom": "uzdoom.exe"
+          }
+        }
+      }
+    }
+  }
+}

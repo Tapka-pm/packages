@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "restic",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.20.0"
+    },
+    "0.20.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/restic/restic/releases/download/v0.20.0/restic_0.20.0_windows_amd64.zip",
+            "sha256": "bba9061c3dce081701ab353ec8cb73a78be73b71a538aad560f2d1067602b7fe"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "restic": "restic_0.20.0_windows_amd64.exe"
+          }
+        }
+      }
+    }
+  }
+}

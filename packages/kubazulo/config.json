@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "kubazulo",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.0.7"
+    },
+    "1.0.7": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/k8stooling/kubazulo/releases/download/v1.0.7/kubazulo.exe",
+            "sha256": "9ae0ad9c027cf5e3f7144f33604a1356643e706384cf837e83e04aef37cd0662"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "kubazulo": "kubazulo.exe"
+          }
+        }
+      }
+    }
+  }
+}

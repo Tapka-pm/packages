@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "krew",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.5.0"
+    },
+    "0.5.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/kubernetes-sigs/krew/releases/download/v0.5.0/krew.exe",
+            "sha256": "a5cb2f630e6a8e0b8ff238dc77e7288864bb3089783962ec8b08c80f38ca6a91"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "krew": "krew.exe"
+          }
+        }
+      }
+    }
+  }
+}

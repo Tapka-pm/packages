@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "kcc",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "13.0.4"
+    },
+    "13.0.4": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/ciromattia/kcc/releases/download/v13.0.4/KCC_13.0.4.exe",
+            "sha256": "49bfbf122a53da0532251cbc9d7bffcfcc17d2081f503445006fd864f51b8699"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "kcc": "KCC_13.0.4.exe"
+          }
+        }
+      }
+    }
+  }
+}

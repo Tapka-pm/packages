@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "curl",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "8.23.0.10"
+    },
+    "8.23.0.10": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://curl.se/windows/dl-8.23.0_10/curl-8.23.0_10-win64-mingw.zip",
+            "sha256": "7157104332c15c80edba0359446584cb317c63f4c3cf5e569b76ecad5aa0e197"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "curl": "curl-8.23.0_10-win64-mingw/bin/curl.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://curl.se/windows/dl-8.23.0_10/curl-8.23.0_10-win64a-mingw.zip",
+            "sha256": "cc281bf89a38656dc553b77e19814ed87e3ee909c41e10332784e367cbb3f891"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "curl": "curl-8.23.0_10-win64a-mingw/bin/curl.exe"
+          }
+        }
+      }
+    }
+  }
+}

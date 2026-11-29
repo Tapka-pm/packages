@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "ona",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "20261120.11149.0"
+    },
+    "20261120.11149.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://app.gitpod.io/releases/cli/releases/20261120.11149.0/gitpod-windows-amd64.exe",
+            "sha256": "e14eb599bb9c1718bbcd803b5739832f64c31c5e92791286a2a7e5f2233f9312"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "ona": "gitpod-windows-amd64.exe"
+          }
+        }
+      }
+    }
+  }
+}

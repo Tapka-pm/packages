@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "evbunpack",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.2.6"
+    },
+    "0.2.6": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/mos9527/evbunpack/releases/download/0.2.6/evbunpack.exe",
+            "sha256": "8c0ee1ba242aeb09cbaefe9b300ef8e1737b34af871353c1380f80fb4c98b1c8"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "evbunpack": "evbunpack.exe"
+          }
+        }
+      }
+    }
+  }
+}

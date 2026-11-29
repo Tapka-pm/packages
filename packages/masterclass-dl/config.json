@@ -1,0 +1,32 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "masterclass-dl",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.1.0"
+    },
+    "1.1.0": {
+      "type": "package",
+      "dependencies": [
+        "ffmpeg",
+        "yt-dlp"
+      ],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/RythenGlyth/masterclass-dl/releases/download/v1.1.0/masterclass-dl-windows-amd64.zip",
+            "sha256": "73e28654da750a58cc710cff82c245c5afbd2ff68652e531fbde12935416a713"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "masterclass-dl": "masterclass-dl.exe"
+          }
+        }
+      }
+    }
+  }
+}

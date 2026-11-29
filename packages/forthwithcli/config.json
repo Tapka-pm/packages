@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "forthwithcli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.0.6"
+    },
+    "1.0.6": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Forthwith-LLC/forthwith-releases/releases/download/v1.0.6/forthwith_1.0.6_windows_amd64.zip",
+            "sha256": "5987e820bb831b270b198586d441c959db86e229033479980d5b6ea055135f8c"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "forthwith": "forthwith.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/Forthwith-LLC/forthwith-releases/releases/download/v1.0.6/forthwith_1.0.6_windows_arm64.zip",
+            "sha256": "317664ce39b67f123ab4e88b3ffb99dd8583f52f94afc5eacfdeee1e028958b9"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "forthwith": "forthwith.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "pack",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.40.11"
+    },
+    "0.40.11": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/buildpacks/pack/releases/download/v0.40.11/pack-v0.40.11-windows.zip",
+            "sha256": "548774ada1cc3ae9ceda091bb517e5097bca6dc75f0e5053cfc199d8adbb3969"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "pack": "pack.exe"
+          }
+        }
+      }
+    }
+  }
+}

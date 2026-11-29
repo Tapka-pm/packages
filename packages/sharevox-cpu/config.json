@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "sharevox-cpu",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.2.1"
+    },
+    "0.2.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/SHAREVOX/sharevox/releases/download/0.2.1/sharevox-windows-cpu-0.2.1.zip",
+            "sha256": "f0ace06e1d5e6b06fa407ad96122401db5d70210fb07636bd49a242e2c0accf8"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "sharevox": "SHAREVOX/SHAREVOX.exe"
+          }
+        }
+      }
+    }
+  }
+}

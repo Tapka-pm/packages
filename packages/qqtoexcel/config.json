@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "qqtoexcel",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.9.0"
+    },
+    "1.9.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/aoguai/QQtoExcel/releases/download/v1.9.0/QQtoExcel_windows_refs.tags.v1.9.0.zip",
+            "sha256": "ea8dc4fc276bde901679b38464b4525633c7c965fb5eec52dde3961a7a8160ff"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "qqtoexcel": "QQtoExcel/QQtoExcel.exe"
+          }
+        }
+      }
+    }
+  }
+}

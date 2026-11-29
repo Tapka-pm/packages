@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "forkgram",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "7.3.5"
+    },
+    "7.3.5": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/forkgram/tdesktop/releases/download/v7.3.5/Telegram.zip",
+            "sha256": "0d76dc27ff153c1cd0a6bc8558e607c879540a7c68676fa7e797f62ef460ee6f"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "telegram": "Telegram/Telegram.exe"
+          }
+        }
+      }
+    }
+  }
+}

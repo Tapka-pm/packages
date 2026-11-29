@@ -1,0 +1,48 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "rigsmith",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.29.0"
+    },
+    "1.29.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/rigsmith/rigsmith/releases/download/v1.29.0/rigsmith_1.29.0_windows_amd64.zip",
+            "sha256": "6831c80f711a0a23069d7a8c06b66c695dfb5262b932033c60bc5886b8af5ca0"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "changerig": "changerig.exe",
+            "clauderig": "clauderig.exe",
+            "rig": "rig.exe",
+            "shiprig": "shiprig.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/rigsmith/rigsmith/releases/download/v1.29.0/rigsmith_1.29.0_windows_arm64.zip",
+            "sha256": "e7070200f6b1118727047eaf6503e7560f00f2d95323eb3cfacc8889fe93cf07"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "changerig": "changerig.exe",
+            "clauderig": "clauderig.exe",
+            "rig": "rig.exe",
+            "shiprig": "shiprig.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "lazyifconfig",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.2.26"
+    },
+    "0.2.26": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/choihunchul/lazyifconfig/releases/download/v0.2.26/lazyifconfig-v0.2.26-x86_64-pc-windows-msvc.zip",
+            "sha256": "4fc325933326999296034b2085744ef4b8d4a9b8079eb8992e583e5d28cc66cd"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "lazyifconfig": "lazyifconfig-v0.2.26-x86_64-pc-windows-msvc/lazyifconfig.exe"
+          }
+        }
+      }
+    }
+  }
+}

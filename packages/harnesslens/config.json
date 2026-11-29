@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "harnesslens",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.0.5"
+    },
+    "0.0.5": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/harness-lens/cli/releases/download/v0.0.5/harness-lens-v0.0.5-x86_64-pc-windows-msvc.zip",
+            "sha256": "2830583fda59d682b9559b9484a4cc57f31089303efacfef95157b517740b7b5"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "harness-lens": "harness-lens.exe"
+          }
+        }
+      }
+    }
+  }
+}

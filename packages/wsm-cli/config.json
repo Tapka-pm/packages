@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "wsm-cli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.7.11"
+    },
+    "2.7.11": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/ordinlabs/wsm-cli/releases/download/v2.7.11/wsm-cli_2.7.11_windows_amd64.zip",
+            "sha256": "f83d135fdbeea3bb7340f3c961419736ac0abe69b9ceb67afb014b51d844b7c7"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "wsm-cli": "wsm-cli.exe"
+          }
+        }
+      }
+    }
+  }
+}

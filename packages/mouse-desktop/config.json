@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "mouse-desktop",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.0"
+    },
+    "0.1.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/fpinero/mouse-desktop/releases/download/v0.1.0/mouse-desktop-x64.exe",
+            "sha256": "5c92e1f82acc8515134bf0384655dbf5518abdf333c12d2a9d61c7e2d1d550de"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "mouse-desktop": "mouse-desktop-x64.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/fpinero/mouse-desktop/releases/download/v0.1.0/mouse-desktop-arm64.exe",
+            "sha256": "3890093c8543d481f428e5268d4821ac0652188b90ea2ea9965b0c05b45b5f40"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "mouse-desktop": "mouse-desktop-arm64.exe"
+          }
+        }
+      }
+    }
+  }
+}

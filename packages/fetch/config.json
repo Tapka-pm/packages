@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "fetch",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.15.0"
+    },
+    "1.15.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/matt-dx/fetch/releases/download/v1.15.0/fetch-windows-amd64.exe",
+            "sha256": "449d5aa755e7d28a19540027880e1e059248c562a1fbf50cc250ecc18c9d6e65"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "fetch": "fetch-windows-amd64.exe"
+          }
+        }
+      }
+    }
+  }
+}

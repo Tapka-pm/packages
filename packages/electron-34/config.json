@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "electron-34",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "34.5.8"
+    },
+    "34.5.8": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/electron/electron/releases/download/v34.5.8/electron-v34.5.8-win32-x64.zip",
+            "sha256": "ac880c62339b91c6833b3edaabbb62d9148b27f01b410a3b2100cb4ce92b7b11"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "electron": "electron.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/electron/electron/releases/download/v34.5.8/electron-v34.5.8-win32-arm64.zip",
+            "sha256": "1f8c7fca69dad079f0ab831961f32ba9a1fcc51e028c6acdf25433eec69b90e3"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "electron": "electron.exe"
+          }
+        }
+      }
+    }
+  }
+}

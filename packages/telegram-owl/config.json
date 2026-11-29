@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "telegram-owl",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.2.0"
+    },
+    "2.2.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/beeyev/telegram-owl/releases/download/v2.2.0/telegram-owl_v2.2.0_Windows_64bit.zip",
+            "sha256": "92cc802b61be007010c6153e33953c658fe8bb404089e918b5d7a664d621d939"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "telegram-owl": "telegram-owl.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/beeyev/telegram-owl/releases/download/v2.2.0/telegram-owl_v2.2.0_Windows_ARM64.zip",
+            "sha256": "662f77235089319a9b9423ea2a5d8b227bd1357d7512b75887b9e62fbd27ebfc"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "telegram-owl": "telegram-owl.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "nikocli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.1.1"
+    },
+    "1.1.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/rgcsekaraa/niko-cli/releases/download/v1.1.1/niko-windows-amd64.exe",
+            "sha256": "e378117301f76a23e8933bdc3a2e28576d9a90ce431cb566bf474c54d425030c"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "niko": "niko-windows-amd64.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/rgcsekaraa/niko-cli/releases/download/v1.1.1/niko-windows-arm64.exe",
+            "sha256": "d3ca666053c3f1b1c6795d129225880bd551de9a45f6d7ab4bbac7f06987e3c4"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "niko": "niko-windows-arm64.exe"
+          }
+        }
+      }
+    }
+  }
+}

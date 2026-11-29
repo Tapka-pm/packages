@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "woof",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.2.0"
+    },
+    "0.2.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/ondrejsikax/woof/releases/download/v0.2.0/woof.exe",
+            "sha256": "987a0ef3171fe25fe41c98301aa43a1d134f9b6d524da005a1f6e594cba88f46"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "woof": "woof.exe"
+          }
+        }
+      }
+    }
+  }
+}

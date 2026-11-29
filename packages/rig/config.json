@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "rig",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.29.0"
+    },
+    "1.29.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/rigsmith/rigsmith/releases/download/v1.29.0/rig_1.29.0_windows_amd64.zip",
+            "sha256": "9ef85eaed10968a1a58c7329d1d15a4faa9d6a755098f9e4a73ddc2d96088ac0"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "rig": "rig.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/rigsmith/rigsmith/releases/download/v1.29.0/rig_1.29.0_windows_arm64.zip",
+            "sha256": "b30cfcfe444f6ae0c4249aaed8a6c52d33845b84ca886a86c897d48c4a0b28c8"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "rig": "rig.exe"
+          }
+        }
+      }
+    }
+  }
+}

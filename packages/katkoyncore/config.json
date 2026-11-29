@@ -1,0 +1,33 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "katkoyncore",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.4"
+    },
+    "2.4": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/KatKoyn/katkoyn-client/releases/download/v2.4.0/KatKoyn-Wallet-x86_64-win.zip",
+            "sha256": "fd9039ac1d54f2286643b8f627be5682b72fa816568c6b439a43fc4b04ee5e97"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "katkoyn": "depends/x86_64-w64-mingw32/bin/katkoyn-cli.exe",
+            "bench_katkoyn": "depends/x86_64-w64-mingw32/bin/bench_katkoyn.exe",
+            "katkoyn-qt": "depends/x86_64-w64-mingw32/bin/katkoyn-qt.exe",
+            "katkoyn-tx": "depends/x86_64-w64-mingw32/bin/katkoyn-tx.exe",
+            "katkoynd": "depends/x86_64-w64-mingw32/bin/katkoynd.exe"
+          }
+        }
+      }
+    }
+  }
+}

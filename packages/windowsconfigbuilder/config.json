@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "windowsconfigbuilder",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "v0.0.2"
+    },
+    "v0.0.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/abelfubu/windows-config-builder/releases/download/v0.0.2/windows-config-builder.exe",
+            "sha256": "49d67ba08338d01b29b305b279016533d52af99bc0297c97eb9f9183531f728b"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "windows-config-builder": "windows-config-builder.exe"
+          }
+        }
+      }
+    }
+  }
+}

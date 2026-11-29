@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "nachoflow",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.6.1"
+    },
+    "1.6.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/dixieflatline76/nacho-flow/releases/download/v1.6.1/nacho-flow-1.6.1-windows-amd64.exe",
+            "sha256": "7137913b364fb04250bbb90577f36dad5d7e91d916787ba04b3461f742a285c5"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "nacho-flow": "nacho-flow-1.6.1-windows-amd64.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "gobang",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.0-alpha.5"
+    },
+    "0.1.0-alpha.5": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/TaKO8Ki/gobang/releases/download/v0.1.0-alpha.5/gobang-0.1.0-alpha.5-x86_64-pc-windows-msvc.zip",
+            "sha256": "4fb7d76776cc778e047b25eb460cdf76745642b937efa07737d0ee077b4541a5"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "gobang": "gobang-0.1.0-alpha.5-x86_64-pc-windows-msvc/gobang.exe"
+          }
+        }
+      }
+    }
+  }
+}

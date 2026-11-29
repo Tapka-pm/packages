@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "appbuster",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "3.1.1029"
+    },
+    "3.1.1029": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://package.oo-software.com/winget/appbuster/3.1.1029/ooappbuster_3.1.1029_x64.exe",
+            "sha256": "a916ae3ff406bedd6d5b762d3d6de0a64fdb02f505b750b822409da63df15f8f"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "appbuster": "ooappbuster_3.1.1029_x64.exe"
+          }
+        }
+      }
+    }
+  }
+}

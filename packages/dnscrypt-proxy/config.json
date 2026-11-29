@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "dnscrypt-proxy",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.2.21"
+    },
+    "2.2.21": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/DNSCrypt/dnscrypt-proxy/releases/download/2.2.21/dnscrypt-proxy-win64-2.2.21.zip",
+            "sha256": "e52e56e979feff6086f7f067793025f5400b39acfe119943b7e1802874757ebb"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "dnscrypt-proxy": "win64/dnscrypt-proxy.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/DNSCrypt/dnscrypt-proxy/releases/download/2.2.21/dnscrypt-proxy-winarm-2.2.21.zip",
+            "sha256": "45f8fcbf9206e1ae58c50b0e5ac0138295a8cb5c1cffbf7c1abf0e71e4b6b73a"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "dnscrypt-proxy": "winarm/dnscrypt-proxy.exe"
+          }
+        }
+      }
+    }
+  }
+}

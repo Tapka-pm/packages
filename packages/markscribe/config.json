@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "markscribe",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.8.1"
+    },
+    "0.8.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/charmbracelet/markscribe/releases/download/v0.8.1/markscribe_0.8.1_Windows_x86_64.zip",
+            "sha256": "48f8280335fdd87e74e596e3d151c6fe8863524c35958282827dbcf2dd5223d8"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "markscribe": "markscribe_0.8.1_Windows_x86_64/markscribe.exe"
+          }
+        }
+      }
+    }
+  }
+}

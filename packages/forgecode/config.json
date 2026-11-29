@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "forgecode",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.14.0"
+    },
+    "2.14.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/tailcallhq/forgecode/releases/download/v2.14.0/forge-x86_64-pc-windows-msvc.exe",
+            "sha256": "375c22cbeee8f91f7021cac08643ea562df2822c1e5e2886c07641f2820926c4"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "forge": "forge-x86_64-pc-windows-msvc.exe"
+          }
+        }
+      }
+    }
+  }
+}

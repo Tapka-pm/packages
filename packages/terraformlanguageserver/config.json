@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "terraformlanguageserver",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.39.1"
+    },
+    "0.39.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://releases.hashicorp.com/terraform-ls/0.39.1/terraform-ls_0.39.1_windows_amd64.zip",
+            "sha256": "bb8523b2e109c2ad719dbf6245c4be035386e322cb44e8f01c74b1caa4680efb"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "terraform-ls": "terraform-ls.exe"
+          }
+        }
+      }
+    }
+  }
+}

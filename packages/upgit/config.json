@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "upgit",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.3.0"
+    },
+    "0.3.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/pluveto/upgit/releases/download/v0.3.0/upgit_win_amd64.zip",
+            "sha256": "4e90d8b65b712102022f5f8d7005cff74d750771b07ea33943415c75f3d052b6"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "upgit": "upgit.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/pluveto/upgit/releases/download/v0.3.0/upgit_win_arm64.zip",
+            "sha256": "b8b5fade70fcd435130edfe0d32f953416469f48acb4c19951aaf9f22f77d13e"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "upgit": "upgit.exe"
+          }
+        }
+      }
+    }
+  }
+}

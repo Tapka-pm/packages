@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "zlib",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.0.16"
+    },
+    "0.0.16": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/heartleo/zlib/releases/download/v0.0.16/zlib_0.0.16_windows_x86_64.zip",
+            "sha256": "4f3126275f654890176f6d1c07b5ab18ddfbf03546304cbdd68b71152e9d1c49"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "zlib": "zlib.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/heartleo/zlib/releases/download/v0.0.16/zlib_0.0.16_windows_arm64.zip",
+            "sha256": "07f6c34fca6a0358aab07d26049a6aca0a94e822ef4308fdb7dd95d0fa61a7e4"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "zlib": "zlib.exe"
+          }
+        }
+      }
+    }
+  }
+}

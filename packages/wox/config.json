@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "wox",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.5.0"
+    },
+    "2.5.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Wox-launcher/Wox/releases/download/v2.5.0/wox-windows-amd64.exe",
+            "sha256": "d327a0dd82fa270557d3bd17f4500d9e5eb0f57e8565e579e45f23470bbdcdb9"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "wox-windows-amd64": "wox-windows-amd64.exe"
+          }
+        }
+      }
+    }
+  }
+}

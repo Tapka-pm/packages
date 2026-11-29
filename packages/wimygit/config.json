@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "wimygit",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.0.0"
+    },
+    "2.0.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/zelon/wimygit/releases/download/v2.0.0/wimygit-windows-v2.0.0.zip",
+            "sha256": "f797abf00f718c14a05bdfb32bafedff42dd43ce5153ee2e2ddf4c7d5c8684a9"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "wimygit": "WimyGit.exe"
+          }
+        }
+      }
+    }
+  }
+}

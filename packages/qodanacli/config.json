@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "qodanacli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2026.2.2"
+    },
+    "2026.2.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/JetBrains/qodana-cli/releases/download/v2026.2.2/qodana_windows_x86_64.zip",
+            "sha256": "67b5d92a51729b58b02c7c1366d69794d95a4e73495e011bf561c039a9732b98"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "qodana": "qodana.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/JetBrains/qodana-cli/releases/download/v2026.2.2/qodana_windows_arm64.zip",
+            "sha256": "198faf4e93f39e9d2b3125af0bd0b51ae66699409c150893710a05bd98e8a74d"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "qodana": "qodana.exe"
+          }
+        }
+      }
+    }
+  }
+}

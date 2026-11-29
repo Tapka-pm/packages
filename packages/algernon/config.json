@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "algernon",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.18.0"
+    },
+    "1.18.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/xyproto/algernon/releases/download/v1.18.0/algernon-1.18.0-windows_x86_64_static.zip",
+            "sha256": "4bd8eaa7cefb4276aef2242da26faf2c9c968f3607c0faf53c4cff1d95e87e95"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "algernon": "algernon-1.18.0-windows_x86_64_static/algernon.exe"
+          }
+        }
+      }
+    }
+  }
+}

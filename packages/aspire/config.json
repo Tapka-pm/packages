@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "aspire",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "17.0.0"
+    },
+    "17.0.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://ci.dot.net/public/aspire/17.0.0-preview.1.26567.5/aspire-cli-win-x64-17.0.0.zip",
+            "sha256": "3d88b09be9cd3d344323b2e3531280954953581adb8102ad50eaf23c67007c05"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "aspire": "aspire.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://ci.dot.net/public/aspire/17.0.0-preview.1.26567.5/aspire-cli-win-arm64-17.0.0.zip",
+            "sha256": "235a4f471a265379bc6595418ba599bf4ee15c1513ec0d9489157024d9996e6f"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "aspire": "aspire.exe"
+          }
+        }
+      }
+    }
+  }
+}

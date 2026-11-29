@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "pxlobster",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.2.4"
+    },
+    "0.2.4": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/molqzone/pxlobster/releases/download/v0.2.4/pxlobster-windows-x86_64.zip",
+            "sha256": "25d0022b82ec037e8bf8d2587519b302453c28c29d08ecb95427323c7f13743d"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "pxlobster": "pxlobster-windows-x86_64.exe"
+          }
+        }
+      }
+    }
+  }
+}

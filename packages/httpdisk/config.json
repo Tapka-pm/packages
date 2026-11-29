@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "httpdisk",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "10.2"
+    },
+    "10.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://www.accum.se/~bosse/httpdisk/httpdisk-10.2.zip",
+            "sha256": "0d0006ffc7a96506bd4fa31a87c76b37adb5cc382c4b1012f644d81a1bdba14d"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "httpdisk": "httpdisk-10.2/exe/Release/x64/httpdisk.exe"
+          }
+        }
+      }
+    }
+  }
+}

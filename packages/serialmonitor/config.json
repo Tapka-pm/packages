@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "serialmonitor",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.1.0"
+    },
+    "1.1.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/LouisHitchcock/serialMonitor/releases/download/v1.1.0/SerialMonitor.exe",
+            "sha256": "b8fc75dc8b8a824061d89612c48abeb15228d130f0cbec5823e7ba4dda9a37aa"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "serialmonitor": "SerialMonitor.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "podcasttui",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.17.0"
+    },
+    "1.17.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/lqdev/podcast-tui/releases/download/v1.17.0/podcast-tui-v1.17.0-windows-x86_64.zip",
+            "sha256": "43ef71a7d65944baa20f81d0ca5e28aed6c2feab756f28c87a7ac08ad6746ea1"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "podcast-tui": "podcast-tui-v1.17.0-windows-x86_64/podcast-tui.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/lqdev/podcast-tui/releases/download/v1.17.0/podcast-tui-v1.17.0-windows-aarch64.zip",
+            "sha256": "58b9ea3e5d4922856986ca9aa60e8ca0f3627ef00eb7bd6f515debece47e26c3"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "podcast-tui": "podcast-tui-v1.17.0-windows-aarch64/podcast-tui.exe"
+          }
+        }
+      }
+    }
+  }
+}

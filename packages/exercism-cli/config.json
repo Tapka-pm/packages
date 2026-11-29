@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "exercism-cli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "3.5.8"
+    },
+    "3.5.8": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/exercism/cli/releases/download/v3.5.8/exercism-3.5.8-windows-x86_64.zip",
+            "sha256": "5c8990828ff50406891140b53e300e11e9d9ce8cdad25b95545b7bae6e83563b"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "exercism": "exercism.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/exercism/cli/releases/download/v3.5.8/exercism-3.5.8-windows-arm64.zip",
+            "sha256": "1d72e130714a9ed00fb114ecca9cfa6695156ad48c5cb1cd7dbfd8ccf77988cf"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "exercism": "exercism.exe"
+          }
+        }
+      }
+    }
+  }
+}

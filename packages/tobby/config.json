@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "tobby",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.7.0"
+    },
+    "0.7.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/tobby-fetch/tobby-fetch/releases/download/v0.7.0/tobby-windows-amd64.exe",
+            "sha256": "8d0b61a17fea0a815c19b77f4e1a8051e0f70535b43e589ccc30ddec1c38504e"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "tobby": "tobby-windows-amd64.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/tobby-fetch/tobby-fetch/releases/download/v0.7.0/tobby-windows-arm64.exe",
+            "sha256": "a77363d054f6459cb5ce24cf842dcf65a3fa4198a561a3f2eb6be0b439c2e51c"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "tobby": "tobby-windows-arm64.exe"
+          }
+        }
+      }
+    }
+  }
+}

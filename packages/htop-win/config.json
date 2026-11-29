@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "htop-win",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.2.16"
+    },
+    "0.2.16": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/faratech/htop-win/releases/download/v0.2.16/htop-win-amd64.exe",
+            "sha256": "2060a0d1884b3cd55836a8566c61bc35ba8bd6bca87198bcec2086f991fb7fff"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "htop": "htop-win-amd64.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/faratech/htop-win/releases/download/v0.2.16/htop-win-arm64.exe",
+            "sha256": "9dd09fbb829dd8aacf29bc4cba1af94e4e0a679ba9a697f13017c01d666c6c8e"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "htop": "htop-win-arm64.exe"
+          }
+        }
+      }
+    }
+  }
+}

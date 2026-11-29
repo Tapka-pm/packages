@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "gauge",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.6.28"
+    },
+    "1.6.28": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/getgauge/gauge/releases/download/v1.6.28/gauge-1.6.28-windows.x86_64.zip",
+            "sha256": "f53146df2a44dd11156247af0eaa5e9cbde32fc82429eede9cac4074cc66ba38"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "gauge": "gauge.exe"
+          }
+        }
+      }
+    }
+  }
+}

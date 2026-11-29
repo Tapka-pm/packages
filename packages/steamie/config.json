@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "steamie",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.4.2"
+    },
+    "0.4.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/LargeModGames/steamie/releases/download/v0.4.2/steamie-windows-x86_64.zip",
+            "sha256": "e8f3b9377221b2d8f5091d9df07a17f369d9a142a3664e4fe2bc10c1cae584f9"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "steamie": "steamie.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "docmap",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.6.0"
+    },
+    "0.6.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/JordanCoin/docmap/releases/download/v0.6.0/docmap_0.6.0_windows_amd64.zip",
+            "sha256": "d1e6bea9d2ccc0e41682215e7cc93f16f78e23e418085d357d2f25756bf16262"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "docmap": "docmap.exe"
+          }
+        }
+      }
+    }
+  }
+}

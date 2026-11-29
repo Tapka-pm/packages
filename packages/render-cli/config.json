@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "render-cli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.39.0"
+    },
+    "2.39.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/render-oss/cli/releases/download/v2.39.0/cli_2.39.0_windows_amd64.zip",
+            "sha256": "0ca63a6fad4ccde6d97f32809a78383c01cb5409977e93e8a687c082957c3a8e"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "render": "render.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/render-oss/cli/releases/download/v2.39.0/cli_2.39.0_windows_arm64.zip",
+            "sha256": "8fcbc28b958c2ebc5bea915d0f835bc2a0f3b618e4f37855a2647cbab9157f41"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "render": "render.exe"
+          }
+        }
+      }
+    }
+  }
+}

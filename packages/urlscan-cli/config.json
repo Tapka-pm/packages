@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "urlscan-cli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2026.11.11"
+    },
+    "2026.11.11": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/urlscan/urlscan-cli/releases/download/v2026.11.11/urlscan-cli_Windows_x86_64.zip",
+            "sha256": "40c3f9304d1859a68448b5e9d39377ffab2169f3cfe2341abe7a4d7f781c4457"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "urlscan": "urlscan.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/urlscan/urlscan-cli/releases/download/v2026.11.11/urlscan-cli_Windows_arm64.zip",
+            "sha256": "21108835aeeae1e23b3f564e632a1d81ad40bf6dcaf496307d6be14a8a9017f9"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "urlscan": "urlscan.exe"
+          }
+        }
+      }
+    }
+  }
+}

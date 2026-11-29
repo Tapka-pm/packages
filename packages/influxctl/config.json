@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "influxctl",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.11.0"
+    },
+    "2.11.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://dl.influxdata.com/influxctl/releases/influxctl-v2.11.0-windows-x86_64.zip",
+            "sha256": "cb12d34ad71151bea9bf9f10114e5a917b405c27360ebae2f5b9d5f03782a382"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "influxctl": "influxctl.exe"
+          }
+        }
+      }
+    }
+  }
+}

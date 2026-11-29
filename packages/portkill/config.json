@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "portkill",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.0.0"
+    },
+    "1.0.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/ch41ned/portkill/releases/download/v1.0.0/portkill.exe",
+            "sha256": "2e847d3e16394d5d229397e46bb92ee65fdae5b9622963e32017409c67d5f428"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "portkill": "portkill.exe"
+          }
+        }
+      }
+    }
+  }
+}

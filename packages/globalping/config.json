@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "globalping",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.7.0"
+    },
+    "1.7.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/jsdelivr/globalping-cli/releases/download/v1.7.0/globalping_Windows_x86_64.zip",
+            "sha256": "5343ea7b10992e940e83300e851482e797383681fa485f9e56457d7adb094562"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "globalping": "globalping.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/jsdelivr/globalping-cli/releases/download/v1.7.0/globalping_Windows_arm64.zip",
+            "sha256": "f824a10ff9ce65a437976654e75bb7c4f79ec390192210c1c81969699ccffd6c"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "globalping": "globalping.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "jkins",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.462.4"
+    },
+    "2.462.4": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/masonhuemmer/jkins/releases/download/v2.462.4/jkins_2.462.4_windows_amd64.zip",
+            "sha256": "95a4b01d2b232a77c23e2e12e98a45bb8270c70d3e24aa84b5325e182d55eca4"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "jkins": "jkins.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/masonhuemmer/jkins/releases/download/v2.462.4/jkins_2.462.4_windows_arm64.zip",
+            "sha256": "30e348f6a4dc3f8b14fc241848b67e2d4fe36d618c4946534d5faf5c46a979e2"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "jkins": "jkins.exe"
+          }
+        }
+      }
+    }
+  }
+}

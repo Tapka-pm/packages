@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "joy",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.24.2"
+    },
+    "0.24.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/joyint/joy/releases/download/v0.24.2/joy-cli-x86_64-pc-windows-msvc.zip",
+            "sha256": "17fe55ec9c7425c59318192744d8438540d10ad9c7be0a387b0d51f62a8eb8aa"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "joy": "joy.exe"
+          }
+        }
+      }
+    }
+  }
+}

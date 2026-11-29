@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "rq",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.6.0"
+    },
+    "0.6.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/seeyebe/rq/releases/download/v0.6.0/rq.exe",
+            "sha256": "374a0adb2febaa0a69ec894be46a8f0503c56f8068e57d31b981cb587d1e3949"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "rq": "rq.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "electron-screen-recorder",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.1.1"
+    },
+    "2.1.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/daltonmenezes/electron-screen-recorder/releases/download/v2.1.1/Electron-Screen-Recorder-2.1.1.exe",
+            "sha256": "a72155cd546f66655426b074b19246dea1251c1b1aff1c529f645a2adc4ff5d1"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "electron-screen-recorder-2.1.1": "Electron-Screen-Recorder-2.1.1.exe"
+          }
+        }
+      }
+    }
+  }
+}

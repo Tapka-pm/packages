@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "nexamemkeeper-portable",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.7.2"
+    },
+    "0.7.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/SosomLab/nexa-memkeeper/releases/download/0.7.2/NexaMemKeeper-0.7.2-portable.zip",
+            "sha256": "82cd6cda3e9685accafbcfa7b940f258d9a7417112fd128487080426048ef5fe"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "nexamemkeeper": "NexaMemKeeper.exe"
+          }
+        }
+      }
+    }
+  }
+}

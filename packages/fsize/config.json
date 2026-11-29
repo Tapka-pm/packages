@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "fsize",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.4.0"
+    },
+    "1.4.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Wozzardman/Fsize/releases/download/v1.4.0/fsize-v1.4.0-windows-x64-portable.zip",
+            "sha256": "ed30e9446a7d5b2fd1075a46bd21745770ebaa716d776cf04895fc8cef9149c3"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "fsize": "fsize.exe"
+          }
+        }
+      }
+    }
+  }
+}

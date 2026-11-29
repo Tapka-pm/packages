@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "autotitle",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.16.0"
+    },
+    "1.16.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/mydehq/autotitle/releases/download/v1.16.0/autotitle-windows-amd64.exe",
+            "sha256": "8bd6f75fd8e2703dbd36bb4d289caa1cb4fb5537bd4b451c4876cc232c60a6b6"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "autotitle": "autotitle-windows-amd64.exe"
+          }
+        }
+      }
+    }
+  }
+}

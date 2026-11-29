@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "gh-autoswitch",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.1.2"
+    },
+    "1.1.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/pbrouillet/gh-autoswitch/releases/download/v1.1.2/gh-autoswitch-v1.1.2-x86_64-pc-windows-msvc.zip",
+            "sha256": "910a607e5bc5f0c89484c886ad5d10e7dca1c53daf4ac49ca2867ae1cf9410c0"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "gh-autoswitch": "gh-autoswitch.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/pbrouillet/gh-autoswitch/releases/download/v1.1.2/gh-autoswitch-v1.1.2-aarch64-pc-windows-msvc.zip",
+            "sha256": "a342f81614fb1ba49d58890b5eda350aac19737e46a88311358c071dd9acd555"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "gh-autoswitch": "gh-autoswitch.exe"
+          }
+        }
+      }
+    }
+  }
+}

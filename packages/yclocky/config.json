@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "yclocky",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.1.1"
+    },
+    "1.1.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/ycookiey/yClocky/releases/download/v1.1.1/yClocky.exe",
+            "sha256": "acabd4919289589c2cafbc40614a3005a4d39f6e53616b66f67b770c821b9838"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "yclocky": "yClocky.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "teleport",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "19.0.1"
+    },
+    "19.0.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://cdn.teleport.dev/teleport-v19.0.1-windows-amd64-bin.zip",
+            "sha256": "f692c24e2307bfa78685cee64294a3d5a76c142d1171c78b8dd3c90d42eda085"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "tbot": "tbot.exe",
+            "tctl": "tctl.exe",
+            "tsh": "tsh.exe"
+          }
+        }
+      }
+    }
+  }
+}

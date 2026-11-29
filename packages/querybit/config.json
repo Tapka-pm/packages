@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "querybit",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.0"
+    },
+    "0.1.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/jddev273/querybit/releases/download/v0.1.0/querybit-windows-x86_64.exe",
+            "sha256": "0b9159396df8d2920ea9c683a27c36e81f56a66e6e9217b1416db0364c109fc9"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "querybit": "querybit-windows-x86_64.exe"
+          }
+        }
+      }
+    }
+  }
+}

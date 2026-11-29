@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "sqldatapack",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.2.2"
+    },
+    "1.2.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/zachtbeer/sqldatapack/releases/download/v1.2.2/sqldatapack-win-x64.exe",
+            "sha256": "dd0cb56d7f7ac4c0abb5da43b7d76753d207603833c9a189c52e0270fbf8bf62"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "sqldatapack": "sqldatapack-win-x64.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/zachtbeer/sqldatapack/releases/download/v1.2.2/sqldatapack-win-arm64.exe",
+            "sha256": "798e1a9bf4f1437c7d5726db51a19c0daf870988fe8cba203cfa17cd77df81c8"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "sqldatapack": "sqldatapack-win-arm64.exe"
+          }
+        }
+      }
+    }
+  }
+}

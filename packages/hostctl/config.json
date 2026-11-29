@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "hostctl",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.0.0"
+    },
+    "2.0.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/natthasath/hostctl/releases/download/v2.0.0/hostctl.exe",
+            "sha256": "044b8f0dc60d369ef8feb12067027f61b25e2f41504dea5e7cba90415f42f5df"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "hostctl": "hostctl.exe"
+          }
+        }
+      }
+    }
+  }
+}

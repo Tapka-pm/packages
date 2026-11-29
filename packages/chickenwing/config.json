@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "chickenwing",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.2"
+    },
+    "0.1.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/chyckenwing/chickenwing/releases/download/v0.1.2/chickenwing-windows-x64-v0.1.2.zip",
+            "sha256": "63799a527ef6143570095d53ffd6fb37da537894a8873fbda2f3a5e9beec11db"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "chickenwing": "chickenwing-windows-x64-v0.1.2/chickenwing.exe"
+          }
+        }
+      }
+    }
+  }
+}

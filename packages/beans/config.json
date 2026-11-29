@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "beans",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.4.2"
+    },
+    "0.4.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/hmans/beans/releases/download/v0.4.2/beans_Windows_x86_64.zip",
+            "sha256": "b302b35c46856df18dcc3f55c3b6b7d022674710811755e219d1d9404c540f7d"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "beans": "beans.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/hmans/beans/releases/download/v0.4.2/beans_Windows_arm64.zip",
+            "sha256": "59544a5d59487d6f40043d820e5d96fded5f990a3e52397572f64203583e42c5"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "beans": "beans.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "agent-mail-cli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.5.1"
+    },
+    "0.5.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/JuanjoFuchs/agent-mail-cli/releases/download/v0.5.1/agent-mail-0.5.1-windows-x64.exe",
+            "sha256": "12ea2be8e11f251ea9ecd86f7df8d6a73d9fbc5a48a10f592a6a3492fea79f7d"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "agent-mail": "agent-mail-0.5.1-windows-x64.exe"
+          }
+        }
+      }
+    }
+  }
+}

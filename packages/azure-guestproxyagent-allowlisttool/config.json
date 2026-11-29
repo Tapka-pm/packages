@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "azure-guestproxyagent-allowlisttool",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.0.52"
+    },
+    "1.0.52": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Azure/GuestProxyAgent/releases/download/1.0.52/allowListTool.exe",
+            "sha256": "3d3a3512a0759034ef8af670a40f2d9f301671e37354c67847d6554da6553747"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "allowlisttool": "allowListTool.exe"
+          }
+        }
+      }
+    }
+  }
+}

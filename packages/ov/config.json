@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "ov",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.55.0"
+    },
+    "0.55.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/noborus/ov/releases/download/v0.55.0/ov_0.55.0_windows_amd64.zip",
+            "sha256": "505dec78254094f8a5612b8fa7e6a6a42bdf4dc37c42a0d4dbd16bd62a57a8a4"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "ov": "ov.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/noborus/ov/releases/download/v0.55.0/ov_0.55.0_windows_arm64.zip",
+            "sha256": "d01e637fef5b67940e23f385dce3359eda9b5d9477d2188bec1271c7d8742d41"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "ov": "ov.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "mysh",
+  "get_version": "msi.ps1",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.11.0"
+    },
+    "0.11.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/atani/mysh/releases/download/v0.11.0/mysh-windows-x64.msi",
+            "sha256": "f11a396cbf4b3907dc23198af6fea10c614f2d7d47b47e1e97414be25cdcb10c"
+          },
+          "install": {
+            "type": "msi",
+            "uninstall": "msi.ps1"
+          },
+          "commands": {}
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/atani/mysh/releases/download/v0.11.0/mysh-windows-arm64.msi",
+            "sha256": "9d059655307cedd04a7d13ace036e66190bc5b141aa2fa4fe409070d38960f6b"
+          },
+          "install": {
+            "type": "msi",
+            "uninstall": "msi.ps1"
+          },
+          "commands": {}
+        }
+      }
+    }
+  }
+}

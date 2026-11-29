@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "cliproxyapi",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "8.1.8"
+    },
+    "8.1.8": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.8/CLIProxyAPI_8.1.8_windows_amd64.zip",
+            "sha256": "78fefd68b21400da168c1f647a4679b3e4896a0165addca92e1d589e926e568b"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "cli-proxy-api": "cli-proxy-api.exe"
+          }
+        }
+      }
+    }
+  }
+}

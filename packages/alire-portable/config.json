@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "alire-portable",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.1.1"
+    },
+    "2.1.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/alire-project/alire/releases/download/v2.1.1/alr-2.1.1-bin-x86_64-windows.zip",
+            "sha256": "863013b1f94da6f3b7d0d5a74022ac3370424eeea9a470ebdb33d188d61b9125"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "alr": "bin/alr.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "aria2next",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "3.1.2"
+    },
+    "3.1.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/AnInsomniacy/aria2-next/releases/download/v3.1.2/aria2-next-3.1.2-windows-x86_64.exe",
+            "sha256": "94edc284cd84dec26a16ae9431378c5ab9e5cde8011482566483f4f0cb20c03f"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "aria2-next": "aria2-next-3.1.2-windows-x86_64.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/AnInsomniacy/aria2-next/releases/download/v3.1.2/aria2-next-3.1.2-windows-arm64.exe",
+            "sha256": "2d86bf8b6384efbf70406b1e50be05061a3ced4b653ebbb230d900c344aa301e"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "aria2-next": "aria2-next-3.1.2-windows-arm64.exe"
+          }
+        }
+      }
+    }
+  }
+}

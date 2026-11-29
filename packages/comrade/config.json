@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "comrade",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.4.11"
+    },
+    "0.4.11": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/firatkutay/cli-comrade/releases/download/v0.4.11/comrade_0.4.11_windows_amd64.zip",
+            "sha256": "e41577380ec6466d454f82011680fcb24f771ff8c3defe080e4511aa6ce3151c"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "comrade": "comrade.exe"
+          }
+        }
+      }
+    }
+  }
+}

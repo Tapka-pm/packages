@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "idira-idsec",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.14.1"
+    },
+    "0.14.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/cyberark/idsec-cli-golang/releases/download/v0.14.1/idsec_0.14.1_windows_amd64.zip",
+            "sha256": "f0f16de7fa94b9bb35e67cf8734d3339eca910b696a1d89d3936cf69f6b69209"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "idsec": "idsec-windows.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/cyberark/idsec-cli-golang/releases/download/v0.14.1/idsec_0.14.1_windows_arm64.zip",
+            "sha256": "4793f6e15c021fbf0b89790c5e9fd4a27930b49ec3625582c1f8c310eaf672ea"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "idsec": "idsec-windows.exe"
+          }
+        }
+      }
+    }
+  }
+}

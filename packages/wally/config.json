@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "wally",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.3.2"
+    },
+    "0.3.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/UpliftGames/wally/releases/download/v0.3.2/wally-v0.3.2-win64.zip",
+            "sha256": "957dd85c1f0626007018a252cf099b75e1e23d9a181c4830b66cf298707d8fb7"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "wally": "wally.exe"
+          }
+        }
+      }
+    }
+  }
+}

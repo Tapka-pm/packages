@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "xemu",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.8.139"
+    },
+    "0.8.139": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/xemu-project/xemu/releases/download/v0.8.139/xemu-win-x86_64-release.zip",
+            "sha256": "fbb14dd7ea08120ca9ec99c955758786645af16a5058250553b3b7d7592e8701"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "xemu": "xemu.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/xemu-project/xemu/releases/download/v0.8.139/xemu-win-aarch64-release.zip",
+            "sha256": "869509a5544f75bf2eda4043c931869c6a04bc8f2421236137ae89ad94c86324"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "xemu": "xemu.exe"
+          }
+        }
+      }
+    }
+  }
+}

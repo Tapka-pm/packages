@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "picocrypt",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.49"
+    },
+    "1.49": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Picocrypt/Picocrypt/releases/download/1.49/Picocrypt.exe",
+            "sha256": "81bbdffb92181a11692ec6651cc1831483ec6041266eb12eba9c71200248a8c4"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "picocrypt": "Picocrypt.exe"
+          }
+        }
+      }
+    }
+  }
+}

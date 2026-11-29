@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "pick",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.26"
+    },
+    "0.1.26": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/aryanbhosale/pick/releases/download/v0.1.26/pick-v0.1.26-x86_64-pc-windows-gnu.zip",
+            "sha256": "9c66cc69f283293959b4e5b172aebdd855bd7fc13b468027ccf27fbbdb0e2a02"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "pick": "pick.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "nanome",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.7.1"
+    },
+    "2.7.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://downloads.nanome.ai/v2/Nanome-Windows-2.7.1-3674.zip",
+            "sha256": "9213684c416023809cab294ebc1b106096ad660e9d1467c18f252e2d37611f4a"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "nanome": "Nanome.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "kubectl",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.37.3"
+    },
+    "1.37.3": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://dl.k8s.io/release/v1.37.3/bin/windows/amd64/kubectl.exe",
+            "sha256": "98ee2ce86421b2e2ff24b4d3c081883487694371b8ca2e40e125f413677a5337"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "kubectl": "kubectl.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://dl.k8s.io/release/v1.37.3/bin/windows/arm64/kubectl.exe",
+            "sha256": "bf55dc93d14e9a49a57224e78088b6bb387564ff94c69090ac0ed22120f7f1f3"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "kubectl": "kubectl.exe"
+          }
+        }
+      }
+    }
+  }
+}

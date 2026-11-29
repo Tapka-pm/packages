@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "parquetdotnet-floor",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "5.1.1"
+    },
+    "5.1.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/aloneguid/parquet-dotnet/releases/download/5.1.1/floor-win-x64-5.1.1.zip",
+            "sha256": "e0f0f0643d5c604c87bf4258f2b093d24985bdfc14cbaa583bdd5068e0667dbc"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "floor": "floor.exe"
+          }
+        }
+      }
+    }
+  }
+}

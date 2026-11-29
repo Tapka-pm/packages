@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "slack-chat-cli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "3.2.84"
+    },
+    "3.2.84": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/open-cli-collective/slack-chat-api/releases/download/v3.2.84/slck_v3.2.84_windows_amd64.zip",
+            "sha256": "ea2dde3a6acb21d941b2bd9f9bf7b7befb0267ebb85afcf9ab4d1842524d3eff"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "slck": "slck.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/open-cli-collective/slack-chat-api/releases/download/v3.2.84/slck_v3.2.84_windows_arm64.zip",
+            "sha256": "114071731d00cd155fac250d883de0a9609002852fcd7872702fda89ff13cce7"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "slck": "slck.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "perfetto",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "59.1"
+    },
+    "59.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/google/perfetto/releases/download/v59.1/windows-amd64.zip",
+            "sha256": "f7ce9e3f43cb2c0c0525e79861054aa1a50a800bb88023b990d767247c80ac88"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "perfetto": "windows-amd64/perfetto.exe"
+          }
+        }
+      }
+    }
+  }
+}

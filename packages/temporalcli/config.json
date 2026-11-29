@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "temporalcli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.10.1"
+    },
+    "1.10.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/temporalio/cli/releases/download/v1.10.1/temporal_cli_1.10.1_windows_amd64.zip",
+            "sha256": "5069cdb76569914305ed7c90e1c8406cd27bcb6c2a822fce201a488c34ab074f"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "temporal": "temporal.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/temporalio/cli/releases/download/v1.10.1/temporal_cli_1.10.1_windows_arm64.zip",
+            "sha256": "dcd1964a5544bbd2e3c8036abc273100d4171cf192a55347a87ab525872aea08"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "temporal": "temporal.exe"
+          }
+        }
+      }
+    }
+  }
+}

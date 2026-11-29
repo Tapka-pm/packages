@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "melonds",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.1"
+    },
+    "1.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://melonds.kuribo64.net/downloads/melonDS-1.1-windows-x86_64.zip",
+            "sha256": "9f3f8a244103be20b5b657af5b0ed1b2a66bb20a7181476a6d294c9a53d4f8c8"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "melonds": "melonDS.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://melonds.kuribo64.net/downloads/melonDS-1.1-windows-aarch64(1).zip",
+            "sha256": "9bd4c3efb529540f7577e905439ca6acd372d16b5fbbff31cca8ae3fd60026ce"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "melonds": "melonDS.exe"
+          }
+        }
+      }
+    }
+  }
+}

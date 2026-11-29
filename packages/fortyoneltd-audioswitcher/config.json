@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "fortyoneltd-audioswitcher",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.8.0.142"
+    },
+    "1.8.0.142": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/xenolightning/AudioSwitcher_v1/releases/download/1.8.0.142/AudioSwitcher.exe",
+            "sha256": "38017bffa6be6782fc009fd548d888a8910c447cad328a2e95b1e80009308dc4"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "audioswitcher": "AudioSwitcher.exe"
+          }
+        }
+      }
+    }
+  }
+}

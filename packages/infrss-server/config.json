@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "infrss-server",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.2.0"
+    },
+    "2.2.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/AwesomeDog/infinite-rss-reader/releases/download/v2.2.0/infrss-server-windows.exe",
+            "sha256": "648826e470c2d214e54ede36d64eb76f4ab91a96f9465673000d5c65d8af6071"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "infrss-server": "infrss-server-windows.exe"
+          }
+        }
+      }
+    }
+  }
+}

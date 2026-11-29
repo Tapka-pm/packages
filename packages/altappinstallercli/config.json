@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "altappinstallercli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.1.1"
+    },
+    "1.1.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/mjishnu/alt-app-installer-cli/releases/download/v1.1.1/altappinstaller-v1.1.1.exe",
+            "sha256": "a42c27b8456b4b24eac4a64913301357063c80a0410b5648acde0092f35a2471"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "altappinstallercli": "altappinstaller-v1.1.1.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/mjishnu/alt-app-installer-cli/releases/download/v1.1.1/altappinstaller-v1.1.1.exe",
+            "sha256": "a42c27b8456b4b24eac4a64913301357063c80a0410b5648acde0092f35a2471"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "altappinstallercli": "altappinstaller-v1.1.1.exe"
+          }
+        }
+      }
+    }
+  }
+}

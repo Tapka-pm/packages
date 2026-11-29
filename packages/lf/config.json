@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "lf",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "r42"
+    },
+    "r42": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/gokcehan/lf/releases/download/r42/lf-windows-amd64.zip",
+            "sha256": "13bb576b02373610dbcfb97e483272198a1b94cada66298a302954d87613465c"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "lf": "lf.exe"
+          }
+        }
+      }
+    }
+  }
+}

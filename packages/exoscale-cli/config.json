@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "exoscale-cli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.105.0"
+    },
+    "1.105.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/exoscale/cli/releases/download/v1.105.0/exoscale-cli_1.105.0_windows_amd64.zip",
+            "sha256": "ffbd67d724110f9f5db308a4c64801ee5b54f2322b35aa23b802ec7b077b3975"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "exo": "exo.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/exoscale/cli/releases/download/v1.105.0/exoscale-cli_1.105.0_windows_arm64.zip",
+            "sha256": "964ae9063db7df48d7cdab24a52e5031bbf869f84479ce507361acd337670376"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "exo": "exo.exe"
+          }
+        }
+      }
+    }
+  }
+}

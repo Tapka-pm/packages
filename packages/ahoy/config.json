@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "ahoy",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "3.0.2"
+    },
+    "3.0.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/ahoy-cli/ahoy/releases/download/v3.0.2/ahoy-bin-windows-amd64.exe",
+            "sha256": "507fc33e081b5dfb8553d5bfec021b524f67331a31621004ff44fa717310d9e1"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "ahoy": "ahoy-bin-windows-amd64.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/ahoy-cli/ahoy/releases/download/v3.0.2/ahoy-bin-windows-arm64.exe",
+            "sha256": "dc17dd3f5a361f9e63b189e9d9a66359d4028fb6e656053c176f010b7ff564db"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "ahoy": "ahoy-bin-windows-arm64.exe"
+          }
+        }
+      }
+    }
+  }
+}

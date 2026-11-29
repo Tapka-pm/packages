@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "grpcurl",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.9.3"
+    },
+    "1.9.3": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/fullstorydev/grpcurl/releases/download/v1.9.3/grpcurl_1.9.3_windows_x86_64.zip",
+            "sha256": "895335dfa7be74803eeb5acf3ec5d3b06c1e9483fdda3c7622bdef9ad388f32a"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "grpcurl": "grpcurl.exe"
+          }
+        }
+      }
+    }
+  }
+}

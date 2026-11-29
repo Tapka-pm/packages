@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "carl",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.1.0"
+    },
+    "1.1.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/goldjg/cARL/releases/download/v1.1.0/carl_1.1.0_windows_amd64.zip",
+            "sha256": "77b16732e66ed33160b87fdaf935a0a7aedc4496cd1a08989996a123ffa57b53"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "carl": "carl.exe"
+          }
+        }
+      }
+    }
+  }
+}

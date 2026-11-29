@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "paimon-mcp-fetch",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.2"
+    },
+    "0.1.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/paimonchan/paimon-mcp-fetch/releases/download/v0.1.2/paimon-mcp-fetch-windows-amd64.exe",
+            "sha256": "62bed19ec00a14f0fd1862755908960ca23565699f638a7f0066f690aa0942a5"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "paimon-mcp-fetch-windows-amd64": "paimon-mcp-fetch-windows-amd64.exe"
+          }
+        }
+      }
+    }
+  }
+}

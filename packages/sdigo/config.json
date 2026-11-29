@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "sdigo",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "v0.1.0"
+    },
+    "v0.1.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/IDisposable/sdio-go/releases/download/v0.1.0/sdigo.exe",
+            "sha256": "fcb7f0d4f8ff38103f82d9dec48aea3ecc6c48e618fcf60660b2da871bad91a8"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "sdigo": "sdigo.exe"
+          }
+        }
+      }
+    }
+  }
+}

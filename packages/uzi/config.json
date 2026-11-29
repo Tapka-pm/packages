@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "uzi",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.0.2"
+    },
+    "0.0.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/devflowinc/uzi/releases/download/v0.0.2/uzi_Windows_x86_64.zip",
+            "sha256": "3e72675fc8156b7e012c97b72c6fafc8b5d18627ab2f1bee59b908a410c23075"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "uzi": "uzi.exe"
+          }
+        }
+      }
+    }
+  }
+}

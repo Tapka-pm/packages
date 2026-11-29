@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "docker-credential-wincred",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.9.13"
+    },
+    "0.9.13": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/docker/docker-credential-helpers/releases/download/v0.9.13/docker-credential-wincred-v0.9.13.windows-amd64.exe",
+            "sha256": "5d22527531c4234f8a0bca7f803cb4f8a0834a6a7913042f7bc6f462f0af2ac2"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "docker-credential-wincred": "docker-credential-wincred-v0.9.13.windows-amd64.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/docker/docker-credential-helpers/releases/download/v0.9.13/docker-credential-wincred-v0.9.13.windows-arm64.exe",
+            "sha256": "b74a94ac8d1a92211ece2f546274f0e12cd968330b755d7e3112343047f9a705"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "docker-credential-wincred": "docker-credential-wincred-v0.9.13.windows-arm64.exe"
+          }
+        }
+      }
+    }
+  }
+}

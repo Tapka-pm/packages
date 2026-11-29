@@ -1,0 +1,32 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "build2-mingw",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.18.1"
+    },
+    "0.18.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/build2/build2-toolchain/releases/download/v0.18.1/build2-toolchain-0.18.1-x86_64-windows10-mingw-gcc14.zip",
+            "sha256": "bc6e12a44bc0c2903bcfe34316334bb5ecc5aeddba105b328bcb18bec0cbeba1"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "b": "build2-toolchain-0.18.1-x86_64-windows10-mingw-gcc14/bin/b.exe",
+            "bx": "build2-toolchain-0.18.1-x86_64-windows10-mingw-gcc14/bin/bx.exe",
+            "bdep": "build2-toolchain-0.18.1-x86_64-windows10-mingw-gcc14/bin/bdep.exe",
+            "bpkg": "build2-toolchain-0.18.1-x86_64-windows10-mingw-gcc14/bin/bpkg.exe"
+          }
+        }
+      }
+    }
+  }
+}

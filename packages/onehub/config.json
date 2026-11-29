@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "onehub",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.14.27"
+    },
+    "0.14.27": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/MartialBE/one-hub/releases/download/v0.14.27/one-api.exe",
+            "sha256": "98b5568853733c0b8b38180f16249271f0e278af9b62bbca1972dfa63ada634a"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "one-api": "one-api.exe"
+          }
+        }
+      }
+    }
+  }
+}

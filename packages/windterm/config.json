@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "windterm",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.7.0"
+    },
+    "2.7.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/kingToolbox/WindTerm/releases/download/2.7.0/WindTerm_2.7.0_Windows_Portable_x86_64.zip",
+            "sha256": "b05c3c7371340ff1302967247ffcd3a3ba27b237f72010e9157086143c453e50"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "windterm": "WindTerm_2.7.0/WindTerm.exe"
+          }
+        }
+      }
+    }
+  }
+}

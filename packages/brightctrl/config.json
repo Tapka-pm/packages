@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "brightctrl",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.2.5"
+    },
+    "0.2.5": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/shahriyardx/brightctrl/releases/download/v0.2.5/brightctrl.exe",
+            "sha256": "8e7aef7565e35f5801803961ed98191038a9dc64e7fd7bd6a83b89309b8dbc14"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "brightctrl": "brightctrl.exe"
+          }
+        }
+      }
+    }
+  }
+}

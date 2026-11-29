@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "lsoff",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.6"
+    },
+    "0.1.6": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/yutat23/lsoff/releases/download/v0.1.6/lsoff-windows-amd64.exe",
+            "sha256": "08c55b21e2fb05baa994931055064900ef383556fa624c9e2149a6205a08bf2f"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "lsoff": "lsoff-windows-amd64.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/yutat23/lsoff/releases/download/v0.1.6/lsoff-windows-arm64.exe",
+            "sha256": "dcd7c54f0a0358759895d50e14ec14c899b1633b7a67089d915831800149bee8"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "lsoff": "lsoff-windows-arm64.exe"
+          }
+        }
+      }
+    }
+  }
+}

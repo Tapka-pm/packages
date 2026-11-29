@@ -1,0 +1,33 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "gretl",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2026c"
+    },
+    "2026c": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://downloads.sourceforge.net/project/gretl/gretl/2026c/gretl-2026c-win64.zip",
+            "sha256": "7869fe1cb92c421a1e72aee4852611d07df9429e8e926577a5bbf04e19f4031f"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "gretl": "gretl/gretl.exe",
+            "gretl_edit": "gretl/gretl_edit.exe",
+            "gretlcli": "gretl/gretlcli.exe",
+            "gretlmpi": "gretl/gretlmpi.exe",
+            "wgnuplot": "gretl/wgnuplot.exe"
+          }
+        }
+      }
+    }
+  }
+}

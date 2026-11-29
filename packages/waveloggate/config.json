@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "waveloggate",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.2.3"
+    },
+    "2.2.3": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/wavelog/WaveLogGate/releases/download/v2.2.3/WavelogGate-windows-amd64-x64.exe",
+            "sha256": "f6422530d691d6f09be6747895c0150aeab99c020f9a795cadfb832ba4609235"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "waveloggate-windows-amd64-x64": "WavelogGate-windows-amd64-x64.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/wavelog/WaveLogGate/releases/download/v2.2.3/WavelogGate-windows-arm64.exe",
+            "sha256": "8bd8670fd5fe779ef7fd4fec010ad17dc76338233e4d352457993a15445281a2"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "waveloggate-windows-arm64": "WavelogGate-windows-arm64.exe"
+          }
+        }
+      }
+    }
+  }
+}

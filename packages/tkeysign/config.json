@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "tkeysign",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.1.1"
+    },
+    "1.1.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/tillitis/tkey-sign-cli/releases/download/v1.1.1/tkey-sign_1.1.1_Windows_amd64.zip",
+            "sha256": "a2b0dfa340f2bfb975ea7ec537df9d897f5beb15984343ab583a8557312b1a19"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "tkey-sign": "tkey-sign.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/tillitis/tkey-sign-cli/releases/download/v1.1.1/tkey-sign_1.1.1_Windows_arm64.zip",
+            "sha256": "53d780feef815614e8bf4b82593a5d3ac02ea45e27c51852b6d6164030b5552e"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "tkey-sign": "tkey-sign.exe"
+          }
+        }
+      }
+    }
+  }
+}

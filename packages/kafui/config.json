@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "kafui",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.38"
+    },
+    "0.1.38": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Benny93/kafui/releases/download/v0.1.38/kafui_windows_x86_64.zip",
+            "sha256": "e13e291a1f7f1b9056fd7206dc5b46ecd5244ae7dfe61b53306ff3fd8460ddbb"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "kafui": "kafui.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/Benny93/kafui/releases/download/v0.1.38/kafui_windows_arm64.zip",
+            "sha256": "12b5f4ee8afc15e8916b3114f485c0a511fc336e9e3a4ba64a9d1064e0ce18ed"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "kafui": "kafui.exe"
+          }
+        }
+      }
+    }
+  }
+}

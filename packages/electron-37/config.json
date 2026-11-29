@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "electron-37",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "37.10.3"
+    },
+    "37.10.3": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/electron/electron/releases/download/v37.10.3/electron-v37.10.3-win32-x64.zip",
+            "sha256": "af69b8a4326432a8bf655eb23f808dcff02bcb2555cac9667e72e943f53542e4"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "electron": "electron.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/electron/electron/releases/download/v37.10.3/electron-v37.10.3-win32-arm64.zip",
+            "sha256": "46d07143500f3bea54964fa8f4b9338ced1cb09f101a483fedb56331e3a413ea"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "electron": "electron.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "qlogexplorer",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.2.1"
+    },
+    "1.2.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/rafaelfassi/qlogexplorer/releases/download/v1.2.1/QLogExplorer-Win64-Portable.zip",
+            "sha256": "9e85c716c136a249118fc62226ce48792f390cb6e858d48077b3a5f280ed0762"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "qlogexplorer": "qlogexplorer.exe"
+          }
+        }
+      }
+    }
+  }
+}

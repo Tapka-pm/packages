@@ -1,0 +1,28 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "tokendashboard",
+  "get_version": "msi.ps1",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "5.1.13"
+    },
+    "5.1.13": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Arylmera/Token-Dashboard/releases/download/v5.1.13/Token.Dashboard_5.1.13_x64_en-US.msi",
+            "sha256": "247297c999e137801d57d2e724659f649027c634c4b0ab30d4e673b3afda4405"
+          },
+          "install": {
+            "type": "msi",
+            "uninstall": "msi.ps1"
+          },
+          "commands": {}
+        }
+      }
+    }
+  }
+}

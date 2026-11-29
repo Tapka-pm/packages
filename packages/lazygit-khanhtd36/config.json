@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "lazygit-khanhtd36",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.65.1"
+    },
+    "0.65.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/khanhtd36/lazygit/releases/download/v0.65.1/lazygit_0.65.1_windows_x86_64.zip",
+            "sha256": "928fee51314561ab5d9e84398657f1e3bc99cb5abb482736aba9109d35f68bff"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "lazygit": "lazygit.exe"
+          }
+        }
+      }
+    }
+  }
+}

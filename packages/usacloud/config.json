@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "usacloud",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.22.10"
+    },
+    "1.22.10": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/sacloud/usacloud/releases/download/v1.22.10/usacloud_windows-amd64.zip",
+            "sha256": "68a81f95cc83dd29c423f87dc11bb898562f1860456037aeeb3b90f50ac66e8f"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "usacloud": "usacloud.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/sacloud/usacloud/releases/download/v1.22.10/usacloud_windows-arm64.zip",
+            "sha256": "0367ded81e0d7a44e1d21034bcf810f45b48b9258a8ca302888a44610ea0e79c"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "usacloud": "usacloud.exe"
+          }
+        }
+      }
+    }
+  }
+}

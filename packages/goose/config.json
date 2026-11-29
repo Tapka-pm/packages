@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "goose",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "3.30.2"
+    },
+    "3.30.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/pressly/goose/releases/download/v3.30.2/goose_windows_x86_64.exe",
+            "sha256": "15b48a6018045bc88049c7806230306a1154fa143152cfa2b553ca08798682e7"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "goose": "goose_windows_x86_64.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/pressly/goose/releases/download/v3.30.2/goose_windows_arm64.exe",
+            "sha256": "e067d7da7c7f76abeb1217c786bafdc80c8348419ae4d74a9d7cc247e3a18c69"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "goose": "goose_windows_arm64.exe"
+          }
+        }
+      }
+    }
+  }
+}

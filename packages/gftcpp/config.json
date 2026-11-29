@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "gftcpp",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.0.1"
+    },
+    "1.0.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Snesnopic/gftcpp/releases/download/v1.0.1/gftcpp-windows-x64.zip",
+            "sha256": "06706986a26b392844549f8f87c917ac02d626544fe92fd8cf0c89108acf431b"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "gftcpp": "Release/gftcpp.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/Snesnopic/gftcpp/releases/download/v1.0.1/gftcpp-windows-arm64.zip",
+            "sha256": "1c924211ff756b034976d3340b709f59f1648011a20ba7d13f9a105d20d9b86a"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "gftcpp": "Release/gftcpp.exe"
+          }
+        }
+      }
+    }
+  }
+}

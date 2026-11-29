@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "markdownstyle",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.6.3"
+    },
+    "0.6.3": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/very-good-software-ltd/markdown-style/releases/download/0.6.3/markdown-style-x86_64-pc-windows-msvc.zip",
+            "sha256": "adea3aa080abffb59bd47434dde9bb3d4857438f700b18a7ebc7c335508edb28"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "markdown-style": "markdown-style.exe"
+          }
+        }
+      }
+    }
+  }
+}

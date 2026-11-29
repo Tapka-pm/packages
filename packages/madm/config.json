@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "madm",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.0"
+    },
+    "0.1.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/sbatten/madm/releases/download/v0.1.0/madm-0.1.0-x86_64-pc-windows-msvc.zip",
+            "sha256": "97c101602d9e633b08abfd191be700f7ea22a8f351998434a9d9d9219cd6aa3c"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "madm": "madm-0.1.0-x86_64-pc-windows-msvc/madm.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/sbatten/madm/releases/download/v0.1.0/madm-0.1.0-aarch64-pc-windows-msvc.zip",
+            "sha256": "6f2c355950b442427a9a5d0c07475d8c988416d2ea08619d7fea9c519501a143"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "madm": "madm-0.1.0-aarch64-pc-windows-msvc/madm.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "gitfuse",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.1"
+    },
+    "0.1.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/VectorSolus/GitFuse/releases/download/v0.1.1/gitfuse_0.1.1_windows_amd64.zip",
+            "sha256": "2cc89bdc01322c851254cf23b92c52d4b6b054207fc27ffef2f7d18962a8c6ca"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "gitfuse": "gitfuse.exe"
+          }
+        }
+      }
+    }
+  }
+}

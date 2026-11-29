@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "git-fire",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.4.0"
+    },
+    "0.4.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/git-fire/git-fire/releases/download/v0.4.0/git-fire_0.4.0_windows_amd64.zip",
+            "sha256": "c0a31bb4c4d4ca21a64c335a9ce81efe6b01fc63526f2ed0730b8aaa5cbccfb5"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "git-fire": "git-fire.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/git-fire/git-fire/releases/download/v0.4.0/git-fire_0.4.0_windows_arm64.zip",
+            "sha256": "32d68e93f6cc8581f7a90dbbfcd93b8267eac2dd803556c192717e7243f32145"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "git-fire": "git-fire.exe"
+          }
+        }
+      }
+    }
+  }
+}

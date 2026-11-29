@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "pact",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.6.0"
+    },
+    "0.6.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/zekariasasaminew/pact/releases/download/v0.6.0/pact-x86_64-pc-windows-msvc.zip",
+            "sha256": "aa625ef6a1c5322fdcffc19e6f5043ecf0d0e7ae9400024b5f02a66005b4924e"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "pact": "pact.exe"
+          }
+        }
+      }
+    }
+  }
+}

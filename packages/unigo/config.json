@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "unigo",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.5.0"
+    },
+    "0.5.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/snowdreamtech/unigo/releases/download/v0.5.0/unigo_0.5.0_windows_amd64.zip",
+            "sha256": "b45a27d213d99414f24d4a722553092bc8c74f800b6f3d2cf05db8053c6d7f68"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "unigo": "unigo_0.5.0_windows_amd64/unigo.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/snowdreamtech/unigo/releases/download/v0.5.0/unigo_0.5.0_windows_arm64.zip",
+            "sha256": "c364a423f576c3d2434537c9ee9a7ae94f4d2c376bc74d6f40b7e297625b4413"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "unigo": "unigo_0.5.0_windows_arm64/unigo.exe"
+          }
+        }
+      }
+    }
+  }
+}

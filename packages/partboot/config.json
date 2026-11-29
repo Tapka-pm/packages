@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "partboot",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.3.1"
+    },
+    "0.3.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/haxllo/partboot/releases/download/v0.3.1/partboot.exe",
+            "sha256": "93ffbf38aa0479d8fa410f7d2bb664c3a2d2d44685b7b98fc5fbf6f035b88e25"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "partboot": "partboot.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "osirisjson-producer",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.6.4"
+    },
+    "0.6.4": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/osirisjson/osiris-producers/releases/download/v0.6.4/osiris-producers_0.6.4_windows_amd64.zip",
+            "sha256": "6c84025700dc77d78f521c2104990654e9eb2029c4bd55e0d2976c1e34238db8"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "osirisjson-producer": "osirisjson-producer.exe"
+          }
+        }
+      }
+    }
+  }
+}

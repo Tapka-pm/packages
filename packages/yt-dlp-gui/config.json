@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "yt-dlp-gui",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2025.09.30"
+    },
+    "2025.09.30": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/dsymbol/yt-dlp-gui/releases/download/2025.09.30/yt-dlp-gui-win64.zip",
+            "sha256": "ac0d5ed0e754bb2dfd82db7c7a3f49499a0740cb2ef76e5218fc851e5f5ed619"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "yt-dlp-gui": "yt-dlp-gui/yt-dlp-gui.exe"
+          }
+        }
+      }
+    }
+  }
+}

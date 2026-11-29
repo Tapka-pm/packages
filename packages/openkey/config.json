@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "openkey",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.0.5"
+    },
+    "2.0.5": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/tuyenvm/OpenKey/releases/download/2.0.5/OpenKey64-Windows-2.0.5-RC.zip",
+            "sha256": "ec5860dbd25ce2f949366838fa22c46e88324463f1d818eb9f329bb431ace62f"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "openkey64": "OpenKey64.exe"
+          }
+        }
+      }
+    }
+  }
+}

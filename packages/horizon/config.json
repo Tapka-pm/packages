@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "horizon",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.2.7"
+    },
+    "0.2.7": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/peters/horizon/releases/download/v0.2.7/horizon-windows-x64.exe",
+            "sha256": "98cf142531fdc4e45c118e69c9e2e0206afd491e0e8b590348d6d863c549193f"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "horizon": "horizon-windows-x64.exe"
+          }
+        }
+      }
+    }
+  }
+}

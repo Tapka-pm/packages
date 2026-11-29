@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "sleek",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.1.1"
+    },
+    "2.1.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/ransome1/sleek/releases/download/v2.1.1/sleek-2.1.1-win.exe",
+            "sha256": "2a5d31fead70ae58997ea41f23f3d1065e7bc9dead83e4ca518a18acef95731d"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "sleek-2.1.1-win": "sleek-2.1.1-win.exe"
+          }
+        }
+      }
+    }
+  }
+}

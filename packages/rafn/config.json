@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "rafn",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.7"
+    },
+    "0.1.7": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/voron-software/rafn/releases/download/v0.1.7/rafn-x86_64-pc-windows-msvc.zip",
+            "sha256": "c45424409e610b0f854577b0beae2edfab0e15d76ef4c7dabb858c449acf391e"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "rafn": "rafn.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "smartbrain",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.27.4"
+    },
+    "0.27.4": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/SecureCloudGroup/SmartBrain_3000/releases/download/v0.27.4/SmartBrain-windows.zip",
+            "sha256": "3e18feecb1c67afc2e54d5c45a0a0072fb29359594046d6cc51cf3a32b74e318"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "smartbrain": "SmartBrain.exe"
+          }
+        }
+      }
+    }
+  }
+}

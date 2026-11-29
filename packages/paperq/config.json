@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "paperq",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.1.1"
+    },
+    "1.1.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Vathivis/paperq/releases/download/v1.1.1/paperq-1.1.1-win-x64-v3.zip",
+            "sha256": "55c6c40cf649031beb3a2b2c3f3bc082e8cdcc4b3577f5dd94a0253394e19845"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "paperq": "paperq.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/Vathivis/paperq/releases/download/v1.1.1/paperq-1.1.1-win-arm64.zip",
+            "sha256": "e6dec7e1da3ab315130fed1d029c079a2310dd9e1d243d24004d668f609240c4"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "paperq": "paperq.exe"
+          }
+        }
+      }
+    }
+  }
+}

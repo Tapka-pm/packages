@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "keywise",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.4.0"
+    },
+    "2.4.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/lkraider/keywise/releases/download/v2.4.0/Keywise-2.4.0-windows-x86_64.zip",
+            "sha256": "be81fdc66bde15e7dd6ba1623eca7176a01842e2b42981bd6b5d7e3361163274"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "keywise": "Keywise.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/lkraider/keywise/releases/download/v2.4.0/Keywise-2.4.0-windows-arm64.zip",
+            "sha256": "7027a969d4625a0e661ea08aa5e0a1fc51d5dacf5e6212879bb17a85c9a635aa"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "keywise": "Keywise.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "atuin",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "18.25.1"
+    },
+    "18.25.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/atuinsh/atuin/releases/download/v18.25.1/atuin-x86_64-pc-windows-msvc.zip",
+            "sha256": "8c1a4c51251fd79f93551dcb66d23e8e34b3d49df56e47dbf853418cfadc167a"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "atuin": "atuin.exe"
+          }
+        }
+      }
+    }
+  }
+}

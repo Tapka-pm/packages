@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "chainctl",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.2.99"
+    },
+    "0.2.99": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://dl.enforce.dev/chainctl/0.2.99/chainctl_windows_x86_64.exe",
+            "sha256": "82bc2652ae142d985b13f1cc8f83afc60214be3943a6893b641c2d6e3e8f9c4a"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "chainctl": "chainctl_windows_x86_64.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://dl.enforce.dev/chainctl/0.2.99/chainctl_windows_arm64.exe",
+            "sha256": "c0ce8c0168069f941d0335dd4bfa05d613636c8a2ea8598bf95d037dcc916d81"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "chainctl": "chainctl_windows_arm64.exe"
+          }
+        }
+      }
+    }
+  }
+}

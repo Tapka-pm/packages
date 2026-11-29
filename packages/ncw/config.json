@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "ncw",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.0"
+    },
+    "0.1.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/anwather/ncw/releases/download/v0.1.0/ncw_windows_amd64.zip",
+            "sha256": "3ad22e7013831af45786cd80fa15e8d7d4e6cd914c4d26eee3998bd6cdbaf091"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "ncw": "ncw.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/anwather/ncw/releases/download/v0.1.0/ncw_windows_arm64.zip",
+            "sha256": "b0ccf1cb127e9c4e76b86c82a3488cae0800032e7b52a59e621859e2d35552c5"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "ncw": "ncw.exe"
+          }
+        }
+      }
+    }
+  }
+}

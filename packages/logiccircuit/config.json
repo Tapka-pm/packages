@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "logiccircuit",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.25.06.10"
+    },
+    "2.25.06.10": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://www.logiccircuit.org/downloads/LogicCircuit_64bit.2.25.06.10.zip",
+            "sha256": "e2debe69226d1f042e79cc642694a77f6590fa582740fde29b31467d4ba05738"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "logiccircuit": "LogicCircuit.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://www.logiccircuit.org/downloads/LogicCircuit_arm64bit.2.25.06.10.zip",
+            "sha256": "b871e5eafc1de2d2ce62ac9311fd3d39ea52316198251ea84b247f207391b776"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "logiccircuit": "LogicCircuit.exe"
+          }
+        }
+      }
+    }
+  }
+}

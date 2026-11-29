@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "aztree",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.6.1"
+    },
+    "0.6.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/milanm/aztree/releases/download/v0.6.1/aztree-win-x64.exe",
+            "sha256": "6774e84420f34b5be5fbc7b5021db21303bce4bc6a406665075c4ef0dd93eef7"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "aztree": "aztree-win-x64.exe"
+          }
+        }
+      }
+    }
+  }
+}

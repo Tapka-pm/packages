@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "tea",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.16.0"
+    },
+    "0.16.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://dl.gitea.com/tea/0.16.0/tea-0.16.0-windows-amd64.exe",
+            "sha256": "3f42442c77ed8fee218186376cb2bfdfc52a4d2d5ecbf08c5552a290d3d08fdd"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "tea": "tea-0.16.0-windows-amd64.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://dl.gitea.com/tea/0.16.0/tea-0.16.0-windows-arm64.exe",
+            "sha256": "6bf0f849c876ad772fcc7d228a0daac31fff4a6bc36b5d22e45982ef7ea02624"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "tea": "tea-0.16.0-windows-arm64.exe"
+          }
+        }
+      }
+    }
+  }
+}

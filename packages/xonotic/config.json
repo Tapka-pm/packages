@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "xonotic",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.8.6"
+    },
+    "0.8.6": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://dl.xonotic.org/xonotic-0.8.6.zip",
+            "sha256": "50850f8d800e7499722f6ea61e478e96464a375494b5a24da93aa0598cbe964d"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "xonotic": "Xonotic/xonotic.exe"
+          }
+        }
+      }
+    }
+  }
+}

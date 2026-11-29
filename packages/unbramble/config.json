@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "unbramble",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.2.11"
+    },
+    "0.2.11": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/i-snyder/unbramble/releases/download/v0.2.11/unbramble-win-x64.zip",
+            "sha256": "e45062347010e642311a3b9c817adb1f7a6ffdacb6272304c73ee2cd2c4fe31f"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "unbramble": "unbramble.exe"
+          }
+        }
+      }
+    }
+  }
+}

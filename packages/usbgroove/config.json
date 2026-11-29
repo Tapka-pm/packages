@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "usbgroove",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.62"
+    },
+    "1.62": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/michaelnoergaard/USB-Groove/releases/download/v1.62/USBGroove.exe",
+            "sha256": "c09ef06d80465c693e5003234a6de878ac4fac1dc71f8586efb56325fa82e656"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "usbgroove": "USBGroove.exe"
+          }
+        }
+      }
+    }
+  }
+}

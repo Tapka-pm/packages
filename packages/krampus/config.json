@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "krampus",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.3.1"
+    },
+    "0.3.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/idleberg/krampus/releases/download/v0.3.1/krampus-0.3.1-Windows-x86_64.zip",
+            "sha256": "c774ffaa9b4befd8af4bfe6a60a1ab60c93c34200f8f5683e437c6f90de75911"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "krampus": "krampus.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/idleberg/krampus/releases/download/v0.3.1/krampus-0.3.1-Windows-arm64.zip",
+            "sha256": "35e6d32cf3d21eb77508f0952ad19152bac009f1bc93e32d020970170b5ec92f"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "krampus": "krampus.exe"
+          }
+        }
+      }
+    }
+  }
+}

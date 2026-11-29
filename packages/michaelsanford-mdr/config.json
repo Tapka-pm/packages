@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "michaelsanford-mdr",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.1.0"
+    },
+    "2.1.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/michaelsanford/mdr/releases/download/v2.1.0/mdr-v2.1.0-win-x64.zip",
+            "sha256": "28a4ffc6bf1635b80798fbec42d69bb76aee972854e083b0e7ff6939bafadacb"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "mdr": "mdr.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/michaelsanford/mdr/releases/download/v2.1.0/mdr-v2.1.0-win-arm64.zip",
+            "sha256": "5f1c073efc16cb972ded99497b9b577201bce8875b46758da36b212aa078c324"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "mdr": "mdr.exe"
+          }
+        }
+      }
+    }
+  }
+}

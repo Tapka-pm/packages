@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "arcademazechomper",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.1.1"
+    },
+    "1.1.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/JalaU-Capstones/arcade-maze-chomper/releases/download/v1.1.1/ArcadeMazeChomper-Windows-v1.1.1.zip",
+            "sha256": "412e2c29acc0319ab5d8223d97a07a55925bfb3ce0666d92aa657408d40afbe7"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "mazechompergame": "MazeChomperGame.exe"
+          }
+        }
+      }
+    }
+  }
+}

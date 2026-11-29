@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "ntpsync",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.0.0"
+    },
+    "1.0.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/manfred-mueller/NTPSync/releases/download/1.0.0/NTPSync.exe",
+            "sha256": "d2789e37f786c82210e877cd0e8b642ae229e00578fa9718deb0bbc9ca089845"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "ntpsync": "NTPSync.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "mrbayes",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "3.2.7"
+    },
+    "3.2.7": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/NBISweden/MrBayes/releases/download/v3.2.7/MrBayes-3.2.7-WIN.zip",
+            "sha256": "d9dcf4190f11a9489875d0b9c7ff9caea720b6f17df0b5f8cd0fce428e60cebe"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "mb": "MrBayes-3.2.7-WIN/bin/mb.3.2.7-win64.exe"
+          }
+        }
+      }
+    }
+  }
+}

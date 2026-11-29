@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "ncmm",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.2.11"
+    },
+    "1.2.11": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/3899/ncmm/releases/download/v1.2.11/ncmm_Windows_x86_64.zip",
+            "sha256": "415934d00e64e6ccd671527b5d550ee63306bb738194ac9fbf52d725ae5cf11e"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "ncmm": "ncmm.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/3899/ncmm/releases/download/v1.2.11/ncmm_Windows_arm64.zip",
+            "sha256": "d1d12eb3484c325e51ace30e2c1832c17566c5f449aef8533a12db8c33171171"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "ncmm": "ncmm.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "rai",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.1.4"
+    },
+    "1.1.4": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/appmakes/Rai/releases/download/v1.1.4/rai-x86_64-pc-windows-msvc.zip",
+            "sha256": "879177177aff514c09012ad58924f559685cdf6d238b90556758674991db3d03"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "rai": "rai.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/appmakes/Rai/releases/download/v1.1.4/rai-aarch64-pc-windows-msvc.zip",
+            "sha256": "f40d0e804208422a5c9b32d4a60ec2de2c77b2712c03899025fff1e0ef0f326b"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "rai": "rai.exe"
+          }
+        }
+      }
+    }
+  }
+}

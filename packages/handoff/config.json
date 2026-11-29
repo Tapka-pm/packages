@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "handoff",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.5.0"
+    },
+    "0.5.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Xsxdot/handoff/releases/download/v0.5.0/handoff_v0.5.0_windows_amd64.zip",
+            "sha256": "7da0f5ec46eaf392f2b8196909c757935be594fd405f831e84b575e870d6e789"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "handoff": "handoff.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/Xsxdot/handoff/releases/download/v0.5.0/handoff_v0.5.0_windows_arm64.zip",
+            "sha256": "abdcdad34a292b23175654c5bd4da40345962bcedc3d1242179a43e080fd2a35"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "handoff": "handoff.exe"
+          }
+        }
+      }
+    }
+  }
+}

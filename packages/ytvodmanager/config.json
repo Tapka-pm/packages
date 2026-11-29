@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "ytvodmanager",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.8"
+    },
+    "0.1.8": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/marcohefti/yt-vod-manager/releases/download/v0.1.8/yt-vod-manager_v0.1.8_windows_amd64.zip",
+            "sha256": "69a26e7b49841063f690e4419725a99bea77a586eed3f27b831061114c14a860"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "yt-vod-manager": "yt-vod-manager_v0.1.8_windows_amd64/yt-vod-manager.exe"
+          }
+        }
+      }
+    }
+  }
+}

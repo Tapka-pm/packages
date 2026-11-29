@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "prime95",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "30.19b20"
+    },
+    "30.19b20": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://download.mersenne.ca/gimps/v30/30.19/p95v3019b20.win64.zip",
+            "sha256": "d9475f2ff3f4a6a701abc49a86a66126cb48abd10bda6fa87039d98fa8756bca"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "prime95": "prime95.exe"
+          }
+        }
+      }
+    }
+  }
+}

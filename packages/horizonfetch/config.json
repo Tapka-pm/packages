@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "horizonfetch",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.35-2"
+    },
+    "0.35-2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/horizonl1nux/horizonfetch/releases/download/0.35-2/horizonfetch-amd64.zip",
+            "sha256": "49aac1e0a6c05bed8d0a0b4742af0459c61d5564865e672a74e1ab44725fbf25"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "horizonfetch": "horizonfetch.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/horizonl1nux/horizonfetch/releases/download/0.35-2/horizonfetch-arm64.zip",
+            "sha256": "6d21db73b40ec53afd0e2aea861c7f54c4721222b178ed4019d371c0eb71a613"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "horizonfetch": "horizonfetch.exe"
+          }
+        }
+      }
+    }
+  }
+}

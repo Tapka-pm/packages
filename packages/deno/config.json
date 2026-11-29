@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "deno",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.9.8"
+    },
+    "2.9.8": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/denoland/deno/releases/download/v2.9.8/deno-x86_64-pc-windows-msvc.zip",
+            "sha256": "cba84b26e0df5ae7f74fc66b86a95b866872a86292ebd84fa1e959927edd93bf"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "deno": "deno.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/denoland/deno/releases/download/v2.9.8/deno-aarch64-pc-windows-msvc.zip",
+            "sha256": "b413b92b735b50c198e8fe3b85af1aa50e29d5f72e229aab701d132286e14cef"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "deno": "deno.exe"
+          }
+        }
+      }
+    }
+  }
+}

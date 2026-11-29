@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "vban-talkie",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.0.0.6"
+    },
+    "1.0.0.6": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://download.vb-audio.com/Download_CABLE/VBANTalkie_v1006.zip",
+            "sha256": "780d4cccf9fb4f36898742f9ab6ab525d011e498a0c33b83f74aa71fc8304da6"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "vbantalkie": "VBANTalkie.exe"
+          }
+        }
+      }
+    }
+  }
+}

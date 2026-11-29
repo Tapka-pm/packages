@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "cairn",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.5.0"
+    },
+    "0.5.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/ProductOfAmerica/cairn/releases/download/v0.5.0/cairn_0.5.0_windows_amd64.zip",
+            "sha256": "f57571100a9454a922f798a93663ba56dc4b3ede1d4e50a950f9cb3817d2f3d6"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "cairn": "cairn.exe"
+          }
+        }
+      }
+    }
+  }
+}

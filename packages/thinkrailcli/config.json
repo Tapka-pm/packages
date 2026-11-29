@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "thinkrailcli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.5.0"
+    },
+    "0.5.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/JetBrains/thinkrail/releases/download/v0.5.0/thinkrail-windows-x64.exe",
+            "sha256": "af98024c2a06158175aaa068e27a06e6d6e5464bd7faee72c88c8be387b6d34c"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "thinkrail": "thinkrail-windows-x64.exe"
+          }
+        }
+      }
+    }
+  }
+}

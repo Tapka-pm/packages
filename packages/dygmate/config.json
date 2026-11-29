@@ -1,0 +1,30 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "dygmate",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.0.0"
+    },
+    "1.0.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/dlnilsson/dygmate/releases/download/v1.0.0/dygmate-1.0.0-windows-x86_64.zip",
+            "sha256": "7ae826f01bfd8af993971a531634a4ced93246657ccca70befdc5fe4432f98f6"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "dygmate": "dygmate.exe",
+            "dygmate-tray": "dygmate-tray.exe"
+          }
+        }
+      }
+    }
+  }
+}

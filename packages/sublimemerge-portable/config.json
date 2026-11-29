@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "sublimemerge-portable",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2136"
+    },
+    "2136": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://download.sublimetext.com/sublime_merge_build_2136_x64.zip",
+            "sha256": "88ec0176c5b07f20b683cb9e412aa40ee9ae43867251a4fe9f65a4dffc03a55b"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "smerge": "sublime_merge.exe"
+          }
+        }
+      }
+    }
+  }
+}

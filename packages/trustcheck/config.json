@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "trustcheck",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.0.3"
+    },
+    "2.0.3": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Halfblood-Prince/trustcheck/releases/download/v2.0.3/trustcheck-2.0.3-windows-x86_64.exe",
+            "sha256": "2ddb6108d2d06462d209598f4ccc89562322adf8a25b222e86409ddae09eb808"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "trustcheck": "trustcheck-2.0.3-windows-x86_64.exe"
+          }
+        }
+      }
+    }
+  }
+}

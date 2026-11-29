@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "gentee",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.22.0"
+    },
+    "1.22.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/gentee/gentee/releases/download/v1.22.0/gentee-1.22.0-windows-amd64.zip",
+            "sha256": "1f076387b0c6c08df084e4a2ef47a5b2fec6ca7bf79edb3d5935ac209d7aef26"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "gentee": "gentee.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "harnest",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.12.0"
+    },
+    "0.12.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/AlexGladkov/harnest/releases/download/v0.12.0/harnest-windows-amd64.exe",
+            "sha256": "cc266b4b7c9b18264b0d80cfabb086d57904cbe89cda6864f14f861c195d6711"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "harnest": "harnest-windows-amd64.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/AlexGladkov/harnest/releases/download/v0.12.0/harnest-windows-arm64.exe",
+            "sha256": "6a5a91ad9b056ca507d107bf0110dd4d6ee60cd548c341eea27025878a026705"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "harnest": "harnest-windows-arm64.exe"
+          }
+        }
+      }
+    }
+  }
+}

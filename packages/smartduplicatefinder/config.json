@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "smartduplicatefinder",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.6"
+    },
+    "1.6": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/RobertasTa/smart-duplicate-finder/releases/download/v1.6/SmartDuplicateFinder.exe",
+            "sha256": "9ae781de3d5a26fed63664a1571436c828ec9198b419a455d4a5531b7ea446a2"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "smartduplicatefinder": "SmartDuplicateFinder.exe"
+          }
+        }
+      }
+    }
+  }
+}

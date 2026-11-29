@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "torget",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.1"
+    },
+    "1.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/mtrojnar/torget/releases/download/v1.1/torget.exe",
+            "sha256": "df3a9545577b52c7e7585a951a447721f2731f103ff7394ede0531aaeaa86481"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "torget": "torget.exe"
+          }
+        }
+      }
+    }
+  }
+}

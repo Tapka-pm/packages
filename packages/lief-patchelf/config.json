@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "lief-patchelf",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.0.0"
+    },
+    "1.0.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/lief-project/LIEF/releases/download/1.0.0/LIEF-1.0.0-win64.zip",
+            "sha256": "1ad0799a5e699505f7e4ad31fd196105867cf29fd8b74485f32d02cfaba94fe2"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "lief-patchelf": "LIEF-1.0.0-win64/bin/benchmark.exe"
+          }
+        }
+      }
+    }
+  }
+}

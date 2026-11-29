@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "baka",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.3.0"
+    },
+    "0.3.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/4G0NYY/BAKA/releases/download/v0.3.0/baka-0.3.0-x86_64-pc-windows-msvc.zip",
+            "sha256": "3cce6df18e399be585ba772b2673507a4f68cb10c621c2baa0190b5db19a7794"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "baka": "baka.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/4G0NYY/BAKA/releases/download/v0.3.0/baka-0.3.0-aarch64-pc-windows-msvc.zip",
+            "sha256": "3526f57400d80129bb97d1f0cfd17c878f2b0672741c592f057578a0a42129fa"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "baka": "baka.exe"
+          }
+        }
+      }
+    }
+  }
+}

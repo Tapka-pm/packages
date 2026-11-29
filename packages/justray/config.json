@@ -1,0 +1,44 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "justray",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.9.4"
+    },
+    "1.9.4": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/luynrs/justray/releases/download/v1.9.4/justray-1.9.4-windows-amd64.zip",
+            "sha256": "245dd31e5043db6c26e2c5517bde16a16125f0b32e21dc867a31493301118825"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "justray": "justray.exe",
+            "justrayd": "justrayd.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/luynrs/justray/releases/download/v1.9.4/justray-1.9.4-windows-arm64.zip",
+            "sha256": "f8736ccf8f2b7353cd76b1b0d57956471e1755ccdda9199ac92413d84c3ce827"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "justray": "justray.exe",
+            "justrayd": "justrayd.exe"
+          }
+        }
+      }
+    }
+  }
+}

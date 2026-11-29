@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "bomexpo",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.3.1"
+    },
+    "0.3.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/antaresrvish/bomexpo/releases/download/v0.3.1/bomexpo_0.3.1_windows_amd64.zip",
+            "sha256": "cfd12bb82004b1dc9c9ca8b096faaef0dcab3c79cd743a805875d74cd54377ea"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "bomexpo": "bomexpo.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "photorg",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.0"
+    },
+    "0.1.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/mihovilrak/photorg/releases/download/v0.1.0/photorg-x86_64-pc-windows-msvc.zip",
+            "sha256": "8669ad34a5e4900df9dc97bede1b2283ab8808fd2dce7cc07217a78cca8c0342"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "photorg": "photorg-x86_64-pc-windows-msvc/photorg.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/mihovilrak/photorg/releases/download/v0.1.0/photorg-aarch64-pc-windows-msvc.zip",
+            "sha256": "6037479801687754345d0de0be93e491eeb8fd0157d3330dfb1aa4651221b3db"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "photorg": "photorg-aarch64-pc-windows-msvc/photorg.exe"
+          }
+        }
+      }
+    }
+  }
+}

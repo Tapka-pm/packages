@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "electron-43",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "43.8.13"
+    },
+    "43.8.13": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/electron/electron/releases/download/v43.8.13/electron-v43.8.13-win32-x64.zip",
+            "sha256": "305bc5a79c5f0c67918a6a368a71755c780f6160a679a9dfc815c8aa79c00e52"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "electron": "electron.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/electron/electron/releases/download/v43.8.13/electron-v43.8.13-win32-arm64.zip",
+            "sha256": "03335f9acf9f1b3d534a1f8dd4618bcf713a33b91ef21a60ca6184508612cbd8"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "electron": "electron.exe"
+          }
+        }
+      }
+    }
+  }
+}

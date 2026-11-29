@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "fnlock",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.0b"
+    },
+    "2.0b": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/okkosh/FN-key-lock/releases/download/v2.0b/fnlock.exe",
+            "sha256": "f26d7b9e13cc8f9cd07c49c872b24125930b641900c4d518172661b1eec387ce"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "fnlock": "fnlock.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "logx",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.3.0"
+    },
+    "0.3.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/AyoubTadlaoui/GoLogX/releases/download/v0.3.0/GoLogX_0.3.0_windows_x86_64.zip",
+            "sha256": "3b274b712caf2e0573842452cc0d82fe7493c42d014026d37ba227ae199dbf25"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "logx": "logx.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/AyoubTadlaoui/GoLogX/releases/download/v0.3.0/GoLogX_0.3.0_windows_arm64.zip",
+            "sha256": "618de9ad2b49321047d04538cb9f2c59490d3b72efc9787873df920c1d14b021"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "logx": "logx.exe"
+          }
+        }
+      }
+    }
+  }
+}

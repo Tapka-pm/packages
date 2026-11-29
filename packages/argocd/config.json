@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "argocd",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "3.6.2"
+    },
+    "3.6.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/argoproj/argo-cd/releases/download/v3.6.2/argocd-windows-amd64.exe",
+            "sha256": "a553ee6198b47590c837a87913147f265fcba035094886cc701219aa041a006d"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "argocd": "argocd-windows-amd64.exe"
+          }
+        }
+      }
+    }
+  }
+}

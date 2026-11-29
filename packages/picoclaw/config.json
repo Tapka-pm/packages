@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "picoclaw",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.3.1"
+    },
+    "0.3.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/sipeed/picoclaw/releases/download/v0.3.1/picoclaw_Windows_x86_64.zip",
+            "sha256": "c76e4b9f3f95137b8cb58229e756538b12ed0fee0e4301a01b531626bf740af1"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "picoclaw": "picoclaw.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/sipeed/picoclaw/releases/download/v0.3.1/picoclaw_Windows_arm64.zip",
+            "sha256": "2c3c99f65696e9dcf0726b0867b3857a378704f14b097dd0076e16967f54f1c3"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "picoclaw": "picoclaw.exe"
+          }
+        }
+      }
+    }
+  }
+}

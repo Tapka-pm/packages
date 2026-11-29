@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "gitego",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.2.4"
+    },
+    "0.2.4": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/bgreenwell/git-ego/releases/download/v0.2.4/git-ego-v0.2.4-windows-x86_64.zip",
+            "sha256": "997b794aa10e4492c7e9344a418430c4ea25d01b5ee045226f0a721fffebbfbb"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "git-ego": "git-ego.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/bgreenwell/git-ego/releases/download/v0.2.4/git-ego-v0.2.4-windows-arm64.zip",
+            "sha256": "5c6e7122defcfe33e8ae2b0412b907ea8f277c8e8ae75a6a1ce0b663e439312b"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "git-ego": "git-ego.exe"
+          }
+        }
+      }
+    }
+  }
+}

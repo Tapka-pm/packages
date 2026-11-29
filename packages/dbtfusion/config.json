@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "dbtfusion",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.0.11"
+    },
+    "2.0.11": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://public.cdn.getdbt.com/fs/cli/fs-v2.0.11-x86_64-pc-windows-msvc.zip",
+            "sha256": "48a4bdba30b84716313e1cc8298643484a3daa3d5f16bf7e941fb0b9e1fb0572"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "dbt": "dbt.exe"
+          }
+        }
+      }
+    }
+  }
+}

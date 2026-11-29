@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "autossh",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.2.1"
+    },
+    "0.2.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Kevin589981/autossh-windows/releases/download/v0.2.1/autossh-windows-amd64.exe",
+            "sha256": "4728d793c7dc40279b883331af551ebc18752d385a66fcffd2f9cd40272bad5c"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "autossh": "autossh-windows-amd64.exe"
+          }
+        }
+      }
+    }
+  }
+}

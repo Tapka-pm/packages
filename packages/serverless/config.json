@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "serverless",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "3.39.0"
+    },
+    "3.39.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/serverless/serverless/releases/download/v3.39.0/serverless-win-x64.exe",
+            "sha256": "cf547035bcaa2aeda092d18d45324c909a4b75aa76fb77c7e6371653f2a12f65"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "serverless": "serverless-win-x64.exe"
+          }
+        }
+      }
+    }
+  }
+}

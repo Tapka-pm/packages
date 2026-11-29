@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "v2ray-core",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "5.53.0"
+    },
+    "5.53.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/v2fly/v2ray-core/releases/download/v5.53.0/v2ray-windows-64.zip",
+            "sha256": "46ee170d031ea3be79cc583e61e6335a612e4c87925deed2a7179b0a5fb79f60"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "v2ray": "v2ray.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/v2fly/v2ray-core/releases/download/v5.53.0/v2ray-windows-arm64-v8a.zip",
+            "sha256": "163da0c80166f313fd73a36bc4faf16f43f4c25efe4625ce2bb55388d99fd36e"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "v2ray": "v2ray.exe"
+          }
+        }
+      }
+    }
+  }
+}

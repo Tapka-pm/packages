@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "sailpointcli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.8.0"
+    },
+    "2.8.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/sailpoint-oss/sailpoint-cli/releases/download/2.8.0/sail_2.8.0_windows_amd64.zip",
+            "sha256": "4942477b96bddaec0cb5ee9ece5b5a6df711f02e0c9dc0e60cc407caa0b3079e"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "sail": "sail.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/sailpoint-oss/sailpoint-cli/releases/download/2.8.0/sail_2.8.0_windows_arm64.zip",
+            "sha256": "c2bd15107e80da6c84ebdd56a15e6a9e6cdf966170440a9c54d29af60fd225d4"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "sail": "sail.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "moraine",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.3.1"
+    },
+    "0.3.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/TheJonaz/moraine-backup/releases/download/v0.3.1/moraine-windows-x86_64.zip",
+            "sha256": "c4d94f2ee160cdf99fb1e209f197f95098b8c119e64424fb71203cf48e47dd38"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "moraine": "moraine-windows-x86_64/moraine.exe"
+          }
+        }
+      }
+    }
+  }
+}

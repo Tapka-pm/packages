@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "elevate",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.0"
+    },
+    "1.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/jpassing/elevate/releases/download/1.0/elevate.zip",
+            "sha256": "5008db23592fe5c3480907be0a26b6ae7f39406a59047d91a784e126e8093ec0"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "elevate": "bin/x64/Release/Elevate.exe"
+          }
+        }
+      }
+    }
+  }
+}

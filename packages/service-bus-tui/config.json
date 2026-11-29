@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "service-bus-tui",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.7.0"
+    },
+    "1.7.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/MonsieurTib/service-bus-tui/releases/download/v1.7.0/service-bus-tui_Windows_x86_64.zip",
+            "sha256": "fbfa82d28455454341d9555e4d102f493b99edf71edc9e515faa9502d9f486be"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "service-bus-tui": "service-bus-tui.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/MonsieurTib/service-bus-tui/releases/download/v1.7.0/service-bus-tui_Windows_arm64.zip",
+            "sha256": "e23b0716576746b3cc860efbc7ff5f7ceac9f7bb85c5aaa1e6ee3d75471fcbb9"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "service-bus-tui": "service-bus-tui.exe"
+          }
+        }
+      }
+    }
+  }
+}

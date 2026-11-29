@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "vhs",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.12.1"
+    },
+    "0.12.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/charmbracelet/vhs/releases/download/v0.12.1/vhs_0.12.1_Windows_x86_64.zip",
+            "sha256": "acaefb840663123fb9cf4a211b5ca8d14bf248e30780a0a436fab7a675615f26"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "vhs": "vhs_0.12.1_Windows_x86_64/vhs.exe"
+          }
+        }
+      }
+    }
+  }
+}

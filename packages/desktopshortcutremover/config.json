@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "desktopshortcutremover",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.1.1"
+    },
+    "1.1.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/G0rocks/desktop_shortcut_remover/releases/download/1.1.1/desktop_shortcut_remover.exe",
+            "sha256": "2d4b92a20d3b35e753bc74e7dff3b214bc96d68a642406283d4d6d4db9bcb96f"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "desktop_shortcut_remover": "desktop_shortcut_remover.exe"
+          }
+        }
+      }
+    }
+  }
+}

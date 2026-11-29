@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "kubri",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.8.3"
+    },
+    "0.8.3": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/kubri/kubri/releases/download/v0.8.3/kubri_0.8.3_Windows_x86_64.zip",
+            "sha256": "114292b6475c378f9ed3fd0c01a71c750218cb20a48915cf0ea7ef324a13f547"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "kubri": "kubri.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/kubri/kubri/releases/download/v0.8.3/kubri_0.8.3_Windows_arm64.zip",
+            "sha256": "84422dfe5c5c8fc36b12313baf5c47324efaab68e83ca41a56fc8240a5106143"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "kubri": "kubri.exe"
+          }
+        }
+      }
+    }
+  }
+}

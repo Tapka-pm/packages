@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "testingfilesgenerator-cli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.4.0"
+    },
+    "0.4.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/donislawdev/TestingFilesGenerator/releases/download/v0.4.0/tfg_0.4.0_windows_amd64.zip",
+            "sha256": "16fe56c7b3f2a13d22385a6b428ed6f0c9fb98c2103076b8c7c876401eeaaf79"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "tfg": "tfg.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/donislawdev/TestingFilesGenerator/releases/download/v0.4.0/tfg_0.4.0_windows_arm64.zip",
+            "sha256": "3f74f66e181bdef20785bccd603c3e5c5ad04cdff3b38338487a02b1682eccc6"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "tfg": "tfg.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "leopardwm",
+  "get_version": "msi.ps1",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.4.1"
+    },
+    "0.4.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/jcardama/LeopardWM/releases/download/v0.4.1/LeopardWM-0.4.1-x86_64.msi",
+            "sha256": "c038a6bd2a5a86c39270044a0efe69f5c62596f9dcf30ed15297d92be0645f1b"
+          },
+          "install": {
+            "type": "msi",
+            "uninstall": "msi.ps1"
+          },
+          "commands": {}
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/jcardama/LeopardWM/releases/download/v0.4.1/LeopardWM-0.4.1-arm64.msi",
+            "sha256": "48ec456f1161661c9b4a8a6ffd4466390fdb8f60208935c0787ede801e85c3f9"
+          },
+          "install": {
+            "type": "msi",
+            "uninstall": "msi.ps1"
+          },
+          "commands": {}
+        }
+      }
+    }
+  }
+}

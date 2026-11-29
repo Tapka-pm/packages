@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "alist",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "3.66.0"
+    },
+    "3.66.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/AlistGo/alist/releases/download/v3.66.0/alist-windows-amd64.zip",
+            "sha256": "6daf6975932eef646e2d16f47ff2bbf181b0135808773fcaac9b67d297998b36"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "alist": "alist.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/AlistGo/alist/releases/download/v3.66.0/alist-windows-arm64.zip",
+            "sha256": "4900e753a396c0f99073e5a6cab056acee312831367fc1146e14f3ff0d472065"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "alist": "alist.exe"
+          }
+        }
+      }
+    }
+  }
+}

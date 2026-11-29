@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "sonarctl",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.1"
+    },
+    "0.1.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/adrifer/sonarctl/releases/download/v0.1.1/sonarctl.exe",
+            "sha256": "3b150c1724b0261af2b58fea5e9960902c3c08f28bb1e1563caa7961e0cc2a48"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "sonarctl": "sonarctl.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "fleetlauncher-preview",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "261.232.34"
+    },
+    "261.232.34": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://download.jetbrains.com/fleet/launcher/windows_x64/launcher-261.232.34.exe",
+            "sha256": "9bc38346cd65014bdde4910a0d0f9ff1e88cebd5018255887d90d19b5b41166a"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "fleet": "launcher-261.232.34.exe"
+          }
+        }
+      }
+    }
+  }
+}

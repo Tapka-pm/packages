@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "ffsend",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.2.76"
+    },
+    "0.2.76": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/timvisee/ffsend/releases/download/v0.2.76/ffsend-v0.2.76-windows-x64-static.exe",
+            "sha256": "09d923348d083c130e8e26f990ba4c90022a2b26e6a9f0c55ac78420f84089f8"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "ffsend": "ffsend-v0.2.76-windows-x64-static.exe"
+          }
+        }
+      }
+    }
+  }
+}

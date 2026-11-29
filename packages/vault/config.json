@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "vault",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.2.2"
+    },
+    "2.2.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://releases.hashicorp.com/vault/2.2.2/vault_2.2.2_windows_amd64.zip",
+            "sha256": "23dc7f8928d755c5b885a82bcc69323616bb856a28973c0dad7aaa24ce0a7d6d"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "vault": "vault.exe"
+          }
+        }
+      }
+    }
+  }
+}

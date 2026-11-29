@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "policy",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.4.4"
+    },
+    "0.4.4": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/opcr-io/policy/releases/download/v0.4.4/policy_windows_amd64.zip",
+            "sha256": "e9c3c436b317b7bfde314708affabce3a3b3892f2d2d3eda9a50d4727151866a"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "policy": "policy.exe"
+          }
+        }
+      }
+    }
+  }
+}

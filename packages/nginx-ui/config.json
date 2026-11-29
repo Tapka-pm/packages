@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "nginx-ui",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "3.0.7"
+    },
+    "3.0.7": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/0xJacky/nginx-ui/releases/download/v3.0.7/nginx-ui-windows-64.zip",
+            "sha256": "f2b3c46fa85ec877f0413088f4c55714fb821f6038269056ddeefb8982220e9e"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "nginx-ui": "nginx-ui.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/0xJacky/nginx-ui/releases/download/v3.0.7/nginx-ui-windows-arm64-v8a.zip",
+            "sha256": "97c206679dd8fed352979a76924ec0a54d38e99016ccddbd8726708d93902a93"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "nginx-ui": "nginx-ui.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "tagstudio",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "9.6.4"
+    },
+    "9.6.4": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/TagStudioDev/TagStudio/releases/download/v9.6.4/tagstudio_v9.6.4_windows_x86_64_portable.zip",
+            "sha256": "f20891aaee25b87e5b2dda77bb5e066c8b489f6da9afa34633c5a96c9927ac41"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "tagstudio": "TagStudio.exe"
+          }
+        }
+      }
+    }
+  }
+}

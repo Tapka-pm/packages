@@ -1,0 +1,28 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "baudrun",
+  "get_version": "msi.ps1",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.17.1"
+    },
+    "0.17.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/packetThrower/Baudrun/releases/download/v0.17.1/Baudrun_0.17.1_amd64_en-US.msi",
+            "sha256": "1ecf60bee59d8a414f5e5ce776c6ff8a83a3f230c7a42a0b50055b3a586049d8"
+          },
+          "install": {
+            "type": "msi",
+            "uninstall": "msi.ps1"
+          },
+          "commands": {}
+        }
+      }
+    }
+  }
+}

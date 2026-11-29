@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "antra",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.1.8"
+    },
+    "1.1.8": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/anandprtp/Antra/releases/download/v1.1.8/Antra.exe",
+            "sha256": "0fb0c710b3802fa42d44d25fb7576938801b8712ebdb5d172993ba88946f4313"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "antra": "Antra.exe"
+          }
+        }
+      }
+    }
+  }
+}

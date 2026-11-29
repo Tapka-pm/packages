@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "bt",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.0.1"
+    },
+    "1.0.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/qwerprog/bili-tools/releases/download/v1.0.1/bit-v1.0.1-windows-amd64.zip",
+            "sha256": "ad8bb5aae7b42b40985d8f5e42963b83515386f77c6ef43ea379b3ceca25a439"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "bit": "bit.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/qwerprog/bili-tools/releases/download/v1.0.1/bit-v1.0.1-windows-arm64.zip",
+            "sha256": "d37d609d9cd2bb84e9de59e12e6c493181e415be4d1f45a175ea701e7682dff7"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "bit": "bit.exe"
+          }
+        }
+      }
+    }
+  }
+}

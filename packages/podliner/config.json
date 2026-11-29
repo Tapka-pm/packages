@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "podliner",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.5.0"
+    },
+    "2.5.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/timkicker/podliner/releases/download/v2.5.0/podliner-win-x64.exe",
+            "sha256": "bd34675332cfa3671d227ccb8b035f9f237d7ce34f7eee038bfddcac932fdd1b"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "podliner": "podliner-win-x64.exe"
+          }
+        }
+      }
+    }
+  }
+}

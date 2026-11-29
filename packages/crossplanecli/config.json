@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "crossplanecli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.5.0"
+    },
+    "2.5.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://releases.crossplane.io/stable/v2.5.0/bin/windows_amd64/crossplane.exe",
+            "sha256": "f10a09cf4e397afe52cd3b06f78d1cc211543d91d1e04fab464d5f0c48443e70"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "crossplane": "crossplane.exe"
+          }
+        }
+      }
+    }
+  }
+}

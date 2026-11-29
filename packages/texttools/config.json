@@ -1,0 +1,44 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "texttools",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.1.0"
+    },
+    "1.1.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/idigdoug/TextTools/releases/download/v1.1.0/TextUtils-X86-64.zip",
+            "sha256": "8a30afd5758b9f495aa3c6a11cd5324b259cf59cb9d293715852fb23898d6aa9"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "wargs": "wargs.exe",
+            "wconv": "wconv.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/idigdoug/TextTools/releases/download/v1.1.0/TextUtils-ARM-64.zip",
+            "sha256": "5fbe86dd3d96a03bc9977e0a532947a6433e414306fb76260bf6927804bb3946"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "wargs": "wargs.exe",
+            "wconv": "wconv.exe"
+          }
+        }
+      }
+    }
+  }
+}

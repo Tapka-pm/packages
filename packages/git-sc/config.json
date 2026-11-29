@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "git-sc",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "26.11.100"
+    },
+    "26.11.100": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/owayo/git-smart-commit/releases/download/v26.11.100/git-sc-x86_64-pc-windows-msvc.zip",
+            "sha256": "95b4aea7bff39d957e148b5dcecf6ac2b9bea14295c82e74d0c42f3d7fe5c758"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "git-sc": "git-sc.exe"
+          }
+        }
+      }
+    }
+  }
+}

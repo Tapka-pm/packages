@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "cpufetch",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.07"
+    },
+    "1.07": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Dr-Noob/cpufetch/releases/download/v1.07/cpufetch_x86-64_windows.exe",
+            "sha256": "4d2337ab8b938176599ed40ad17b8e0c5bf12cfda0cea08dc9ff5658a0c67574"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "cpufetch": "cpufetch_x86-64_windows.exe"
+          }
+        }
+      }
+    }
+  }
+}

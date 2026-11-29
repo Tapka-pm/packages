@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "llama-swap",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "277"
+    },
+    "277": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/mostlygeek/llama-swap/releases/download/v277/llama-swap_277_windows_amd64.zip",
+            "sha256": "8eda787735f3039e5559b494f225eb43ea8c046b5827ef4f332cbf5b41825bb8"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "llama-swap": "llama-swap.exe"
+          }
+        }
+      }
+    }
+  }
+}

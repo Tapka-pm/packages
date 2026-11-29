@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "tlegado",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.3.0"
+    },
+    "0.3.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/WEP-56/Tlegado/releases/download/v0.3.0/tlegado-win32-x64.exe",
+            "sha256": "d0355c1c4af1ca36d8ba8cef8c5ee23a3f4bc9a64aa00c6a91804e5dd67f3e2f"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "tlegado": "tlegado-win32-x64.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "vaultspec",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.12"
+    },
+    "0.1.12": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/nevenincs/vaultspec-dashboard/releases/download/v0.1.12/vaultspec-cli-x86_64-pc-windows-msvc.zip",
+            "sha256": "382e7311be00acc2e5aeb7ae5b19fc6ec47bcaeff2894abc2a4bd50756f186a6"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "vaultspec": "vaultspec.exe"
+          }
+        }
+      }
+    }
+  }
+}

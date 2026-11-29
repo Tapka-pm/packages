@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "black",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "26.10.1"
+    },
+    "26.10.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/psf/black/releases/download/26.10.1/black_windows.exe",
+            "sha256": "9901f869bcfe0df3304ee7a42913dc3a8f6d85ad4feff6f6c30c26bfd7063dd4"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "black": "black_windows.exe"
+          }
+        }
+      }
+    }
+  }
+}

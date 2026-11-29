@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "lalibela",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.23"
+    },
+    "0.1.23": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/naodEthiop/lalibela-cli/releases/download/v0.1.23/lalibela_0.1.23_windows_amd64.zip",
+            "sha256": "10f26792a04dfd1dfe5c9ea02dcb18931560c0b44bcf8cd5757e12e99ad8fc7b"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "lalibela": "lalibela.exe"
+          }
+        }
+      }
+    }
+  }
+}

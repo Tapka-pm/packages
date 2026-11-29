@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "openbpx",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.2.1"
+    },
+    "0.2.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/wilddogjp/openbpx/releases/download/v0.2.1/bpx_0.2.1_windows_amd64.zip",
+            "sha256": "98bf461765f9468b1c8dcdfa9aa974df10d7870fe77903a6e15bcb990819ffc1"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "bpx": "bpx.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/wilddogjp/openbpx/releases/download/v0.2.1/bpx_0.2.1_windows_arm64.zip",
+            "sha256": "3f5766dcd57090c4abd0f7282f2253e17678de060067c087848f7360706d85b8"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "bpx": "bpx.exe"
+          }
+        }
+      }
+    }
+  }
+}

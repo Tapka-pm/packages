@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "cerebro",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.11.0"
+    },
+    "0.11.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/cerebroapp/cerebro/releases/download/v0.11.0/Cerebro-0.11.0.exe",
+            "sha256": "e51696d00df7f0bcb444be3ebb898ac25bdd274a3df35ddcc3c05dbb52841873"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "cerebro-0.11.0": "Cerebro-0.11.0.exe"
+          }
+        }
+      }
+    }
+  }
+}

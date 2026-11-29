@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "certkit",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.8.3"
+    },
+    "0.8.3": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/sensiblebit/certkit/releases/download/v0.8.3/certkit_0.8.3_windows_amd64.zip",
+            "sha256": "35fe3ff08773f5878ee116dea054e0352a70e7ed64eba9b0ee2dc8ef9175acb9"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "certkit": "certkit.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/sensiblebit/certkit/releases/download/v0.8.3/certkit_0.8.3_windows_arm64.zip",
+            "sha256": "d19c230ed78401f062b66348c204da247887fd7e8b962245ae3472abf4ab988f"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "certkit": "certkit.exe"
+          }
+        }
+      }
+    }
+  }
+}

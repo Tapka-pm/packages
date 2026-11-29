@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "claudecode",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.1.332"
+    },
+    "2.1.332": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://downloads.claude.ai/claude-code-releases/2.1.332/win32-x64/claude.exe",
+            "sha256": "e6652f9170a07df45f1db3e0520f1df0f7b385181ff74f70f49398a67b5fd320"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "claude": "claude.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://downloads.claude.ai/claude-code-releases/2.1.332/win32-arm64/claude.exe",
+            "sha256": "3e5f5a60279364592f2be7b35a7812f8474e5c8ac809203ceb0a4b12bcd02f32"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "claude": "claude.exe"
+          }
+        }
+      }
+    }
+  }
+}

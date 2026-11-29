@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "yaeachievement",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "5.8.0"
+    },
+    "5.8.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/HolographicHat/Yae/releases/download/5.8.0/YaeAchievement.exe",
+            "sha256": "fd1a7e60db1c5fa24f13875da299f89132e9c11d8db351a84d3dd3cc10cbeef2"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "yaeachievement": "YaeAchievement.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "zsv",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.4.4"
+    },
+    "1.4.4": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/liquidaty/zsv/releases/download/v1.4.4/zsv-1.4.4-amd64-windows-mingw.zip",
+            "sha256": "c986661a16b40acacc2c8c3fc0c3c8893f95361602729bc1a574e38178151ee2"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "zsv": "bin/zsv.exe"
+          }
+        }
+      }
+    }
+  }
+}

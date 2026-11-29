@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "nvidia-gpu-exporter",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.0.0"
+    },
+    "2.0.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/utkuozdemir/nvidia_gpu_exporter/releases/download/v2.0.0/nvidia_gpu_exporter_2.0.0_windows_x86_64.zip",
+            "sha256": "959dc5c645641f9ee3b7b5dcd7e0a57c1ff9ae0078dc71e02379e9232b9b2ef5"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "nvidia_gpu_exporter": "nvidia_gpu_exporter.exe"
+          }
+        }
+      }
+    }
+  }
+}

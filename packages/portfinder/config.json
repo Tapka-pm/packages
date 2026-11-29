@@ -1,0 +1,39 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "portfinder",
+  "get_version": "msi.ps1",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "4.2.0"
+    },
+    "4.2.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/packetThrower/PortFinder/releases/download/v4.2.0/PortFinder_4.2.0_amd64_en-US.msi",
+            "sha256": "9cdd22b59d0e51b1dee3024ada812b0c3fe07f11d859ade591c0417d5e8aeb34"
+          },
+          "install": {
+            "type": "msi",
+            "uninstall": "msi.ps1"
+          },
+          "commands": {}
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/packetThrower/PortFinder/releases/download/v4.2.0/PortFinder_4.2.0_arm64_en-US.msi",
+            "sha256": "a4b2f718678cabdab38d893d4d84eb02e0e8a68660148a77fb1340c214ba9c2f"
+          },
+          "install": {
+            "type": "msi",
+            "uninstall": "msi.ps1"
+          },
+          "commands": {}
+        }
+      }
+    }
+  }
+}

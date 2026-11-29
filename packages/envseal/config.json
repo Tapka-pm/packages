@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "envseal",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "6.3.0"
+    },
+    "6.3.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/viswajith275/EnvSeal-CLI/releases/download/v6.3.0/envseal-windows-x86_64.zip",
+            "sha256": "1856751aa93316f81c177d2f465a1699eb3c91023e6866b666e5ab1e0b378b96"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "envseal": "envseal.exe"
+          }
+        }
+      }
+    }
+  }
+}

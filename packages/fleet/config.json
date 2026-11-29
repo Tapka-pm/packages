@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "fleet",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.7.0"
+    },
+    "2.7.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/cenvero/fleet/releases/download/v2.7.0/fleet_2.7.0_windows_amd64.zip",
+            "sha256": "6aa4008ea6168f1a66fcaf141a8d022b461fe952255e3f95b132f26ba930e466"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "fleet": "fleet.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/cenvero/fleet/releases/download/v2.7.0/fleet_2.7.0_windows_arm64.zip",
+            "sha256": "a592c6538401a5f363fc23071f53d96879c55ef1966e371055d92f91bcc543f9"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "fleet": "fleet.exe"
+          }
+        }
+      }
+    }
+  }
+}

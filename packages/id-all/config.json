@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "id-all",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.1.35"
+    },
+    "1.1.35": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://www.cardpressodownloads.com/downloads/id-all-releases/windows/ID-ALL-1.1.35.zip",
+            "sha256": "2ed548728fc156e71e67837967cee1d73eeb5f15587a45be55617690f110d466"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "id-all-1.1.35": "ID-ALL-1.1.35.exe"
+          }
+        }
+      }
+    }
+  }
+}

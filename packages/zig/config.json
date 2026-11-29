@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "zig",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.17.1"
+    },
+    "0.17.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://ziglang.org/download/0.17.1/zig-x86_64-windows-0.17.1.zip",
+            "sha256": "b03f477a1943673e02aca0f570e8030dffd536ce1f45cbc4d3326ec31159562e"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "zig": "zig-x86_64-windows-0.17.1/zig.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://ziglang.org/download/0.17.1/zig-aarch64-windows-0.17.1.zip",
+            "sha256": "4789895bdb1e312a2ea73b2a7c0a0cc8d2ab62ba6976e834a7c54cf443377c15"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "zig": "zig-aarch64-windows-0.17.1/zig.exe"
+          }
+        }
+      }
+    }
+  }
+}

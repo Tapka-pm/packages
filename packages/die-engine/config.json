@@ -1,0 +1,31 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "die-engine",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "4.0.0"
+    },
+    "4.0.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/horsicq/DIE-engine/releases/download/4.0.0/die_win64_4.0.0.zip",
+            "sha256": "522a649e795123ab89bb7963e3b7c0b492af5a1ece8052f1dee04f3d5cd58593"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "die": "die.exe",
+            "diec": "diec.exe",
+            "diel": "diel.exe"
+          }
+        }
+      }
+    }
+  }
+}

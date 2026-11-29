@@ -1,0 +1,30 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "smtptesttool",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.2.1"
+    },
+    "0.2.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/StruisICT/smtp-test-tool/releases/download/v0.2.1/smtp-test-tool-x86_64-pc-windows-msvc.zip",
+            "sha256": "4dae00b126096811d39a5ecf1569bc3234055587ac0874c5e6e584b0f423fc0c"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "smtp-test-tool": "smtp-test-tool-x86_64-pc-windows-msvc/smtp-test-tool.exe",
+            "smtp-test-tool-gui": "smtp-test-tool-x86_64-pc-windows-msvc/smtp-test-tool-gui.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "avar",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.14.2"
+    },
+    "0.14.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/olamide226/avar/releases/download/v0.14.2/avar_0.14.2_windows_amd64.zip",
+            "sha256": "458b806973e4bf19effbd1d11612eb6023b27a93123ffdf0f619808e5d529048"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "avr": "avr.exe",
+            "avar": "avar.exe",
+            "avrw": "avrw.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/olamide226/avar/releases/download/v0.14.2/avar_0.14.2_windows_arm64.zip",
+            "sha256": "8f1623b79e80be7172ef6c17e3221b36882d0e3700b8f9de2441dd7bb7db54bc"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "avr": "avr.exe",
+            "avrw": "avrw.exe",
+            "avar": "avar.exe"
+          }
+        }
+      }
+    }
+  }
+}

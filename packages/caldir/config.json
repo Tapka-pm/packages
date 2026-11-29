@@ -1,0 +1,34 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "caldir",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.14.9"
+    },
+    "0.14.9": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/t4t5/caldir/releases/download/v0.14.9/caldir-x86_64-pc-windows-msvc.zip",
+            "sha256": "fc9b0f4c530387f2d45aab97a97711d3229f893a3bd098b2536db00f3858fea3"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "caldir-provider-caldav": "caldir-provider-caldav.exe",
+            "caldir-provider-google": "caldir-provider-google.exe",
+            "caldir-provider-icloud": "caldir-provider-icloud.exe",
+            "caldir-provider-outlook": "caldir-provider-outlook.exe",
+            "caldir-provider-webcal": "caldir-provider-webcal.exe",
+            "caldir": "caldir.exe"
+          }
+        }
+      }
+    }
+  }
+}

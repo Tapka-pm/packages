@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "outpost-cli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.4.1"
+    },
+    "0.4.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://cdn.deepfathom.ai/outpost/public/stable/v0.4.1/outpost-cli-win-x64-v0.4.1.zip",
+            "sha256": "c839fb67127b9310273bee9690b81c4e8b23e6aa01034922a1141639bb950c29"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "outpost": "outpost.exe"
+          }
+        }
+      }
+    }
+  }
+}

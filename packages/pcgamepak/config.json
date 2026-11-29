@@ -1,0 +1,30 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "pcgamepak",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.2.0"
+    },
+    "1.2.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/HarryBMa/pc-gamepak/releases/download/v1.2.0/pc-gamepak-1.2.0-windows-x86_64.zip",
+            "sha256": "a7534accecde15762078e364864bd3237be31253812aeb11a3c13d0af567c836"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "pc-gamepak-watcher": "pc-gamepak-1.1.0-windows-x86_64/pc-gamepak-watcher.exe",
+            "pc-gamepak": "pc-gamepak-1.1.0-windows-x86_64/pc-gamepak.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "cyanrip",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.9.3.1"
+    },
+    "0.9.3.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/cyanreg/cyanrip/releases/download/v0.9.3.1/cyanrip-win64.exe",
+            "sha256": "ea9075cad63ccecedfacefb8481c13b40d3ffb124a5c8c1bad7b408660a1c08d"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "cyanrip": "cyanrip-win64.exe"
+          }
+        }
+      }
+    }
+  }
+}

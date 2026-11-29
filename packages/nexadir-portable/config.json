@@ -1,0 +1,30 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "nexadir-portable",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.29.0"
+    },
+    "0.29.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/SosomLab/nexa-dir3/releases/download/v0.29.0/nexa-dir-0.29.0-windows-x64-portable.zip",
+            "sha256": "690ae8a5007783ffb85b05717c7dca45c329cc720f887f57e6557b22b238b602"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "nexa-dir": "nexa-dir.exe",
+            "nexa-copy": "nexa-copy.exe"
+          }
+        }
+      }
+    }
+  }
+}

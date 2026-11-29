@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "keradb-cli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.0"
+    },
+    "0.1.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/KeraDB/keradb/releases/download/v0.1.0/keradb-windows-x64.exe",
+            "sha256": "eca76d5e86a2370c30a45aee103cf71c40e836a557716e951fa2da5483ba62cc"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "keradb": "keradb-windows-x64.exe"
+          }
+        }
+      }
+    }
+  }
+}

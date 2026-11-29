@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "grain",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.7.2"
+    },
+    "0.7.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/grain-lang/grain/releases/download/grain-v0.7.2/grain-win-x64.exe",
+            "sha256": "e7b57dbe184827bb12194c74462e2c1b40fd6d043eb4b2053a039d966c3ed538"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "grain": "grain-win-x64.exe"
+          }
+        }
+      }
+    }
+  }
+}

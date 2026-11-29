@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "netmaker",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.8.0"
+    },
+    "1.8.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/gravitl/netmaker/releases/download/v1.8.0/nmctl-windows-amd64.exe",
+            "sha256": "063c32e57ec3bef7e3f7d743969311f9d68d3ed0ac37e09bf023c7a0a8286ae6"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "nmctl-windows-amd64": "nmctl-windows-amd64.exe"
+          }
+        }
+      }
+    }
+  }
+}

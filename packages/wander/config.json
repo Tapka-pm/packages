@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "wander",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.1.2"
+    },
+    "1.1.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/robinovitch61/wander/releases/download/v1.1.2/wander_1.1.2_Windows_x86_64.zip",
+            "sha256": "707313411ee3c5c6b02c09638db2d3abb6eec86e2fa3831141005c5a28c22d98"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "wander": "wander.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/robinovitch61/wander/releases/download/v1.1.2/wander_1.1.2_Windows_arm64.zip",
+            "sha256": "26b06b15b1b4f369250fe154e477b8f836f566875ef17ae292a23db6703d4d09"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "wander": "wander.exe"
+          }
+        }
+      }
+    }
+  }
+}

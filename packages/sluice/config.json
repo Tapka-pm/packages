@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "sluice",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.163.11"
+    },
+    "0.163.11": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/sluicesync/sluice/releases/download/v0.163.11/sluice_0.163.11_Windows_x86_64.zip",
+            "sha256": "fd96bf65516eff0fde8a668923ef66c82ece0785c44b1507b730831f85eb2422"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "sluice": "sluice.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/sluicesync/sluice/releases/download/v0.163.11/sluice_0.163.11_Windows_arm64.zip",
+            "sha256": "9196e3e2242181e40d635a24da42332fd8dfd73c18f549e6f766b838c2edd872"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "sluice": "sluice.exe"
+          }
+        }
+      }
+    }
+  }
+}

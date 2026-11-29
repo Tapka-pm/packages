@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "agentegress",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.4"
+    },
+    "0.1.4": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/co2water/agentegress/releases/download/v0.1.4/agentegress_v0.1.4_windows_amd64.zip",
+            "sha256": "2752115aa6b34aed074267fcd56c7c6d0d77ea0b7e4f50fadcbc60ffdecd6626"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "agentegress": "agentegress.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/co2water/agentegress/releases/download/v0.1.4/agentegress_v0.1.4_windows_arm64.zip",
+            "sha256": "ab5d690235cebfaa40dbcfebeb43adbc1e539fd581fa6d5cd5538c575892f9e6"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "agentegress": "agentegress.exe"
+          }
+        }
+      }
+    }
+  }
+}

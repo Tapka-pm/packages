@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "glow",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "3.0.0"
+    },
+    "3.0.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/charmbracelet/glow/releases/download/v3.0.0/glow_3.0.0_Windows_x86_64.zip",
+            "sha256": "d8907e07436ecbb6738bc0e3bbf8aa6159e351f95082e9db3c3fc4200086f809"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "glow": "glow_3.0.0_Windows_x86_64/glow.exe"
+          }
+        }
+      }
+    }
+  }
+}

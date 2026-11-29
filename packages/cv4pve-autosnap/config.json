@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "cv4pve-autosnap",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.2.1"
+    },
+    "2.2.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Corsinvest/cv4pve-autosnap/releases/download/v2.2.1/cv4pve-autosnap.exe-win-x64.zip",
+            "sha256": "a635c8df6b21809621eddbcd19a93e67b18a29b6cdd16a474b4b1b22ed7a4880"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "cv4pve-autosnap": "cv4pve-autosnap.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/Corsinvest/cv4pve-autosnap/releases/download/v2.2.1/cv4pve-autosnap.exe-win-arm64.zip",
+            "sha256": "e60e9a1bef0e826725d66c71fa6d9d2041fd221ad4cc3d7cba59ee043192b054"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "cv4pve-autosnap": "cv4pve-autosnap.exe"
+          }
+        }
+      }
+    }
+  }
+}

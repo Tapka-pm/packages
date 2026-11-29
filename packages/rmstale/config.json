@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "rmstale",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.19.39"
+    },
+    "1.19.39": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/danstis/rmstale/releases/download/v1.19.39/rmstale_1.19.39_Windows_x86_64.zip",
+            "sha256": "b7bffc92a01ec56dee3ee4908993ba6f83187c960caa6e78588a31db41861a21"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "rmstale": "rmstale.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/danstis/rmstale/releases/download/v1.19.39/rmstale_1.19.39_Windows_arm64.zip",
+            "sha256": "ebaf1bf92751a9b0233f21e62b6b121441331ecbf91e2de2faa5c89dc6517779"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "rmstale": "rmstale.exe"
+          }
+        }
+      }
+    }
+  }
+}

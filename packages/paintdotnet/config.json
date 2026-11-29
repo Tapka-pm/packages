@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "paintdotnet",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "5.2"
+    },
+    "5.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/paintdotnet/release/releases/download/v5.2/paint.net.5.2.portable.x64.zip",
+            "sha256": "2689a4fe58f91605d210c4481f16fb503b6f6ad4edd7f397251c8d9e7de8928b"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "paintdotnet": "paintdotnet.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/paintdotnet/release/releases/download/v5.2/paint.net.5.2.portable.arm64.zip",
+            "sha256": "23f77e3340f4220c90834709e324dbb60cc6061d97726c87a07d2b9cdfe89696"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "paintdotnet": "paintdotnet.exe"
+          }
+        }
+      }
+    }
+  }
+}

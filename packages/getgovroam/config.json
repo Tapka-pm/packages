@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "getgovroam",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "4.2.6"
+    },
+    "4.2.6": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/geteduroam/windows-app/releases/download/v4.2.6/getgovroam.exe",
+            "sha256": "a7bb1acc25a4df3890a9b578334645f8f7e162989bcbd60d7072d9f541c016e3"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "getgovroam": "getgovroam.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/geteduroam/windows-app/releases/download/v4.2.6/getgovroam_arm.exe",
+            "sha256": "1cbfc051f4751ebde47bb0b00c211bb39ccae72244b0516653be669291ea3565"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "getgovroam_arm": "getgovroam_arm.exe"
+          }
+        }
+      }
+    }
+  }
+}

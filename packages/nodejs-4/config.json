@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "nodejs-4",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "4.8.7"
+    },
+    "4.8.7": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://nodejs.org/dist/v4.8.7/node-v4.8.7-win-x64.zip",
+            "sha256": "89b98f4cc7a2c1011e1a19ec1d1c7c8d26e29ad9c1b4441196ece6b1e398235a"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "node": "node-v4.8.7-win-x64/node.exe"
+          }
+        }
+      }
+    }
+  }
+}

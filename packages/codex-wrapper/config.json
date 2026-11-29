@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "codex-wrapper",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "6.8.2"
+    },
+    "6.8.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/stellarlinkco/myclaude/releases/download/v6.8.2/codeagent-wrapper-windows-amd64.exe",
+            "sha256": "bf24aaac57a78f33427549925eeada20797f5a44872619317f94ee5f6115cd04"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "codex-wrapper": "codeagent-wrapper-windows-amd64.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/stellarlinkco/myclaude/releases/download/v6.8.2/codeagent-wrapper-windows-arm64.exe",
+            "sha256": "cc688af4eae7983bbb7f3ab4636d30fddfd5ab7875d68249e422d8ece78d16b4"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "codex-wrapper": "codeagent-wrapper-windows-arm64.exe"
+          }
+        }
+      }
+    }
+  }
+}

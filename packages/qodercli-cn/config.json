@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "qodercli-cn",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.1.100"
+    },
+    "1.1.100": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://static.qoder.com.cn/qoder-cli-cn/releases/1.1.100/qoderclicn-windows-x64.zip",
+            "sha256": "3f3a0e730bf89efd0a09ee903d2ab0aab1b5ce4775821a0108481b12b1d81870"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "qodercn": "qoderclicn.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://static.qoder.com.cn/qoder-cli-cn/releases/1.1.100/qoderclicn-windows-arm64.zip",
+            "sha256": "1a33d76647a3afdcd9677889079eb7aa6665f00d7b9ac717d461058e5bc0070a"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "qodercn": "qoderclicn.exe"
+          }
+        }
+      }
+    }
+  }
+}

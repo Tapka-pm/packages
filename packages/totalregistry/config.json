@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "totalregistry",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.9.8"
+    },
+    "0.9.8": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/zodiacon/TotalRegistry/releases/download/v0.9.8/TotalReg.exe",
+            "sha256": "e5b603efad3138900df44735e7b430bfd1bc5e34a265c7e92c01e444e848b211"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "totalreg": "TotalReg.exe"
+          }
+        }
+      }
+    }
+  }
+}

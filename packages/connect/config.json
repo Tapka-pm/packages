@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "connect",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.11.177"
+    },
+    "0.11.177": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/anyrayHQ/install/releases/download/connect-v0.11.177/anyray-connect-windows-x64.exe",
+            "sha256": "c08e2ba771cfd4b3050422eb19f55f650cc8f45f6d3d97a7efb759c070e2494b"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "anyray-connect": "anyray-connect-windows-x64.exe"
+          }
+        }
+      }
+    }
+  }
+}

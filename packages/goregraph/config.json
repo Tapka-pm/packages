@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "goregraph",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.4.4"
+    },
+    "1.4.4": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/gorecodecom/goregraph/releases/download/v1.4.4/goregraph_Windows_x86_64.zip",
+            "sha256": "6c1b923e7381defa8562dc4bfa03955c32970736fbcad87d030a953612bd3e96"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "goregraph": "goregraph.exe"
+          }
+        }
+      }
+    }
+  }
+}

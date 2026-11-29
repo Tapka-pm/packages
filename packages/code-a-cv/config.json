@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "code-a-cv",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.3.0"
+    },
+    "0.3.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/voxvanhieu/code-a-cv/releases/download/v0.3.0/cac-x86_64-pc-windows-msvc.zip",
+            "sha256": "5c02dae8ae64b14e13d48c7ab12036073d2bc8faf395d2ff6ff74839d3166d87"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "cac": "cac.exe"
+          }
+        }
+      }
+    }
+  }
+}

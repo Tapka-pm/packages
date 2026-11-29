@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "netscli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.3.4"
+    },
+    "0.3.4": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/fstubner/netscli/releases/download/v0.3.4/netscli-windows-x86_64.exe",
+            "sha256": "2341cc71ad79aa6470643c63475c75c4607a48438938a365f8f798c4a9100173"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "netscli": "netscli-windows-x86_64.exe"
+          }
+        }
+      }
+    }
+  }
+}

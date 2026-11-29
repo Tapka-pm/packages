@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "git-crypt-unofficial",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.8.0"
+    },
+    "0.8.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/ja-ortiz-uniandes/git-crypt-windows-builds/releases/download/0.8.0/git-crypt-0.8.0-x86_64.exe",
+            "sha256": "89ef7ee5dea74e906d3b719f5e19c98b942647536230ae1a93c8f9b7ae764417"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "git-crypt": "git-crypt-0.8.0-x86_64.exe"
+          }
+        }
+      }
+    }
+  }
+}

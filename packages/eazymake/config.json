@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "eazymake",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.5.2"
+    },
+    "1.5.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/3667808244/EazyMake/releases/download/v1.5.2/ezmk-windows-x64.zip",
+            "sha256": "1cabc1061d8df8560c6a6acfd03c50e384bb131fc5de6667fe9d640f1ed1b04b"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "ezmk": "ezmk.exe"
+          }
+        }
+      }
+    }
+  }
+}

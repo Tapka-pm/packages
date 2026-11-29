@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "xlflow",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.37.0"
+    },
+    "0.37.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/harumiWeb/xlflow/releases/download/v0.37.0/xlflow_windows_x86_64.zip",
+            "sha256": "28298aeb8b0943da844f804ec4d4cbd0c88d53ea4f5dc97209fc690f0f33da64"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "xlflow": "xlflow.exe"
+          }
+        }
+      }
+    }
+  }
+}

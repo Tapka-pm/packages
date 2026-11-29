@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "azure-aks-engine-azurestack",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.85.1"
+    },
+    "0.85.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Azure/aks-engine-azurestack/releases/download/release-v0.85.1/aks-engine-azurestack-release-v0.85.1-windows-amd64.zip",
+            "sha256": "8e000242501d9fde8571a524ab4125e2bb7cc419564f4d18d2614926d9219a49"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "aks-engine-azurestack": "aks-engine-azurestack-release-v0.85.1-windows-amd64/aks-engine-azurestack.exe"
+          }
+        }
+      }
+    }
+  }
+}

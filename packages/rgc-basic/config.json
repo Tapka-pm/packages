@@ -1,0 +1,30 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "rgc-basic",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.1.1"
+    },
+    "2.1.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/omiq/rgc-basic/releases/download/v2.1.1/basic-windows.zip",
+            "sha256": "ab3c94a150b3f659a74da27a9038c3f057aaf8e9b033499bd199cbb4f2173018"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "basic-gfx": "windows/basic-gfx.exe",
+            "basic": "windows/basic.exe"
+          }
+        }
+      }
+    }
+  }
+}

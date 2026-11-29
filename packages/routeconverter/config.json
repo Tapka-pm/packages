@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "routeconverter",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "3.8"
+    },
+    "3.8": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://releases.routeconverter.com/previous-releases/3.8/RouteConverterWindows.exe",
+            "sha256": "80c5d486a7a0008abb88048edfd9eaf082fdd5532b827433159f99a5513f458a"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "routeconverter": "RouteConverterWindows.exe"
+          }
+        }
+      }
+    }
+  }
+}

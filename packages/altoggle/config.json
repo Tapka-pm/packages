@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "altoggle",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.3.0"
+    },
+    "0.3.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/dayflower/altoggle/releases/download/v0.3.0/altoggle.exe",
+            "sha256": "77b3d608b79e9f009864e2ace5596f30e340b202ab2e6950af1eb83bafb5889f"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "altoggle": "altoggle.exe"
+          }
+        }
+      }
+    }
+  }
+}

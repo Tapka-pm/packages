@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "wau-settings-gui",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.9.4.0"
+    },
+    "1.9.4.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/KnifMelti/WAU-Settings-GUI/releases/download/v1.9.4.0/WAU-Settings-GUI-v1.9.4.0.zip",
+            "sha256": "b54a0ce20c771979f22d462482825f58421b26f1562d7b7efefed8f3be322406"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "wau-settings-gui": "WAU-Settings-GUI.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "openlist",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "4.2.10"
+    },
+    "4.2.10": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/OpenListTeam/OpenList/releases/download/v4.2.10/openlist-windows-amd64.zip",
+            "sha256": "e5317fb186a541558421ffebd4b0b9579d0292f9e884025f0b85994bbf6c7c81"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "openlist": "openlist.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/OpenListTeam/OpenList/releases/download/v4.2.10/openlist-windows-arm64.zip",
+            "sha256": "90a695c3e0b2d18bcae14beeda0828980d75419f7b0d2c0d89d03b5f8e1831e1"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "openlist": "openlist.exe"
+          }
+        }
+      }
+    }
+  }
+}

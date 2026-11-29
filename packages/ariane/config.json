@@ -1,0 +1,28 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "ariane",
+  "get_version": "msi.ps1",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "26.5.0"
+    },
+    "26.5.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Ariane-s-Line/Ariane-Release/releases/download/26.5.0/Ariane-26.5.0-WINDOWS-x64.msi",
+            "sha256": "5df18c40d9dc206d4047717746b04ad9b975aa014c478cde7cebcac9a2979e74"
+          },
+          "install": {
+            "type": "msi",
+            "uninstall": "msi.ps1"
+          },
+          "commands": {}
+        }
+      }
+    }
+  }
+}

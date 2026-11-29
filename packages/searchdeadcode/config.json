@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "searchdeadcode",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.21.0"
+    },
+    "0.21.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/KevinDoremy/SearchDeadCode/releases/download/v0.21.0/searchdeadcode-windows-x86_64.exe",
+            "sha256": "559efba5f2b239053ad4a52f85dfd8a414167ec12205477d14295c026e55e098"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "searchdeadcode": "searchdeadcode-windows-x86_64.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "adguardhome",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.107.80"
+    },
+    "0.107.80": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/AdguardTeam/AdGuardHome/releases/download/v0.107.80/AdGuardHome_windows_amd64.zip",
+            "sha256": "46f69352b088595ff2764917d1209a69a3e8fa7a60a643201fd0d4da3d9c94bb"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "adguardhome": "AdGuardHome/AdGuardHome.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/AdguardTeam/AdGuardHome/releases/download/v0.107.80/AdGuardHome_windows_arm64.zip",
+            "sha256": "6d28d4efaa99ddc3cebedf0c37a9dcb4df415bba490a8fa009376daf8db75696"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "adguardhome": "AdGuardHome/AdGuardHome.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "mouseless",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.4.3"
+    },
+    "0.4.3": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/croian/mouseless/releases/download/v0.4.3/mouseless-portable_v0.4.3.zip",
+            "sha256": "a5793c931b5b71d9affa497f15120069fa6aacb6c7f1fda9f3724df35a50521c"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "mouseless": "mouseless/mouseless.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "headroom",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.1.1"
+    },
+    "2.1.1": {
+      "type": "package",
+      "dependencies": [
+        "ffmpeg"
+      ],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/M-Igashi/headroom/releases/download/v2.1.1/headroom-v2.1.1-windows-x86_64.zip",
+            "sha256": "0439c628c98b43c8a333de1b8fe185e0eaf294e37dcee5000aa38d5a9a078fef"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "headroom": "headroom.exe"
+          }
+        }
+      }
+    }
+  }
+}

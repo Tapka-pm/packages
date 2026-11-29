@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "obot",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "v0.28.2"
+    },
+    "v0.28.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/obot-platform/obot/releases/download/v0.28.2/obot_v0.28.2_windows_amd64.zip",
+            "sha256": "e3dd1698595bb60b28775d4ca798b323c5575f5cb0c4d498c18806103cccef14"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "obot": "obot.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/obot-platform/obot/releases/download/v0.28.2/obot_v0.28.2_windows_arm64.zip",
+            "sha256": "2e4cc4653d725e93026cb69af490d4fc3bd220eb68da709042ddb54484b9a278"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "obot": "obot.exe"
+          }
+        }
+      }
+    }
+  }
+}

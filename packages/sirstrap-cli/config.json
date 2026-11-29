@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "sirstrap-cli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "10.12.6.0"
+    },
+    "10.12.6.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/massimopaganigh/Sirstrap/releases/download/v10.12.6.0-beta/Sirstrap.CLI_fat.zip",
+            "sha256": "916a4b620741c25a6ebbdef2efe1620f89269d878619715923d5fbc12d99d900"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "sirstrap.cli": "Sirstrap.exe"
+          }
+        }
+      }
+    }
+  }
+}

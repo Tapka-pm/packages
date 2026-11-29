@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "xeniamanager",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "5.0.1"
+    },
+    "5.0.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/xenia-manager/xenia-manager/releases/download/5.0.1/xenia_manager.zip",
+            "sha256": "5eb62ff50feadc8cf0a419ba7a67b92fd729a4f7bfbab1dd7b728a481c76ff40"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "xeniamanager": "XeniaManager.exe"
+          }
+        }
+      }
+    }
+  }
+}

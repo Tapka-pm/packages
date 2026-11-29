@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "wimygit-nightly",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.99.13"
+    },
+    "2.99.13": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/zelon/wimygit/releases/download/nightly-v2.99.13/wimygit-windows-nightly-v2.99.13.zip",
+            "sha256": "e29bddefa5e38767ceef50722ceec395a93f2547784f735a15027fb438f9543c"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "wimygitn": "WimyGitN.exe"
+          }
+        }
+      }
+    }
+  }
+}

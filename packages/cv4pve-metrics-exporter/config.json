@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "cv4pve-metrics-exporter",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.1.0"
+    },
+    "2.1.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Corsinvest/cv4pve-metrics-exporter/releases/download/v2.1.0/cv4pve-metrics-exporter.exe-win-x64.zip",
+            "sha256": "913559340b658e1519e7beaf36dfb2d189fe8a1fdfe54f100becf9f6ab1377a2"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "cv4pve-metrics-exporter": "cv4pve-metrics-exporter.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/Corsinvest/cv4pve-metrics-exporter/releases/download/v2.1.0/cv4pve-metrics-exporter.exe-win-arm64.zip",
+            "sha256": "d6ce309baf0ea4bf6418670488558be60c42984efccc5a9e0e29671e16c48dbe"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "cv4pve-metrics-exporter": "cv4pve-metrics-exporter.exe"
+          }
+        }
+      }
+    }
+  }
+}

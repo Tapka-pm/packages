@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "mendo",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.5.2.0"
+    },
+    "0.5.2.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/tanaton/mendo/releases/download/v0.5.2.0/mendo.zip",
+            "sha256": "8778ad7f148856439780b8ba09566221e467d632ac17f5d43a1580a819871300"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "mendo": "mendo.exe"
+          }
+        }
+      }
+    }
+  }
+}

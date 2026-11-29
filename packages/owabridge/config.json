@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "owabridge",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.6.1"
+    },
+    "0.6.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/nkiyohara/owa-bridge/releases/download/v0.6.1/owa-bridge_0.6.1_windows_amd64.zip",
+            "sha256": "1a0a2a7f0fe17d61b38746195d7b7f1ae2cba97a0275ef47b6995ffad71c2626"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "owa": "owa.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/nkiyohara/owa-bridge/releases/download/v0.6.1/owa-bridge_0.6.1_windows_arm64.zip",
+            "sha256": "3a850ccef14f020b0582acc178f324abf01b2dabad60d8359d7d7fe7bcd3aa52"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "owa": "owa.exe"
+          }
+        }
+      }
+    }
+  }
+}

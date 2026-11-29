@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "hwinfo-tui",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.1.2"
+    },
+    "1.1.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/JuanjoFuchs/hwinfo-tui/releases/download/v1.1.2/hwinfo-tui-1.1.2-windows-x64.exe",
+            "sha256": "59b4a0f1578ffb8482818ac7249adc45f663b705308923b7a03558535a17851b"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "hwinfo-tui": "hwinfo-tui-1.1.2-windows-x64.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "getmyip",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.24.0"
+    },
+    "0.24.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Timthreetwelve/GetMyIP/releases/download/v0.24.0/GetMyIP_0.24.0_SC_x64_Portable.zip",
+            "sha256": "b8850c1e446d2a9646ed4293f09cfff9a7aac50d27a55e68eb3e1edbf67d9115"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "getmyip": "Get My IP/GetMyIP.exe"
+          }
+        }
+      }
+    }
+  }
+}

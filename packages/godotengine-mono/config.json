@@ -1,0 +1,44 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "godotengine-mono",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "4.7.2"
+    },
+    "4.7.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/godotengine/godot/releases/download/4.7.2-stable/Godot_v4.7.2-stable_mono_win64.zip",
+            "sha256": "a2a48473a7414c5f19fab690518caebb738c09ef9601f6bd2388676a7f53b3c0"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "godot": "Godot_v4.7.2-stable_mono_win64/Godot_v4.7.2-stable_mono_win64.exe",
+            "godot_console": "Godot_v4.7.2-stable_mono_win64/Godot_v4.7.2-stable_mono_win64_console.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/godotengine/godot/releases/download/4.7.2-stable/Godot_v4.7.2-stable_mono_windows_arm64.zip",
+            "sha256": "8c02d8c5cb459535ef2595f52ff3feb99744c7efff79d7c09855c267bbe91979"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "godot": "Godot_v4.7.2-stable_mono_windows_arm64/Godot_v4.7.2-stable_mono_windows_arm64.exe",
+            "godot_console": "Godot_v4.7.2-stable_mono_windows_arm64/Godot_v4.7.2-stable_mono_windows_arm64_console.exe"
+          }
+        }
+      }
+    }
+  }
+}

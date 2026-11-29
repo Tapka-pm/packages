@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "kache-unstable",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.0.0-rc.3"
+    },
+    "2.0.0-rc.3": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/kunobi-ninja/kache/releases/download/v2.0.0-rc.3/kache-x86_64-pc-windows-msvc.zip",
+            "sha256": "86c321b7171fecb5dede8fccbcd59dc5061fae506461a0d5ec891603b84757a8"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "kache": "kache.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/kunobi-ninja/kache/releases/download/v2.0.0-rc.3/kache-aarch64-pc-windows-msvc.zip",
+            "sha256": "232778080a5fbb26b4044361bf2c250b95095f187739c8e9c1675e5ad663e32f"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "kache": "kache.exe"
+          }
+        }
+      }
+    }
+  }
+}

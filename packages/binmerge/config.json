@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "binmerge",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.0.3"
+    },
+    "1.0.3": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/putnam/binmerge/releases/download/1.0.3/binmerge-1.0.3-win64.zip",
+            "sha256": "929008c0ffb4d1e4d584c2e90642f3b907c2ab5e3737ee19593c91a33d617f2e"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "binmerge": "binmerge-1.0.3-win64/binmerge.exe"
+          }
+        }
+      }
+    }
+  }
+}

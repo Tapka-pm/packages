@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "reason",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.5.5"
+    },
+    "0.5.5": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/git-ksk/reasoning-harness/releases/download/reason-v0.5.5/reason-v0.5.5-windows-x86_64.zip",
+            "sha256": "6c319a8c2e06e2c9b8146db7f38c07afb156ebe7770959f3f2cfcc1c4b15566f"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "reason": "reason-v0.5.5-windows-x86_64/reason.exe"
+          }
+        }
+      }
+    }
+  }
+}

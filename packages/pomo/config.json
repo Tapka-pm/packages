@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "pomo",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.2.1"
+    },
+    "1.2.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Bahaaio/pomo/releases/download/v1.2.1/pomo_Windows_x86_64.zip",
+            "sha256": "f1f310cefe8fcb6f93289b961eb16218b9833dfe9a8f7a71ec802b349700e43c"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "pomo": "pomo.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/Bahaaio/pomo/releases/download/v1.2.1/pomo_Windows_arm64.zip",
+            "sha256": "7572848a9dac54ef1d0acaad4a3939b5ee640551c96ee04e0dddedda754ca5f5"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "pomo": "pomo.exe"
+          }
+        }
+      }
+    }
+  }
+}

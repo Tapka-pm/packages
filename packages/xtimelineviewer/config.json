@@ -1,0 +1,44 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "xtimelineviewer",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.2.0"
+    },
+    "2.2.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/daruyanagi/XTimelineViewer/releases/download/v2.2.0/XTimelineViewer-v2.2.0-win-x64.zip",
+            "sha256": "548e925c2f2716ff7a27180daf9722ba9b605e03ad7d731bbd984fde8719d5ab"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "xtimelineviewer": "XTimelineViewer.exe",
+            "xtv": "xtv.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/daruyanagi/XTimelineViewer/releases/download/v2.2.0/XTimelineViewer-v2.2.0-win-arm64.zip",
+            "sha256": "d8aaab4956053dd22ea2285fc0bbf9a0b04421bab22d5b4bf61f2c467b0c6a07"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "xtimelineviewer": "XTimelineViewer.exe",
+            "xtv": "xtv.exe"
+          }
+        }
+      }
+    }
+  }
+}

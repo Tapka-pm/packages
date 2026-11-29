@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "jfrog-cli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.134.0"
+    },
+    "2.134.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://releases.jfrog.io/artifactory/jfrog-cli/v2-jf/2.134.0/jfrog-cli-windows-amd64/jf.exe",
+            "sha256": "b8c55cfb4a20327da51717b226a286026ae8ed689e3ad480fceff2343f99254d"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "jf": "jf.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "sabaki",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.60.0"
+    },
+    "0.60.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/SabakiHQ/Sabaki/releases/download/v0.60.0/sabaki-v0.60.0-win-x64-portable.exe",
+            "sha256": "67a9169cdf8c4e283f6670511a743884bfe334800d27f84583abd22624d29ab4"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "sabaki-v0.60.0-win-x64-portable": "sabaki-v0.60.0-win-x64-portable.exe"
+          }
+        }
+      }
+    }
+  }
+}

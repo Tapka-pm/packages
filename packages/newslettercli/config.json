@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "newslettercli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.0.0-BETA-1"
+    },
+    "1.0.0-BETA-1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/loickal/newsletter-cli/releases/download/v1.0.0-BETA-1/newsletter-cli_1.0.0-BETA-1_windows_amd64.zip",
+            "sha256": "0a16864191288dfd187ceedfcd06acea4f0e48c22da70213261be6596be80040"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "newsletter-cli": "newsletter-cli.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/loickal/newsletter-cli/releases/download/v1.0.0-BETA-1/newsletter-cli_1.0.0-BETA-1_windows_arm64.zip",
+            "sha256": "6b2a86218a3c35724da025674d6845df4f3b230ac6ce52f8be38d021e79d2eb5"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "newsletter-cli": "newsletter-cli.exe"
+          }
+        }
+      }
+    }
+  }
+}

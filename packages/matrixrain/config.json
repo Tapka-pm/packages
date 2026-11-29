@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "matrixrain",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.7.0"
+    },
+    "1.7.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/relmer/MatrixRain/releases/download/v1.7.0/MatrixRain.exe",
+            "sha256": "4c6f02f2dd5c3887ab5a4a95069066f00824e7a2c923680927212b516cd2bdf0"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "matrixrain": "MatrixRain.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/relmer/MatrixRain/releases/download/v1.7.0/MatrixRain-ARM64.exe",
+            "sha256": "0b25ebc594a30d59e7c7bfb45143947d8ee5da709954e592511b7050ad6a7f04"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "matrixrain": "MatrixRain-ARM64.exe"
+          }
+        }
+      }
+    }
+  }
+}

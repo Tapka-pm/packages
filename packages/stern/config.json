@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "stern",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.35.0"
+    },
+    "1.35.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/stern/stern/releases/download/v1.35.0/stern_1.35.0_windows_amd64.zip",
+            "sha256": "eb2fba5caa9a0f8e4b58045de2ed1efa59d283770607f937aaf50d836bd285ac"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "stern": "stern.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/stern/stern/releases/download/v1.35.0/stern_1.35.0_windows_arm64.zip",
+            "sha256": "15e3195331d22684254dd0ee5db464133cb4acfdffb048222e7621db0402b516"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "stern": "stern.exe"
+          }
+        }
+      }
+    }
+  }
+}

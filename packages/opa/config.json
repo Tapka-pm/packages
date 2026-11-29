@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "opa",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.23.0"
+    },
+    "1.23.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/open-policy-agent/opa/releases/download/v1.23.0/opa_windows_amd64.exe",
+            "sha256": "ceac79fc9f9ee73a27429e8f291f8841d6638768db2e93be2bab277f5fdfaf1c"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "opa": "opa_windows_amd64.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "nvpirevamped",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "7.3.2.0"
+    },
+    "7.3.2.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/xHybred/NvidiaProfileInspectorRevamped/releases/download/v7.3.2.0/NVPI-R.zip",
+            "sha256": "febb6e1dda9b420e918aeb54deaf176612a5f2371b0287079bd58a5103757d47"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "nvpi-r": "NVPI Revamped App/NVPI-R.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "zoio",
+  "get_version": "msi.ps1",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.4.0"
+    },
+    "0.4.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/marcelotrevisani/zoio/releases/download/v0.4.0/zoio-v0.4.0-x86_64.msi",
+            "sha256": "c69661f70aac029ca9cffd7e0baa4be5a9a79bd4d8b8a3e082aeb971472adda5"
+          },
+          "install": {
+            "type": "msi",
+            "uninstall": "msi.ps1"
+          },
+          "commands": {}
+        }
+      }
+    }
+  }
+}

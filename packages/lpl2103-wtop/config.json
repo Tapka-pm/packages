@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "lpl2103-wtop",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.0"
+    },
+    "0.1.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/lpl2103/wtop/releases/download/v0.1.0/wtop.exe",
+            "sha256": "d150e93cccf951465e10d227c5b1bade434ca82424ac7e8dba12518c783c1305"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "wtop": "wtop.exe"
+          }
+        }
+      }
+    }
+  }
+}

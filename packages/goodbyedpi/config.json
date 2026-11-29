@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "goodbyedpi",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.2.3rc3"
+    },
+    "0.2.3rc3": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/ValdikSS/GoodbyeDPI/releases/download/0.2.3rc3/goodbyedpi-0.2.3rc3-2.zip",
+            "sha256": "37f96b32d050dadcc930a639eba68e1ccd57ed5c04a5f77dfca908f01905a4c5"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "goodbyedpi": "goodbyedpi-0.2.3rc3-2/x86_64/goodbyedpi.exe"
+          }
+        }
+      }
+    }
+  }
+}

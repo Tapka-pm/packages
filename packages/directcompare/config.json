@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "directcompare",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.9.4"
+    },
+    "1.9.4": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://dl.directcompare.dev/DirectCompare-v1.9.4-Windows.zip",
+            "sha256": "44c0e9909d657fdf5416be52125fcbe1aaffd56078ceaf68a7f3046a0227c254"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "dircompare": "DirectCompare.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "jprofiler-13-agent",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "13.0.7"
+    },
+    "13.0.7": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://download.ej-technologies.com/jprofiler/jprofiler_agent_windows-x64_13_0_7.zip",
+            "sha256": "7a9dbdbf96dda6971d707995773f6dc944bc0339c8ee1ab84272252dfb04a5d8"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "jpcontroller": "jprofiler13/bin/jpcontroller.exe",
+            "jpdump": "jprofiler13/bin/jpdump.exe",
+            "jpenable": "jprofiler13/bin/jpenable.exe"
+          }
+        }
+      }
+    }
+  }
+}

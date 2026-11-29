@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "wishlist",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.15.2"
+    },
+    "0.15.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/charmbracelet/wishlist/releases/download/v0.15.2/wishlist_0.15.2_Windows_x86_64.zip",
+            "sha256": "b0122f03751ba00bbc9678814d31319f823e9b0a3f4e0790f36f7c7e6e11e945"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "wishlist": "wishlist_0.15.2_Windows_x86_64/wishlist.exe"
+          }
+        }
+      }
+    }
+  }
+}

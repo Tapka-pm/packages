@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "godwitsync",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.5.1"
+    },
+    "0.5.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://downloads.godwit.io/godwit-sync/v0.5.1/godwit-sync_0.5.1_windows_amd64.zip",
+            "sha256": "e977be1620656e8fcb257c40cec0f7ea2778179d768816a744ea17d6a0f53345"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "godwit": "godwit.exe"
+          }
+        }
+      }
+    }
+  }
+}

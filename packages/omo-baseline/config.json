@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "omo-baseline",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "5.1.86"
+    },
+    "5.1.86": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/code-yeongyu/oh-my-openagent/releases/download/v5.1.86/omo-windows-x64-baseline.exe",
+            "sha256": "1bdc8d838309bb9a65e2757ee39f02c8e70551dba5aa70f814c14caa136c54e9"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "omo": "omo-windows-x64-baseline.exe"
+          }
+        }
+      }
+    }
+  }
+}

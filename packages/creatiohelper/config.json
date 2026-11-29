@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "creatiohelper",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.2.20"
+    },
+    "1.2.20": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/fejdraus/CreatioHelper/releases/download/desktop-v1.2.20/CreatioHelper-Desktop-win-x64-1.2.20.zip",
+            "sha256": "7dfcc35266c7aa5516d6d5d4c0db52700fc0cd3091980b16d1182333116af9fc"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "creatio-helper": "CreatioHelper.exe"
+          }
+        }
+      }
+    }
+  }
+}

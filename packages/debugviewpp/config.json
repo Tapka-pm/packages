@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "debugviewpp",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.31.0.0"
+    },
+    "1.31.0.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/CobaltFusion/DebugViewPP/releases/download/1.31.0.0/Debugviewpp.exe",
+            "sha256": "6212d37457e456867c0fa0a727942fedb9c06a90e7571ae387bba268bda04f28"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "debugviewpp": "Debugviewpp.exe"
+          }
+        }
+      }
+    }
+  }
+}

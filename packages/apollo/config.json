@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "apollo",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.4.6"
+    },
+    "0.4.6": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/ClassicOldSong/Apollo/releases/download/v0.4.6/Apollo-0.4.6.exe",
+            "sha256": "42b2aefaacb3474511517a56b96ee9f0517f30ac38b5dd2fda9fd5b478f5021a"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "apollo-0.4.6": "Apollo-0.4.6.exe"
+          }
+        }
+      }
+    }
+  }
+}

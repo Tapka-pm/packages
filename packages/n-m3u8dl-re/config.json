@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "n-m3u8dl-re",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.6.0-beta"
+    },
+    "0.6.0-beta": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/nilaoda/N_m3u8DL-RE/releases/download/v0.6.0-beta/N_m3u8DL-RE_v0.6.0-beta_win-x64_20260629.zip",
+            "sha256": "3825fd42ee502f98a9378f6fdddb2f7822709f521806214f466db6935c950f1a"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "n_m3u8dl-re": "N_m3u8DL-RE.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/nilaoda/N_m3u8DL-RE/releases/download/v0.6.0-beta/N_m3u8DL-RE_v0.6.0-beta_win-arm64_20260629.zip",
+            "sha256": "3a13527812a5f18b9981b3cd6f7f36bd17cd7d76b5f3273281a58354e5fcebd6"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "n_m3u8dl-re": "N_m3u8DL-RE.exe"
+          }
+        }
+      }
+    }
+  }
+}

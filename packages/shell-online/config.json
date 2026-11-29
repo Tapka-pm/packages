@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "shell-online",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.25.0"
+    },
+    "0.25.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/TeoSlayer/shell.online/releases/download/v0.25.0/shell-windows-amd64.exe",
+            "sha256": "36385f7e1dfd9b6879dc7bf010907285525fc8def3746f7c62057fb45eb2e3b0"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "shell": "shell-windows-amd64.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/TeoSlayer/shell.online/releases/download/v0.25.0/shell-windows-arm64.exe",
+            "sha256": "66849296d31ceae5b6535560f9a4a8e2fb7c6c7e5308d3d7e8ceb6dee9684f22"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "shell": "shell-windows-arm64.exe"
+          }
+        }
+      }
+    }
+  }
+}

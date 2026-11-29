@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "devdocs-desktop",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.7.2"
+    },
+    "0.7.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/egoist/devdocs-desktop/releases/download/v0.7.2/DevDocs-0.7.2.exe",
+            "sha256": "280ae3f9af2a86fc6fc66330213ca404d43557fe7500d61402b057afbb2a5573"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "devdocs-0.7.2": "DevDocs-0.7.2.exe"
+          }
+        }
+      }
+    }
+  }
+}

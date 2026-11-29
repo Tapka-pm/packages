@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "llmfit",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.1.10"
+    },
+    "1.1.10": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/AlexsJones/llmfit/releases/download/v1.1.10/llmfit-v1.1.10-x86_64-pc-windows-msvc.zip",
+            "sha256": "86798cbbc44c91a818d10afc61b89f035fc961d62fe205d4c5a262611139b0dc"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "llmfit": "llmfit-v1.1.10-x86_64-pc-windows-msvc/llmfit.exe"
+          }
+        }
+      }
+    }
+  }
+}

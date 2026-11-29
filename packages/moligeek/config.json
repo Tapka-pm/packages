@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "moligeek",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.0.9"
+    },
+    "1.0.9": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/yourmoln/moligeek/releases/download/1.0.9/moligeek.exe",
+            "sha256": "a3ecbf7c319cc37a4f6fbc11906d53a0d6e062cbbdfb3b9b44e131b2041eeaf5"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "moligeek": "moligeek.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "infracost",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.10.51"
+    },
+    "0.10.51": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/infracost/infracost/releases/download/v0.10.51/infracost-windows-amd64.zip",
+            "sha256": "f2b6d290d8e4214bfb23ed3b7fd85324dfe0552c689b1920ff0f7f70d374dd9d"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "infracost": "infracost.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/infracost/infracost/releases/download/v0.10.51/infracost-windows-arm64.zip",
+            "sha256": "17d41eda4c96c5166de3ad09b0646c29ac9c6397425e6ebad092e57a52c72513"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "infracost": "infracost.exe"
+          }
+        }
+      }
+    }
+  }
+}

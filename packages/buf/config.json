@@ -1,0 +1,46 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "buf",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.75.0"
+    },
+    "1.75.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/bufbuild/buf/releases/download/v1.75.0/buf-Windows-x86_64.zip",
+            "sha256": "3d580339622823a2ea48ec1f0a401b8c5686144ef51f88d19ce17af7c54588fc"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "buf": "buf/bin/buf.exe",
+            "protoc-gen-buf-breaking": "buf/bin/protoc-gen-buf-breaking.exe",
+            "protoc-gen-buf-lint": "buf/bin/protoc-gen-buf-lint.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/bufbuild/buf/releases/download/v1.75.0/buf-Windows-arm64.zip",
+            "sha256": "925e977a031c6ff389cfac21c0363f0c0d3d6b0e81a5d6cf17691694bc68857b"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "buf": "buf/bin/buf.exe",
+            "protoc-gen-buf-breaking": "buf/bin/protoc-gen-buf-breaking.exe",
+            "protoc-gen-buf-lint": "buf/bin/protoc-gen-buf-lint.exe"
+          }
+        }
+      }
+    }
+  }
+}

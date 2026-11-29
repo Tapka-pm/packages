@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "win3drag",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.0.1"
+    },
+    "1.0.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/nobu121/win3drag/releases/download/v1.0.1/3drag.exe",
+            "sha256": "1f7b210113266d593f3f4e0939e58af73788d07c537dbe9e99ecfafe3ab09525"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "3drag": "3drag.exe"
+          }
+        }
+      }
+    }
+  }
+}

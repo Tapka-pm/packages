@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "buildkite-cli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "3.71.0"
+    },
+    "3.71.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/buildkite/cli/releases/download/v3.71.0/bk_3.71.0_windows_amd64.zip",
+            "sha256": "5bc0324539ad05cddf6f653f86a85882838dc06ee04867c60ad777c6b3901612"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "bk": "bk.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/buildkite/cli/releases/download/v3.71.0/bk_3.71.0_windows_arm64.zip",
+            "sha256": "af5591c6cbfce3be08efa90aa6048aa76ce386363b8d84d79e8cd3dfa40b8f5b"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "bk": "bk.exe"
+          }
+        }
+      }
+    }
+  }
+}

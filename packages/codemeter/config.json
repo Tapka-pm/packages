@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "codemeter",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.3.1"
+    },
+    "0.3.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/sibexico/codemeter/releases/download/v0.3.1/codemeter-windows-x86_64.exe",
+            "sha256": "60333f5961fa43ab2c746f6c577b9c1ccebda81c431d04ca86c4c3040ffa2c52"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "codemeter": "codemeter-windows-x86_64.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/sibexico/codemeter/releases/download/v0.3.1/codemeter-windows-arm64.exe",
+            "sha256": "48cd588f55d7fafa8fd2e2805afbb883de5fe4d850a6fcbf8652aeba7c359f71"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "codemeter": "codemeter-windows-arm64.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "firewallconsoleapp",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.2.0"
+    },
+    "1.2.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Hashibutogarasu/FirewallConsoleApp/releases/download/v1.2.0/fwall.zip",
+            "sha256": "f69bb9a791d94ee1cf8828dbede1aeefa822aae39cc03d2b8df45864cd05a681"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "fwall": "fwall.exe"
+          }
+        }
+      }
+    }
+  }
+}

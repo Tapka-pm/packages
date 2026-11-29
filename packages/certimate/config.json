@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "certimate",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.4.38"
+    },
+    "0.4.38": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/certimate-go/certimate/releases/download/v0.4.38/certimate_v0.4.38_windows_amd64.zip",
+            "sha256": "b554e701e20fdcca76e050ffae42f38a66cb21599af3253155eeb1031c68bdb4"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "certimate": "certimate.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/certimate-go/certimate/releases/download/v0.4.38/certimate_v0.4.38_windows_arm64.zip",
+            "sha256": "7b184ec07ae4ab25bf396a41917ede3d096f7febb97cfe6627c2aba2526a5cd2"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "certimate": "certimate.exe"
+          }
+        }
+      }
+    }
+  }
+}

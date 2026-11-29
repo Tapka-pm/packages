@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "modparkscli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.5"
+    },
+    "0.1.5": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Pitan76/ModParks-CLI/releases/download/v0.1.5/modparks-cli-v0.1.5-windows-x86_64.zip",
+            "sha256": "562f1f5c63f61f1a7927948bafa835cf46a3af62a89c40448f8df07d2071b44e"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "modparks-cli": "modparks-cli.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "moove",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.4.7"
+    },
+    "0.4.7": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/urin/moove/releases/download/v0.4.7/moove-x86_64-pc-windows-msvc.zip",
+            "sha256": "bcb2569a6c48ec504c81bef777cac215e68c08e2b23997fdb85f362e791ffb12"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "moove": "moove.exe"
+          }
+        }
+      }
+    }
+  }
+}

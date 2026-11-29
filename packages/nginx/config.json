@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "nginx",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.31.10"
+    },
+    "1.31.10": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://nginx.org/download/nginx-1.31.10.zip",
+            "sha256": "f1ce5ab677b51bff3f40be1a696b7aa8c959897d8148ed824faee8f0a3a3a22a"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "nginx": "nginx-1.31.10/nginx.exe"
+          }
+        }
+      }
+    }
+  }
+}

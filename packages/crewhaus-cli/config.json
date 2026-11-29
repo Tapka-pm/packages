@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "crewhaus-cli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.8.3"
+    },
+    "0.8.3": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/crewhaus/factory/releases/download/v0.8.3/crewhaus-windows-x64-0.8.3.exe",
+            "sha256": "07da8af440b2403f97d15db72899121d6722b1d9e0631b052329feb8fc65be16"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "crewhaus": "crewhaus-windows-x64-0.8.3.exe"
+          }
+        }
+      }
+    }
+  }
+}

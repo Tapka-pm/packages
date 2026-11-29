@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "prick",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2026.1119.0"
+    },
+    "2026.1119.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/yashau/prick/releases/download/v2026.1119.0/prk-2026.1119.0-x86_64-pc-windows-msvc.zip",
+            "sha256": "5580f9412a7b6d93cbf90d194791825de5fc4485d5058df70dd04e14b13e9c2e"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "prk": "prk-2026.1119.0-x86_64-pc-windows-msvc/prk.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/yashau/prick/releases/download/v2026.1119.0/prk-2026.1119.0-aarch64-pc-windows-msvc.zip",
+            "sha256": "ef7edaf7c9111029cde38ba8b9ac276b4113a4eb775255e5cbfb695ab29920b2"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "prk": "prk-2026.1119.0-aarch64-pc-windows-msvc/prk.exe"
+          }
+        }
+      }
+    }
+  }
+}

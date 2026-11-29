@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "tend",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.0.1"
+    },
+    "1.0.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/lkurcak/tend/releases/download/v1.0.1/tend-v1.0.1-x86_64-pc-windows-msvc.zip",
+            "sha256": "f33ac31dcf0dc7bfc0bb57a3089dab8c415bf1c9200b5bfde4d40235e23654ff"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "tend": "tend.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/lkurcak/tend/releases/download/v1.0.1/tend-v1.0.1-aarch64-pc-windows-msvc.zip",
+            "sha256": "5c444f83834a7be7a8e513fad94e437d794885a0a6eee72ccdd14eef76217d0f"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "tend": "tend.exe"
+          }
+        }
+      }
+    }
+  }
+}

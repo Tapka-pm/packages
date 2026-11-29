@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "ytt",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.56.0"
+    },
+    "0.56.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/carvel-dev/ytt/releases/download/v0.56.0/ytt-windows-amd64.exe",
+            "sha256": "0f19a319ade9c6983f1cf8f0423caf0ec87c50b5a4a9bf7a91206779bcf169b6"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "ytt": "ytt-windows-amd64.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/carvel-dev/ytt/releases/download/v0.56.0/ytt-windows-arm64.exe",
+            "sha256": "03e0d7dd1f9005480678906fb76ad16719bc61e47e119a48560886375fa72e89"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "ytt": "ytt-windows-arm64.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "charmbracelet-crush",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.103.0"
+    },
+    "0.103.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/charmbracelet/crush/releases/download/v0.103.0/crush_0.103.0_Windows_x86_64.zip",
+            "sha256": "e5845ae5cc160c7ea47c33fd96035d5361246db9efb2ed7a22ea6c1cfe718753"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "crush": "crush_0.103.0_Windows_x86_64/crush.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/charmbracelet/crush/releases/download/v0.103.0/crush_0.103.0_Windows_arm64.zip",
+            "sha256": "5d7d154fc2da4375a71e46a5383c5ba77943864720e8f9b8aa0e803a4147ddba"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "crush": "crush_0.103.0_Windows_arm64/crush.exe"
+          }
+        }
+      }
+    }
+  }
+}

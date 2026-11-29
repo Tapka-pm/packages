@@ -1,0 +1,46 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "keymander",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.22.1"
+    },
+    "0.22.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/bullpae/keymander/releases/download/v0.22.1/keymander-winget-x86_64-pc-windows-msvc.zip",
+            "sha256": "435f73bd7629b373e891a19d61b040d7e7924b91fe4184816166c6bdb0ff3e46"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "kmd-daemon": "keymander/kmd-daemon.exe",
+            "kmd-desktop": "keymander/kmd-desktop.exe",
+            "kmd": "keymander/kmd.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/bullpae/keymander/releases/download/v0.22.1/keymander-winget-aarch64-pc-windows-msvc.zip",
+            "sha256": "b0cdb5a96f859e38aace2fbd8f31751ad32d0ff96a3771714a8bbce6fcf586e3"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "kmd-daemon": "keymander/kmd-daemon.exe",
+            "kmd-desktop": "keymander/kmd-desktop.exe",
+            "kmd": "keymander/kmd.exe"
+          }
+        }
+      }
+    }
+  }
+}

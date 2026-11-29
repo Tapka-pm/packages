@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "stackmap",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.4.3"
+    },
+    "0.4.3": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/ZiadElraggal/stackmap/releases/download/v0.4.3/stackmap-0.4.3-windows-x64.zip",
+            "sha256": "7d368b1c81bee7e21deff95c8ded167d4a3a45f0873d4c6bda32bef89fb56274"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "stackmap": "stackmap.exe"
+          }
+        }
+      }
+    }
+  }
+}

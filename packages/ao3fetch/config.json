@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "ao3fetch",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.1.10"
+    },
+    "2.1.10": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/legowerewolf/AO3fetch/releases/download/v2.1.10/ao3fetch-v2.1.10-windows-amd64.zip",
+            "sha256": "0f27a262d3795aa8bc126ca262e1730ee8e0c96ab76dd711ab19bba17e28d7f5"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "ao3fetch": "release/AO3fetch.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/legowerewolf/AO3fetch/releases/download/v2.1.10/ao3fetch-v2.1.10-windows-arm64.zip",
+            "sha256": "5f0e8cad70a824653ffef69019810c48984ccaba5733b70a5b1d8272392afbcb"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "ao3fetch": "release/AO3fetch.exe"
+          }
+        }
+      }
+    }
+  }
+}

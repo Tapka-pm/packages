@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "logicatlascli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.0.0"
+    },
+    "1.0.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/gregorik/LogicAtlas-CLI/releases/download/v1.0.0/LogicAtlas-CLI_v1.0.0.zip",
+            "sha256": "60c886cfeb59134b2ce470005ec3197243b712b890dd0291ab751491773f6320"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "logicatlas": "LogicAtlas-CLI.exe"
+          }
+        }
+      }
+    }
+  }
+}

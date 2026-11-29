@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "leavesafe",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.6.1"
+    },
+    "1.6.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/atakankizilyuce/LeaveSafe/releases/download/v1.6.1/leavesafe-windows-amd64.exe",
+            "sha256": "09a4efeeb457bdc8d056a0bffe54cfd74399952bd12af63851f020e3cc05eb91"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "leavesafe": "leavesafe-windows-amd64.exe"
+          }
+        }
+      }
+    }
+  }
+}

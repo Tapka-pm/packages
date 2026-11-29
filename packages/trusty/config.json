@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "trusty",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.6.0"
+    },
+    "0.6.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/sibexico/Trusty/releases/download/v0.6.0/trusty_0.6.0_windows_x86_64.exe",
+            "sha256": "9ff1d87dae63a6853bcd060086a6ed00404a8f1de56e1eb2fa6876265c795935"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "trusty": "trusty_0.6.0_windows_x86_64.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "daslang",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.6.4"
+    },
+    "0.6.4": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/GaijinEntertainment/daScript/releases/download/v0.6.4/daslang-bundle-windows-x86_64.zip",
+            "sha256": "00409af672f0bc2aa6650bb4d1312f6505412c6ed8a309ad2ad4929b867f0d97"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "daslang": "daslang_bundle/bin/daslang.exe",
+            "daslang-live": "daslang_bundle/bin/daslang-live.exe",
+            "dastest": "daslang_bundle/bin/dastest.exe",
+            "daspkg": "daslang_bundle/bin/daspkg.exe"
+          }
+        }
+      }
+    }
+  }
+}

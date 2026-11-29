@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "opentuner",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.B"
+    },
+    "0.B": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://www.zr6tg.co.za/files/open_tuner_0.B_20240714.zip",
+            "sha256": "7f0df190655fac6cbf1b5dd79ca806979ab993dab79342280330794ea8cbeeb2"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "zr6tg": "opentuner.exe"
+          }
+        }
+      }
+    }
+  }
+}

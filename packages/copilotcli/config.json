@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "copilotcli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.34.1"
+    },
+    "1.34.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/aws/copilot-cli/releases/download/v1.34.1/copilot-windows.exe",
+            "sha256": "78ab23664a5d10cac7ad20f96e3e75e9cbd12f58ca30d24cd2613a8d8019451c"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "copilot": "copilot-windows.exe"
+          }
+        }
+      }
+    }
+  }
+}

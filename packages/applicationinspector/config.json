@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "applicationinspector",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.10.5"
+    },
+    "1.10.5": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/microsoft/ApplicationInspector/releases/download/v1.10.5/ApplicationInspector_win_1.10.5.zip",
+            "sha256": "070cb6ab5c6969045df5da67895b1204d63af322148f098f87bea230f263ddb5"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "applicationinspector.cli": "ApplicationInspector_win_1.10.5/ApplicationInspector.CLI.exe"
+          }
+        }
+      }
+    }
+  }
+}

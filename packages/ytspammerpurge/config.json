@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "ytspammerpurge",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.18.0"
+    },
+    "2.18.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/ThioJoe/YT-Spammer-Purge/releases/download/v2.18.0/YTSpammerPurge.2.18.0.exe",
+            "sha256": "b480fba80a021429dfcb58ee2b40402135d64cc32a15b35a9e8586323358079a"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "ytspammerpurge": "YTSpammerPurge.2.18.0.exe"
+          }
+        }
+      }
+    }
+  }
+}

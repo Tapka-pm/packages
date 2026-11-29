@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "exebundle",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.94"
+    },
+    "0.94": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/fmuecke/ExeBundle/releases/download/v0.94/ExeBundle-0.94-x64.zip",
+            "sha256": "068f11aa2a437c871b457855ac88a49bf5eb897cd8b4702ada9ae1f48a9fda8c"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "exebundle": "ExeBundle.exe"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "videoduplicatefinder-cli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "4.1.1"
+    },
+    "4.1.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/0x90d/videoduplicatefinder/releases/download/v4.1.1/CLI-win-x64.zip",
+            "sha256": "8acf6fde3b357f69b379b7a92398bd1a2655260dffb5db116a776ebbd0dcf022"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "vdf-cli": "vdf-cli.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/0x90d/videoduplicatefinder/releases/download/v4.1.1/CLI-win-arm64.zip",
+            "sha256": "3c3fe32730a91ef78ee037639adba2bedf19c57f97d05c98f033921f58bd961f"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "vdf-cli": "vdf-cli.exe"
+          }
+        }
+      }
+    }
+  }
+}

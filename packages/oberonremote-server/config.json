@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "oberonremote-server",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.2"
+    },
+    "1.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/SamsidParty/OberonRemote/releases/download/1.2.0/Oberon.Remote.Windows.zip",
+            "sha256": "6e4c72bd9198a058eac44db74bc5da5b09a37353af14c7d87830a3444d558135"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "oberonserver": "Oberon Remote.exe"
+          }
+        }
+      }
+    }
+  }
+}

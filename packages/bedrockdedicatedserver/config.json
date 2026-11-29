@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "bedrockdedicatedserver",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.26.14.1"
+    },
+    "1.26.14.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://www.minecraft.net/bedrockdedicatedserver/bin-win/bedrock-server-1.26.14.1.zip",
+            "sha256": "c0fe65bef6b9aa601ff15a277f86c77582623bd6183720136c49633cefafefc4"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "bedrock_server": "bedrock_server.exe"
+          }
+        }
+      }
+    }
+  }
+}

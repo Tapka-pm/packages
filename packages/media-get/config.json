@@ -1,0 +1,31 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "media-get",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.2.14"
+    },
+    "0.2.14": {
+      "type": "package",
+      "dependencies": [
+        "ffmpeg"
+      ],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/foamzou/media-get/releases/download/v0.2.14/media-get-0.2.14-win.exe",
+            "sha256": "837a5e57b245d7a96a65caaabd06ab9bb8528f5c235d2ae09b9fce941ffa5fce"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "media-get": "media-get-0.2.14-win.exe"
+          }
+        }
+      }
+    }
+  }
+}

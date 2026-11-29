@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "hookwarden",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.3.1"
+    },
+    "0.3.1": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/Hookwarden/hookwarden/releases/download/v0.3.1/hookwarden-windows-x64.exe",
+            "sha256": "dcb3e0029a386688b2684f32d4dc0d416b8b5b80966bc51f68c04e2b8b3f4466"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "hookwarden": "hookwarden-windows-x64.exe"
+          }
+        }
+      }
+    }
+  }
+}

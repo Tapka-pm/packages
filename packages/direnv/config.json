@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "direnv",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.38.2"
+    },
+    "2.38.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/direnv/direnv/releases/download/v2.38.2/direnv.windows-amd64.exe",
+            "sha256": "62a6a16a3473b8e03c2cdc4e2099655bd4284f6da92122b96d78cdce724d4064"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "direnv": "direnv.windows-amd64.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/direnv/direnv/releases/download/v2.38.2/direnv.windows-arm64.exe",
+            "sha256": "d764268f5090ef9fb3b0219c410feaaa00dc514454e47b40d179d207e7190d35"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "direnv": "direnv.windows-arm64.exe"
+          }
+        }
+      }
+    }
+  }
+}

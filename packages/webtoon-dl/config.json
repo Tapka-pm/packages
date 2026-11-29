@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "webtoon-dl",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.1.0"
+    },
+    "0.1.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/robinovitch61/webtoon-dl/releases/download/v0.1.0/webtoon-dl_0.1.0_Windows_x86_64.zip",
+            "sha256": "95978f966725633a4571790041814e52d06dafebb69f50eda2495d5a503457fd"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "webtoon-dl": "webtoon-dl.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/robinovitch61/webtoon-dl/releases/download/v0.1.0/webtoon-dl_0.1.0_Windows_arm64.zip",
+            "sha256": "d08cc22dbca56da64cba4eb656878f128568d312f42922cd8dca97b31fc24f69"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "webtoon-dl": "webtoon-dl.exe"
+          }
+        }
+      }
+    }
+  }
+}

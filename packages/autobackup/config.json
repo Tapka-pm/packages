@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "autobackup",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "8.2.1014"
+    },
+    "8.2.1014": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://package.oo-software.com/winget/autobackup/8.2.1014/ooautobackup_8.2.1014_x64.exe",
+            "sha256": "ef6f39e4503f60561cadd87af5ff033de7cad3d22a70fc220e6ea9f8402ac201"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "autobackup": "ooautobackup_8.2.1014_x64.exe"
+          }
+        }
+      }
+    }
+  }
+}

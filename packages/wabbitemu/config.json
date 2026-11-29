@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "wabbitemu",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.9.5.22"
+    },
+    "1.9.5.22": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/sputt/wabbitemu/releases/download/v1.9.5.22/Wabbitemu.exe",
+            "sha256": "6cebce1ed45f77ca971281862cc9c9d0085dbc3504a9f1f9a717496cce51c829"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "wabbitemu": "Wabbitemu.exe"
+          }
+        }
+      }
+    }
+  }
+}

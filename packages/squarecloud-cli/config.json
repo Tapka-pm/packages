@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "squarecloud-cli",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.2.0"
+    },
+    "1.2.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/richaardev/squarecloud-cli/releases/download/v1.2.0/squarecloud_1.2.0_windows_amd64.zip",
+            "sha256": "6bd791a08e7e5e9959f22e90ce0aef4bb7f00a52e74ee540ff6c148d2310ce84"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "squarecloud": "squarecloud.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/richaardev/squarecloud-cli/releases/download/v1.2.0/squarecloud_1.2.0_windows_arm64.zip",
+            "sha256": "a9f12275112edade7bd02393750c49a53ac8f8d9dc3ae23f38859405d9301bf6"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "squarecloud": "squarecloud.exe"
+          }
+        }
+      }
+    }
+  }
+}

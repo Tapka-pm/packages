@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "ccache",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "4.14.3"
+    },
+    "4.14.3": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/ccache/ccache/releases/download/v4.14.3/ccache-4.14.3-windows-x86_64.zip",
+            "sha256": "c845c3d65be81954c75659145a522a793a27586bf940c5dcfe18af33fa1a67dd"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "ccache": "ccache-4.14.3-windows-x86_64/ccache.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/ccache/ccache/releases/download/v4.14.3/ccache-4.14.3-windows-aarch64.zip",
+            "sha256": "4c12ee652936c83b7730ff16f93c86e9e905a91aed9549ce1304185f33c8b3e4"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "ccache": "ccache-4.14.3-windows-aarch64/ccache.exe"
+          }
+        }
+      }
+    }
+  }
+}

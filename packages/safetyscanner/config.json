@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "safetyscanner",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.463.527.0"
+    },
+    "1.463.527.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://definitionupdates.microsoft.com/packages/content/msert.exe?packageType=Scanner&packageVersion=1.463.527.0&arch=amd64",
+            "sha256": "ae1ce2e74bb74d0146fc8fba02b8e4eef4ccb21d2d770ea4fd50c5c8118ecf28"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "safetyscanner": "msert.exe"
+          }
+        }
+      }
+    }
+  }
+}

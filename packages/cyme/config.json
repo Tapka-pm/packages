@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "cyme",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "3.0.2"
+    },
+    "3.0.2": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/tuna-f1sh/cyme/releases/download/v3.0.2/cyme-v3.0.2-x86_64-pc-windows-gnu.zip",
+            "sha256": "e40d3d77bec7c42378ece627be832ce0d2fd6b1a571cbab5317a3fa76c5e7944"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "cyme": "cyme-v3.0.2-x86_64-pc-windows-gnu/cyme.exe"
+          }
+        }
+      }
+    }
+  }
+}

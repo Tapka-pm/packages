@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "winnumtip",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "2.6.0"
+    },
+    "2.6.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/i2van/WinNumTip/releases/download/v2.6.0/WinNumTip-x64.zip",
+            "sha256": "dada25d126ce0e39c06ca8e7f2a9ca4df6ba993452dfdd0662c8035961eaca1f"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "winnumtip": "WinNumTip.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/i2van/WinNumTip/releases/download/v2.6.0/WinNumTip-ARM64.zip",
+            "sha256": "4ed159b44d0cd93c20af4ef9a4d8496c88e29c831ca7ad05d6e71730023042fa"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "winnumtip": "WinNumTip.exe"
+          }
+        }
+      }
+    }
+  }
+}

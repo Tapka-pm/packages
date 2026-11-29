@@ -1,0 +1,46 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "bun-profile",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.4.5"
+    },
+    "1.4.5": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/oven-sh/bun/releases/download/bun-v1.4.5/bun-windows-x64-profile.zip",
+            "sha256": "0221f96252b6d664bde3a129a528c72d85a2a8f02825098a5aa9e2fd4ae9c527"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "bun": "bun-windows-x64-profile/bun-profile.exe",
+            "bunx": "bun-windows-x64-profile/bunx.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/oven-sh/bun/releases/download/bun-v1.4.5/bun-windows-aarch64-profile.zip",
+            "sha256": "3f090abf011a652249ed89659ccfefe179fb13fb45db6dadb9f3579f5ffde3d1"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "bun": "bun-windows-aarch64-profile/bun-profile.exe",
+            "bunx": "bun-windows-aarch64-profile/bunx.exe"
+          }
+        }
+      }
+    }
+  }
+}

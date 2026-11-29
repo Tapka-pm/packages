@@ -1,0 +1,42 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "taskrail",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "0.4.0"
+    },
+    "0.4.0": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/tessariq/taskrail/releases/download/v0.4.0/taskrail_0.4.0_windows_amd64.zip",
+            "sha256": "c8c5849383ea5ad37ba499fc69d9d0953f1584f45835342eaf6e44e1d183647b"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "taskrail": "taskrail.exe"
+          }
+        },
+        "arm64": {
+          "download": {
+            "url": "https://github.com/tessariq/taskrail/releases/download/v0.4.0/taskrail_0.4.0_windows_arm64.zip",
+            "sha256": "2c97af44f6e61c24362778d7763074de0e1b949a848852c858738294806032a7"
+          },
+          "install": {
+            "type": "portable",
+            "archive": "zip"
+          },
+          "commands": {
+            "taskrail": "taskrail.exe"
+          }
+        }
+      }
+    }
+  }
+}

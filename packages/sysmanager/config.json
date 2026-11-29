@@ -1,0 +1,29 @@
+{
+  "$schema": "../../package-schema.json",
+  "id": "sysmanager",
+  "versions": {
+    "latest": {
+      "type": "alias",
+      "to": "1.136.215"
+    },
+    "1.136.215": {
+      "type": "package",
+      "dependencies": [],
+      "architectures": {
+        "x64": {
+          "download": {
+            "url": "https://github.com/laurentiu021/SystemManager/releases/download/v1.136.215/SysManager-v1.136.215.exe",
+            "sha256": "229ccf3af7fa72733f4435828fde069298dd861cdb27ff8fbb7827b362679e34"
+          },
+          "install": {
+            "type": "portable",
+            "script": "install.ps1"
+          },
+          "commands": {
+            "sysmanager": "SysManager-v1.136.215.exe"
+          }
+        }
+      }
+    }
+  }
+}
