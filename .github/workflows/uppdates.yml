@@ -1,0 +1,53 @@
+name: Update package recipes
+
+on:
+  schedule:
+    - cron: '23 4 * * *'
+  workflow_dispatch:
+
+concurrency:
+  group: uppdates-master
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    if: github.ref == 'refs/heads/master'
+    runs-on: windows-2025
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: master
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Test updater
+        run: python -B -m unittest discover -s tests -p test_uppdates.py
+      - name: Poll releases
+        id: poll
+        env:
+          UPPDATES_TOKEN: ${{ secrets.UPPDATES_TOKEN }}
+        run: python -B tools/uppdates.py
+      - name: Validate and publish
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $PSNativeCommandUseErrorActionPreference = $true
+          $recipes = @(git diff --name-only -- 'packages/*/config.json')
+          foreach ($recipe in $recipes) {
+              if (!(Test-Json -Json (Get-Content -Raw -LiteralPath $recipe) -SchemaFile package-schema.json)) {
+                  throw "Invalid recipe: $recipe"
+              }
+          }
+          git add -- .github/uppdates-state.json
+          foreach ($recipe in $recipes) { git add -- $recipe }
+          if (!(git diff --cached --name-only)) { return }
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Poll uppdates and update $($recipes.Count) package recipes"
+          git push origin HEAD:master
+      - name: Report incomplete updates
+        if: steps.poll.outputs.incomplete == 'true'
+        run: throw 'Some updates need review. See the job summary. Their checkpoints were retained.'
