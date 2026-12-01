@@ -6,9 +6,8 @@ import hashlib
 import json
 import os
 import re
+import subprocess
 import tempfile
-import time
-import urllib.error
 import urllib.request
 import zipfile
 from pathlib import Path
@@ -198,25 +197,22 @@ def fetch_updates(repositories, since):
         raise RuntimeError("Configure the UPPDATES_TOKEN Actions secret before polling")
     limit = {"type": "since", "date": since} if since else {"type": "latest"}
     payload = {"repositories": repositories, "ttl": 1209600, "limit": limit}
-    request = urllib.request.Request(API, data=json.dumps(payload).encode(), headers={
-        "Authorization": "Bearer " + token, "Content-Type": "application/json",
-    })
-    # The bearer token belongs only to the configured API endpoint.
-    class NoRedirect(urllib.request.HTTPRedirectHandler):
-        def redirect_request(self, *args):
-            return None
-
-    opener = urllib.request.build_opener(NoRedirect())
-    for attempt in range(3):
-        try:
-            with opener.open(request, timeout=90) as response:
-                return json.load(response)
-        except (urllib.error.URLError, TimeoutError) as exc:
-            if isinstance(exc, urllib.error.HTTPError) and exc.code not in (408, 429) and exc.code < 500:
-                raise
-            if attempt == 2:
-                raise
-            time.sleep(2 ** attempt)
+    if "\r" in token or "\n" in token:
+        raise ValueError("UPPDATES_TOKEN contains a newline")
+    # Pass the secret through stdin so it stays out of the command line.
+    # A response file lets curl discard a partial response before a retry.
+    with tempfile.TemporaryDirectory() as directory:
+        response = Path(directory) / "response.json"
+        result = subprocess.run(
+            ["curl", "--silent", "--show-error", "--proto", "=https", "--retry", "2",
+             "--max-time", "90", "--header", "@-", "--header", "Content-Type: application/json",
+             "--data-binary", json.dumps(payload), "--output", str(response),
+             "--write-out", "%{http_code}", API],
+            input="Authorization: Bearer " + token + "\n", text=True,
+            stdout=subprocess.PIPE, check=True)
+        if result.stdout != "200":
+            raise RuntimeError(f"Uppdates returned HTTP {result.stdout} for {len(repositories)} repositories")
+        return json.loads(response.read_text(encoding="utf-8"))
 
 
 def poll(root, fetch=fetch_updates, verify=verify_asset):
