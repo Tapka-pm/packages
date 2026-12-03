@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.9.3"
+      "to": "1.299.0"
     },
-    "0.9.3": {
+    "1.299.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/conduit-technologies/conduitai-cli/releases/download/cli-v0.9.3/conduitai-win-x64.exe",
-            "sha256": "3d320bfa6c9d2c3a46c5fd8ba894145712165a0ff5c1e78771f59220f03e91c5"
+            "url": "https://github.com/conduit-technologies/conduitai-cli/releases/download/cli-v1.299.0/conduitai-win-x64.exe",
+            "sha256": "0130945eb7e95ea1d1a50e2ac207fe9c818bfaa5e8ffd95540db56020c3a90c6"
           },
           "install": {
             "type": "portable",

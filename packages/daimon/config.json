@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.4.1"
+      "to": "0.5.0"
     },
-    "0.4.1": {
+    "0.5.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/sonicboom15/daimon/releases/download/v0.4.1/daimon_0.4.1_windows_amd64.zip",
-            "sha256": "486b4258b139e8e4d7c654fdc134b6807b5d42d7bab79405b05c7850b4195308"
+            "url": "https://github.com/sonicboom15/daimon/releases/download/v0.5.0/daimon_0.5.0_windows_amd64.zip",
+            "sha256": "f37a175e5797ca463f027d4d17f74ca1698a6315402c14ae19ced81e71c8bcff"
           },
           "install": {
             "type": "portable",

@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.0.74"
+      "to": "1.0.77"
     },
-    "1.0.74": {
+    "1.0.77": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/Aplexica/Aplexica/releases/download/v1.0.74/aplexica-1.0.74-windows-amd64.zip",
-            "sha256": "1b92f625447ca7302e5f1198f6050eff1fbc582266a9d7e37ca7092543bac205"
+            "url": "https://github.com/Aplexica/Aplexica/releases/download/v1.0.77/aplexica-1.0.77-windows-amd64.zip",
+            "sha256": "fd20270e5744f2afe57abd74c85ba44e04527a43810f26fd3f3385a4f5c2c961"
           },
           "install": {
             "type": "portable",
@@ -27,8 +27,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/Aplexica/Aplexica/releases/download/v1.0.74/aplexica-1.0.74-windows-arm64.zip",
-            "sha256": "20cd0a38ae6fc43b25157064b8dbf7940d8c38ac5d2f62525b901868a38cb58f"
+            "url": "https://github.com/Aplexica/Aplexica/releases/download/v1.0.77/aplexica-1.0.77-windows-arm64.zip",
+            "sha256": "2cea568b699f13f6a1dc41ef44280ff309ff52c23a5b771a842801ccb7ec83c5"
           },
           "install": {
             "type": "portable",

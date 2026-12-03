@@ -4,36 +4,36 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.1.0"
+      "to": "0.2.0"
     },
-    "0.1.0": {
+    "0.2.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/Chris0Jeky/IdleHarbor/releases/download/v0.1.0/IdleHarbor-0.1.0-windows-x64-portable.zip",
-            "sha256": "b3bc7e5714543cee3877e94f3c74ecfedb30d3599decef316e57715fdf9f6d28"
+            "url": "https://github.com/Chris0Jeky/IdleHarbor/releases/download/v0.2.0/IdleHarbor-0.2.0-windows-x64-portable.zip",
+            "sha256": "18b4a517ef767c005a6d01ba53c13a79ff50e4a956bd7c43f3635b17b80c75f7"
           },
           "install": {
             "type": "portable",
             "archive": "zip"
           },
           "commands": {
-            "idleharbor": "IdleHarbor-0.1.0-windows-x64-portable/IdleHarbor.exe"
+            "idleharbor": "IdleHarbor-0.2.0-windows-x64-portable/IdleHarbor.exe"
           }
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/Chris0Jeky/IdleHarbor/releases/download/v0.1.0/IdleHarbor-0.1.0-windows-arm64-portable.zip",
-            "sha256": "7109d42e248568027581a9110ebdb357c2d908c02872708a00fa9acfda7c904b"
+            "url": "https://github.com/Chris0Jeky/IdleHarbor/releases/download/v0.2.0/IdleHarbor-0.2.0-windows-arm64-portable.zip",
+            "sha256": "419b9ec0be40546aa262c3dddfb34fb648c47775459a7ff66d31c16f66dc3d38"
           },
           "install": {
             "type": "portable",
             "archive": "zip"
           },
           "commands": {
-            "idleharbor": "IdleHarbor-0.1.0-windows-arm64-portable/IdleHarbor.exe"
+            "idleharbor": "IdleHarbor-0.2.0-windows-arm64-portable/IdleHarbor.exe"
           }
         }
       }

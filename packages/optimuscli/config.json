@@ -4,36 +4,36 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.289.3"
+      "to": "0.337.0"
     },
-    "0.289.3": {
+    "0.337.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/brightbraincoder/optimus-releases/releases/download/v0.289.3/optimus-cli-v0.289.3-windows-x64.exe",
-            "sha256": "def9966d92d9c3a000c877407e4fbe5332c4d424672f3cf8d274b5edf46aa8eb"
+            "url": "https://github.com/brightbraincoder/optimus-releases/releases/download/v0.337.0/optimus-cli-v0.337.0-windows-x64.exe",
+            "sha256": "61271fcf5ae3e1ab9bd86c171ae6e418f7117c3b519e512a52a9c769955df311"
           },
           "install": {
             "type": "portable",
             "script": "install.ps1"
           },
           "commands": {
-            "optimus": "optimus-cli-v0.289.3-windows-x64.exe"
+            "optimus": "optimus-cli-v0.337.0-windows-x64.exe"
           }
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/brightbraincoder/optimus-releases/releases/download/v0.289.3/optimus-cli-v0.289.3-windows-arm64.exe",
-            "sha256": "4703cc52839fd94c7123a3d9a8f7638ede7dc944d59346e58c60aefbadacb8db"
+            "url": "https://github.com/brightbraincoder/optimus-releases/releases/download/v0.337.0/optimus-cli-v0.337.0-windows-arm64.exe",
+            "sha256": "e17e8411779522d69b0c621563f283ecbe0efb8990f99385e7b8fb2dc49e5d47"
           },
           "install": {
             "type": "portable",
             "script": "install.ps1"
           },
           "commands": {
-            "optimus": "optimus-cli-v0.289.3-windows-arm64.exe"
+            "optimus": "optimus-cli-v0.337.0-windows-arm64.exe"
           }
         }
       }

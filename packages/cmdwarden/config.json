@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.10.0"
+      "to": "0.12.0"
     },
-    "0.10.0": {
+    "0.12.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/BasantPandey/CmdWarden/releases/download/v0.10.0/CmdWarden.0.10.0-win-x64.zip",
-            "sha256": "129789097061d80a0dcd978e18895b6c7fca0a215490ded804e2af0828c17309"
+            "url": "https://github.com/BasantPandey/CmdWarden/releases/download/v0.12.0/CmdWarden.0.12.0-win-x64.zip",
+            "sha256": "fbfb7f6805384745fd3b7aa3a82e7885fb01d9e13bfff6a34802dbbf9dc41be6"
           },
           "install": {
             "type": "portable",

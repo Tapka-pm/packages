@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.1.0"
+      "to": "0.3.0"
     },
-    "0.1.0": {
+    "0.3.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/tudiapps/portlight-cli/releases/download/v0.1.0/portlight_0.1.0_windows_amd64.zip",
-            "sha256": "163958f540cf6c892c0701087f7cdb969bd91b2c2e0da693584ce3072ae8a6ae"
+            "url": "https://github.com/tudiapps/portlight-cli/releases/download/v0.3.0/portlight_0.3.0_windows_amd64.zip",
+            "sha256": "d73d2cc734983515fdbe0898d77b144db09a4f6f14ebd553af1582df18106620"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/tudiapps/portlight-cli/releases/download/v0.1.0/portlight_0.1.0_windows_arm64.zip",
-            "sha256": "e573df8dbb3adf544c89c81ed68fc173ba2cd81ec8d4a604bc9b8881a6287198"
+            "url": "https://github.com/tudiapps/portlight-cli/releases/download/v0.3.0/portlight_0.3.0_windows_arm64.zip",
+            "sha256": "d25806029d39cea996bf2064fce37fbb9f5750e483a9fda1b240777f6c0053d3"
           },
           "install": {
             "type": "portable",

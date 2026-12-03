@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.27.2"
+      "to": "0.29.2"
     },
-    "0.27.2": {
+    "0.29.2": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/BlankSpruce/gersemi/releases/download/0.27.2/gersemi-windows.exe",
-            "sha256": "0f99d8ce53e0b46a77161cb420bcf28d2472808a5128735f9c3ea5619555936c"
+            "url": "https://github.com/BlankSpruce/gersemi/releases/download/0.29.2/gersemi-windows.exe",
+            "sha256": "ff2e6d6335110c71e4a16d4138c5bafdbf22cc3af7f4b2ece4c5d03f66ad021a"
           },
           "install": {
             "type": "portable",

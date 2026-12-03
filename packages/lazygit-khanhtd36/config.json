@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.65.1"
+      "to": "0.65.3"
     },
-    "0.65.1": {
+    "0.65.3": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/khanhtd36/lazygit/releases/download/v0.65.1/lazygit_0.65.1_windows_x86_64.zip",
-            "sha256": "928fee51314561ab5d9e84398657f1e3bc99cb5abb482736aba9109d35f68bff"
+            "url": "https://github.com/khanhtd36/lazygit/releases/download/v0.65.3/lazygit_0.65.3_windows_x86_64.zip",
+            "sha256": "4533f78c28d02314b398f9bd92a68142691b514e636eb44f0b8b01e358b6b200"
           },
           "install": {
             "type": "portable",

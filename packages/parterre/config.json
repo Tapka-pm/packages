@@ -4,9 +4,9 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.5.1"
+      "to": "1.0.0"
     },
-    "0.5.1": {
+    "1.0.0": {
       "type": "package",
       "dependencies": [
         "git"
@@ -14,15 +14,15 @@
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/aquamoth/parterre/releases/download/v0.5.1/parterre-0.5.1-x86_64-pc-windows-msvc.zip",
-            "sha256": "e0a6aee6e17e7283487dd469948800453915161a69685f2cfd5ad85e800f4734"
+            "url": "https://github.com/aquamoth/parterre/releases/download/v1.0.0/parterre-1.0.0-x86_64-pc-windows-msvc.zip",
+            "sha256": "4c983363ff5b14a9417f8c8c991475c513177fcb35d459f21e4b9d4b32767514"
           },
           "install": {
             "type": "portable",
             "archive": "zip"
           },
           "commands": {
-            "parterre": "parterre-0.5.1-x86_64-pc-windows-msvc/parterre.exe"
+            "parterre": "parterre-1.0.0-x86_64-pc-windows-msvc/parterre.exe"
           }
         }
       }

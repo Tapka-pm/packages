@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.1.1"
+      "to": "0.3.0"
     },
-    "0.1.1": {
+    "0.3.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/tamvcspk/tgmirror/releases/download/v0.1.1/tgmirror-0.1.1-windows-x64.zip",
-            "sha256": "465e0f38a283e7024dc20403010492d20586099ba0b87795dd3d78ded28658dc"
+            "url": "https://github.com/tamvcspk/tgmirror/releases/download/v0.3.0/tgmirror-0.3.0-windows-x64.zip",
+            "sha256": "8859fea2c202290dae545657bf1f14e73b8836eb34ca7f31de24bdbaf4540e74"
           },
           "install": {
             "type": "portable",

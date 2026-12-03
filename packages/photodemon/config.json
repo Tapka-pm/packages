@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "2025.4"
+      "to": "2025.12"
     },
-    "2025.4": {
+    "2025.12": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/tannerhelland/PhotoDemon/releases/download/v2025.4/PhotoDemon-2025.4.zip",
-            "sha256": "4e2c536e10645261a5dee75434a3198064982f2a2f5c9da31992c2ce1371ae2b"
+            "url": "https://github.com/tannerhelland/PhotoDemon/releases/download/v2025.12/PhotoDemon-2025.12.zip",
+            "sha256": "269095087093575a975a66a9588cd8bcc18ff356d20fd4b2851f7e1088df75a1"
           },
           "install": {
             "type": "portable",

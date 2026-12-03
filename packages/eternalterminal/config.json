@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "7.0.0"
+      "to": "7.1.1"
     },
-    "7.0.0": {
+    "7.1.1": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/MisterTea/EternalTerminal/releases/download/et-v7.0.0/EternalTerminal-7.0.0-windows-x64.zip",
-            "sha256": "0edd84750f7d62b6b232ed22f2e82051a0b6d7c2eb0994e42dbcda4bc7eb7c39"
+            "url": "https://github.com/MisterTea/EternalTerminal/releases/download/et-v7.1.1/EternalTerminal-7.1.1-windows-x64.zip",
+            "sha256": "574b51879e283c17a951e6ec65a9526db6eed6e35ef227f43b28fb960a7a5d8c"
           },
           "install": {
             "type": "portable",

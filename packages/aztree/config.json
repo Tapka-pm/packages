@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.6.1"
+      "to": "0.9.3"
     },
-    "0.6.1": {
+    "0.9.3": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/milanm/aztree/releases/download/v0.6.1/aztree-win-x64.exe",
-            "sha256": "6774e84420f34b5be5fbc7b5021db21303bce4bc6a406665075c4ef0dd93eef7"
+            "url": "https://github.com/milanm/aztree/releases/download/v0.9.3/aztree-win-x64.exe",
+            "sha256": "2ea462903d67969822b79a4fddb1ebab96d46ea1ffcfebc74a44d52fdbf6ab37"
           },
           "install": {
             "type": "portable",

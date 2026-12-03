@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.0.1"
+      "to": "1.0.8"
     },
-    "1.0.1": {
+    "1.0.8": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/Mininh1206/windows-config/releases/download/v1.0.1/configurador.exe",
-            "sha256": "538e1b235c4ba8ac1fa5a9c35a0439515133506f96377fdd2b76c3d29c26163b"
+            "url": "https://github.com/Mininh1206/windows-config/releases/download/v1.0.8/configurador.exe",
+            "sha256": "e63c773c0dc87c94e3cb9cfafb87840a7e905dfc9ea298e333f9332f3a617e26"
           },
           "install": {
             "type": "portable",

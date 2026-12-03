@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.2.1"
+      "to": "0.3.0"
     },
-    "0.2.1": {
+    "0.3.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/jhao0413/diple/releases/download/v0.2.1/diple-x86_64-pc-windows-msvc.zip",
-            "sha256": "0450fd9e0461ab5b0812895c5e69156a9756de68bdc91a54d89089b4358c1ba6"
+            "url": "https://github.com/jhao0413/diple/releases/download/v0.3.0/diple-x86_64-pc-windows-msvc.zip",
+            "sha256": "a3676e262343cac7d35aad87e49ada2081dcc0329b2849d5f9d1a1f119d344f5"
           },
           "install": {
             "type": "portable",

@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.1.4"
+      "to": "0.1.5"
     },
-    "0.1.4": {
+    "0.1.5": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/izantech/yup/releases/download/v0.1.4/yup-x86_64-pc-windows-msvc.zip",
-            "sha256": "ffb612c5a9b6e5f7a58930255f67779e562a9cc72e99435350f9e3a4721ec605"
+            "url": "https://github.com/izantech/yup/releases/download/v0.1.5/yup-x86_64-pc-windows-msvc.zip",
+            "sha256": "3aa690d49b4ab8a87d0df736b41c52e06deff747227ee9587394ccdf820eba8a"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/izantech/yup/releases/download/v0.1.4/yup-aarch64-pc-windows-msvc.zip",
-            "sha256": "7c7664a660dede6987141c399c1a69ffd25115589b70baf774a3218845bb32d6"
+            "url": "https://github.com/izantech/yup/releases/download/v0.1.5/yup-aarch64-pc-windows-msvc.zip",
+            "sha256": "41dec996eef024f948503a923b0440dde32d983d3c1ebf6468eaa596a264f760"
           },
           "install": {
             "type": "portable",

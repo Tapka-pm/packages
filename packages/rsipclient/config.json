@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "2.6.2"
+      "to": "2.7.0"
     },
-    "2.6.2": {
+    "2.7.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/mahirgul/rsipclient/releases/download/v2.6.2/rsipclient-windows-x86_64.exe",
-            "sha256": "f7558df3bd546ecba0b745cc858e8a2ff916a0a8d813ce18b54b316c85355765"
+            "url": "https://github.com/mahirgul/rsipclient/releases/download/v2.7.0/rsipclient-windows-x86_64.exe",
+            "sha256": "42256dcc8911edc6823e4d9f11d9188853d9c2c515b61d74bf822c77bd3018be"
           },
           "install": {
             "type": "portable",

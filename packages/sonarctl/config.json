@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.1.1"
+      "to": "0.1.2"
     },
-    "0.1.1": {
+    "0.1.2": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/adrifer/sonarctl/releases/download/v0.1.1/sonarctl.exe",
-            "sha256": "3b150c1724b0261af2b58fea5e9960902c3c08f28bb1e1563caa7961e0cc2a48"
+            "url": "https://github.com/adrifer/sonarctl/releases/download/v0.1.2/sonarctl.exe",
+            "sha256": "6ab6265ce8fab1764360bc8b3e8b271c48fbbe158adf0b3278cfa1b83efefb78"
           },
           "install": {
             "type": "portable",

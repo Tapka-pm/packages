@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "3.2.2"
+      "to": "3.3.0"
     },
-    "3.2.2": {
+    "3.3.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/PowerShell/DSC/releases/download/v3.2.2/DSC-3.2.2-x86_64-pc-windows-msvc.zip",
-            "sha256": "b9ef5e209358a3613239ef9bcabb1406e956013f010eac831e4ce05bf4de6adc"
+            "url": "https://github.com/PowerShell/DSC/releases/download/v3.3.0/DSC-3.3.0-x86_64-pc-windows-msvc.zip",
+            "sha256": "3f8b27f648661903d066cc19d5a6e7a8c13bd07eb738d4d765ce7239619b8b5f"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/PowerShell/DSC/releases/download/v3.2.2/DSC-3.2.2-aarch64-pc-windows-msvc.zip",
-            "sha256": "ee210eca80d32354dad84a45c3d42c9c3939d6e1912d45e06d4ceb7ff19d2847"
+            "url": "https://github.com/PowerShell/DSC/releases/download/v3.3.0/DSC-3.3.0-aarch64-pc-windows-msvc.zip",
+            "sha256": "4e4297429489893309d8b8061c3c1628c173debd6ea1812343d738d8135a997e"
           },
           "install": {
             "type": "portable",
