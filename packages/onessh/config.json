@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.1.22"
+      "to": "0.2.0"
     },
-    "0.1.22": {
+    "0.2.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/Lynricsy/OneSSH/releases/download/v0.1.22/onessh_0.1.22_windows_amd64.zip",
-            "sha256": "8a1932b9802765ae570e686baee203e9fa0694376c6ff23f40a74b9623e9b57f"
+            "url": "https://github.com/Lynricsy/OneSSH/releases/download/v0.2.0/onessh_0.2.0_windows_amd64.zip",
+            "sha256": "84c1a10c51d4b5a6e8ea79c03388cedcd03570eb39ea7890212052ccbceb041c"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/Lynricsy/OneSSH/releases/download/v0.1.22/onessh_0.1.22_windows_arm64.zip",
-            "sha256": "f1a92258e2e22d4bbe1c282e01a25ce1d969c69e4242f900a7bfc59459f5a664"
+            "url": "https://github.com/Lynricsy/OneSSH/releases/download/v0.2.0/onessh_0.2.0_windows_arm64.zip",
+            "sha256": "794f50a0488cbae8cddd7cf15943f1086a3990352d901a31b7fa86953c5dd655"
           },
           "install": {
             "type": "portable",

@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "2.0.6"
+      "to": "2.1.0"
     },
-    "2.0.6": {
+    "2.1.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/BuildmodeOne/oph-cli/releases/download/v2.0.6/oph-win32-x64.exe",
-            "sha256": "270fad87705195785fbc2ff608de0f7262d5dac6eba872ca3541230f388df379"
+            "url": "https://github.com/BuildmodeOne/oph-cli/releases/download/v2.1.0/oph-win32-x64.exe",
+            "sha256": "ff09d9fd564518a2b62b4ecbef10c842aca14fbd3c6a9523317643de5c5c4777"
           },
           "install": {
             "type": "portable",

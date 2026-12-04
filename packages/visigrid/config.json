@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.56.1"
+      "to": "0.57.0"
     },
-    "0.56.1": {
+    "0.57.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/VisiGrid/VisiGrid/releases/download/v0.56.1/VisiGrid-windows-x64.zip",
-            "sha256": "d797fd6495c7109e478199b63055e562553d120b05d22b80575c73f5bc983458"
+            "url": "https://github.com/VisiGrid/VisiGrid/releases/download/v0.57.0/VisiGrid-windows-x64.zip",
+            "sha256": "3f95121e347647d76090de592f2655f0f9cf7cc6c3254903983c84d9a0f0a81f"
           },
           "install": {
             "type": "portable",

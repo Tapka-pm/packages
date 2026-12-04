@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "3.0"
+      "to": "3.3"
     },
-    "3.0": {
+    "3.3": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/Matteo842/SaveState/releases/download/v3.0/SaveState_v3.0_Win.zip",
-            "sha256": "84996bc5f028bad6de80a1ca428223dd63008f216cd99909610805e59a980b57"
+            "url": "https://github.com/Matteo842/SaveState/releases/download/v3.3/SaveState_v3.3_Win.zip",
+            "sha256": "55c1b1781a4d890b03228d9bbf9cfb547654dc621a560782417d7b7cef82fbb9"
           },
           "install": {
             "type": "portable",

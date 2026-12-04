@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.14.1"
+      "to": "0.15.0"
     },
-    "0.14.1": {
+    "0.15.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/cyberark/idsec-cli-golang/releases/download/v0.14.1/idsec_0.14.1_windows_amd64.zip",
-            "sha256": "f0f16de7fa94b9bb35e67cf8734d3339eca910b696a1d89d3936cf69f6b69209"
+            "url": "https://github.com/cyberark/idsec-cli-golang/releases/download/v0.15.0/idsec_0.15.0_windows_amd64.zip",
+            "sha256": "5bccb40ff99ea0386f3b8692c1bce9ca21df8ac2eea7909ef93a5983796e134a"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/cyberark/idsec-cli-golang/releases/download/v0.14.1/idsec_0.14.1_windows_arm64.zip",
-            "sha256": "4793f6e15c021fbf0b89790c5e9fd4a27930b49ec3625582c1f8c310eaf672ea"
+            "url": "https://github.com/cyberark/idsec-cli-golang/releases/download/v0.15.0/idsec_0.15.0_windows_arm64.zip",
+            "sha256": "2c2b7a24c90ee2f897a5ab9e7d27c268b7c9065825bb17bdf8ea2b07858ff0db"
           },
           "install": {
             "type": "portable",

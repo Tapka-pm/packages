@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.25.2"
+      "to": "0.25.3"
     },
-    "0.25.2": {
+    "0.25.3": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/vshulcz/deja-vu/releases/download/v0.25.2/deja-vu_0.25.2_windows_amd64.zip",
-            "sha256": "05e0092e9867d3108b0d7fc1b8333d83ca251a6af292008e167fe8d4ea510943"
+            "url": "https://github.com/vshulcz/deja-vu/releases/download/v0.25.3/deja-vu_0.25.3_windows_amd64.zip",
+            "sha256": "b6693346f46a4275ca711e683bee7c00ee468f7ad04948c7e695662cc1161406"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/vshulcz/deja-vu/releases/download/v0.25.2/deja-vu_0.25.2_windows_arm64.zip",
-            "sha256": "b839cc8eb0830ccfa745dd42c245756c40261a7fcf3a74a4174f2d3d9408441a"
+            "url": "https://github.com/vshulcz/deja-vu/releases/download/v0.25.3/deja-vu_0.25.3_windows_arm64.zip",
+            "sha256": "ffe02909fb5171e41d0921ec9f47962aa7c99102b80b698d24f3f6039a017d77"
           },
           "install": {
             "type": "portable",

@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "4.3.0"
+      "to": "4.4.0"
     },
-    "4.3.0": {
+    "4.4.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/coldhighsun/Sloc/releases/download/v4.3.0/sloc-4.3.0-win-x64.zip",
-            "sha256": "8aded3fa8312648b60d6a7c9e23da158d884a0e7b6dbc7aa8fe319d772737961"
+            "url": "https://github.com/coldhighsun/Sloc/releases/download/v4.4.0/sloc-4.4.0-win-x64.zip",
+            "sha256": "ffd943f05aba8f69fbe63e887edbb0c34ddca491cea498960da8386d30ffaee8"
           },
           "install": {
             "type": "portable",

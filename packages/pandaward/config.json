@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.2.18"
+      "to": "0.2.21"
     },
-    "0.2.18": {
+    "0.2.21": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/ratomirjovanovic/pandaward/releases/download/v0.2.18/pandaward-windows-amd64.exe",
-            "sha256": "0a64ef90b407aecd4b8bae2865e6185fa73912fbcee93105ccee832d5b63fc64"
+            "url": "https://github.com/ratomirjovanovic/pandaward/releases/download/v0.2.21/pandaward-windows-amd64.exe",
+            "sha256": "0524017a5818bf5e8db71c0e74336ba07bc77cbf0f31911a018a612d73b15a0b"
           },
           "install": {
             "type": "portable",

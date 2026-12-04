@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.3.0"
+      "to": "0.3.1"
     },
-    "0.3.0": {
+    "0.3.1": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/izzet/quotabubble/releases/download/v0.3.0/QuotaBubble-windows-x64.zip",
-            "sha256": "dbc87a2e5bfb18c3b257ef991cab7d4ab1e385acd97a63f57a178eaa381345ec"
+            "url": "https://github.com/izzet/quotabubble/releases/download/v0.3.1/QuotaBubble-windows-x64.zip",
+            "sha256": "9051301a652fe6f7b08fff07d07e0a7dd98848515f94ea31cc517841d984d2de"
           },
           "install": {
             "type": "portable",

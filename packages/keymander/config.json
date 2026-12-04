@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.22.1"
+      "to": "0.22.2"
     },
-    "0.22.1": {
+    "0.22.2": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/bullpae/keymander/releases/download/v0.22.1/keymander-winget-x86_64-pc-windows-msvc.zip",
-            "sha256": "435f73bd7629b373e891a19d61b040d7e7924b91fe4184816166c6bdb0ff3e46"
+            "url": "https://github.com/bullpae/keymander/releases/download/v0.22.2/keymander-winget-x86_64-pc-windows-msvc.zip",
+            "sha256": "40fb07318113c78140c8689dbe84c24f2a70022f5a54d2c7979e081da4dd3208"
           },
           "install": {
             "type": "portable",
@@ -27,8 +27,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/bullpae/keymander/releases/download/v0.22.1/keymander-winget-aarch64-pc-windows-msvc.zip",
-            "sha256": "b0cdb5a96f859e38aace2fbd8f31751ad32d0ff96a3771714a8bbce6fcf586e3"
+            "url": "https://github.com/bullpae/keymander/releases/download/v0.22.2/keymander-winget-aarch64-pc-windows-msvc.zip",
+            "sha256": "fb4ed945835dbb7f30023b891d8974b40f6f4793e9fa29c67c2d77496be22c1f"
           },
           "install": {
             "type": "portable",

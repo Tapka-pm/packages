@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.2.0"
+      "to": "0.3.0"
     },
-    "0.2.0": {
+    "0.3.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/sikalabs/sikalabs-kubernetes-oidc-login/releases/download/v0.2.0/sikalabs-kubernetes-oidc-login.exe",
-            "sha256": "51efc820a7cc222fd4027d7027dede840cadd5ac40b5be4af84171e3de2dfdd5"
+            "url": "https://github.com/sikalabs/sikalabs-kubernetes-oidc-login/releases/download/v0.3.0/sikalabs-kubernetes-oidc-login.exe",
+            "sha256": "827d905de8ea7f35468272e687a27e42cf35e0c84a8071483d9dd530f250ab03"
           },
           "install": {
             "type": "portable",

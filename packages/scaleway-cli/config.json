@@ -4,36 +4,36 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "2.66.0"
+      "to": "2.68.0"
     },
-    "2.66.0": {
+    "2.68.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/scaleway/scaleway-cli/releases/download/v2.66.0/scaleway-cli_2.66.0_windows_amd64.exe",
-            "sha256": "5ad685351324b746b7601bd3db5319f6e9619b4919ca5378322d2874512c4138"
+            "url": "https://github.com/scaleway/scaleway-cli/releases/download/v2.68.0/scaleway-cli_2.68.0_windows_amd64.exe",
+            "sha256": "6b819f7b83809d07ec720d28f5d5f01493d6ddfe6d6303540e4ee4e2aacb2a2c"
           },
           "install": {
             "type": "portable",
             "script": "install.ps1"
           },
           "commands": {
-            "scaleway-cli": "scaleway-cli_2.66.0_windows_amd64.exe"
+            "scaleway-cli": "scaleway-cli_2.68.0_windows_amd64.exe"
           }
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/scaleway/scaleway-cli/releases/download/v2.66.0/scaleway-cli_2.66.0_windows_arm64.exe",
-            "sha256": "05f3b7621e6de6da8592a0d18badb385b65c853f9a16d18fb68d684ce888c28a"
+            "url": "https://github.com/scaleway/scaleway-cli/releases/download/v2.68.0/scaleway-cli_2.68.0_windows_arm64.exe",
+            "sha256": "c0bfe6295ffe01cb8a00af0d0950fc7f21c448d174b8b0fd65b10d9cbd629ba6"
           },
           "install": {
             "type": "portable",
             "script": "install.ps1"
           },
           "commands": {
-            "scaleway-cli": "scaleway-cli_2.66.0_windows_arm64.exe"
+            "scaleway-cli": "scaleway-cli_2.68.0_windows_arm64.exe"
           }
         }
       }

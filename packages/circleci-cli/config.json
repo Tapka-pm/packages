@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.20.0"
+      "to": "1.22.0"
     },
-    "1.20.0": {
+    "1.22.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/CircleCI-Public/circleci-cli/releases/download/v1.20.0/circleci-cli_1.20.0_windows_amd64.zip",
-            "sha256": "11ab394e0e1dc204956cc0fa6270734c9e1f2211994e97892eaf1518acde3fc1"
+            "url": "https://github.com/CircleCI-Public/circleci-cli/releases/download/v1.22.0/circleci-cli_1.22.0_windows_amd64.zip",
+            "sha256": "e44c86797c4439aacb8fa329d81956e614a1b23b2a7e8cb709b4954daa9cc0d4"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/CircleCI-Public/circleci-cli/releases/download/v1.20.0/circleci-cli_1.20.0_windows_arm64.zip",
-            "sha256": "e3fadf8369607647e115439b24b1c3205c72829f422a4af2038443f77630d590"
+            "url": "https://github.com/CircleCI-Public/circleci-cli/releases/download/v1.22.0/circleci-cli_1.22.0_windows_arm64.zip",
+            "sha256": "80a390b89acd65eae8dffab2b4d9b4b61c6d7731ff9c12839c5bc3af6a4f6d54"
           },
           "install": {
             "type": "portable",

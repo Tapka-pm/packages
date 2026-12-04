@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.12.0"
+      "to": "0.13.0"
     },
-    "0.12.0": {
+    "0.13.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/felipecrs/volume-locker/releases/download/v0.12.0/VolumeLocker.exe",
-            "sha256": "78ab793b189666f410799e76d4099cb1b7a12fba5947d49babbc885f476a3dc5"
+            "url": "https://github.com/felipecrs/volume-locker/releases/download/v0.13.0/VolumeLocker.exe",
+            "sha256": "b7a9b217e1b82bba949c028e6afa5cb874d980ae2dc16e958ce4d9ce0dbfd74e"
           },
           "install": {
             "type": "portable",

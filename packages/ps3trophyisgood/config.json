@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.3.11"
+      "to": "1.3.12"
     },
-    "1.3.11": {
+    "1.3.12": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/darkautism/PS3TrophyIsGood/releases/download/v1.3.11/PS3TrophyIsGood.zip",
-            "sha256": "7c240327232288f903bab58d88e1b095799b74aa263d9cabc26c4393a338a0a1"
+            "url": "https://github.com/darkautism/PS3TrophyIsGood/releases/download/v1.3.12/PS3TrophyIsGood.zip",
+            "sha256": "82ac47b753a021710bd19fa5b6424d185fbb659637f146439907f2d953ac800f"
           },
           "install": {
             "type": "portable",

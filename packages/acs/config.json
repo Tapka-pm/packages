@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "2.26.0"
+      "to": "2.27.0"
     },
-    "2.26.0": {
+    "2.27.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/splunk/acs-cli/releases/download/v2.26.0/acs_v2.26.0_windows_amd64.zip",
-            "sha256": "062ab820347a7186c159f1e744fbc1b2f4d790c979cd4de1710a164abc22185e"
+            "url": "https://github.com/splunk/acs-cli/releases/download/v2.27.0/acs_v2.27.0_windows_amd64.zip",
+            "sha256": "f60038c520cc94a18c09405dadc9c39614ad379a1854b1dfec1b40a845a8ec2b"
           },
           "install": {
             "type": "portable",

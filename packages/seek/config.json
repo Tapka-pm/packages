@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.2.1"
+      "to": "2.1.0"
     },
-    "1.2.1": {
+    "2.1.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/dusrdev/Seek/releases/download/1.2.1/seek-win-x64.exe",
-            "sha256": "296dc4bb1b2d8453d4babe0456948c935ab68e038b82c1089fd1a14cd6346b99"
+            "url": "https://github.com/dusrdev/Seek/releases/download/2.1.0/seek-win-x64.exe",
+            "sha256": "5b4a2996bb175e3d4bc86277538544d09e441258d91258f1014dc81e273d30ce"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/dusrdev/Seek/releases/download/1.2.1/seek-win-arm64.exe",
-            "sha256": "49d2be3d5c599d2376ebc94099d9e1a333e8b0cc97b45293dad5036b4d26ae19"
+            "url": "https://github.com/dusrdev/Seek/releases/download/2.1.0/seek-win-arm64.exe",
+            "sha256": "df3a0ba2550ff2529bdab3a4cb2e7c70201edaa2c9c2dc8764e3d50fab297e9a"
           },
           "install": {
             "type": "portable",

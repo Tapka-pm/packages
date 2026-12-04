@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "11.6.0"
+      "to": "11.6.8"
     },
-    "11.6.0": {
+    "11.6.8": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/schollz/croc/releases/download/v11.6.0/croc_v11.6.0_Windows-64bit.zip",
-            "sha256": "08e9547c893f04d7ae375d6a14265764afc2c2703b6ff7146e8e75d6be1f2df3"
+            "url": "https://github.com/schollz/croc/releases/download/v11.6.8/croc_v11.6.8_Windows-64bit.zip",
+            "sha256": "7611dcb49ee356181ff5bcbb5d41d15467f705b71abb556f365830cfed1f5f42"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/schollz/croc/releases/download/v11.6.0/croc_v11.6.0_Windows-ARM64.zip",
-            "sha256": "954461c77766bdb2ce2b8e23bc99078dce539581b044333d8ff7c978f47ea46a"
+            "url": "https://github.com/schollz/croc/releases/download/v11.6.8/croc_v11.6.8_Windows-ARM64.zip",
+            "sha256": "028c02fc584589f1ea8bf5a1823dbee5e76ab76a9b111f3a5d7bf176e2237f90"
           },
           "install": {
             "type": "portable",

@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.1.8"
+      "to": "1.1.12"
     },
-    "1.1.8": {
+    "1.1.12": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/hhdtc/LNReaderTUI/releases/download/v1.1.8/lnreadertui-windows-amd64.zip",
-            "sha256": "952827bb3aa4d3ef8f7399d03ca5f4da556929c420f6cfef33f1baa0d58fdadd"
+            "url": "https://github.com/hhdtc/LNReaderTUI/releases/download/v1.1.12/lnreadertui-windows-amd64.zip",
+            "sha256": "ed10e43c183aff21bf370e4a8e0b913661a55fd12b4db632f0d79196e94ad258"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/hhdtc/LNReaderTUI/releases/download/v1.1.8/lnreadertui-windows-arm64.zip",
-            "sha256": "64d5fb31a7b7b722d5c5dcc921541c94f0cf8d28f8e9b206fb4a8c0dc23dec99"
+            "url": "https://github.com/hhdtc/LNReaderTUI/releases/download/v1.1.12/lnreadertui-windows-arm64.zip",
+            "sha256": "7c90848c2a83cf902d9fa8cdf63fa398b286ba7d76cf69ee9038172b82344643"
           },
           "install": {
             "type": "portable",

@@ -4,36 +4,36 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.1.0"
+      "to": "1.1.1"
     },
-    "1.1.0": {
+    "1.1.1": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/littletijn/spooky-view/releases/download/v1.1.0/SpookyView_1.1.0_x64_Portable.exe",
-            "sha256": "cc2071976e58a4721836ced23019a00b39c8733236aa839634ca4ecd00e68ef4"
+            "url": "https://github.com/littletijn/spooky-view/releases/download/v1.1.1/SpookyView_1.1.1_x64_Portable.exe",
+            "sha256": "c4ca0266c42af62ceecc9a7c84dbe9f0fb26af3ab71eb04ba8a70fc9d2070b8f"
           },
           "install": {
             "type": "portable",
             "script": "install.ps1"
           },
           "commands": {
-            "spookyview_1.1.0_x64_portable": "SpookyView_1.1.0_x64_Portable.exe"
+            "spookyview_1.1.0_x64_portable": "SpookyView_1.1.1_x64_Portable.exe"
           }
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/littletijn/spooky-view/releases/download/v1.1.0/SpookyView_1.1.0_ARM64_Portable.exe",
-            "sha256": "7908402207874204f9a1bf88f288cffcad8a88ffa22cb3f14cbe39fc3a57ca84"
+            "url": "https://github.com/littletijn/spooky-view/releases/download/v1.1.1/SpookyView_1.1.1_ARM64_Portable.exe",
+            "sha256": "21be5bb8ed3a16f3bd08171f62a75a20ab49391143142fcb05fe9314ac20f193"
           },
           "install": {
             "type": "portable",
             "script": "install.ps1"
           },
           "commands": {
-            "spookyview_1.1.0_arm64_portable": "SpookyView_1.1.0_ARM64_Portable.exe"
+            "spookyview_1.1.0_arm64_portable": "SpookyView_1.1.1_ARM64_Portable.exe"
           }
         }
       }

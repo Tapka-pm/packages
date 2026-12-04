@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.29.0"
+      "to": "1.30.2"
     },
-    "1.29.0": {
+    "1.30.2": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/rigsmith/rigsmith/releases/download/v1.29.0/clauderig_1.29.0_windows_amd64.zip",
-            "sha256": "dcb6a7b2fdb3adbfc1aecf1473b1c19c0843e94c224eae55826515e60b24b59d"
+            "url": "https://github.com/rigsmith/rigsmith/releases/download/v1.30.2/clauderig_1.30.2_windows_amd64.zip",
+            "sha256": "d74135524de1e1a9e02437f7696fdb76053cbcb6dcd0f0f0e152e10e29cb95a4"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/rigsmith/rigsmith/releases/download/v1.29.0/clauderig_1.29.0_windows_arm64.zip",
-            "sha256": "cbde0e57e87cb4408a886c36b20e2bacc836d040b8cf19becc46d86771222f4f"
+            "url": "https://github.com/rigsmith/rigsmith/releases/download/v1.30.2/clauderig_1.30.2_windows_arm64.zip",
+            "sha256": "eb5f1220e303480bd19404d8a565b652db6b47da7d35a132026d8a6494cb08e1"
           },
           "install": {
             "type": "portable",

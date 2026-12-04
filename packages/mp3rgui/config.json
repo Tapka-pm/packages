@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "3.17.2"
+      "to": "3.18.0"
     },
-    "3.17.2": {
+    "3.18.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/M-Igashi/mp3rgain/releases/download/v3.17.2/mp3rgui-v3.17.2-windows-x86_64.zip",
-            "sha256": "9fe4fab33d8dcaa59689f27d69861d750f9de644617cc0cbefcedef0b7863dfa"
+            "url": "https://github.com/M-Igashi/mp3rgain/releases/download/v3.18.0/mp3rgui-v3.18.0-windows-x86_64.zip",
+            "sha256": "2167a624464663c3c22a6c6a3d6ab752116a5ce5beedf3f12aaa17249fb3edc5"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/M-Igashi/mp3rgain/releases/download/v3.17.2/mp3rgui-v3.17.2-windows-arm64.zip",
-            "sha256": "f212565f4eb9050abdafaea8b06ca1acc4e521c621f8a7ddc3431454f5518272"
+            "url": "https://github.com/M-Igashi/mp3rgain/releases/download/v3.18.0/mp3rgui-v3.18.0-windows-arm64.zip",
+            "sha256": "e8bce4116641b2fb6cb0bf1ef4797d0aa1eeef559aaf1687e06e6bcc532e2d19"
           },
           "install": {
             "type": "portable",

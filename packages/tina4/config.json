@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "3.8.115"
+      "to": "3.8.117"
     },
-    "3.8.115": {
+    "3.8.117": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/tina4stack/tina4/releases/download/v3.8.115/tina4-windows-amd64.exe",
-            "sha256": "97696b080ce5b54c1e1b983241072e8eb23fab6b87416cbb36d512eda8c0a75f"
+            "url": "https://github.com/tina4stack/tina4/releases/download/v3.8.117/tina4-windows-amd64.exe",
+            "sha256": "6eb85b9c4a17821adad54a6b09404917297347fe61d812418f55560b19d3831a"
           },
           "install": {
             "type": "portable",

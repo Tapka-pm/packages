@@ -5,16 +5,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.9.2"
+      "to": "0.10.0"
     },
-    "0.9.2": {
+    "0.10.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/CodeForFire/lagebuch/releases/download/v0.9.2/lagebuch-0.9.2-x64.msi",
-            "sha256": "dbcbaf60a7a0480e7b121ee41a6639e78090251c336d00874ee2e8e061566417"
+            "url": "https://github.com/CodeForFire/lagebuch/releases/download/v0.10.0/lagebuch-0.10.0-x64.msi",
+            "sha256": "5a347c0325ca4a78a9700588e6f8720458ae7927ee36a7fac2c632525357410c"
           },
           "install": {
             "type": "msi",

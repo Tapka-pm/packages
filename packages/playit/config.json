@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "2.0.2"
+      "to": "2.1.0"
     },
-    "2.0.2": {
+    "2.1.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/playit-cloud/playit-agent/releases/download/v2.0.2/playit-gui-windows-x86_64-signed.exe",
-            "sha256": "8506553ed89ebbb6eb74a0141c289f770fdc036c15210cd3ecd54e09d5b18c6a"
+            "url": "https://github.com/playit-cloud/playit-agent/releases/download/v2.1.0/playit-gui-windows-x86_64-signed.exe",
+            "sha256": "333315f2e0806768a832039ecbac18c906aaf00b01cd16dfebb3d497605be96e"
           },
           "install": {
             "type": "portable",

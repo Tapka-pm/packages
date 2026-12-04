@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "2026.11.2"
+      "to": "2026.12.0"
     },
-    "2026.11.2": {
+    "2026.12.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/cloudflare/cloudflared/releases/download/2026.11.2/cloudflared-windows-amd64.exe",
-            "sha256": "555b46c85582461d189cac30d14ad05480d612613801be9f110b8ce08c5b2113"
+            "url": "https://github.com/cloudflare/cloudflared/releases/download/2026.12.0/cloudflared-windows-amd64.exe",
+            "sha256": "d0e5ea55d46d0d28e5b55029f5a960b08751594634eb75e43652aeeb0082bcba"
           },
           "install": {
             "type": "portable",

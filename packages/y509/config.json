@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.15.0"
+      "to": "1.17.0"
     },
-    "1.15.0": {
+    "1.17.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/kanywst/y509/releases/download/v1.15.0/y509-1.15.0-windows-amd64.zip",
-            "sha256": "0e3e47aa9430729c6191de3dfbe419d243880c7bcd35290f5fd8cbff8d730fab"
+            "url": "https://github.com/kanywst/y509/releases/download/v1.17.0/y509-1.17.0-windows-amd64.zip",
+            "sha256": "d1316e059da7862c591ef76b1087a5d49ebd845619998e2d7ef984543cdcfb33"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/kanywst/y509/releases/download/v1.15.0/y509-1.15.0-windows-arm64.zip",
-            "sha256": "14e659a606e32203622fd9678899df855bacc6adbcfcc49f945957ca07f0425b"
+            "url": "https://github.com/kanywst/y509/releases/download/v1.17.0/y509-1.17.0-windows-arm64.zip",
+            "sha256": "a40eef3f7952cdab13ab60cc40700ac2e60d17f22a2f839ee79b82c9268a3074"
           },
           "install": {
             "type": "portable",

@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "3.6.2"
+      "to": "3.6.4"
     },
-    "3.6.2": {
+    "3.6.4": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/argoproj/argo-cd/releases/download/v3.6.2/argocd-windows-amd64.exe",
-            "sha256": "a553ee6198b47590c837a87913147f265fcba035094886cc701219aa041a006d"
+            "url": "https://github.com/argoproj/argo-cd/releases/download/v3.6.4/argocd-windows-amd64.exe",
+            "sha256": "e9d7b1177aae4f15debcebaeb6b0d9f089d8cb2f70fbf3ef63260f6d48bbc30a"
           },
           "install": {
             "type": "portable",

@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.19.0"
+      "to": "0.22.0"
     },
-    "0.19.0": {
+    "0.22.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/diode-editor/diode/releases/download/v0.19.0/diode-windows-x64.exe",
-            "sha256": "0829c27af34d482bb71189ba8cd4e04578605c29b9b394a2a7c793ed73058172"
+            "url": "https://github.com/diode-editor/diode/releases/download/v0.22.0/diode-windows-x64.exe",
+            "sha256": "91d29f44ddc8efe4600ea80ba96b944e44c1b598b36b07e3e72677fdecc4693c"
           },
           "install": {
             "type": "portable",

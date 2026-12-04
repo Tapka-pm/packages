@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "4.16"
+      "to": "4.16.1"
     },
-    "4.16": {
+    "4.16.1": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/instaloader/instaloader/releases/download/v4.16/instaloader-v4.16-windows-standalone.zip",
-            "sha256": "75d2e8fd0d0e4bcec117921889edd578ee368f60afbb8f940512fdba90f43933"
+            "url": "https://github.com/instaloader/instaloader/releases/download/v4.16.1/instaloader-v4.16.1-windows-standalone.zip",
+            "sha256": "efd7188e54768cde310015ba8bfc4a44e8dbc145e43f5facaac24d5e75fce21d"
           },
           "install": {
             "type": "portable",

@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.6.0"
+      "to": "0.20.0"
     },
-    "0.6.0": {
+    "0.20.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/discobox-ai/discobox/releases/download/v0.6.0/discobox-windows-amd64.zip",
-            "sha256": "5915fa9f31d4003272c414db0679b8f095452592b959728f6f0028bec21d63f6"
+            "url": "https://github.com/discobox-ai/discobox/releases/download/v0.20.0/discobox-windows-amd64.zip",
+            "sha256": "afee0dbdf1c6f0466e679f7637b15fa6d65c1c34eb7efad0878b0dda5aa9b32a"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/discobox-ai/discobox/releases/download/v0.6.0/discobox-windows-arm64.zip",
-            "sha256": "10b9c4a9aae14c53c1091835e43c0449466142874fbcf99a10c719e9e58aa61b"
+            "url": "https://github.com/discobox-ai/discobox/releases/download/v0.20.0/discobox-windows-arm64.zip",
+            "sha256": "245cddd831b92748172e478824a6414bfe759dc3570b098e97e8a242d15f8245"
           },
           "install": {
             "type": "portable",

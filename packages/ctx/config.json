@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.1.6"
+      "to": "0.1.7"
     },
-    "0.1.6": {
+    "0.1.7": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/halloffame12/CTX/releases/download/v0.1.6/ctx-windows-x86_64.exe",
-            "sha256": "477736613cdfd7b64b6726f72ed62c8f3875873cbe03919615a47d3675ecbd38"
+            "url": "https://github.com/halloffame12/CTX/releases/download/v0.1.7/ctx-windows-x86_64.exe",
+            "sha256": "68bb56f94008b2b2ad2a69602ae1423a7ebbe1756a74876f50002dee70278e88"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/halloffame12/CTX/releases/download/v0.1.6/ctx-windows-aarch64.exe",
-            "sha256": "dbcf42da0fe47b812353e0a49bfdec187290610be9ce30c6145f1e758b905a2f"
+            "url": "https://github.com/halloffame12/CTX/releases/download/v0.1.7/ctx-windows-aarch64.exe",
+            "sha256": "43dba23e499e2f75fdb9a1ea4f0ab390848268bc7d0934c1f9f39890c5a4c04b"
           },
           "install": {
             "type": "portable",

@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.33.1"
+      "to": "0.35.0"
     },
-    "0.33.1": {
+    "0.35.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/creativeprojects/resticprofile/releases/download/v0.33.1/resticprofile_0.33.1_windows_amd64.zip",
-            "sha256": "f1b5b313e742e3265f8ed3ca0097fd01b3433e2bed79f2925425f101359aac67"
+            "url": "https://github.com/creativeprojects/resticprofile/releases/download/v0.35.0/resticprofile_0.35.0_windows_amd64.zip",
+            "sha256": "8ae257277b50d30e7e4fbb83afca8fec2ad87537baa46b60cbfc551a4904f04c"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/creativeprojects/resticprofile/releases/download/v0.33.1/resticprofile_0.33.1_windows_arm64.zip",
-            "sha256": "94127401cfbb7e359017eb53d206d63954927ae12f86f852a94035eaa097eda2"
+            "url": "https://github.com/creativeprojects/resticprofile/releases/download/v0.35.0/resticprofile_0.35.0_windows_arm64.zip",
+            "sha256": "37508787beafbf268e1adcbbeeea5ec77245aa8465b58a9e3013bc4078acd001"
           },
           "install": {
             "type": "portable",

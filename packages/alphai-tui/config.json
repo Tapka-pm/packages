@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.43.0"
+      "to": "0.45.1"
     },
-    "0.43.0": {
+    "0.45.1": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/makeev/alphai-tui/releases/download/v0.43.0/alphai-tui-x86_64-pc-windows-msvc.zip",
-            "sha256": "18211bf9f96255ff7608a9a8b8148a6c493615960f9adfc32301478caf77a8b8"
+            "url": "https://github.com/makeev/alphai-tui/releases/download/v0.45.1/alphai-tui-x86_64-pc-windows-msvc.zip",
+            "sha256": "c769f885f630ff6629fbf2d95b54ae2d90198441ff1b229fa572ed52c5a8785c"
           },
           "install": {
             "type": "portable",

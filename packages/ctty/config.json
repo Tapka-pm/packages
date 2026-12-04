@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.4.1"
+      "to": "1.4.3"
     },
-    "1.4.1": {
+    "1.4.3": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/zsuroy/ctty/releases/download/v1.4.1/ctty_Windows_x86_64.zip",
-            "sha256": "2a718d9954008bf5fd6930dd816d30af603369624be31ea3102b82a7bb6a569f"
+            "url": "https://github.com/zsuroy/ctty/releases/download/v1.4.3/ctty_Windows_x86_64.zip",
+            "sha256": "463c7aeedfb2e482ebf0c31d822d24f8c600605fbbc0d5b3910fd21cb684ea72"
           },
           "install": {
             "type": "portable",

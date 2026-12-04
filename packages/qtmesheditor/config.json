@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "3.72.0"
+      "to": "3.75.3"
     },
-    "3.72.0": {
+    "3.75.3": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/fernandotonon/QtMeshEditor/releases/download/3.72.0/QtMeshEditor-3.72.0-bin-Windows.zip",
-            "sha256": "124ff50f79cd76e5b984ea54585be06a43595fccdff1d06837ac663f9ac2c9e3"
+            "url": "https://github.com/fernandotonon/QtMeshEditor/releases/download/3.75.3/QtMeshEditor-3.75.3-bin-Windows.zip",
+            "sha256": "8bfa56d2c779892857186e0e0deaad7710aab7bf093d1ff55d11646d66fe27c8"
           },
           "install": {
             "type": "portable",

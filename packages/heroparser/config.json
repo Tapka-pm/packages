@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "2.8.2"
+      "to": "2.10.0"
     },
-    "2.8.2": {
+    "2.10.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/KoalaFacts/HeroParser/releases/download/v2.8.2/heroparser-v2.8.2-win-x64.zip",
-            "sha256": "c827acecdac5b4d6464e9f058660443cd68774d7b66252b84edda0721094e3de"
+            "url": "https://github.com/KoalaFacts/HeroParser/releases/download/v2.10.0/heroparser-v2.10.0-win-x64.zip",
+            "sha256": "42c46cbd324a9ae8e41f399ea46abc95ff6fc29d0f22d4112486261ff5a5fc4a"
           },
           "install": {
             "type": "portable",

@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.7.0"
+      "to": "1.8.0"
     },
-    "1.7.0": {
+    "1.8.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/earendil-works/pi/releases/download/v1.7.0/pi-windows-x64.zip",
-            "sha256": "e98bb945fb7f6917a4bea1956759ce9faf07cf6bdd8c42bfef521eccf2276a17"
+            "url": "https://github.com/earendil-works/pi/releases/download/v1.8.0/pi-windows-x64.zip",
+            "sha256": "0281e77aa0f6f0c7d7dbdc06dd1506595641fc33668bade8ab5e319d686ed879"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/earendil-works/pi/releases/download/v1.7.0/pi-windows-arm64.zip",
-            "sha256": "603d4eb1b85a233ba395aa0166c53fc219df56680a85332f0bdbfef0c98967f4"
+            "url": "https://github.com/earendil-works/pi/releases/download/v1.8.0/pi-windows-arm64.zip",
+            "sha256": "d7360bf2c005df7c263385b7de5673f3cdc0cf3ec82aa4f19715f3ab8631f44c"
           },
           "install": {
             "type": "portable",

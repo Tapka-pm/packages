@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.1.1"
+      "to": "0.11.0"
     },
-    "0.1.1": {
+    "0.11.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/masonhuemmer/m365/releases/download/v0.1.1/m365_0.1.1_windows_amd64.zip",
-            "sha256": "0fd00d5e81e463cfe6551a822ecd0178466b80fde634d624e4049ebbdbf7d5cb"
+            "url": "https://github.com/masonhuemmer/m365/releases/download/v0.11.0/m365_0.11.0_windows_amd64.zip",
+            "sha256": "ddae29ef3669b174bae3c0d54f0ed398429ade56cd5675e8205af9017754a0ea"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/masonhuemmer/m365/releases/download/v0.1.1/m365_0.1.1_windows_arm64.zip",
-            "sha256": "1432b7f68a3c4e09a6992759f3045478ce3c91bdae145006c8f966f4e2c2c6c8"
+            "url": "https://github.com/masonhuemmer/m365/releases/download/v0.11.0/m365_0.11.0_windows_arm64.zip",
+            "sha256": "e141158195d52cc66d3ab884b2d1bfe915a2ed3a93644078c693972f73598a36"
           },
           "install": {
             "type": "portable",

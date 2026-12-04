@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "4.26.2"
+      "to": "4.28.0"
     },
-    "4.26.2": {
+    "4.28.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/aziontech/azion/releases/download/4.26.2/azion_4.26.2_windows_amd64.zip",
-            "sha256": "e3d14e7a4b0c84dda635ddfe6cca8179304111d7c5e61e18c311c930d9d588e3"
+            "url": "https://github.com/aziontech/azion/releases/download/4.28.0/azion_4.28.0_windows_amd64.zip",
+            "sha256": "f66dd1318c2a0048357acac77e566b866c23c3723c3ec36bbee04adcd4a9d1a3"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/aziontech/azion/releases/download/4.26.2/azion_4.26.2_windows_arm64.zip",
-            "sha256": "13ea3975f55a8f744fd32783f9fbe963fe87e11939fbe483116b86dc6a9a7f1c"
+            "url": "https://github.com/aziontech/azion/releases/download/4.28.0/azion_4.28.0_windows_arm64.zip",
+            "sha256": "c9d495fa35dfd78b463734d929acc24b416a0df94648ce21ee654361aa4f50ed"
           },
           "install": {
             "type": "portable",

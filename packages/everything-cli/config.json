@@ -4,9 +4,9 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.1.1.39"
+      "to": "1.1.1.40"
     },
-    "1.1.1.39": {
+    "1.1.1.40": {
       "type": "package",
       "dependencies": [
         "everything"
@@ -14,8 +14,8 @@
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/voidtools/ES/releases/download/1.1.1.39/ES-1.1.1.39.x64.zip",
-            "sha256": "f3a951f7d27843b128600f7213a97f77ea399be15c63d2a0bde703f1c28848b9"
+            "url": "https://github.com/voidtools/ES/releases/download/1.1.1.40/ES-1.1.1.40.x64.zip",
+            "sha256": "a4e0f429c03f7b768cf777ad25a55c10c1b82ff06d5cae4ac52925b7b19b16ec"
           },
           "install": {
             "type": "portable",
@@ -27,7 +27,7 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/voidtools/ES/releases/download/1.1.1.39/ES-1.1.1.39.ARM64.zip",
+            "url": "https://github.com/voidtools/ES/releases/download/1.1.1.40/ES-1.1.1.40.ARM64.zip",
             "sha256": "04e8c0de3422ac664d02ee829119e518cd26976ea18f35d96dea3e8195a47e5b"
           },
           "install": {

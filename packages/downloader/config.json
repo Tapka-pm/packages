@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "2.22.0"
+      "to": "2.22.1"
     },
-    "2.22.0": {
+    "2.22.1": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/bezzad/Downloader.Desktop/releases/download/v2.22.0/Downloader-win-x64.zip",
-            "sha256": "74f2f3a948f7449797b97c119621c9fe90178047d2c566e90701cb9c2d98ea9c"
+            "url": "https://github.com/bezzad/Downloader.Desktop/releases/download/v2.22.1/Downloader-win-x64.zip",
+            "sha256": "f802daee42bca67029d01b6e9d41b89f024e1f15e5d4582bd4cbe775f66b413c"
           },
           "install": {
             "type": "portable",

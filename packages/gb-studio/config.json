@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "4.3.2"
+      "to": "4.3.3"
     },
-    "4.3.2": {
+    "4.3.3": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/chrismaltby/gb-studio/releases/download/v4.3.2/gb-studio-windows-64bit-standalone.zip",
-            "sha256": "9afea7d8f3920991c3562fd69fa8a98aed7f29d231aa468bb4dbcf123b60db80"
+            "url": "https://github.com/chrismaltby/gb-studio/releases/download/v4.3.3/gb-studio-windows-64bit-standalone.zip",
+            "sha256": "222d1597f5d46f1a74062f3872bfd5d3085adcd4eed206eb91b9478c08319077"
           },
           "install": {
             "type": "portable",

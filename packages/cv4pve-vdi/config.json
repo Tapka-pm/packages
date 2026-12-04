@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.8.0"
+      "to": "1.8.1"
     },
-    "1.8.0": {
+    "1.8.1": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/Corsinvest/cv4pve-vdi/releases/download/v1.8.0/cv4pve-vdi.exe-win-x64.zip",
-            "sha256": "51c66d68e8c081507326cc8c12f7cc07d8f105f5d78b074605d149c8cb13b24d"
+            "url": "https://github.com/Corsinvest/cv4pve-vdi/releases/download/v1.8.1/cv4pve-vdi.exe-win-x64.zip",
+            "sha256": "2c10d50714d5115a08cb90cd3b0586456457cc69b0632fd6fb33ad4c632baa14"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/Corsinvest/cv4pve-vdi/releases/download/v1.8.0/cv4pve-vdi.exe-win-arm64.zip",
-            "sha256": "dc7ee97d4c10206ce070f6eb641cadfcc995c2b30f009583fd4c6d87719b62b0"
+            "url": "https://github.com/Corsinvest/cv4pve-vdi/releases/download/v1.8.1/cv4pve-vdi.exe-win-arm64.zip",
+            "sha256": "95c049573d5f7868b52066678988a2f8940b3d2fe99581034d22e5244a3de23f"
           },
           "install": {
             "type": "portable",

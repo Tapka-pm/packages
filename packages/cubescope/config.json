@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.20.0"
+      "to": "0.21.0"
     },
-    "0.20.0": {
+    "0.21.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/dasimon/CubeScope/releases/download/v0.20.0/cubescope.exe",
-            "sha256": "3911d3b74e5843ae4ff488f4c6e576c095e2511614ca6da7ae4b9e2935748bc5"
+            "url": "https://github.com/dasimon/CubeScope/releases/download/v0.21.0/cubescope.exe",
+            "sha256": "66a5539b6b665f84e2cc7f5104af2bfbb3f54881c6187643d1125faed8d221bb"
           },
           "install": {
             "type": "portable",

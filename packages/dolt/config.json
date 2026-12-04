@@ -5,16 +5,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "2.7.7"
+      "to": "2.7.9"
     },
-    "2.7.7": {
+    "2.7.9": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/dolthub/dolt/releases/download/v2.7.7/dolt-windows-amd64.msi",
-            "sha256": "7e66d026edf17403a33f9c050d559f35618e99c8c9a4769bdded8a2454b65256"
+            "url": "https://github.com/dolthub/dolt/releases/download/v2.7.9/dolt-windows-amd64.msi",
+            "sha256": "07226643519f49140bdaf9b8591d17b047407f0c6305eb6901035ae16757aede"
           },
           "install": {
             "type": "msi",

@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.0.1"
+      "to": "1.0.4"
     },
-    "1.0.1": {
+    "1.0.4": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/qwerprog/bili-tools/releases/download/v1.0.1/bit-v1.0.1-windows-amd64.zip",
-            "sha256": "ad8bb5aae7b42b40985d8f5e42963b83515386f77c6ef43ea379b3ceca25a439"
+            "url": "https://github.com/qwerprog/bili-tools/releases/download/v1.0.4/bit-v1.0.4-windows-amd64.zip",
+            "sha256": "c7818f73d6ec449d898a802bb50a978e4739b4be59e73e26922c374ef2198d92"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/qwerprog/bili-tools/releases/download/v1.0.1/bit-v1.0.1-windows-arm64.zip",
-            "sha256": "d37d609d9cd2bb84e9de59e12e6c493181e415be4d1f45a175ea701e7682dff7"
+            "url": "https://github.com/qwerprog/bili-tools/releases/download/v1.0.4/bit-v1.0.4-windows-arm64.zip",
+            "sha256": "32c03d1e98303cb7b925513bdb0b7f5e97feb4834390b7d0a3a28a778b0b8a31"
           },
           "install": {
             "type": "portable",

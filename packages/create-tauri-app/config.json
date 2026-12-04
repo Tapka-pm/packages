@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "4.5.10"
+      "to": "4.8.1"
     },
-    "4.5.10": {
+    "4.8.1": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/tauri-apps/create-tauri-app/releases/download/create-tauri-app-v4.5.10/create-tauri-app-x86_64-pc-windows-msvc.exe",
-            "sha256": "80b4858dd10da5fcada3defa7c9a13cc37ba504eddec5889f17c5ff9c288fee7"
+            "url": "https://github.com/tauri-apps/create-tauri-app/releases/download/create-tauri-app-v4.8.1/create-tauri-app-x86_64-pc-windows-msvc.exe",
+            "sha256": "af42c0b71f2c8dcfa9b09fe7e6a2a149d1606c241da7f971f77ea229029ff354"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/tauri-apps/create-tauri-app/releases/download/create-tauri-app-v4.5.10/create-tauri-app-aarch64-pc-windows-msvc.exe",
-            "sha256": "00ef421fa5e1e988e464ac9901312f2aad9372a3d31f3e78db3fa8dc1077a6c1"
+            "url": "https://github.com/tauri-apps/create-tauri-app/releases/download/create-tauri-app-v4.8.1/create-tauri-app-aarch64-pc-windows-msvc.exe",
+            "sha256": "26014e6c39d95623793757b5e5d4bd05ce4a2a67eb2dc6eab426c39188b06384"
           },
           "install": {
             "type": "portable",

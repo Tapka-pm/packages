@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.55.0"
+      "to": "0.56.0"
     },
-    "0.55.0": {
+    "0.56.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/open-component-model/ocm/releases/download/v0.55.0/ocm-0.55.0-windows-amd64.zip",
-            "sha256": "aa0c26672ce7558fec0cd7578dce5ae29641d81b8bee5c91df668c5d90c85349"
+            "url": "https://github.com/open-component-model/ocm/releases/download/v0.56.0/ocm-0.56.0-windows-amd64.zip",
+            "sha256": "d39e84707d5da4abd2abcb047f7692f1d49c15cede1fc5354f1be37693cf8cbb"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/open-component-model/ocm/releases/download/v0.55.0/ocm-0.55.0-windows-arm64.zip",
-            "sha256": "d40d83bb03d489eff839f39b7d5a2974cc504b9840e0cc4991d52905a7139783"
+            "url": "https://github.com/open-component-model/ocm/releases/download/v0.56.0/ocm-0.56.0-windows-arm64.zip",
+            "sha256": "b41d70b1e3319e31192543c13295c9c3c43420c43502cf6768ff83e8eb85741f"
           },
           "install": {
             "type": "portable",

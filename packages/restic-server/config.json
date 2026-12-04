@@ -4,36 +4,36 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.14.0"
+      "to": "0.15.0"
     },
-    "0.14.0": {
+    "0.15.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/restic/rest-server/releases/download/v0.14.0/rest-server_0.14.0_windows_amd64.zip",
-            "sha256": "98e31e33816861722e0f04c7f56811a3ff2f37e006def217ad6eda8e438c9d82"
+            "url": "https://github.com/restic/rest-server/releases/download/v0.15.0/rest-server_0.15.0_windows_amd64.zip",
+            "sha256": "6ed33406785cda587aa2a746bed9c8fcf360153b06b3c5db5e670db7d872ef4a"
           },
           "install": {
             "type": "portable",
             "archive": "zip"
           },
           "commands": {
-            "rest-server": "rest-server_0.14.0_windows_amd64/rest-server.exe"
+            "rest-server": "rest-server_0.15.0_windows_amd64/rest-server.exe"
           }
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/restic/rest-server/releases/download/v0.14.0/rest-server_0.14.0_windows_arm64.zip",
-            "sha256": "b870395b8b51feca23d187cca5993aaf9e4998442e6ab78cce78ee72fc619969"
+            "url": "https://github.com/restic/rest-server/releases/download/v0.15.0/rest-server_0.15.0_windows_arm64.zip",
+            "sha256": "449ebc1c6e98a980b887e86dafe6cb3a2ed4f17dab0fa8165b418de2dd4d14f1"
           },
           "install": {
             "type": "portable",
             "archive": "zip"
           },
           "commands": {
-            "rest-server": "rest-server_0.14.0_windows_arm64/rest-server.exe"
+            "rest-server": "rest-server_0.15.0_windows_arm64/rest-server.exe"
           }
         }
       }

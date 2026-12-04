@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.2.1"
+      "to": "1.4.0"
     },
-    "1.2.1": {
+    "1.4.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/Krekel81/Netorizer-Releases/releases/download/v1.2.1/Netorizer.exe",
-            "sha256": "eb8f7aa9c026fa5b6885e198d401d72c561c4b01c3b52c31fb0b3bae582bf17f"
+            "url": "https://github.com/Krekel81/Netorizer-Releases/releases/download/v1.4.0/Netorizer.exe",
+            "sha256": "f39163594c6e090dacce4b5a4d976090b3ad7fecff8711305c3c426a3738db72"
           },
           "install": {
             "type": "portable",

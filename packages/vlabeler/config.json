@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.5.0"
+      "to": "1.7.0"
     },
-    "1.5.0": {
+    "1.7.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/sdercolin/vlabeler/releases/download/1.5.0/vlabeler-1.5.0-win64.zip",
-            "sha256": "8385ebe0c820fb3330eb6fa3555346e108a20fb60055dfce8210ccf334ce93f8"
+            "url": "https://github.com/sdercolin/vlabeler/releases/download/1.7.0/vlabeler-1.7.0-win64.zip",
+            "sha256": "eaee2d9fd6ab3ac7dbe58b5fdb6ef00691096d8a190c0704fc037d604ea15438"
           },
           "install": {
             "type": "portable",

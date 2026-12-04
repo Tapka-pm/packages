@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.21.0"
+      "to": "0.25.1"
     },
-    "0.21.0": {
+    "0.25.1": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/terraform-docs/terraform-docs/releases/download/v0.21.0/terraform-docs-v0.21.0-windows-amd64.zip",
-            "sha256": "9f45957d50656ec91c6172d73a6c9e6a22df2ccc7ca880cf288d19d6f5e349db"
+            "url": "https://github.com/terraform-docs/terraform-docs/releases/download/v0.25.1/terraform-docs-v0.25.1-windows-amd64.zip",
+            "sha256": "b9d1ceaf9136fcf4ddce55a5590cc4fca19ac349542c51c28b8dfa642ed85fa8"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/terraform-docs/terraform-docs/releases/download/v0.21.0/terraform-docs-v0.21.0-windows-arm64.zip",
-            "sha256": "a9ca3577209b2c5f21a0d89afdee82e6ad912058d64c364b7a7535abb57e3092"
+            "url": "https://github.com/terraform-docs/terraform-docs/releases/download/v0.25.1/terraform-docs-v0.25.1-windows-arm64.zip",
+            "sha256": "1a47cf415b13e909b124803a7a6de8662a821b0c895dcf82f8faceab654043b7"
           },
           "install": {
             "type": "portable",

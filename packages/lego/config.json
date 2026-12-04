@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "5.8.0"
+      "to": "5.8.2"
     },
-    "5.8.0": {
+    "5.8.2": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/go-acme/lego/releases/download/v5.8.0/lego_v5.8.0_windows_amd64.zip",
-            "sha256": "fb12bd44c2d514bd3ff19515e8df4219769925aba2cc2489cad26446537e8ef8"
+            "url": "https://github.com/go-acme/lego/releases/download/v5.8.2/lego_v5.8.2_windows_amd64.zip",
+            "sha256": "56034ce9625107393068ccc738900fd6fe82b253ca468410d5a161681f121938"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/go-acme/lego/releases/download/v5.8.0/lego_v5.8.0_windows_arm64.zip",
-            "sha256": "df6d5dfc8d634b233d877a10516ffdc9d144ad0cafb3e941c99ee275a81d9be3"
+            "url": "https://github.com/go-acme/lego/releases/download/v5.8.2/lego_v5.8.2_windows_arm64.zip",
+            "sha256": "0b7f364677596b0267b04ff1fcb3a0b88e0322e3169d6b48fc367bd847fbc1bd"
           },
           "install": {
             "type": "portable",

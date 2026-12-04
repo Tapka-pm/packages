@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.71.0"
+      "to": "1.72.1"
     },
-    "1.71.0": {
+    "1.72.1": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/hetznercloud/cli/releases/download/v1.71.0/hcloud-windows-amd64.zip",
-            "sha256": "91f8299a5497805de42485b1a42226cfc3a8b9186a426bc7cd77697e61bb15a0"
+            "url": "https://github.com/hetznercloud/cli/releases/download/v1.72.1/hcloud-windows-amd64.zip",
+            "sha256": "6d8ab5474134b73fff705bdca1dff0da1a3c900f0dd6d5184a90ac64cc5549a6"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/hetznercloud/cli/releases/download/v1.71.0/hcloud-windows-arm64.zip",
-            "sha256": "617bfacd4d6a2ef82da6bc871560c5ea54f4e22cbc648855e2e5190f923dce43"
+            "url": "https://github.com/hetznercloud/cli/releases/download/v1.72.1/hcloud-windows-arm64.zip",
+            "sha256": "6f25a31ec69eb4d3d2e799c644bb4bfa699ba3b1d74f5d1cc7276dc115d48c46"
           },
           "install": {
             "type": "portable",

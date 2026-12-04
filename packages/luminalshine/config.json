@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "26.11.1"
+      "to": "26.12.0"
     },
-    "26.11.1": {
+    "26.12.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/NortheBridge/luminalshine/releases/download/26.11.1/LuminalShine_x64-installer.exe",
-            "sha256": "15275634e410c6a25a2e1f9e4a2361dbc7d2d908dffafaef47c0c9187501a96c"
+            "url": "https://github.com/NortheBridge/luminalshine/releases/download/26.12.0/LuminalShine_x64-installer.exe",
+            "sha256": "a33bb2e94ed6425bd46360b8d7829ce9046ee7391a66e1aadab94030b2dbc03c"
           },
           "install": {
             "type": "portable",

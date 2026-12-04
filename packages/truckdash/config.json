@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.5.20"
+      "to": "1.5.50"
     },
-    "1.5.20": {
+    "1.5.50": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/Nethercap/truck-companion/releases/download/v1.5.20/TruckDash-windows.zip",
-            "sha256": "941c81d49976b7a2d62d712988b3f8d9589bc2aa9c53771aac7d046354eca244"
+            "url": "https://github.com/Nethercap/truck-companion/releases/download/v1.5.50/TruckDash-windows.zip",
+            "sha256": "192bcd12cb79b4a5474ac75d948b4efd46186a2b26698440d4d7eee9b45f2b52"
           },
           "install": {
             "type": "portable",

@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.4.0"
+      "to": "0.6.0"
     },
-    "0.4.0": {
+    "0.6.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/donislawdev/TestingFilesGenerator/releases/download/v0.4.0/tfg_0.4.0_windows_amd64.zip",
-            "sha256": "16fe56c7b3f2a13d22385a6b428ed6f0c9fb98c2103076b8c7c876401eeaaf79"
+            "url": "https://github.com/donislawdev/TestingFilesGenerator/releases/download/v0.6.0/tfg_0.6.0_windows_amd64.zip",
+            "sha256": "52fd74027f969e1d1d953b6150671466f247afd13ea1c813636713a67bbf20ed"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/donislawdev/TestingFilesGenerator/releases/download/v0.4.0/tfg_0.4.0_windows_arm64.zip",
-            "sha256": "3f74f66e181bdef20785bccd603c3e5c5ad04cdff3b38338487a02b1682eccc6"
+            "url": "https://github.com/donislawdev/TestingFilesGenerator/releases/download/v0.6.0/tfg_0.6.0_windows_arm64.zip",
+            "sha256": "fa6646fb0a737a88fa50f92c2c39578e4e6f4dec081a3f004f1e602d0c2df64a"
           },
           "install": {
             "type": "portable",

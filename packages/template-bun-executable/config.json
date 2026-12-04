@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.3.47"
+      "to": "1.3.49"
     },
-    "1.3.47": {
+    "1.3.49": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/flowscripter/template-bun-executable/releases/download/v1.3.47/template-bun-executable_Windows_x64.zip",
-            "sha256": "77e8089f57373b6991a5d682f2984ebf6764c22ba15384794b13e0e13e044f87"
+            "url": "https://github.com/flowscripter/template-bun-executable/releases/download/v1.3.49/template-bun-executable_Windows_x64.zip",
+            "sha256": "8ba3c3574dfb1e87d806bb593d1b2de9e4a361e4de49c24dd3db28c92fcfe09c"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/flowscripter/template-bun-executable/releases/download/v1.3.47/template-bun-executable_Windows_arm64.zip",
-            "sha256": "86dac1abc25e6f01093708936e9adee72db45979e7e8b89b35042c891b5896d4"
+            "url": "https://github.com/flowscripter/template-bun-executable/releases/download/v1.3.49/template-bun-executable_Windows_arm64.zip",
+            "sha256": "198b217e092117567065bc0b7f0083367be24ef9e33a82348b52c3f5ef0cbd27"
           },
           "install": {
             "type": "portable",

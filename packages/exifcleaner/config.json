@@ -4,23 +4,23 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "4.7.0"
+      "to": "4.8.0"
     },
-    "4.7.0": {
+    "4.8.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/szTheory/exifcleaner/releases/download/v4.7.0/ExifCleaner.4.7.0.portable.exe",
-            "sha256": "eafaaf8aa595b3cf1e685dc11fd865441e9777441095a3fabeb022c67f27818a"
+            "url": "https://github.com/szTheory/exifcleaner/releases/download/v4.8.0/ExifCleaner.4.8.0.portable.exe",
+            "sha256": "cbc6449ec20b23487cbdda0a55a20d9b8118a6de59a1987fbc0f2a306fb73e76"
           },
           "install": {
             "type": "portable",
             "script": "install.ps1"
           },
           "commands": {
-            "exifcleaner.4.7.0.portable": "ExifCleaner.4.7.0.portable.exe"
+            "exifcleaner.4.7.0.portable": "ExifCleaner.4.8.0.portable.exe"
           }
         }
       }

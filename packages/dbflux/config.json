@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.11.1"
+      "to": "0.12.0"
     },
-    "0.11.1": {
+    "0.12.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/0xErwin1/dbflux/releases/download/v0.11.1/dbflux-windows-amd64.zip",
-            "sha256": "ee1866c2013a2b05b5a8eb1efc53cac4f7c5318092ffc14b6cfbcbbbd5314e46"
+            "url": "https://github.com/0xErwin1/dbflux/releases/download/v0.12.0/dbflux-windows-amd64.zip",
+            "sha256": "f868d76b3889248b6bc73f8bee7b313d0a0730768beb1fe5c7a57e32dcea1991"
           },
           "install": {
             "type": "portable",

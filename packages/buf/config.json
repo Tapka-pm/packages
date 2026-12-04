@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.75.0"
+      "to": "1.76.0"
     },
-    "1.75.0": {
+    "1.76.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/bufbuild/buf/releases/download/v1.75.0/buf-Windows-x86_64.zip",
-            "sha256": "3d580339622823a2ea48ec1f0a401b8c5686144ef51f88d19ce17af7c54588fc"
+            "url": "https://github.com/bufbuild/buf/releases/download/v1.76.0/buf-Windows-x86_64.zip",
+            "sha256": "383ed15e8687fc8fded6632923c29472380f075c1812691e86c30743a74cc2f7"
           },
           "install": {
             "type": "portable",
@@ -27,8 +27,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/bufbuild/buf/releases/download/v1.75.0/buf-Windows-arm64.zip",
-            "sha256": "925e977a031c6ff389cfac21c0363f0c0d3d6b0e81a5d6cf17691694bc68857b"
+            "url": "https://github.com/bufbuild/buf/releases/download/v1.76.0/buf-Windows-arm64.zip",
+            "sha256": "e27bd5602891b5e7a63e336ff6a196458765b88d930387309813694be2785489"
           },
           "install": {
             "type": "portable",

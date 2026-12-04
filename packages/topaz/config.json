@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.33.29"
+      "to": "0.33.30"
     },
-    "0.33.29": {
+    "0.33.30": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/aserto-dev/topaz/releases/download/v0.33.29/topaz_windows_amd64.zip",
-            "sha256": "71c3f4b9992577832557d0cbbd60a9bf7a1abcfcef032926e8d4f3038d4bc588"
+            "url": "https://github.com/aserto-dev/topaz/releases/download/v0.33.30/topaz_windows_amd64.zip",
+            "sha256": "555319e6e32ec73c237b16e8a227edf8e2ca36f4f28482d7d315d71091f0da7d"
           },
           "install": {
             "type": "portable",

@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "2.8.0"
+      "to": "2.10.0"
     },
-    "2.8.0": {
+    "2.10.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/Corsinvest/cv4pve-diag/releases/download/v2.8.0/cv4pve-diag.exe-win-x64.zip",
-            "sha256": "8d178ade9b06fcc3186891e6c62b03afd9d4e089a5d8eb860acc38cb48fa671e"
+            "url": "https://github.com/Corsinvest/cv4pve-diag/releases/download/v2.10.0/cv4pve-diag.exe-win-x64.zip",
+            "sha256": "ce572a3dbac9d2ff9e93d223ec8273c76ca4f2ea25e7a827ca5be1fe62721a53"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/Corsinvest/cv4pve-diag/releases/download/v2.8.0/cv4pve-diag.exe-win-arm64.zip",
-            "sha256": "f2f7c94c8b3e22a47e6b8e948768de60b64c2916cf172ef6fd2311b3baf4e54f"
+            "url": "https://github.com/Corsinvest/cv4pve-diag/releases/download/v2.10.0/cv4pve-diag.exe-win-arm64.zip",
+            "sha256": "735b274217746ba7e8e5113d0d2c9e9b68d65c0fc53fbb31cf2603957ee55658"
           },
           "install": {
             "type": "portable",

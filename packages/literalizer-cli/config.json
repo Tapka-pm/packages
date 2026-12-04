@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "2026.11.25"
+      "to": "2026.11.25.1"
     },
-    "2026.11.25": {
+    "2026.11.25.1": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/adamtheturtle/literalizer-cli/releases/download/2026.11.25/literalize-windows.exe",
-            "sha256": "5a2436688a82a98fe1b2454489bbd03c1c8508e33ee47e8c39beeb4084eb0f5a"
+            "url": "https://github.com/adamtheturtle/literalizer-cli/releases/download/2026.11.25.1/literalize-windows.exe",
+            "sha256": "bcfdc75d64d7db93f5526046b6de1cd8afeb2fa04061554bacc9dcb59cbbec19"
           },
           "install": {
             "type": "portable",

@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.12.0"
+      "to": "0.13.0"
     },
-    "0.12.0": {
+    "0.13.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/comtrya/comtrya/releases/download/v0.12.0/comtrya-x86_64-pc-windows-msvc.exe",
-            "sha256": "1b5b245bd360d98b3d9788a3c8f81bf9047c5f187b3e2a53eaeb8662cce38a19"
+            "url": "https://github.com/comtrya/comtrya/releases/download/v0.13.0/comtrya-x86_64-pc-windows-msvc.exe",
+            "sha256": "217e74198b683de946e13e265be316eaf0e7332401ba0d2b8fe3b8317575166b"
           },
           "install": {
             "type": "portable",

@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "2.19.1"
+      "to": "2.20.0"
     },
-    "2.19.1": {
+    "2.20.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/gardener/gardenctl-v2/releases/download/v2.19.1/gardenctl_v2_windows_amd64.exe",
-            "sha256": "4ca245e2658118e6627c12c93191fb6d0b98a56bf017273ed2fa98f6a3258d3f"
+            "url": "https://github.com/gardener/gardenctl-v2/releases/download/v2.20.0/gardenctl_v2_windows_amd64.exe",
+            "sha256": "f61a9fdaeab64af7febf54a7793761c4ac7ba6716abda6a0829aa3a30889329b"
           },
           "install": {
             "type": "portable",

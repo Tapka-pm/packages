@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.3.0"
+      "to": "0.4.0"
     },
-    "0.3.0": {
+    "0.4.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/isambard-sc/clifton/releases/download/0.3.0/clifton-windows-x86_64.zip",
-            "sha256": "073bbdadee4fd31fd93e996442c704fa8134f729e39a7beea95ee8268d8d644b"
+            "url": "https://github.com/isambard-sc/clifton/releases/download/0.4.0/clifton-windows-x86_64.zip",
+            "sha256": "6316cd9c679f35d96d90192e97a3c6605d466de5d9f0aca2c2e64c56bdb0e14d"
           },
           "install": {
             "type": "portable",

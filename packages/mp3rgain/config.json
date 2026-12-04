@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "3.17.2"
+      "to": "3.18.0"
     },
-    "3.17.2": {
+    "3.18.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/M-Igashi/mp3rgain/releases/download/v3.17.2/mp3rgain-v3.17.2-windows-x86_64.zip",
-            "sha256": "9706869b766b443044afa73325aeb99502d4f1651ef95d978b1301de6747bb55"
+            "url": "https://github.com/M-Igashi/mp3rgain/releases/download/v3.18.0/mp3rgain-v3.18.0-windows-x86_64.zip",
+            "sha256": "7736e6cc8cf363f7a699fb6b047bf7bca8ed5bae882e94731afec72e7c301ef0"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/M-Igashi/mp3rgain/releases/download/v3.17.2/mp3rgain-v3.17.2-windows-arm64.zip",
-            "sha256": "f14a1d99720b853bff3a0f81c397c89bbdca8f4cc017680879e17a810ec1ce34"
+            "url": "https://github.com/M-Igashi/mp3rgain/releases/download/v3.18.0/mp3rgain-v3.18.0-windows-arm64.zip",
+            "sha256": "761e3303eca522dbcedf9084ac5a2b73cf62a05e551b36bf3f7b57d9dadd3e19"
           },
           "install": {
             "type": "portable",

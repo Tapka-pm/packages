@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.7.1"
+      "to": "0.8.0"
     },
-    "0.7.1": {
+    "0.8.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/ishii-masaki-646/gyazo-mcp-server/releases/download/v0.7.1/gyazo-mcp-server-x86_64-pc-windows-msvc.zip",
-            "sha256": "df644f73c2fc3c9140a7c396a7b18a4ac4b06bb50b81f901c16c9a6ca84ca694"
+            "url": "https://github.com/ishii-masaki-646/gyazo-mcp-server/releases/download/v0.8.0/gyazo-mcp-server-x86_64-pc-windows-msvc.zip",
+            "sha256": "040402f6d21a11ebf50f5c638afc20f2b51b67a8be5620501ba65eb8d001818d"
           },
           "install": {
             "type": "portable",

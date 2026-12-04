@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.4.1"
+      "to": "1.5.0"
     },
-    "1.4.1": {
+    "1.5.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/Zzy-min/qling/releases/download/v1.4.1/qling-win-x64.zip",
-            "sha256": "db2fd9e43f2d1595aa8e83cc7c3468b302fde701c3883d1e6b5d9dc0c9060654"
+            "url": "https://github.com/Zzy-min/qling/releases/download/v1.5.0/qling-win-x64.zip",
+            "sha256": "a7bc99b7a1923ae01f6b07efc46a8a7b90f737a37e5d2a621bc9ac6e4d3a64c7"
           },
           "install": {
             "type": "portable",

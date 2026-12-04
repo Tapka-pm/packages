@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.1.8"
+      "to": "2.0.0"
     },
-    "1.1.8": {
+    "2.0.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/anandprtp/Antra/releases/download/v1.1.8/Antra.exe",
-            "sha256": "0fb0c710b3802fa42d44d25fb7576938801b8712ebdb5d172993ba88946f4313"
+            "url": "https://github.com/anandprtp/Antra/releases/download/v2.0.0/Antra.exe",
+            "sha256": "b5121f59c8c97bc190cb14a390d31ca1ff3cc97e7ed96b229819197d72c673dd"
           },
           "install": {
             "type": "portable",

@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.79.0"
+      "to": "0.84.0"
     },
-    "0.79.0": {
+    "0.84.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/uncrustify/uncrustify/releases/download/uncrustify-0.79.0/uncrustify-0.79.0_f-win64.zip",
-            "sha256": "11b9b9212d90b7975b895eb7767630fbba7910bb02c272fa65d3ddc17193fcc0"
+            "url": "https://github.com/uncrustify/uncrustify/releases/download/uncrustify-0.84.0/uncrustify-0.84.0_f-win64.zip",
+            "sha256": "5d36c4921066f9a137829b1747d64e0dfe9b63404e06ea46081e5a33556fece6"
           },
           "install": {
             "type": "portable",

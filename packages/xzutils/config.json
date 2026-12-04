@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "5.8.4"
+      "to": "5.8.5"
     },
-    "5.8.4": {
+    "5.8.5": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/tukaani-project/xz/releases/download/v5.8.4/xz-5.8.4-windows.zip",
-            "sha256": "f31af7638391ecf286d48bc8555ce6e131691a1c52a9e44303bce57069e9de56"
+            "url": "https://github.com/tukaani-project/xz/releases/download/v5.8.5/xz-5.8.5-windows.zip",
+            "sha256": "af1b1e7a2fab7bece9ea8d3d65e8d944de572db079253ed0ce356fa95b2e4264"
           },
           "install": {
             "type": "portable",

@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "3.0.11"
+      "to": "3.0.12"
     },
-    "3.0.11": {
+    "3.0.12": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/XmirrorSecurity/OpenSCA-cli/releases/download/v3.0.11/opensca-cli-v3.0.11-windows-amd64.zip",
-            "sha256": "534f3e50d246ffb77b2ef9f43bf1c15fd7f882c39e90374d942aa589fe739893"
+            "url": "https://github.com/XmirrorSecurity/OpenSCA-cli/releases/download/v3.0.12/opensca-cli-v3.0.12-windows-amd64.zip",
+            "sha256": "6282afe9e141e831021622754637abfdd4b7fc48329db771a2039c21cb557e57"
           },
           "install": {
             "type": "portable",

@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.20.1"
+      "to": "0.22.0"
     },
-    "0.20.1": {
+    "0.22.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/1broseidon/ketch/releases/download/v0.20.1/ketch_0.20.1_windows_x86_64.zip",
-            "sha256": "44c19bc2a18da00d55b3ff33cf2754eae997775018f31a55f211974538509a8c"
+            "url": "https://github.com/1broseidon/ketch/releases/download/v0.22.0/ketch_0.22.0_windows_x86_64.zip",
+            "sha256": "c20a4b90b09c6a9a136f7f0557bddb7ca02d44b40777c86fda9b516a2a7c8e67"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/1broseidon/ketch/releases/download/v0.20.1/ketch_0.20.1_windows_arm64.zip",
-            "sha256": "e4ebeeb507a1b76301d39c18b111b71cf75bdadbb8a7726b758fe3a6c424ad8a"
+            "url": "https://github.com/1broseidon/ketch/releases/download/v0.22.0/ketch_0.22.0_windows_arm64.zip",
+            "sha256": "0c59759c49680985d5b84bd652350ebbca5c0475b28c995646ed3f14bad73df0"
           },
           "install": {
             "type": "portable",

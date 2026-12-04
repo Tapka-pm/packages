@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "26.11.100"
+      "to": "26.12.102"
     },
-    "26.11.100": {
+    "26.12.102": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/owayo/git-smart-commit/releases/download/v26.11.100/git-sc-x86_64-pc-windows-msvc.zip",
-            "sha256": "95b4aea7bff39d957e148b5dcecf6ac2b9bea14295c82e74d0c42f3d7fe5c758"
+            "url": "https://github.com/owayo/git-smart-commit/releases/download/v26.12.102/git-sc-x86_64-pc-windows-msvc.zip",
+            "sha256": "b234bcc9908cb860ecb67ec93846a4f806b2f19e55feeb48d2d338e1a69e67f0"
           },
           "install": {
             "type": "portable",

@@ -4,24 +4,24 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "26.10.12"
+      "to": "26.11.21"
     },
-    "26.10.12": {
+    "26.11.21": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/aroum/che/releases/download/v26.10.12/che-v26.10.12-x86_64-pc-windows-msvc.zip",
-            "sha256": "61c0d2cf304ff15ad547461d99919610ad0011d53fd220a706c0238a48d0ac04"
+            "url": "https://github.com/aroum/che/releases/download/v26.11.21/che-v26.11.21-x86_64-pc-windows-msvc.zip",
+            "sha256": "292782ca64e3cc40afc509aba1f65f1c0972898669f37678b304a3f9a2b3dd6a"
           },
           "install": {
             "type": "portable",
             "archive": "zip"
           },
           "commands": {
-            "ch": "che-v26.10.12-x86_64-pc-windows-msvc/ch.exe",
-            "che": "che-v26.10.12-x86_64-pc-windows-msvc/che.exe"
+            "ch": "che-v26.11.21-x86_64-pc-windows-msvc/ch.exe",
+            "che": "che-v26.11.21-x86_64-pc-windows-msvc/che.exe"
           }
         }
       }

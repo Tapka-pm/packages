@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "5.21.0"
+      "to": "5.22.0"
     },
-    "5.21.0": {
+    "5.22.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/deviceinsight/kafkactl/releases/download/v5.21.0/kafkactl_5.21.0_windows_amd64.zip",
-            "sha256": "445510ce7cc6855228866a4d99d6c90e01c4df28812c54e820a987a89be7b8ea"
+            "url": "https://github.com/deviceinsight/kafkactl/releases/download/v5.22.0/kafkactl_5.22.0_windows_amd64.zip",
+            "sha256": "83fa90bf709f43d0d4d061e7d5849a176637f4b704b4edcb815bab15904bc470"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/deviceinsight/kafkactl/releases/download/v5.21.0/kafkactl_5.21.0_windows_arm64.zip",
-            "sha256": "a31187f1b46f11666f6a61d9680b9ab73257629733a11aff723455d1537a2519"
+            "url": "https://github.com/deviceinsight/kafkactl/releases/download/v5.22.0/kafkactl_5.22.0_windows_arm64.zip",
+            "sha256": "d07d6139a68d02538fb0a02c3f3eb1b005401639c9b2b2352aa1f9a9b53525a7"
           },
           "install": {
             "type": "portable",

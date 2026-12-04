@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.29.0"
+      "to": "1.30.2"
     },
-    "1.29.0": {
+    "1.30.2": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/rigsmith/rigsmith/releases/download/v1.29.0/codexrig_1.29.0_windows_amd64.zip",
-            "sha256": "ba729e321b5d513d5dc30c1f746d854cbe0e533f66d5489f12360d9cebaeec7b"
+            "url": "https://github.com/rigsmith/rigsmith/releases/download/v1.30.2/codexrig_1.30.2_windows_amd64.zip",
+            "sha256": "f79a4bba72fec9b07f9d50c0be9f2e5aeb24a85d8c03c3c1af366c74446e7103"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/rigsmith/rigsmith/releases/download/v1.29.0/codexrig_1.29.0_windows_arm64.zip",
-            "sha256": "c7b2f60f6e0722bd0f851a2f19cf3a4737e72ca2778cc2fbf966a4aa9409c900"
+            "url": "https://github.com/rigsmith/rigsmith/releases/download/v1.30.2/codexrig_1.30.2_windows_arm64.zip",
+            "sha256": "289b5898f2708a842809da64af08a1f25cb567c78542c276ad45bab21af1f054"
           },
           "install": {
             "type": "portable",

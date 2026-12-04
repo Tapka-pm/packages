@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.2.3"
+      "to": "1.2.3.1"
     },
-    "1.2.3": {
+    "1.2.3.1": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/Elroi-thecreator/bibleweb/releases/download/v1.2.3/HolyBible-Portable.exe",
-            "sha256": "807f6f2aa34a684187e18f70005ef27e670acb86bb0b22471cab4444d6ea94a2"
+            "url": "https://github.com/Elroi-thecreator/bibleweb/releases/download/v1.2.3.1/HolyBible-Portable.exe",
+            "sha256": "54def21ccfa98725b409396257c3ae5800faa0e11b6ae89742622bd1b75ccc4d"
           },
           "install": {
             "type": "portable",

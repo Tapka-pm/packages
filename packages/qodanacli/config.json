@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "2026.2.2"
+      "to": "2026.3.2"
     },
-    "2026.2.2": {
+    "2026.3.2": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/JetBrains/qodana-cli/releases/download/v2026.2.2/qodana_windows_x86_64.zip",
-            "sha256": "67b5d92a51729b58b02c7c1366d69794d95a4e73495e011bf561c039a9732b98"
+            "url": "https://github.com/JetBrains/qodana-cli/releases/download/v2026.3.2/qodana_windows_x86_64.zip",
+            "sha256": "14ea4dba86842e98c5c3d368fba2ed896d4c59ec90da18bf26cf61e7713356aa"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/JetBrains/qodana-cli/releases/download/v2026.2.2/qodana_windows_arm64.zip",
-            "sha256": "198faf4e93f39e9d2b3125af0bd0b51ae66699409c150893710a05bd98e8a74d"
+            "url": "https://github.com/JetBrains/qodana-cli/releases/download/v2026.3.2/qodana_windows_arm64.zip",
+            "sha256": "6010a4618bc56020a249b7eeaa9b8960b6b4fe2fa991954f3798c97a5dd0acc6"
           },
           "install": {
             "type": "portable",

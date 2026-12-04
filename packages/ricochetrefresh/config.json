@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "3.0.41"
+      "to": "3.0.48"
     },
-    "3.0.41": {
+    "3.0.48": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/blueprint-freespeech/ricochet-refresh/releases/download/v3.0.41-release/ricochet-refresh-3.0.41-windows-x86_64.zip",
-            "sha256": "b0460e4b375b5b6a77e591d890d872f6d505ea40915be7a95cf6c4ff627294e9"
+            "url": "https://github.com/blueprint-freespeech/ricochet-refresh/releases/download/v3.0.48-release/ricochet-refresh-3.0.48-windows-x86_64.zip",
+            "sha256": "48157c314c5357f42b16626d6476bd218311d9bf85c3dcd9196c831fb6d9de51"
           },
           "install": {
             "type": "portable",

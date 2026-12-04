@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.5.1"
+      "to": "0.6.1"
     },
-    "0.5.1": {
+    "0.6.1": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/xbox/cli/releases/download/v0.5.1/xbox-win-x64.zip",
-            "sha256": "e534eafb997bf87c0416427522993a0abbd395ecfc15a518ea2995e9e0456b43"
+            "url": "https://github.com/xbox/cli/releases/download/v0.6.1/xbox-win-x64.zip",
+            "sha256": "e0f198d2d5e3ad0cb35e9b51db102396c41aeb0a2dcafdf4bbab9c196adac321"
           },
           "install": {
             "type": "portable",

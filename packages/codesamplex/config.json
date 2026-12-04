@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.2.23"
+      "to": "0.2.26"
     },
-    "0.2.23": {
+    "0.2.26": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/r2cuerdame/CodeSampleX/releases/download/v0.2.23/csx-windows-amd64.exe",
-            "sha256": "68087ccd98715fe844a827bb0b280e0e9789d0092cb6cf444663f4859fbf03a8"
+            "url": "https://github.com/r2cuerdame/CodeSampleX/releases/download/v0.2.26/csx-windows-amd64.exe",
+            "sha256": "955164ec399ab28bc0cde0d0f76b06ad5265f097f390eddc0a49c767a060eb16"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/r2cuerdame/CodeSampleX/releases/download/v0.2.23/csx-windows-arm64.exe",
-            "sha256": "b9c3a8d9a45338f4c807fb83d0d33cd5e2d55b1c7a5bb4436c43c41961765b0b"
+            "url": "https://github.com/r2cuerdame/CodeSampleX/releases/download/v0.2.26/csx-windows-arm64.exe",
+            "sha256": "5f9e1acbeaf298ca30ef128e576f411ebe4d9f0a1f32aee50c8041dbf2c6ae07"
           },
           "install": {
             "type": "portable",

@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.36.4"
+      "to": "1.36.5"
     },
-    "1.36.4": {
+    "1.36.5": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/int128/kubelogin/releases/download/v1.36.4/kubelogin_windows_amd64.zip",
-            "sha256": "a68be8ff153a7d3df1de19f272a9879164f55b8bb39298859d0e20c9e2c414ad"
+            "url": "https://github.com/int128/kubelogin/releases/download/v1.36.5/kubelogin_windows_amd64.zip",
+            "sha256": "6ea99307bafa4353655bfacae7557e3307c031fa8f5d7815c2ffe93a088fdaba"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/int128/kubelogin/releases/download/v1.36.4/kubelogin_windows_arm64.zip",
-            "sha256": "6a8f92078f974e3229c26249ef26f2b761aa01c664e3e664c3496a1d96b8545e"
+            "url": "https://github.com/int128/kubelogin/releases/download/v1.36.5/kubelogin_windows_arm64.zip",
+            "sha256": "89820f3eac187fa81cab7c814c11deb298a150663fccbfd80ae554a357103ae4"
           },
           "install": {
             "type": "portable",

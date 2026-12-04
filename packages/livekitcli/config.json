@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "2.20.1"
+      "to": "2.20.2"
     },
-    "2.20.1": {
+    "2.20.2": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/livekit/livekit-cli/releases/download/v2.20.1/lk_2.20.1_windows_amd64.zip",
-            "sha256": "610c9a084059776c4984723beba3d8a29abcf255119747c4311b8af6377e84b8"
+            "url": "https://github.com/livekit/livekit-cli/releases/download/v2.20.2/lk_2.20.2_windows_amd64.zip",
+            "sha256": "1339b99077c565f2d713caac3342956bca94357ab8d56ab2c6196a6c60cdcb9a"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/livekit/livekit-cli/releases/download/v2.20.1/lk_2.20.1_windows_arm64.zip",
-            "sha256": "129807ca3622e3dc8f878cd6e83e6c7e6af211cd9592ba3d28839ae69215fc98"
+            "url": "https://github.com/livekit/livekit-cli/releases/download/v2.20.2/lk_2.20.2_windows_arm64.zip",
+            "sha256": "bd40aae1786e2130a78ea9f8404c5dfd2cfe8e53827e6c08b717960bc70a8a24"
           },
           "install": {
             "type": "portable",

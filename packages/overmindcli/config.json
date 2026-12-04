@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.19.8"
+      "to": "1.19.9"
     },
-    "1.19.8": {
+    "1.19.9": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/overmindtech/cli/releases/download/v1.19.8/overmind_cli_Windows_x86_64.zip",
-            "sha256": "c9cb5fde49a07306f18a310d9fc225f1763f5b960c43780d6390d37662a51ef7"
+            "url": "https://github.com/overmindtech/cli/releases/download/v1.19.9/overmind_cli_Windows_x86_64.zip",
+            "sha256": "b6ac08a60d445bc960851e103d340f3210cbf90ed4387de95456e184bc1202ba"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/overmindtech/cli/releases/download/v1.19.8/overmind_cli_Windows_arm64.zip",
-            "sha256": "09ec1825abefc62d07de1ed555dc2b20630e6e1572032c65e204bfe7a9855947"
+            "url": "https://github.com/overmindtech/cli/releases/download/v1.19.9/overmind_cli_Windows_arm64.zip",
+            "sha256": "21d56fddc6daa1234b93cf63a97c027ef0c4fb5102372d90f7539bb2c877c194"
           },
           "install": {
             "type": "portable",

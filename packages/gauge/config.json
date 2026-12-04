@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.6.28"
+      "to": "1.6.44"
     },
-    "1.6.28": {
+    "1.6.44": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/getgauge/gauge/releases/download/v1.6.28/gauge-1.6.28-windows.x86_64.zip",
-            "sha256": "f53146df2a44dd11156247af0eaa5e9cbde32fc82429eede9cac4074cc66ba38"
+            "url": "https://github.com/getgauge/gauge/releases/download/v1.6.44/gauge-1.6.44-windows.x86_64.zip",
+            "sha256": "132000f1f1e67f9a03c8fb6a25bcf9456cbb1b929ae5c205aaa88287b8b6c262"
           },
           "install": {
             "type": "portable",

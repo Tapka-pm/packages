@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "2.26.0"
+      "to": "2.27.0"
     },
-    "2.26.0": {
+    "2.27.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/CodeZeno/Claude-Code-Usage-Monitor/releases/download/v2.26.0/claude-code-usage-monitor.exe",
-            "sha256": "08f935679f1ba8fae66fbb04b36302f124012460d9c1e3b15ef9c019c399d339"
+            "url": "https://github.com/CodeZeno/Claude-Code-Usage-Monitor/releases/download/v2.27.0/claude-code-usage-monitor.exe",
+            "sha256": "0d4fe997df50ff88dfa39430b1cc6fb29a74cd26c7e5a6cea09de136d378aff6"
           },
           "install": {
             "type": "portable",

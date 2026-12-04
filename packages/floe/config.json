@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.12.8"
+      "to": "1.12.10"
     },
-    "1.12.8": {
+    "1.12.10": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/jannskiee/floe/releases/download/v1.12.8/floe_1.12.8_windows_amd64.zip",
-            "sha256": "03c8ae4b0ca168b3b2717b384e13b6beda86042589588a9584de688ee9fdde2a"
+            "url": "https://github.com/jannskiee/floe/releases/download/v1.12.10/floe_1.12.10_windows_amd64.zip",
+            "sha256": "d1261a46fba8115771c7295404515130626148f4ce9904d9b70ee9f0517fec5e"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/jannskiee/floe/releases/download/v1.12.8/floe_1.12.8_windows_arm64.zip",
-            "sha256": "f0bae6cb58628bb2ec456478fce2c44e3b16082f162b5fbca3185da467b5a8ed"
+            "url": "https://github.com/jannskiee/floe/releases/download/v1.12.10/floe_1.12.10_windows_arm64.zip",
+            "sha256": "e2cafaccec0d8c0ff3a9e18c7f0878d534967b567e5ab5e90af865dacec3852c"
           },
           "install": {
             "type": "portable",

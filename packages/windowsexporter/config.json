@@ -4,36 +4,36 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.32.1"
+      "to": "0.32.2"
     },
-    "0.32.1": {
+    "0.32.2": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/prometheus-community/windows_exporter/releases/download/v0.32.1/windows_exporter-0.32.1-amd64.exe",
-            "sha256": "da0e3d3bd45a32feed3ae966225a2892cf3fdbc0918cf6ea4971befa17295dea"
+            "url": "https://github.com/prometheus-community/windows_exporter/releases/download/v0.32.2/windows_exporter-0.32.2-amd64.exe",
+            "sha256": "e2f758a1f5a320986aecc80acbe8ae29e7cfd6c177d41c431ba48bb2cc9fa04f"
           },
           "install": {
             "type": "portable",
             "script": "install.ps1"
           },
           "commands": {
-            "windows_exporter": "windows_exporter-0.32.1-amd64.exe"
+            "windows_exporter": "windows_exporter-0.32.2-amd64.exe"
           }
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/prometheus-community/windows_exporter/releases/download/v0.32.1/windows_exporter-0.32.1-arm64.exe",
-            "sha256": "686e204d169c25d1060d3197bfd11478bfe7ce667d9c0910ee90ceb6271dc58d"
+            "url": "https://github.com/prometheus-community/windows_exporter/releases/download/v0.32.2/windows_exporter-0.32.2-arm64.exe",
+            "sha256": "8879daaeb45dacf1a66f22b6eab469192e5803f2c302016542e1a7a4283f782a"
           },
           "install": {
             "type": "portable",
             "script": "install.ps1"
           },
           "commands": {
-            "windows_exporter": "windows_exporter-0.32.1-arm64.exe"
+            "windows_exporter": "windows_exporter-0.32.2-arm64.exe"
           }
         }
       }

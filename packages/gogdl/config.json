@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.4.0"
+      "to": "1.4.1"
     },
-    "1.4.0": {
+    "1.4.1": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/Heroic-Games-Launcher/heroic-gogdl/releases/download/v1.4.0/gogdl_windows_x86_64.exe",
-            "sha256": "291b653e6dbf7a394a3342ed0ebcea2cbc83e5f66d030777d65ccdd60d18ab02"
+            "url": "https://github.com/Heroic-Games-Launcher/heroic-gogdl/releases/download/v1.4.1/gogdl_windows_x86_64.exe",
+            "sha256": "ae91ff7fd5dab8d1231b374cfe6f4c8802cee26a20016f2f34b527df033f1861"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/Heroic-Games-Launcher/heroic-gogdl/releases/download/v1.4.0/gogdl_windows_arm64.exe",
-            "sha256": "f3885d51c823d2faaf3b49647c63e799339afdc51fdbd0515e399ca08954630c"
+            "url": "https://github.com/Heroic-Games-Launcher/heroic-gogdl/releases/download/v1.4.1/gogdl_windows_arm64.exe",
+            "sha256": "b11daf5afc18cd4571a2b984c508f5ce98b1e3ad3b6053ccf794c2cce9b22a5b"
           },
           "install": {
             "type": "portable",

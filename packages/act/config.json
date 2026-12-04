@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.2.98"
+      "to": "0.2.99"
     },
-    "0.2.98": {
+    "0.2.99": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/nektos/act/releases/download/v0.2.98/act_Windows_x86_64.zip",
-            "sha256": "d0d868ee2b33bb710f4df82d69345ce3a10d2f9fc7bbee9522bf36a15779ada0"
+            "url": "https://github.com/nektos/act/releases/download/v0.2.99/act_Windows_x86_64.zip",
+            "sha256": "f65de87205f8a45bf73d8fc63819cab65f60195f1e815a4c472e944af723d6a6"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/nektos/act/releases/download/v0.2.98/act_Windows_arm64.zip",
-            "sha256": "c67cd28ccd1c9a9238614306a8f49c2037b7df7aa01b5d890ad671d43cbdc503"
+            "url": "https://github.com/nektos/act/releases/download/v0.2.99/act_Windows_arm64.zip",
+            "sha256": "61da54b51aa3bbb4597665d3b42b814ee3b7dce2b3c5462e261a8f62592d709c"
           },
           "install": {
             "type": "portable",

@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "2.10.1"
+      "to": "3.0.1"
     },
-    "2.10.1": {
+    "3.0.1": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/demkada/argy-code/releases/download/v2.10.1/argy-windows-x64.zip",
-            "sha256": "8485cf290cefa567ec768b05cdeea33d18b8495d7d4cd68c1193b4abc46bc11b"
+            "url": "https://github.com/demkada/argy-code/releases/download/v3.0.1/argy-windows-x64.zip",
+            "sha256": "30b93d17da1c1ddaf19678a0d32cc2f57285a6256348c80cf192e7a87d3a7163"
           },
           "install": {
             "type": "portable",

@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.10.5"
+      "to": "1.12.2"
     },
-    "1.10.5": {
+    "1.12.2": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/nao1215/gup/releases/download/v1.10.5/gup_1.10.5_windows_amd64.zip",
-            "sha256": "e265f132607eef3f0397e63fa14a4b3aa1d0b1eb7470695ee359a0400f32b000"
+            "url": "https://github.com/nao1215/gup/releases/download/v1.12.2/gup_1.12.2_windows_amd64.zip",
+            "sha256": "4797f85b6e7ba0c777cd009e3f533b1cd65e1a28faa0ca13f3ac05f7021614bc"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/nao1215/gup/releases/download/v1.10.5/gup_1.10.5_windows_arm64.zip",
-            "sha256": "d536ad71cdd5b2580121ddc32ec4b495cad9fdcfff2198ec0602951b5d11f94c"
+            "url": "https://github.com/nao1215/gup/releases/download/v1.12.2/gup_1.12.2_windows_arm64.zip",
+            "sha256": "e18a94636b5bc9e7afd0d618d467e9c2bd2c9adfca1195786a43c6356bfdcbda"
           },
           "install": {
             "type": "portable",
