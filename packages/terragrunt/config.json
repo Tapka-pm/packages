@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.2.3"
+      "to": "1.2.4"
     },
-    "1.2.3": {
+    "1.2.4": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/gruntwork-io/terragrunt/releases/download/v1.2.3/terragrunt_windows_amd64.exe",
-            "sha256": "7e8cae89ae8edc73b97777a847367a85e83ef34cde4fcc5c7b44e1717d56bf91"
+            "url": "https://github.com/gruntwork-io/terragrunt/releases/download/v1.2.4/terragrunt_windows_amd64.exe",
+            "sha256": "abc2fe1a6969ea3649591a303e5296e98bfa5fa8bfd66c5ffe979635b6f4bc11"
           },
           "install": {
             "type": "portable",

@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "17.2.0"
+      "to": "17.3.0"
     },
-    "17.2.0": {
+    "17.3.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/fastly/cli/releases/download/v17.2.0/fastly_v17.2.0_windows-amd64.zip",
-            "sha256": "7774000209935678110bc0bc728dc8496bf6b5cd61c8ba2d49a4d8def7880db8"
+            "url": "https://github.com/fastly/cli/releases/download/v17.3.0/fastly_v17.3.0_windows-amd64.zip",
+            "sha256": "e78c709a83fa0f5778bbd539e7059517015cf7f740968375c1a3dde1353d3e4c"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/fastly/cli/releases/download/v17.2.0/fastly_v17.2.0_windows-arm64.zip",
-            "sha256": "ab9198fec8467e8c7a5016cf6f8d19a4252662572f9088233b2ecc3c0a3a55df"
+            "url": "https://github.com/fastly/cli/releases/download/v17.3.0/fastly_v17.3.0_windows-arm64.zip",
+            "sha256": "4b1a96dfe3e6605a38a834d7ec0909ff7013975f8f1a79e3ed0edabc456886d1"
           },
           "install": {
             "type": "portable",

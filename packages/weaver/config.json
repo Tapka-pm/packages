@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.28.0"
+      "to": "0.29.0"
     },
-    "0.28.0": {
+    "0.29.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/open-telemetry/weaver/releases/download/v0.28.0/weaver-x86_64-pc-windows-msvc.zip",
-            "sha256": "23204db0d97bee60a51bb4e9ee0c185ea3cc5f788ceb51b0ded2135d297ccf10"
+            "url": "https://github.com/open-telemetry/weaver/releases/download/v0.29.0/weaver-x86_64-pc-windows-msvc.zip",
+            "sha256": "362e9669cd67a5469b2f310d6733ec8273a4f72a7168b2ee906a9a22256dd1a8"
           },
           "install": {
             "type": "portable",

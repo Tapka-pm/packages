@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.6.2"
+      "to": "0.7.0"
     },
-    "0.6.2": {
+    "0.7.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/we-data-ch/typr/releases/download/v0.6.2/typr-v0.6.2-x86_64-pc-windows-msvc.zip",
-            "sha256": "15d5f6c616868c46e11955444d559f3c38425a6b1adef26a4aed57390f5bd1fb"
+            "url": "https://github.com/we-data-ch/typr/releases/download/v0.7.0/typr-v0.7.0-x86_64-pc-windows-msvc.zip",
+            "sha256": "06f1607d55e22e61b478178d6bb0e924d8bec9b5cfbf32712d92793f355f633c"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/we-data-ch/typr/releases/download/v0.6.2/typr-v0.6.2-aarch64-pc-windows-msvc.zip",
-            "sha256": "c054a67f7eefad0273a5c3bbb49a86cc4af5d10117ae77033e4933eded729c38"
+            "url": "https://github.com/we-data-ch/typr/releases/download/v0.7.0/typr-v0.7.0-aarch64-pc-windows-msvc.zip",
+            "sha256": "f5b0025bb3b02b94ff5eab5358e8fa26e16c5dac6d6f86aaceeade763bdb3de6"
           },
           "install": {
             "type": "portable",

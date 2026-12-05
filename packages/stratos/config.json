@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.0.23"
+      "to": "0.0.24"
     },
-    "0.0.23": {
+    "0.0.24": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/sebastienrousseau/stratos/releases/download/v0.0.23/stratos-win-x64.exe",
-            "sha256": "3b4a8c48b9eaed84dbf14b129c345d3fb1a12dd0c2cbcadf432c7f12f6d84020"
+            "url": "https://github.com/sebastienrousseau/stratos/releases/download/v0.0.24/stratos-win-x64.exe",
+            "sha256": "d6b17b1df33314dcce371c45a58753828753b5176ef0c866c615a77983166455"
           },
           "install": {
             "type": "portable",

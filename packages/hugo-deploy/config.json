@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.170.1"
+      "to": "0.171.0"
     },
-    "0.170.1": {
+    "0.171.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/gohugoio/hugo/releases/download/v0.170.1/hugo_withdeploy_0.170.1_windows-amd64.zip",
-            "sha256": "3b8c867577e95357ca5e737a246ab32eef721acc843f27933c93569295e4842f"
+            "url": "https://github.com/gohugoio/hugo/releases/download/v0.171.0/hugo_withdeploy_0.171.0_windows-amd64.zip",
+            "sha256": "cd0d0bd4da9c3f0d91a2628c1424093e2d46714515f247904f87c2dc657f4feb"
           },
           "install": {
             "type": "portable",

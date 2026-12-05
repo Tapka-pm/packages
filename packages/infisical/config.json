@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.45.17"
+      "to": "0.45.19"
     },
-    "0.45.17": {
+    "0.45.19": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/Infisical/cli/releases/download/v0.45.17/cli_0.45.17_windows_amd64.zip",
-            "sha256": "0ca8926671b7ae6650e791db50d619438766bcbb8d3d3ca3815dc83b29e161c0"
+            "url": "https://github.com/Infisical/cli/releases/download/v0.45.19/cli_0.45.19_windows_amd64.zip",
+            "sha256": "5c4fff71b550efa4ffac0cef3a101038735368a55c0a5a7e0f9abc32d46399d0"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/Infisical/cli/releases/download/v0.45.17/cli_0.45.17_windows_arm64.zip",
-            "sha256": "7bf4cd04766cba100b9d5315313dade65748a8c7de4b55f24709c34cc070fdce"
+            "url": "https://github.com/Infisical/cli/releases/download/v0.45.19/cli_0.45.19_windows_arm64.zip",
+            "sha256": "cbe9a7bdb31ac7ce95c8324f64fde738f325b2d2f1e95e70db5335aadc073793"
           },
           "install": {
             "type": "portable",

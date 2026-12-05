@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.232.0"
+      "to": "0.233.0"
     },
-    "0.232.0": {
+    "0.233.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/eksctl-io/eksctl/releases/download/v0.232.0/eksctl_Windows_amd64.zip",
-            "sha256": "21d82375d3e7bc5d8f27d3f0a425e9b8a351635bc0ff3f2a79104ae765f3c5fd"
+            "url": "https://github.com/eksctl-io/eksctl/releases/download/v0.233.0/eksctl_Windows_amd64.zip",
+            "sha256": "d81c3097ee0e19b93cabf21fe40d4e4e075de0a98d9adb7ad1abd20eadd152bc"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/eksctl-io/eksctl/releases/download/v0.232.0/eksctl_Windows_arm64.zip",
-            "sha256": "d7456398a14371ac0d9c172aaa22461fc83b9c3e4d80a27bb5b47fa685f61121"
+            "url": "https://github.com/eksctl-io/eksctl/releases/download/v0.233.0/eksctl_Windows_arm64.zip",
+            "sha256": "1dcd09ffe713e2e2e813d04ac51c7fa7de0c39928feba0ca587e78a4eef14a49"
           },
           "install": {
             "type": "portable",

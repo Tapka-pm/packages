@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "2.4.0"
+      "to": "2.5.0"
     },
-    "2.4.0": {
+    "2.5.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/kunobi-ninja/kache/releases/download/v2.4.0/kache-x86_64-pc-windows-msvc.zip",
-            "sha256": "34c77d82e56d0d14509d5704255e8e05462e18fd5f919b5aa11bcaace3acfc3b"
+            "url": "https://github.com/kunobi-ninja/kache/releases/download/v2.5.0/kache-x86_64-pc-windows-msvc.zip",
+            "sha256": "d34a084f1e34172a41477bdab6ae444986a8008cd1114dd864a33564631ed04c"
           },
           "install": {
             "type": "portable",
@@ -27,8 +27,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/kunobi-ninja/kache/releases/download/v2.4.0/kache-aarch64-pc-windows-msvc.zip",
-            "sha256": "b54d2e5e87be600923ab3ea0695c7371f95842c8cd1ff5a25ee33be164407394"
+            "url": "https://github.com/kunobi-ninja/kache/releases/download/v2.5.0/kache-aarch64-pc-windows-msvc.zip",
+            "sha256": "c49eed9e8506e754b42da4d3862f3289e250a2a3b8ef26ddb0d8e90fcb884b6c"
           },
           "install": {
             "type": "portable",

@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.14.1"
+      "to": "1.14.2"
     },
-    "1.14.1": {
+    "1.14.2": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/siderolabs/omni/releases/download/v1.14.1/omnictl-windows-amd64.exe",
-            "sha256": "c48a443e4c05c9f834dc85e7ff323d3b03e43b24b36c8ec1aa43c7156cd853a1"
+            "url": "https://github.com/siderolabs/omni/releases/download/v1.14.2/omnictl-windows-amd64.exe",
+            "sha256": "84fd2766b8659ee24058b47acdf7dd42d96e7a31f89f67bb926dfec5f9121f33"
           },
           "install": {
             "type": "portable",

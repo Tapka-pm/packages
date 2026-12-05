@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "6.0.7"
+      "to": "6.1.0"
     },
-    "6.0.7": {
+    "6.1.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/sandover/ergo/releases/download/v6.0.7/ergo_6.0.7_windows_amd64.zip",
-            "sha256": "f29d6e29899e371bc665ddeb26c15c833bd98618ce4f93feb69f1447c4045fc8"
+            "url": "https://github.com/sandover/ergo/releases/download/v6.1.0/ergo_6.1.0_windows_amd64.zip",
+            "sha256": "4fe940e4a05ee18021b040e44e171a57e898ea98f3c10c4d8e74e60b2b5adfbc"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/sandover/ergo/releases/download/v6.0.7/ergo_6.0.7_windows_arm64.zip",
-            "sha256": "c134878855cf8632c8a9b511f9b9dddf6785178b0aac41f101e726874d9474c1"
+            "url": "https://github.com/sandover/ergo/releases/download/v6.1.0/ergo_6.1.0_windows_arm64.zip",
+            "sha256": "a0563277dedef478e861b84978cb87cc6c170c2761eee2bd8ab43ce12de71895"
           },
           "install": {
             "type": "portable",

@@ -4,23 +4,23 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.6.1"
+      "to": "1.7.0"
     },
-    "1.6.1": {
+    "1.7.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/randlee/atm-core/releases/download/v1.6.1/atm_1.6.1_x86_64-pc-windows-msvc.zip",
-            "sha256": "67e6f6256d214242b66a1b2061b37283a8de967082c4a34e53c4089d5493e851"
+            "url": "https://github.com/randlee/atm-core/releases/download/v1.7.0/atm_1.7.0_x86_64-pc-windows-msvc.zip",
+            "sha256": "bc658794bd0a8a09e4cd073a2a8532bd8f1a54481a9d11007191c8c13691c788"
           },
           "install": {
             "type": "portable",
             "archive": "zip"
           },
           "commands": {
-            "atm": "atm_1.6.1_x86_64-pc-windows-msvc/bin/atm.exe"
+            "atm": "atm_1.7.0_x86_64-pc-windows-msvc/bin/atm.exe"
           }
         }
       }

@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.11.1"
+      "to": "0.12.1"
     },
-    "0.11.1": {
+    "0.12.1": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/ishizakahiroshi/many-ai-cli/releases/download/v0.11.1/many-ai-cli-0.11.1-windows-x64.zip",
-            "sha256": "9061bf7ccf333a0ca316250ec0b3752ef3164e7540a6342a445c0ce6757a7976"
+            "url": "https://github.com/ishizakahiroshi/many-ai-cli/releases/download/v0.12.1/many-ai-cli-0.12.1-windows-x64.zip",
+            "sha256": "0e825eb6c993a0e7f99ecb27b42056268a67377773a4c9d9ad57161d77af50be"
           },
           "install": {
             "type": "portable",

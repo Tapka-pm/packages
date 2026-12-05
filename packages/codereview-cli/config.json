@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.10.377"
+      "to": "0.10.379"
     },
-    "0.10.377": {
+    "0.10.379": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/open-cli-collective/codereview-cli/releases/download/v0.10.377/cr_v0.10.377_windows_amd64.zip",
-            "sha256": "b403ddecf7fc871d1a64f6de09bc8bb253b5919fa7262c859d2a51b0e8932443"
+            "url": "https://github.com/open-cli-collective/codereview-cli/releases/download/v0.10.379/cr_v0.10.379_windows_amd64.zip",
+            "sha256": "df5c26f4ccebcf5c1f427016e76f0970cafc2ef19c95a8eb3502934f78961473"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/open-cli-collective/codereview-cli/releases/download/v0.10.377/cr_v0.10.377_windows_arm64.zip",
-            "sha256": "2ca45ca99522eb079937ebd0832fe50a9cb1aff3eed4025638d49acc78613e5a"
+            "url": "https://github.com/open-cli-collective/codereview-cli/releases/download/v0.10.379/cr_v0.10.379_windows_arm64.zip",
+            "sha256": "751706ab7a7ceb0e1f4cb924229ce90e2a57622b463ac69c0995354185f4e05d"
           },
           "install": {
             "type": "portable",

@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.14.2"
+      "to": "0.14.3"
     },
-    "0.14.2": {
+    "0.14.3": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/olamide226/avar/releases/download/v0.14.2/avar_0.14.2_windows_amd64.zip",
-            "sha256": "458b806973e4bf19effbd1d11612eb6023b27a93123ffdf0f619808e5d529048"
+            "url": "https://github.com/olamide226/avar/releases/download/v0.14.3/avar_0.14.3_windows_amd64.zip",
+            "sha256": "229e68925ecbb47d3525a0fe0f08b4a9a3736f35b5b3adba51c87ff6003c5208"
           },
           "install": {
             "type": "portable",
@@ -27,8 +27,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/olamide226/avar/releases/download/v0.14.2/avar_0.14.2_windows_arm64.zip",
-            "sha256": "8f1623b79e80be7172ef6c17e3221b36882d0e3700b8f9de2441dd7bb7db54bc"
+            "url": "https://github.com/olamide226/avar/releases/download/v0.14.3/avar_0.14.3_windows_arm64.zip",
+            "sha256": "a2d5e7de04de799d09afd2654e41a4890a5be805c82660788875a8324c5af69b"
           },
           "install": {
             "type": "portable",

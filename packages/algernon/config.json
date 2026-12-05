@@ -4,23 +4,23 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.18.0"
+      "to": "1.18.1"
     },
-    "1.18.0": {
+    "1.18.1": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/xyproto/algernon/releases/download/v1.18.0/algernon-1.18.0-windows_x86_64_static.zip",
-            "sha256": "4bd8eaa7cefb4276aef2242da26faf2c9c968f3607c0faf53c4cff1d95e87e95"
+            "url": "https://github.com/xyproto/algernon/releases/download/v1.18.1/algernon-1.18.1-windows_x86_64_static.zip",
+            "sha256": "2d512e7073ffe583924e28a67baa63551e30c6c66c2d793338144a05d69079e3"
           },
           "install": {
             "type": "portable",
             "archive": "zip"
           },
           "commands": {
-            "algernon": "algernon-1.18.0-windows_x86_64_static/algernon.exe"
+            "algernon": "algernon-1.18.1-windows_x86_64_static/algernon.exe"
           }
         }
       }

@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.11.0"
+      "to": "0.12.0"
     },
-    "0.11.0": {
+    "0.12.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/wslkit/skrog/releases/download/v0.11.0/skrog_0.11.0_windows_amd64.zip",
-            "sha256": "3ace5316aa59fc20a49808c3c21a8cbcebe69d071be8fad2bbd223669a19f39e"
+            "url": "https://github.com/wslkit/skrog/releases/download/v0.12.0/skrog_0.12.0_windows_amd64.zip",
+            "sha256": "177c04e0061712f5ce1e84174aaffb3073aea0207f81b70ee7d23de01ed5d8c0"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/wslkit/skrog/releases/download/v0.11.0/skrog_0.11.0_windows_arm64.zip",
-            "sha256": "e0fc43b5095e0e0b8bbad98f4e8da568f008c839e92c8061a9b3d25dff777d83"
+            "url": "https://github.com/wslkit/skrog/releases/download/v0.12.0/skrog_0.12.0_windows_arm64.zip",
+            "sha256": "f6df4250b37fb500903faec80128fa11606a9539b925431d0396a4bde366dafa"
           },
           "install": {
             "type": "portable",

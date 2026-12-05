@@ -4,23 +4,23 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.32.0"
+      "to": "1.32.1"
     },
-    "1.32.0": {
+    "1.32.1": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/istio/istio/releases/download/1.32.0/istio-1.32.0-win-amd64.zip",
-            "sha256": "2522d7a72804d4b9677eb4558416ec7a773f611b48175019335629d6e131e92b"
+            "url": "https://github.com/istio/istio/releases/download/1.32.1/istio-1.32.1-win-amd64.zip",
+            "sha256": "3c3f1f6c81251d3b8b756b32d28d6d12f034dd8941d05c620b1761575e11fde5"
           },
           "install": {
             "type": "portable",
             "archive": "zip"
           },
           "commands": {
-            "istioctl": "istio-1.32.0/bin/istioctl.exe"
+            "istioctl": "istio-1.32.1/bin/istioctl.exe"
           }
         }
       }

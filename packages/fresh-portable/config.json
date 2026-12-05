@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "26.11.0"
+      "to": "26.12.0"
     },
-    "26.11.0": {
+    "26.12.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/S42yt/FreSH/releases/download/v26.11.0/FreSH.exe",
-            "sha256": "6db753204f7ed3b7051eb80a76aa490233789c158be7d1e4729ff5b4fb0219ab"
+            "url": "https://github.com/S42yt/FreSH/releases/download/v26.12.0/FreSH.exe",
+            "sha256": "f23e38258d0a4cf38edc24e220538400f177cc183a34c81a1e8f9323123fd065"
           },
           "install": {
             "type": "portable",

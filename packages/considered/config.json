@@ -4,38 +4,38 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.1.16"
+      "to": "0.1.17"
     },
-    "0.1.16": {
+    "0.1.17": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/quitepicky/considered/releases/download/v0.1.16/considered_v0.1.16_windows_amd64.zip",
-            "sha256": "97106e924af79793364c9bbb2854a6429833134f7a926a272369874dbb4ba891"
+            "url": "https://github.com/quitepicky/considered/releases/download/v0.1.17/considered_v0.1.17_windows_amd64.zip",
+            "sha256": "e85dd9d3eca12cf892024df2a4b91568cf267d9e2f667e05cb81f94894a0f021"
           },
           "install": {
             "type": "portable",
             "archive": "zip"
           },
           "commands": {
-            "considered": "considered_v0.1.16_windows_amd64/considered.exe",
-            "considered-scc": "considered_v0.1.16_windows_amd64/considered-scc.exe"
+            "considered": "considered_v0.1.17_windows_amd64/considered.exe",
+            "considered-scc": "considered_v0.1.17_windows_amd64/considered-scc.exe"
           }
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/quitepicky/considered/releases/download/v0.1.16/considered_v0.1.16_windows_arm64.zip",
-            "sha256": "3898898f4ec58cdeb224d8a1caea6f82b694548de94bb980e3b691d5a58da362"
+            "url": "https://github.com/quitepicky/considered/releases/download/v0.1.17/considered_v0.1.17_windows_arm64.zip",
+            "sha256": "9cb1217290bd67a19c6cd0e7d83506b2d677f37a43690fb2ad5f5daa9b6f0791"
           },
           "install": {
             "type": "portable",
             "archive": "zip"
           },
           "commands": {
-            "considered": "considered_v0.1.16_windows_arm64/considered.exe",
-            "considered-scc": "considered_v0.1.16_windows_arm64/considered-scc.exe"
+            "considered": "considered_v0.1.17_windows_arm64/considered.exe",
+            "considered-scc": "considered_v0.1.17_windows_arm64/considered-scc.exe"
           }
         }
       }

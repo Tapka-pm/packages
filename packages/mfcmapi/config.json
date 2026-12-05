@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "26.0.26322.02"
+      "to": "26.0.26337.01"
     },
-    "26.0.26322.02": {
+    "26.0.26337.01": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/microsoft/mfcmapi/releases/download/26.0.26322.02/MFCMAPI.x64.exe.26.0.26322.02.zip",
-            "sha256": "9b4f274dfd3b9d93bf110960e4332d6e1ff507e9397e51803662566cd3581fd5"
+            "url": "https://github.com/microsoft/mfcmapi/releases/download/26.0.26337.01/MFCMAPI.x64.exe.26.0.26337.01.zip",
+            "sha256": "aba0873e30eb6fa729e6c38a84c4ad99c638b465460b2c4975e2a07d49876e10"
           },
           "install": {
             "type": "portable",

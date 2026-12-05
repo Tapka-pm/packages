@@ -4,24 +4,24 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.11.1"
+      "to": "0.12.1"
     },
-    "0.11.1": {
+    "0.12.1": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/runxhq/runx/releases/download/cli-v0.11.1/runx-0.11.1-x86_64-pc-windows-msvc.zip",
-            "sha256": "b38eeaf546f9e7870a5e3c2aab154e0c3f0c96eb1f21bedd59f90f826bf0fe10"
+            "url": "https://github.com/runxhq/runx/releases/download/cli-v0.12.1/runx-0.12.1-x86_64-pc-windows-msvc.zip",
+            "sha256": "1f248ed7f6ad7cf379a3ac60a4dbcf95fb180938567454099dba5e50ef1e57b5"
           },
           "install": {
             "type": "portable",
             "archive": "zip"
           },
           "commands": {
-            "runx": "runx-0.11.1-x86_64-pc-windows-msvc/runx.exe",
-            "runx-js-worker": "runx-0.11.1-x86_64-pc-windows-msvc/runx-js-worker.exe"
+            "runx": "runx-0.12.1-x86_64-pc-windows-msvc/runx.exe",
+            "runx-js-worker": "runx-0.12.1-x86_64-pc-windows-msvc/runx-js-worker.exe"
           }
         }
       }

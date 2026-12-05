@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.2.6"
+      "to": "0.2.7"
     },
-    "0.2.6": {
+    "0.2.7": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/TP202610017/framework-llm-releases/releases/download/v0.2.6/isw_v0.2.6_windows_x86_64.zip",
-            "sha256": "1de25efeab3ef9f184c672248110121b2f1c5f9788d89414870b8ed55d426fce"
+            "url": "https://github.com/TP202610017/framework-llm-releases/releases/download/v0.2.7/isw_v0.2.7_windows_x86_64.zip",
+            "sha256": "32edaa67b2f3667b3c5ea615030cab8544eb0371fcc17fecc13f3f767a866e74"
           },
           "install": {
             "type": "portable",

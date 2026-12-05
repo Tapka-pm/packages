@@ -4,36 +4,36 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "4.14.3"
+      "to": "4.14.4"
     },
-    "4.14.3": {
+    "4.14.4": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/ccache/ccache/releases/download/v4.14.3/ccache-4.14.3-windows-x86_64.zip",
-            "sha256": "c845c3d65be81954c75659145a522a793a27586bf940c5dcfe18af33fa1a67dd"
+            "url": "https://github.com/ccache/ccache/releases/download/v4.14.4/ccache-4.14.4-windows-x86_64.zip",
+            "sha256": "e3084bd3660319dd27d561edb95e33a926b11ca1617985ea50ed8a2ec24fe80e"
           },
           "install": {
             "type": "portable",
             "archive": "zip"
           },
           "commands": {
-            "ccache": "ccache-4.14.3-windows-x86_64/ccache.exe"
+            "ccache": "ccache-4.14.4-windows-x86_64/ccache.exe"
           }
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/ccache/ccache/releases/download/v4.14.3/ccache-4.14.3-windows-aarch64.zip",
-            "sha256": "4c12ee652936c83b7730ff16f93c86e9e905a91aed9549ce1304185f33c8b3e4"
+            "url": "https://github.com/ccache/ccache/releases/download/v4.14.4/ccache-4.14.4-windows-aarch64.zip",
+            "sha256": "e69a95ddc9772eb14dda60fd1e0cbb7b4b16f8a92f130654139f7f3edebc2b15"
           },
           "install": {
             "type": "portable",
             "archive": "zip"
           },
           "commands": {
-            "ccache": "ccache-4.14.3-windows-aarch64/ccache.exe"
+            "ccache": "ccache-4.14.4-windows-aarch64/ccache.exe"
           }
         }
       }

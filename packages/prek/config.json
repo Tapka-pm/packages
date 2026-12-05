@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.5.11"
+      "to": "0.6.0"
     },
-    "0.5.11": {
+    "0.6.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/j178/prek/releases/download/v0.5.11/prek-x86_64-pc-windows-msvc.zip",
-            "sha256": "6b396f6e369832b2458ac95e2e169536d64be4941b48fe116af21df7e1e9aea6"
+            "url": "https://github.com/j178/prek/releases/download/v0.6.0/prek-x86_64-pc-windows-msvc.zip",
+            "sha256": "185e983e212a567a0dba11a1dbca10a8b8d7ac007c7bd344a2d2448fb3240ba4"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/j178/prek/releases/download/v0.5.11/prek-aarch64-pc-windows-msvc.zip",
-            "sha256": "7917f97dbc2e5873b0e944e515ead2ce4d2c541030d8fd00054e768e3f96812e"
+            "url": "https://github.com/j178/prek/releases/download/v0.6.0/prek-aarch64-pc-windows-msvc.zip",
+            "sha256": "5202f5fdffc28e05d7b94dd133d30dec7122157ac316638af4a16ee31bf02093"
           },
           "install": {
             "type": "portable",

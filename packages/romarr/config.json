@@ -4,23 +4,23 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.21.0"
+      "to": "1.21.3"
     },
-    "1.21.0": {
+    "1.21.3": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/BlizzHacker/romarr/releases/download/v1.21.0/ROMarr-1.21.0-win-x64.zip",
-            "sha256": "d4cb87dcb726bffc968b47830f19f60c5b61e376260c3626aaa3ae029513ee9b"
+            "url": "https://github.com/BlizzHacker/romarr/releases/download/v1.21.3/ROMarr-1.21.3-win-x64.zip",
+            "sha256": "59246356d4894aec7bf093d9a32812b2c166a469acfed2a9ab675795d7b2c296"
           },
           "install": {
             "type": "portable",
             "archive": "zip"
           },
           "commands": {
-            "romarr": "ROMarr-1.21.0-win-x64/ROMarr.exe"
+            "romarr": "ROMarr-1.21.3-win-x64/ROMarr.exe"
           }
         }
       }

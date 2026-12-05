@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.2.16"
+      "to": "0.3.0"
     },
-    "0.2.16": {
+    "0.3.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/faratech/htop-win/releases/download/v0.2.16/htop-win-amd64.exe",
-            "sha256": "2060a0d1884b3cd55836a8566c61bc35ba8bd6bca87198bcec2086f991fb7fff"
+            "url": "https://github.com/faratech/htop-win/releases/download/v0.3.0/htop-win-amd64.exe",
+            "sha256": "6feeb4bef003757c050a3b0f9605ae6d34d9d01dff5d794b9132bd9b72d03316"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/faratech/htop-win/releases/download/v0.2.16/htop-win-arm64.exe",
-            "sha256": "9dd09fbb829dd8aacf29bc4cba1af94e4e0a679ba9a697f13017c01d666c6c8e"
+            "url": "https://github.com/faratech/htop-win/releases/download/v0.3.0/htop-win-arm64.exe",
+            "sha256": "2a0686b1784dbdc63c565705a6742ee37232cb05cf0f828930c144a43043d2b1"
           },
           "install": {
             "type": "portable",

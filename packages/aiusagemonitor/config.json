@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.7.2"
+      "to": "1.7.3"
     },
-    "1.7.2": {
+    "1.7.3": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/hadufer/ai-usage-monitor/releases/download/v1.7.2/ai-usage-monitor.exe",
-            "sha256": "5a72264ef1bb5ae5f2547106224a1b2f3653edd7fd340e33bc2adf15eedbc2c7"
+            "url": "https://github.com/hadufer/ai-usage-monitor/releases/download/v1.7.3/ai-usage-monitor.exe",
+            "sha256": "82f0780ffc1be64ecec5992a6cf33930b2191258947679aaec4d4a64431d5945"
           },
           "install": {
             "type": "portable",

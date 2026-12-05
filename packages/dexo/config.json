@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.2.0"
+      "to": "1.4.3"
     },
-    "1.2.0": {
+    "1.4.3": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/KingDasWinx/Dexo/releases/download/v1.2.0/dexo-x86_64-pc-windows-msvc.zip",
-            "sha256": "d8e05a0db8390b8bf6731ab4558b0b066be80a25321e36496c75a25607b27060"
+            "url": "https://github.com/KingDasWinx/Dexo/releases/download/v1.4.3/dexo-x86_64-pc-windows-msvc.zip",
+            "sha256": "57bf3363ef930d6cb725f2d1e305715eed667ee9c02a27e4182ac9c7005501b1"
           },
           "install": {
             "type": "portable",

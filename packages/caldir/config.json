@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.14.9"
+      "to": "0.14.12"
     },
-    "0.14.9": {
+    "0.14.12": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/t4t5/caldir/releases/download/v0.14.9/caldir-x86_64-pc-windows-msvc.zip",
-            "sha256": "fc9b0f4c530387f2d45aab97a97711d3229f893a3bd098b2536db00f3858fea3"
+            "url": "https://github.com/t4t5/caldir/releases/download/v0.14.12/caldir-x86_64-pc-windows-msvc.zip",
+            "sha256": "4dd6b81f306f8df682f5eec18037cc2d5b3365ee3d038b44ab71686fc3cc4319"
           },
           "install": {
             "type": "portable",

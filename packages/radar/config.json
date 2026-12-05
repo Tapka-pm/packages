@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.22.2"
+      "to": "1.23.1"
     },
-    "1.22.2": {
+    "1.23.1": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/skyhook-io/radar/releases/download/v1.22.2/radar-desktop_v1.22.2_windows_amd64.zip",
-            "sha256": "14ce53e46bb40ca51d1c41354f3ad28c32bc65108d446123ab1b331ed4fab295"
+            "url": "https://github.com/skyhook-io/radar/releases/download/v1.23.1/radar-desktop_v1.23.1_windows_amd64.zip",
+            "sha256": "273f75ff6dc2275420bf4515a7102ab56d33bf75c104f8c4699677a5bc871f8f"
           },
           "install": {
             "type": "portable",

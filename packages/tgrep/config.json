@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.2.9"
+      "to": "1.3.0"
     },
-    "1.2.9": {
+    "1.3.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/microsoft/tgrep/releases/download/v1.2.9/tgrep-v1.2.9-x86_64-pc-windows-msvc.zip",
-            "sha256": "b379df3b162b68b4a2ea0ab22a79ee1bf203fd3b67c0fde65569c94667568683"
+            "url": "https://github.com/microsoft/tgrep/releases/download/v1.3.0/tgrep-v1.3.0-x86_64-pc-windows-msvc.zip",
+            "sha256": "0befae89d8bd6d126601214bf723e2210cac21eb87cc8d9f771979e193e190c0"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/microsoft/tgrep/releases/download/v1.2.9/tgrep-v1.2.9-aarch64-pc-windows-msvc.zip",
-            "sha256": "1c38454e346481fdf5157ebdf564b3bdc12d134ca59efb407038d52127a71a30"
+            "url": "https://github.com/microsoft/tgrep/releases/download/v1.3.0/tgrep-v1.3.0-aarch64-pc-windows-msvc.zip",
+            "sha256": "91c8566e12c317822fd0cb2b181997069644e70a3c337d9bac004eef9710565a"
           },
           "install": {
             "type": "portable",

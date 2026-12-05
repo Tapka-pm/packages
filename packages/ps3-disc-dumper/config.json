@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "4.5.2"
+      "to": "4.6.0"
     },
-    "4.5.2": {
+    "4.6.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/13xforever/ps3-disc-dumper/releases/download/v4.5.2/ps3-disc-dumper_windows_v4.5.2.zip",
-            "sha256": "d59230ea114ed3d3d3d0578c1ca764b316dd5d57c4a863cf6ab242827ed49eda"
+            "url": "https://github.com/13xforever/ps3-disc-dumper/releases/download/v4.6.0/ps3-disc-dumper_windows_v4.6.0.zip",
+            "sha256": "6a873046a42f7e3abde5ed1cb3201bec6c7b772cdf5ce8870c7ac90c983a536d"
           },
           "install": {
             "type": "portable",

@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.1.5"
+      "to": "0.1.7"
     },
-    "0.1.5": {
+    "0.1.7": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/wj1918/bunker/releases/download/v0.1.5/bunker-v0.1.5-x86_64-pc-windows-msvc.zip",
-            "sha256": "99703dd6dd3b03483176af7cd904fa040dd6c4bc3cc24dfff71b82dd5e5e4695"
+            "url": "https://github.com/wj1918/bunker/releases/download/v0.1.7/bunker-v0.1.7-x86_64-pc-windows-msvc.zip",
+            "sha256": "139824c3a7ab4ec1923fda1f7abd46d87ba52d141682df529c1e95904eda3e7e"
           },
           "install": {
             "type": "portable",

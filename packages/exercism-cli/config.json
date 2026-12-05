@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "3.5.8"
+      "to": "3.5.9"
     },
-    "3.5.8": {
+    "3.5.9": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/exercism/cli/releases/download/v3.5.8/exercism-3.5.8-windows-x86_64.zip",
-            "sha256": "5c8990828ff50406891140b53e300e11e9d9ce8cdad25b95545b7bae6e83563b"
+            "url": "https://github.com/exercism/cli/releases/download/v3.5.9/exercism-3.5.9-windows-x86_64.zip",
+            "sha256": "6fd71c48b2b5b7404bda45811d14809204bf7f1dda54ae9be7639cdcd6c31edf"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/exercism/cli/releases/download/v3.5.8/exercism-3.5.8-windows-arm64.zip",
-            "sha256": "1d72e130714a9ed00fb114ecca9cfa6695156ad48c5cb1cd7dbfd8ccf77988cf"
+            "url": "https://github.com/exercism/cli/releases/download/v3.5.9/exercism-3.5.9-windows-arm64.zip",
+            "sha256": "5430f3a423e6cb35d67c31eeae4e14d00f90c92190e807a3b250e21dfe04af27"
           },
           "install": {
             "type": "portable",

@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.6.0"
+      "to": "1.6.1"
     },
-    "1.6.0": {
+    "1.6.1": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/ransh2014/gt7telemtrace/releases/download/v1.6.0/gt7telem-windows.zip",
-            "sha256": "c27bd6b446ab4126139f93c2c24e152377209d32b9726f5b6c6d6ee965618f13"
+            "url": "https://github.com/ransh2014/gt7telemtrace/releases/download/v1.6.1/gt7telem-windows.zip",
+            "sha256": "e3c07d2031f144fa17f77dbbc8bb2b054d04c554d9714de790dbd282530819b1"
           },
           "install": {
             "type": "portable",

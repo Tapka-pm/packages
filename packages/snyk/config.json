@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.1309.0"
+      "to": "1.1309.1"
     },
-    "1.1309.0": {
+    "1.1309.1": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/snyk/cli/releases/download/v1.1309.0/snyk-win.exe",
-            "sha256": "659f2bb5e86a2f72e0ec880eab57b841b251fe58ef18a50733ed86c705f14cf1"
+            "url": "https://github.com/snyk/cli/releases/download/v1.1309.1/snyk-win.exe",
+            "sha256": "a9e5124a5b97484280d9f84891d331eb01f08b94d2ab4868ceda9a96a3d16627"
           },
           "install": {
             "type": "portable",

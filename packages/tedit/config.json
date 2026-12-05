@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "5.2.4"
+      "to": "5.2.5"
     },
-    "5.2.4": {
+    "5.2.5": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/TEdit/Terraria-Map-Editor/releases/download/5.2.4/TEdit-stable-Portable.zip",
-            "sha256": "8ba95593c8cad6e9f8482fa4b2a59804c520114b0b8e97134c5ccb845f80bee5"
+            "url": "https://github.com/TEdit/Terraria-Map-Editor/releases/download/5.2.5/TEdit-stable-Portable.zip",
+            "sha256": "da54644ee4402102ba5b0354e304bf96c9b7b66ba135b4875868f1f64830b589"
           },
           "install": {
             "type": "portable",

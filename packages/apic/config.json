@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.2.0"
+      "to": "1.2.1"
     },
-    "1.2.0": {
+    "1.2.1": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/rizukirr/apic/releases/download/v1.2.0/apic-v1.2.0-x86_64-pc-windows-msvc.zip",
-            "sha256": "6dc4ee6921c1eebe2ce0085a0cebc01552502b6bb5b84f6bbdfa5057c3f2c19c"
+            "url": "https://github.com/rizukirr/apic/releases/download/v1.2.1/apic-v1.2.1-x86_64-pc-windows-msvc.zip",
+            "sha256": "6c75e37fee8d3910775e70459e35861bcf5b0bf5b3086c442eb7913bc86cb440"
           },
           "install": {
             "type": "portable",

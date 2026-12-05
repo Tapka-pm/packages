@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "3.1.4"
+      "to": "3.1.5"
     },
-    "3.1.4": {
+    "3.1.5": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/flowscripter/flowscripter-io-cli/releases/download/v3.1.4/flowscripter-io-cli_Windows_x64.zip",
-            "sha256": "95f0ec05527c2ee89e7c3e8d941010ee5c32f6a5ebf73e29782fb454ef888867"
+            "url": "https://github.com/flowscripter/flowscripter-io-cli/releases/download/v3.1.5/flowscripter-io-cli_Windows_x64.zip",
+            "sha256": "c526dae8479b964c19b5f1947b2e06c044a51c872cbd2aec6a90caa2c74ff68b"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/flowscripter/flowscripter-io-cli/releases/download/v3.1.4/flowscripter-io-cli_Windows_arm64.zip",
-            "sha256": "cbfe021fc62f7d9ccf4b579b5a51a344ac3c8d1dec4cc63bde7a880ebe8a222c"
+            "url": "https://github.com/flowscripter/flowscripter-io-cli/releases/download/v3.1.5/flowscripter-io-cli_Windows_arm64.zip",
+            "sha256": "80c13c7be84717a8473061b594a13070a31784d43bce2476da8058c025934264"
           },
           "install": {
             "type": "portable",

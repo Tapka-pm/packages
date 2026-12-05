@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.5.3"
+      "to": "1.5.4"
     },
-    "1.5.3": {
+    "1.5.4": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/nginx/nginx-prometheus-exporter/releases/download/v1.5.3/nginx-prometheus-exporter_1.5.3_windows_amd64.zip",
-            "sha256": "471838fd7f47bd248e89ccc55037a08c25dcc93df85491c625cfff24bbf32f78"
+            "url": "https://github.com/nginx/nginx-prometheus-exporter/releases/download/v1.5.4/nginx-prometheus-exporter_1.5.4_windows_amd64.zip",
+            "sha256": "afa6ecd52775bb0e95d037d0feade6deb39056bb44e5d17bf74b7b0d7ec4e380"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/nginx/nginx-prometheus-exporter/releases/download/v1.5.3/nginx-prometheus-exporter_1.5.3_windows_arm64.zip",
-            "sha256": "1c38550afd2ebac10c41ec34fad7d8e55a37b1dd021de6311930e5db07a9cc4f"
+            "url": "https://github.com/nginx/nginx-prometheus-exporter/releases/download/v1.5.4/nginx-prometheus-exporter_1.5.4_windows_arm64.zip",
+            "sha256": "b75588dfd2e3e7c506f8282415bbe9c23e2bccf2fb7f5db277b6ecb416c4b4e6"
           },
           "install": {
             "type": "portable",

@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "2.27.0"
+      "to": "2.28.0"
     },
-    "2.27.0": {
+    "2.28.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/coreos/ignition/releases/download/v2.27.0/butane-x86_64-pc-windows-gnu.exe",
-            "sha256": "e990c186e321c25e748830a776800d8fc38e3b1981208a412541c1a8c870151e"
+            "url": "https://github.com/coreos/ignition/releases/download/v2.28.0/butane-x86_64-pc-windows-gnu.exe",
+            "sha256": "7a65d2a8db11d33d3369f674c7ec002b8cd9d0b7a03276c73ec848263a73d99d"
           },
           "install": {
             "type": "portable",

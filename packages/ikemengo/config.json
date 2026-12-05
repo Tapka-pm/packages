@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.99.0"
+      "to": "1.0.0"
     },
-    "0.99.0": {
+    "1.0.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/ikemen-engine/Ikemen-GO/releases/download/v0.99.0/Ikemen_GO-v0.99.0-windows.zip",
-            "sha256": "6f2993d9ad3dc3ffefb580bfe3c9100cc8671b9f34538ec821ef845c50c789c6"
+            "url": "https://github.com/ikemen-engine/Ikemen-GO/releases/download/v1.0.0/Ikemen_GO-v1.0.0-windows.zip",
+            "sha256": "9338eaeb68599ceb13b0867819a091ea3f92eba58077e800b4540b7a1f9c3731"
           },
           "install": {
             "type": "portable",

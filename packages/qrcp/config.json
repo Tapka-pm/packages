@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.11.6"
+      "to": "0.12.0"
     },
-    "0.11.6": {
+    "0.12.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/claudiodangelis/qrcp/releases/download/v0.11.6/qrcp_0.11.6_windows_amd64.zip",
-            "sha256": "36c8df3988a5ae55251dbafc0f71c4f0100ab7003979c04787a7c680383662f3"
+            "url": "https://github.com/claudiodangelis/qrcp/releases/download/v0.12.0/qrcp_0.12.0_windows_amd64.zip",
+            "sha256": "bfdbc7aa1c3136e37186afa335b7c1f8c21a92f8a329dab12815b352811b240c"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/claudiodangelis/qrcp/releases/download/v0.11.6/qrcp_0.11.6_windows_arm64.zip",
-            "sha256": "0c07318587dc7487c812061a10db00f6650399e21be65e69248ce99fcb60ed4e"
+            "url": "https://github.com/claudiodangelis/qrcp/releases/download/v0.12.0/qrcp_0.12.0_windows_arm64.zip",
+            "sha256": "38d693db2486a2e2186ee914d3a0a3c2d5290b80e73aafcadfedbb802f519938"
           },
           "install": {
             "type": "portable",

@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.7.0"
+      "to": "0.7.1"
     },
-    "0.7.0": {
+    "0.7.1": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/tobby-fetch/tobby-fetch/releases/download/v0.7.0/tobby-windows-amd64.exe",
-            "sha256": "8d0b61a17fea0a815c19b77f4e1a8051e0f70535b43e589ccc30ddec1c38504e"
+            "url": "https://github.com/tobby-fetch/tobby-fetch/releases/download/v0.7.1/tobby-windows-amd64.exe",
+            "sha256": "3c738db6572373e1509987966ae0cf39617973a8bc1d08c46eff1885649cd771"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/tobby-fetch/tobby-fetch/releases/download/v0.7.0/tobby-windows-arm64.exe",
-            "sha256": "a77363d054f6459cb5ce24cf842dcf65a3fa4198a561a3f2eb6be0b439c2e51c"
+            "url": "https://github.com/tobby-fetch/tobby-fetch/releases/download/v0.7.1/tobby-windows-arm64.exe",
+            "sha256": "2047ae1fac6341cd7b182e1b556c849479b9d9ab4ce4a1558c07611e8ecd0ada"
           },
           "install": {
             "type": "portable",

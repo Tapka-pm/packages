@@ -4,23 +4,23 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.20.0"
+      "to": "0.21.0"
     },
-    "0.20.0": {
+    "0.21.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/Oksion/XiControl/releases/download/v0.20.0/XiControl-v0.20.0-win-x64.exe",
-            "sha256": "c53fa643b7be5126f17e1e49dd151dd3dd82dcb237da226b925e4cf6e0989480"
+            "url": "https://github.com/Oksion/XiControl/releases/download/v0.21.0/XiControl-v0.21.0-win-x64.exe",
+            "sha256": "59c513c85ca5553beea3be24e22c4e2eab7b9614e6539cf9ea1fb401bc30dc7b"
           },
           "install": {
             "type": "portable",
             "script": "install.ps1"
           },
           "commands": {
-            "xicontrol": "XiControl-v0.20.0-win-x64.exe"
+            "xicontrol": "XiControl-v0.21.0-win-x64.exe"
           }
         }
       }

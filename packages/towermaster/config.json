@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.1.121"
+      "to": "0.1.126"
     },
-    "0.1.121": {
+    "0.1.126": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/silvatower/towermasterstudio/releases/download/v0.1.121/TowerMaster-win-x64.zip",
-            "sha256": "9844c28b1c020f08613e758a989ed33e892f9a43c54d8de3df3a2ca4fd45309a"
+            "url": "https://github.com/silvatower/towermasterstudio/releases/download/v0.1.126/TowerMaster-win-x64.zip",
+            "sha256": "ee64c7686d8ceb14ce34aac3abb9a70df1716a8b1525e9ec80791b442da298a5"
           },
           "install": {
             "type": "portable",

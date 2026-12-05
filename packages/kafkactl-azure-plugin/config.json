@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.3.1"
+      "to": "1.4.0"
     },
-    "1.3.1": {
+    "1.4.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/deviceinsight/kafkactl-plugins/releases/download/v1.3.1/kafkactl-azure-plugin_1.3.1_windows_amd64.zip",
-            "sha256": "d4bb684a5ae579c42e4c71b2687afe55591735c5617cb4ef6817d94648ebce06"
+            "url": "https://github.com/deviceinsight/kafkactl-plugins/releases/download/v1.4.0/kafkactl-azure-plugin_1.4.0_windows_amd64.zip",
+            "sha256": "0446acb270c629fc65b217c3a3d197b419dd185f357313ed026ecc937a101b37"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/deviceinsight/kafkactl-plugins/releases/download/v1.3.1/kafkactl-azure-plugin_1.3.1_windows_arm64.zip",
-            "sha256": "60feb5e595ee32ee72641e2fa4e03a00e8104ac7de91431830cb726adc2bad60"
+            "url": "https://github.com/deviceinsight/kafkactl-plugins/releases/download/v1.4.0/kafkactl-azure-plugin_1.4.0_windows_arm64.zip",
+            "sha256": "d52406d654346232e9918eece708474dc42227d2d5be76743d6feb0a380ec317"
           },
           "install": {
             "type": "portable",

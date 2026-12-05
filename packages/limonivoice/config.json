@@ -4,36 +4,36 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.18.2"
+      "to": "1.18.3"
     },
-    "1.18.2": {
+    "1.18.3": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/thebanri/limoni-voice/releases/download/v1.18.2/limoni-voice_v1.18.2_windows_amd64.exe",
-            "sha256": "a833f9ee9b0c2ceceb7c21c1d04609ca6c28f4e117a02e3377d773e3d5fe84f6"
+            "url": "https://github.com/thebanri/limoni-voice/releases/download/v1.18.3/limoni-voice_v1.18.3_windows_amd64.exe",
+            "sha256": "c1d0515de0d0d42d2a518fd88539bcba33a49ebc6ffc534ca503e0db8c8cc176"
           },
           "install": {
             "type": "portable",
             "script": "install.ps1"
           },
           "commands": {
-            "limoni-voice": "limoni-voice_v1.18.2_windows_amd64.exe"
+            "limoni-voice": "limoni-voice_v1.18.3_windows_amd64.exe"
           }
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/thebanri/limoni-voice/releases/download/v1.18.2/limoni-voice_v1.18.2_windows_arm64.exe",
-            "sha256": "61cf349eba545728535a997784603602ac951d240d025c8464bd741c7b299327"
+            "url": "https://github.com/thebanri/limoni-voice/releases/download/v1.18.3/limoni-voice_v1.18.3_windows_arm64.exe",
+            "sha256": "a1f3bb9ba49e772f17a4603c70e53e884fc36cadb2e13cbd447df4f09412e5f4"
           },
           "install": {
             "type": "portable",
             "script": "install.ps1"
           },
           "commands": {
-            "limoni-voice": "limoni-voice_v1.18.2_windows_arm64.exe"
+            "limoni-voice": "limoni-voice_v1.18.3_windows_arm64.exe"
           }
         }
       }

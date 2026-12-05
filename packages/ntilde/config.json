@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.15.1"
+      "to": "0.15.2"
     },
-    "0.15.1": {
+    "0.15.2": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/benyblack/ntilde/releases/download/v0.15.1/ntilde-win-x64-v0.15.1.zip",
-            "sha256": "cf50ac80a60eb4bb914c4488c2a507977d7682dab13e90614c8b9eaea2547958"
+            "url": "https://github.com/benyblack/ntilde/releases/download/v0.15.2/ntilde-win-x64-v0.15.2.zip",
+            "sha256": "395121c3acc023237223c13c4d21b92ec56473710200e9cbf521a6279117d45a"
           },
           "install": {
             "type": "portable",

@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.1.0.6142"
+      "to": "1.1.0.6161"
     },
-    "1.1.0.6142": {
+    "1.1.0.6161": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "arm64": {
           "download": {
-            "url": "https://github.com/clonehero-game/releases/releases/download/v1.1.0.6142-final/CloneHero-StandaloneServer.zip",
-            "sha256": "b64804a4834b0b66f5f1a77a526273ff699db9fbd1a092ef519615e28cf7d5ae"
+            "url": "https://github.com/clonehero-game/releases/releases/download/v1.1.0.6161-final/CloneHero-StandaloneServer.zip",
+            "sha256": "1a67883edfbf100b5c5794cd6124832701ad5d742c5105e60b7d6974f2d61c1f"
           },
           "install": {
             "type": "portable",

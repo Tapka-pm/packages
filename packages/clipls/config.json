@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.1.0"
+      "to": "0.1.1"
     },
-    "0.1.0": {
+    "0.1.1": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/h2depot/clipls/releases/download/v0.1.0/clipls.exe",
-            "sha256": "3c4679de54f21e98aaf61e9276b44ea7ba8b6e38aa3251d882f27d57c20180bd"
+            "url": "https://github.com/h2depot/clipls/releases/download/v0.1.1/clipls.exe",
+            "sha256": "492a98373c10f94c00ee1ffb61075b75e57f742db13b7307b95707b1e9d3dae0"
           },
           "install": {
             "type": "portable",

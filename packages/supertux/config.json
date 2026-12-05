@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.7.0"
+      "to": "0.7.0.1"
     },
-    "0.7.0": {
+    "0.7.0.1": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/SuperTux/supertux/releases/download/v0.7.0/SuperTux-v0.7.0-win64-portable.zip",
-            "sha256": "d637f79e8a77fc4d42982cfea40f74f812d5050b9d6d53309b287dae734e1970"
+            "url": "https://github.com/SuperTux/supertux/releases/download/v0.7.0.1/SuperTux-v0.7.0.1-win64-portable.zip",
+            "sha256": "0c13027f052d8978715c81bb131c33364309eec94179a408388c5bf4ed995fc9"
           },
           "install": {
             "type": "portable",
