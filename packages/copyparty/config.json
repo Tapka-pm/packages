@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.20.28"
+      "to": "1.20.29"
     },
-    "1.20.28": {
+    "1.20.29": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/9001/copyparty/releases/download/v1.20.28/copyparty.exe",
-            "sha256": "e75799c29d51eb1872a0e9e05f5616cfc26a9f686ba4f649eabca799f4836932"
+            "url": "https://github.com/9001/copyparty/releases/download/v1.20.29/copyparty.exe",
+            "sha256": "8f8b1d1b5a7a85d7b0621749e0acd9bce1578ae92c6e595bf8d17f95ae522d8b"
           },
           "install": {
             "type": "portable",

@@ -4,23 +4,23 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.8.0"
+      "to": "0.9.0"
     },
-    "0.8.0": {
+    "0.9.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/abooodbah/leanrows/releases/download/v0.8.0/LeanRows-v0.8.0-windows-x64-unsigned.zip",
-            "sha256": "5991881cbd91d3cbad3c9e0479df7d552ab5b7edffd6136dea2880b846a5ec20"
+            "url": "https://github.com/abooodbah/leanrows/releases/download/v0.9.0/LeanRows-v0.9.0-windows-x64-unsigned.zip",
+            "sha256": "d523d07f3118ead35269180e7545ec3da38f8aead5ba7056a32367ebd1cd5da0"
           },
           "install": {
             "type": "portable",
             "archive": "zip"
           },
           "commands": {
-            "leanrows": "LeanRows-v0.8.0-windows-x64-unsigned/leanrows.exe"
+            "leanrows": "LeanRows-v0.9.0-windows-x64-unsigned/leanrows.exe"
           }
         }
       }

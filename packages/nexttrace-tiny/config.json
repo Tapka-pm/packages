@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.7.6"
+      "to": "1.7.7"
     },
-    "1.7.6": {
+    "1.7.7": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/nxtrace/NTrace-core/releases/download/v1.7.6/nexttrace-tiny_windows_amd64.exe",
-            "sha256": "b7d6af9b2d805ee6a5cdc81c5e921370f7cfa2be8cde0720961a8ca99985249e"
+            "url": "https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/nexttrace-tiny_windows_amd64.exe",
+            "sha256": "841ffeef651fcf2d85c278dc5f4c8a409b787d5aff337b389eca9d01d5e44f43"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/nxtrace/NTrace-core/releases/download/v1.7.6/nexttrace-tiny_windows_arm64.exe",
-            "sha256": "b2767bb7b70ebbd5d7fb231b0c365e03fb1c8c656ba1c23660d99ed2c4cab9a1"
+            "url": "https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/nexttrace-tiny_windows_arm64.exe",
+            "sha256": "57eec8fdc04d0567432066b126d5bc28ec957072a61648295f617c08a09f1c26"
           },
           "install": {
             "type": "portable",

@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.8.0"
+      "to": "1.10.0"
     },
-    "1.8.0": {
+    "1.10.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/adedayo/vantage/releases/download/v1.8.0/vantage_1.8.0_windows_amd64.zip",
-            "sha256": "64ad437f39effc311fd17ed13d6f5d1055476bbe0f4ccc7f658ac96d6be24323"
+            "url": "https://github.com/adedayo/vantage/releases/download/v1.10.0/vantage_1.10.0_windows_amd64.zip",
+            "sha256": "26a381b09d4acdf7802f09857722ffbf46e30260f2760749f620bc674867c475"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/adedayo/vantage/releases/download/v1.8.0/vantage_1.8.0_windows_arm64.zip",
-            "sha256": "eea014eed2bf245e9c6b2a127035fbce00e7416d2b3e411b0b29453b105b492e"
+            "url": "https://github.com/adedayo/vantage/releases/download/v1.10.0/vantage_1.10.0_windows_arm64.zip",
+            "sha256": "4b11a2f381c8b8d2ee1fe5a64979d734c430c8a701224621c66894cca71ca978"
           },
           "install": {
             "type": "portable",

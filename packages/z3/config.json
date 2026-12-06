@@ -4,36 +4,36 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "5.1.0"
+      "to": "5.5.0"
     },
-    "5.1.0": {
+    "5.5.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/Z3Prover/z3/releases/download/z3-5.1.0/z3-5.1.0-x64-win.zip",
-            "sha256": "6ff368eaa2f9dc18acf244e736a074df877026bfc83abede6f327ebb95680535"
+            "url": "https://github.com/Z3Prover/z3/releases/download/z3-5.5.0/z3-5.5.0-x64-win.zip",
+            "sha256": "973a2821a7df4e4f2df78ca689f8380cad98a7a119f4449f80aa141d6001ee5a"
           },
           "install": {
             "type": "portable",
             "archive": "zip"
           },
           "commands": {
-            "z3": "z3-5.1.0-x64-win/bin/z3.exe"
+            "z3": "z3-5.5.0-x64-win/bin/z3.exe"
           }
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/Z3Prover/z3/releases/download/z3-5.1.0/z3-5.1.0-arm64-win.zip",
-            "sha256": "82a21c5526ef47df895f43734aaea163caf92ce772502235817bcfc8daadcb40"
+            "url": "https://github.com/Z3Prover/z3/releases/download/z3-5.5.0/z3-5.5.0-arm64-win.zip",
+            "sha256": "1247efe202c630ca7661dd8772d28f4af1cf4c230c74a074c6566019fdff4289"
           },
           "install": {
             "type": "portable",
             "archive": "zip"
           },
           "commands": {
-            "z3": "z3-5.1.0-arm64-win/bin/z3.exe"
+            "z3": "z3-5.5.0-arm64-win/bin/z3.exe"
           }
         }
       }

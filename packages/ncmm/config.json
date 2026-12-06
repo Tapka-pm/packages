@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.2.11"
+      "to": "1.2.12"
     },
-    "1.2.11": {
+    "1.2.12": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/3899/ncmm/releases/download/v1.2.11/ncmm_Windows_x86_64.zip",
-            "sha256": "415934d00e64e6ccd671527b5d550ee63306bb738194ac9fbf52d725ae5cf11e"
+            "url": "https://github.com/3899/ncmm/releases/download/v1.2.12/ncmm_Windows_x86_64.zip",
+            "sha256": "b0094a8ad1c0dae8f7b322257a998ee77dee9b89ec1251cc0582d6f1dfb3b026"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/3899/ncmm/releases/download/v1.2.11/ncmm_Windows_arm64.zip",
-            "sha256": "d1d12eb3484c325e51ace30e2c1832c17566c5f449aef8533a12db8c33171171"
+            "url": "https://github.com/3899/ncmm/releases/download/v1.2.12/ncmm_Windows_arm64.zip",
+            "sha256": "2550ea7a0e26587fd705ef391ebd6dd602611e5c62c0ca47942a64be19050bdd"
           },
           "install": {
             "type": "portable",

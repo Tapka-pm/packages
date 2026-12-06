@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "2.3.0"
+      "to": "2.4.0"
     },
-    "2.3.0": {
+    "2.4.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/tzap-org/zmanager/releases/download/v2.3.0/zm-x86_64-pc-windows-msvc.zip",
-            "sha256": "3aa3274e4e8d35e226485dc963a3de4631186fd495671938b09ec7823e3941cb"
+            "url": "https://github.com/tzap-org/zmanager/releases/download/v2.4.0/zm-x86_64-pc-windows-msvc.zip",
+            "sha256": "dabd073d2dbfd4cd08189ff53ff5ea16c4ba2ce759573d62bc664557163044b8"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/tzap-org/zmanager/releases/download/v2.3.0/zm-aarch64-pc-windows-msvc.zip",
-            "sha256": "3b50f93510ef2e75364d801d7aeb74158f5e95df3d5e783fd74ed8a6262fec69"
+            "url": "https://github.com/tzap-org/zmanager/releases/download/v2.4.0/zm-aarch64-pc-windows-msvc.zip",
+            "sha256": "7122db873fe599ba245cc329e6fa9e3d93cecdeb0a79a4d224826c1cdc31b60f"
           },
           "install": {
             "type": "portable",

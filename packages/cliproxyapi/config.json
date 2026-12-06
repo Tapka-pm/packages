@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "8.1.15"
+      "to": "8.1.17"
     },
-    "8.1.15": {
+    "8.1.17": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.15/CLIProxyAPI_8.1.15_windows_amd64.zip",
-            "sha256": "ef88332087e24b087fb52ca9a41ed8ed50f86799e1d9d4b3e6b04e371cfc3921"
+            "url": "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.17/CLIProxyAPI_8.1.17_windows_amd64.zip",
+            "sha256": "af06c3286112b1baa45926a267730c059a6ee22b89b3f818f681bb7086faa3a2"
           },
           "install": {
             "type": "portable",

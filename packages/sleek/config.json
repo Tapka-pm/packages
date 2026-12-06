@@ -4,23 +4,23 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "2.2.0"
+      "to": "2.3.0"
     },
-    "2.2.0": {
+    "2.3.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/ransome1/sleek/releases/download/v2.2.0/sleek-2.2.0-win.exe",
-            "sha256": "7dc11857a34bbc23201363a6290462f9cd17de774f989c5263bfd60798f65d40"
+            "url": "https://github.com/ransome1/sleek/releases/download/v2.3.0/sleek-2.3.0-win.exe",
+            "sha256": "2c1ae43fe07e5579faec5291238bfa0ac5a2af6bc2ec859d12b7e56539f06778"
           },
           "install": {
             "type": "portable",
             "script": "install.ps1"
           },
           "commands": {
-            "sleek-2.1.1-win": "sleek-2.2.0-win.exe"
+            "sleek-2.1.1-win": "sleek-2.3.0-win.exe"
           }
         }
       }

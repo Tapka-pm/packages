@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "3.1.754"
+      "to": "3.1.758"
     },
-    "3.1.754": {
+    "3.1.758": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/blacktop/ipsw/releases/download/v3.1.754/ipswd_3.1.754_windows_x86_64.zip",
-            "sha256": "a779a1ec04d04bb1c941550f0bbdb00a9adc9742304f681212167f290e8ef73a"
+            "url": "https://github.com/blacktop/ipsw/releases/download/v3.1.758/ipswd_3.1.758_windows_x86_64.zip",
+            "sha256": "5dbce626b25ce7331c7806eecc62f195940d04fbb27ffb5b90a8b54b716d4fd3"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/blacktop/ipsw/releases/download/v3.1.754/ipswd_3.1.754_windows_arm64.zip",
-            "sha256": "57bd5757f74d2cedb845dc0deaa70717003bb658f80e5dd03b8767eafd0a3524"
+            "url": "https://github.com/blacktop/ipsw/releases/download/v3.1.758/ipswd_3.1.758_windows_arm64.zip",
+            "sha256": "dabec7da28ccc41a87ea1113563eca576e9ff14fb643a1cda4eb571a49f079bd"
           },
           "install": {
             "type": "portable",

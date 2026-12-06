@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "3.19.0"
+      "to": "3.20.1"
     },
-    "3.19.0": {
+    "3.20.1": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/hatayama/unity-cli-loop/releases/download/dispatcher-v3.19.0/uloop-dispatcher-windows-amd64.zip",
-            "sha256": "9e3efc481c60812af83df1f9bb36cc8f2215b8299705527783bccd221bd1c14e"
+            "url": "https://github.com/hatayama/unity-cli-loop/releases/download/dispatcher-v3.20.1/uloop-dispatcher-windows-amd64.zip",
+            "sha256": "6e9600e38406a938aa33213e23d9fab658b978c614debef65dd44965ccdf07c3"
           },
           "install": {
             "type": "portable",

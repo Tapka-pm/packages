@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "3.29.0"
+      "to": "3.30.0"
     },
-    "3.29.0": {
+    "3.30.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/vale-cli/vale/releases/download/v3.29.0/vale_3.29.0_Windows_64-bit.zip",
-            "sha256": "5977efcb833248b69c870759c74d368cdaf8845103ac59b986cad1467affc1a0"
+            "url": "https://github.com/vale-cli/vale/releases/download/v3.30.0/vale_3.30.0_Windows_64-bit.zip",
+            "sha256": "83d386e01822990132e40cdaa7290f72dd06622b3198b49ebfcfc6ef915dcf6d"
           },
           "install": {
             "type": "portable",

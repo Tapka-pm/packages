@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.7.6"
+      "to": "1.7.7"
     },
-    "1.7.6": {
+    "1.7.7": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/nxtrace/NTrace-core/releases/download/v1.7.6/ntr_windows_amd64.exe",
-            "sha256": "cb55fbc4bf5964c5e61d2d16f0bc514fa98955ebe2efa1109b9fc9b5af9a2bce"
+            "url": "https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/ntr_windows_amd64.exe",
+            "sha256": "2bf9dc80607ab2301f977f2fb3f3021cf2107842c6bf3560cf2dcdcbd04bb234"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/nxtrace/NTrace-core/releases/download/v1.7.6/ntr_windows_arm64.exe",
-            "sha256": "de4f0dc01766846607c523e095163a6dd2e9fe928a53fd2b9d5d2fb73758196d"
+            "url": "https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/ntr_windows_arm64.exe",
+            "sha256": "3b9137212418bbe0e7aee8cb0f8431f0c2de853ed0d9af20faea3866ffc79ee6"
           },
           "install": {
             "type": "portable",
