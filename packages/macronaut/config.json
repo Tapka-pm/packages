@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "2.3.7"
+      "to": "2.5.0"
     },
-    "2.3.7": {
+    "2.5.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/gtjevptje/Macronaut/releases/download/v2.3.7/Macronaut.exe",
-            "sha256": "8e29cbb3d0b1d04566dd166745128f162b243af6afa0039048393937fb601f78"
+            "url": "https://github.com/gtjevptje/Macronaut/releases/download/v2.5.0/Macronaut.exe",
+            "sha256": "6350ae12f51ceaf6b5d97756030e603a16ff17aea27fa68e3af8bdee7226589d"
           },
           "install": {
             "type": "portable",

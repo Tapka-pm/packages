@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.16.0"
+      "to": "0.16.1"
     },
-    "0.16.0": {
+    "0.16.1": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/urwithajit9/evnx/releases/download/v0.16.0/evnx-x86_64-pc-windows-msvc.zip",
-            "sha256": "515d114312ff3aa501afb272adb27a1ef803fc343a4c371cb1caada855643de9"
+            "url": "https://github.com/urwithajit9/evnx/releases/download/v0.16.1/evnx-x86_64-pc-windows-msvc.zip",
+            "sha256": "b05288cc6155cf21e8a8835893ed3ef099da69d1fddfa35498c115c5a2e473a5"
           },
           "install": {
             "type": "portable",

@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.26.0"
+      "to": "1.27.0"
     },
-    "1.26.0": {
+    "1.27.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/miniscruff/changie/releases/download/v1.26.0/changie_1.26.0_windows_amd64.zip",
-            "sha256": "86b1e2851d78be2b52b04c8129442d4fcc8b29edd839bcc893fe66486d72ae72"
+            "url": "https://github.com/miniscruff/changie/releases/download/v1.27.0/changie_1.27.0_windows_amd64.zip",
+            "sha256": "b2b21545646efc16b080187652e8c34ac75307914d9f06bed22c11b6965a1232"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/miniscruff/changie/releases/download/v1.26.0/changie_1.26.0_windows_arm64.zip",
-            "sha256": "c908e6afa5e355eef571c402a365735846445583d7f56a46d213104e60139d81"
+            "url": "https://github.com/miniscruff/changie/releases/download/v1.27.0/changie_1.27.0_windows_arm64.zip",
+            "sha256": "5a39e412d6ade517b236aaee3d312f59375e148659754ba0eae2e8c4c1b7ddc0"
           },
           "install": {
             "type": "portable",

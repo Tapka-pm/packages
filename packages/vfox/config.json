@@ -4,36 +4,36 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.1.0"
+      "to": "1.1.1"
     },
-    "1.1.0": {
+    "1.1.1": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/version-fox/vfox/releases/download/v1.1.0/vfox_1.1.0_windows_x86_64.zip",
-            "sha256": "1bbec8fffddbb62de0d93030c3f6203c69680662bc65257ca4a5e611cb607d0a"
+            "url": "https://github.com/version-fox/vfox/releases/download/v1.1.1/vfox_1.1.1_windows_x86_64.zip",
+            "sha256": "1066032b873911e01b43cb7c2b67b1941f146662267cb7d1442ce6dac34e9b77"
           },
           "install": {
             "type": "portable",
             "archive": "zip"
           },
           "commands": {
-            "vfox": "vfox_1.1.0_windows_x86_64/vfox.exe"
+            "vfox": "vfox_1.1.1_windows_x86_64/vfox.exe"
           }
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/version-fox/vfox/releases/download/v1.1.0/vfox_1.1.0_windows_aarch64.zip",
-            "sha256": "67bf5c8b3bde5c1b3fc06dcaa460db9bb1dc9fc587b467d1dc96205377767465"
+            "url": "https://github.com/version-fox/vfox/releases/download/v1.1.1/vfox_1.1.1_windows_aarch64.zip",
+            "sha256": "0704483f541ca8576320f9cd7d771007c9dff33c0e815b9aa5ad6b9f8e65cb8a"
           },
           "install": {
             "type": "portable",
             "archive": "zip"
           },
           "commands": {
-            "vfox": "vfox_1.1.0_windows_aarch64/vfox.exe"
+            "vfox": "vfox_1.1.1_windows_aarch64/vfox.exe"
           }
         }
       }

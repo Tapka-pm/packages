@@ -4,36 +4,36 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "5.3.0"
+      "to": "5.3.1"
     },
-    "5.3.0": {
+    "5.3.1": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/go-musicfox/go-musicfox/releases/download/v5.3.0/go-musicfox_5.3.0_windows_amd64.zip",
-            "sha256": "bae7401e537035ae512b0ed04f6376f2105641172dee9764cfca52d06ed67da8"
+            "url": "https://github.com/go-musicfox/go-musicfox/releases/download/v5.3.1/go-musicfox_5.3.1_windows_amd64.zip",
+            "sha256": "4eafe1c13e3542660ab236547a0b04576cf3c2016285f6376c0d2a1d74472c8a"
           },
           "install": {
             "type": "portable",
             "archive": "zip"
           },
           "commands": {
-            "musicfox": "go-musicfox_5.3.0_windows_amd64/musicfox.exe"
+            "musicfox": "go-musicfox_5.3.1_windows_amd64/musicfox.exe"
           }
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/go-musicfox/go-musicfox/releases/download/v5.3.0/go-musicfox_5.3.0_windows_arm64.zip",
-            "sha256": "530b5d2108cff9f1015c23743d643533da7a7ba2ed79a52c9d6c52343bafcc7e"
+            "url": "https://github.com/go-musicfox/go-musicfox/releases/download/v5.3.1/go-musicfox_5.3.1_windows_arm64.zip",
+            "sha256": "1afcf3b416dad270c3f9aa2c3cc4c1d42c890c3689e0c72fdb8a246df2d801d6"
           },
           "install": {
             "type": "portable",
             "archive": "zip"
           },
           "commands": {
-            "musicfox": "go-musicfox_5.3.0_windows_arm64/musicfox.exe"
+            "musicfox": "go-musicfox_5.3.1_windows_arm64/musicfox.exe"
           }
         }
       }

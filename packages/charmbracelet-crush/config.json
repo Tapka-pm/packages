@@ -4,36 +4,36 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.104.0"
+      "to": "0.105.0"
     },
-    "0.104.0": {
+    "0.105.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/charmbracelet/crush/releases/download/v0.104.0/crush_0.104.0_Windows_x86_64.zip",
-            "sha256": "2a306e2b0c7ab24ef1a59efc9b53f79e95d0a97a97c0e5244ac164eedc620e9e"
+            "url": "https://github.com/charmbracelet/crush/releases/download/v0.105.0/crush_0.105.0_Windows_x86_64.zip",
+            "sha256": "3735d59062745c746d75a34b173f34fdd1aa35338e109c1283b584fdcb70d2dd"
           },
           "install": {
             "type": "portable",
             "archive": "zip"
           },
           "commands": {
-            "crush": "crush_0.104.0_Windows_x86_64/crush.exe"
+            "crush": "crush_0.105.0_Windows_x86_64/crush.exe"
           }
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/charmbracelet/crush/releases/download/v0.104.0/crush_0.104.0_Windows_arm64.zip",
-            "sha256": "2bf62a485ed9109df76d9760971383ef2cbb7d2040da6b767ea417031e2bdca3"
+            "url": "https://github.com/charmbracelet/crush/releases/download/v0.105.0/crush_0.105.0_Windows_arm64.zip",
+            "sha256": "52d4efc7b56cc07628862e525095080d59d42a922e109abf98ade62aceaf0b5c"
           },
           "install": {
             "type": "portable",
             "archive": "zip"
           },
           "commands": {
-            "crush": "crush_0.104.0_Windows_arm64/crush.exe"
+            "crush": "crush_0.105.0_Windows_arm64/crush.exe"
           }
         }
       }

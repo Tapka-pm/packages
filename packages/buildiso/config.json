@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "2027.2"
+      "to": "2027.3"
     },
-    "2027.2": {
+    "2027.3": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/BuildIso/BuildIso/releases/download/v2027.2/BuildIso.exe",
-            "sha256": "7317924844e02c4b055982901df43cddb2c06dd151da8c53b68fe2960b55bcdd"
+            "url": "https://github.com/BuildIso/BuildIso/releases/download/v2027.3/BuildIso.exe",
+            "sha256": "29935623dd26876704c161a97bd23f3990072c9e27ff62eb1f5e01605aa64cca"
           },
           "install": {
             "type": "portable",

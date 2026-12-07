@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "2.1.2"
+      "to": "2.3.0"
     },
-    "2.1.2": {
+    "2.3.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/dev-five-git/braillify/releases/download/braillify(libs/braillify/Cargo.toml)@2.1.2/braillify-windows-x86_64.exe",
-            "sha256": "b6c8abc5e9bf39dae6a601b7ebbc4df090b6698b89d45b52298b73caee86b711"
+            "url": "https://github.com/dev-five-git/braillify/releases/download/braillify%28libs/braillify/Cargo.toml%29%402.3.0/braillify-windows-x86_64.exe",
+            "sha256": "346a0e245a45af6db2a65ab7958df360d9837e1efbdcbee0b475b4ad0c51d1eb"
           },
           "install": {
             "type": "portable",

@@ -4,9 +4,9 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.6.0"
+      "to": "0.7.0"
     },
-    "0.6.0": {
+    "0.7.0": {
       "type": "package",
       "dependencies": [
         "git",
@@ -16,8 +16,8 @@
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/liukaizheng/zevria/releases/download/v0.6.0/zevria-v0.6.0-x86_64-pc-windows-msvc.zip",
-            "sha256": "9b0197b5f80bf23410fc782f0c5dd5b7dab0e1d2a9fdced7f9c8cb0e179afae9"
+            "url": "https://github.com/liukaizheng/zevria/releases/download/v0.7.0/zevria-v0.7.0-x86_64-pc-windows-msvc.zip",
+            "sha256": "ef71afaf45cd65d7008e736b8e2857566d8f62f6ad21f30fe2f85175fd0a18e3"
           },
           "install": {
             "type": "portable",
