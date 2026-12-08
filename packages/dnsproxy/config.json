@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.86.0"
+      "to": "0.87.1"
     },
-    "0.86.0": {
+    "0.87.1": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/AdguardTeam/dnsproxy/releases/download/v0.86.0/dnsproxy-windows-amd64-v0.86.0.zip",
-            "sha256": "dedc186ddd4b96bf92474f91d972f67da0824e0141d09e3102fd96db9f8a0dbc"
+            "url": "https://github.com/AdguardTeam/dnsproxy/releases/download/v0.87.1/dnsproxy-windows-amd64-v0.87.1.zip",
+            "sha256": "6d4e1b18be48e5b7799d73c4f9fab024c2821987b3a56f2663e0dd3a496d8478"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/AdguardTeam/dnsproxy/releases/download/v0.86.0/dnsproxy-windows-arm64-v0.86.0.zip",
-            "sha256": "5e65305b3a45919fb766f547cc1ec728df818702a01c8afd6f1e9192afc84cb6"
+            "url": "https://github.com/AdguardTeam/dnsproxy/releases/download/v0.87.1/dnsproxy-windows-arm64-v0.87.1.zip",
+            "sha256": "73efda9757a861e591d9911defa934af50ad1ffd2b10bf049ab38ef6ce581fde"
           },
           "install": {
             "type": "portable",

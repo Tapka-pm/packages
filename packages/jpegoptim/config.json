@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.5.6"
+      "to": "1.5.7"
     },
-    "1.5.6": {
+    "1.5.7": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/tjko/jpegoptim/releases/download/v1.5.6/jpegoptim-1.5.6-x64-windows.zip",
-            "sha256": "db2d8caee88f2665b772c4591cba223b8b729500b88266dc06d4bf79d28fe11a"
+            "url": "https://github.com/tjko/jpegoptim/releases/download/v1.5.7/jpegoptim-1.5.7-x64-windows.zip",
+            "sha256": "9b6828051af16798a747ebe9f0836e7031492706949e671d988a718eee875ea0"
           },
           "install": {
             "type": "portable",

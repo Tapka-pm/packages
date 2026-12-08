@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.10.1"
+      "to": "1.10.2"
     },
-    "1.10.1": {
+    "1.10.2": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/temporalio/cli/releases/download/v1.10.1/temporal_cli_1.10.1_windows_amd64.zip",
-            "sha256": "5069cdb76569914305ed7c90e1c8406cd27bcb6c2a822fce201a488c34ab074f"
+            "url": "https://github.com/temporalio/cli/releases/download/v1.10.2/temporal_cli_1.10.2_windows_amd64.zip",
+            "sha256": "1e5ae4120b19183bbe5c8ba27a6abf1edf3c8a4b416aac5a4feef08a38beaac5"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/temporalio/cli/releases/download/v1.10.1/temporal_cli_1.10.1_windows_arm64.zip",
-            "sha256": "dcd1964a5544bbd2e3c8036abc273100d4171cf192a55347a87ab525872aea08"
+            "url": "https://github.com/temporalio/cli/releases/download/v1.10.2/temporal_cli_1.10.2_windows_arm64.zip",
+            "sha256": "c5186c2e9949d4aba32f9b87cf0d6f78a34220027c57f68d36433dfb49a9421d"
           },
           "install": {
             "type": "portable",

@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.50.0"
+      "to": "0.51.0"
     },
-    "0.50.0": {
+    "0.51.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/linebender/resvg/releases/download/v0.50.0/resvg-win-x86_64.zip",
-            "sha256": "e4817e40ac63d3eb5c9e5762526cf6cc91f0cc108de38cd09dd60be765184efd"
+            "url": "https://github.com/linebender/resvg/releases/download/v0.51.0/resvg-win-x86_64.zip",
+            "sha256": "a8cf69ee6452141d1014db2474de27bdcbcc7c2c3f0985c30006282bce580762"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/linebender/resvg/releases/download/v0.50.0/resvg-win-aarch64.zip",
-            "sha256": "f3a6e7b8f07c9e6253fb18d45034e144baccbe203a5f3ab294d6f730807f22ed"
+            "url": "https://github.com/linebender/resvg/releases/download/v0.51.0/resvg-win-aarch64.zip",
+            "sha256": "78814927982412274e0f26367a29c7e725cdf2c8c7da67dfb969bc8208172a41"
           },
           "install": {
             "type": "portable",

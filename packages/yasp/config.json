@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.1.0"
+      "to": "0.1.1"
     },
-    "0.1.0": {
+    "0.1.1": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/dom1torii/yet-another-server-picker/releases/download/0.1.0/yet-another-server-picker_Windows_x86_64.zip",
-            "sha256": "4f3ef36c0508ab5e7a0701ac9bf57f06e63f89a8726937ef5d70a4dc80f59855"
+            "url": "https://github.com/dom1torii/yet-another-server-picker/releases/download/0.1.1/yet-another-server-picker_Windows_x86_64.zip",
+            "sha256": "7042136d8af1ee6faaac123839ab2ae6512e7de69d9bd0efd5c695a583264496"
           },
           "install": {
             "type": "portable",

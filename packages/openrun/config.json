@@ -4,23 +4,23 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.2612.40"
+      "to": "1.2612.70"
     },
-    "1.2612.40": {
+    "1.2612.70": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/openrundev/openrun/releases/download/v1.2612.40/openrun-v1.2612.40-windows-amd64.zip",
-            "sha256": "37f9d6a2cb907c71c526173fc087b564d19d27b0a74f1ab03f61c2fa97bece92"
+            "url": "https://github.com/openrundev/openrun/releases/download/v1.2612.70/openrun-v1.2612.70-windows-amd64.zip",
+            "sha256": "57ce133f429f555dca902125227a8895b0e9370469700aec63c7f7787e98335d"
           },
           "install": {
             "type": "portable",
             "archive": "zip"
           },
           "commands": {
-            "openrun": "openrun-v1.2612.40-windows-amd64/openrun.exe"
+            "openrun": "openrun-v1.2612.70-windows-amd64/openrun.exe"
           }
         }
       }

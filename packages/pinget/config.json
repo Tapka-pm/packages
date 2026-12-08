@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.15.0"
+      "to": "0.16.0"
     },
-    "0.15.0": {
+    "0.16.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/Devolutions/pinget/releases/download/v0.15.0/pinget-windows-x64.zip",
-            "sha256": "da186b642024a1213dd83fc749a90cb8f0e195919f728c919d28f99c1c1f278f"
+            "url": "https://github.com/Devolutions/pinget/releases/download/v0.16.0/pinget-windows-x64.zip",
+            "sha256": "619f8969d562498e01a6e9e82acc26805acbab322dcd5f2ec2c2a12634ec9603"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/Devolutions/pinget/releases/download/v0.15.0/pinget-windows-arm64.zip",
-            "sha256": "bfed7e104547b6c5909e6a07ee48b9afcd99c151e02fcb4b6d8d00f8812bfa68"
+            "url": "https://github.com/Devolutions/pinget/releases/download/v0.16.0/pinget-windows-arm64.zip",
+            "sha256": "6334358f84352cb975170a278a72c0673e7408ff90a2d880d78484827214e325"
           },
           "install": {
             "type": "portable",

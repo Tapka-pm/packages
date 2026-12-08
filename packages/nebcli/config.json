@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "6.66.0"
+      "to": "6.67.0"
     },
-    "6.66.0": {
+    "6.67.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/nebinfra/nebcli-dist/releases/download/v6.66.0/nebcli_6.66.0_windows_amd64.zip",
-            "sha256": "c25f8a03bb746b9de7929abdcdeae5678c973062c20b4dfef26aba939849a12d"
+            "url": "https://github.com/nebinfra/nebcli-dist/releases/download/v6.67.0/nebcli_6.67.0_windows_amd64.zip",
+            "sha256": "b04eef10c779a12af489e4a2f85659530fbf2431b08420fdda9ddd38cbcef7df"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/nebinfra/nebcli-dist/releases/download/v6.66.0/nebcli_6.66.0_windows_arm64.zip",
-            "sha256": "435f7875bc50a93709b723a5b5ab96c6d7436fd058180eb6b48100b6e054e23a"
+            "url": "https://github.com/nebinfra/nebcli-dist/releases/download/v6.67.0/nebcli_6.67.0_windows_arm64.zip",
+            "sha256": "77b678e8fde8d82c313acefd193ea45e8f665b50a14db3ee7a162d74862b64f7"
           },
           "install": {
             "type": "portable",

@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.39.52.38106"
+      "to": "1.39.53.45682"
     },
-    "1.39.52.38106": {
+    "1.39.53.45682": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/haga-rak/fluxzy.core/releases/download/v1.39.52.38106/fluxzy-cli-1.39.52.38106-win-x64.zip",
-            "sha256": "c0957fb3ebd0f7d1a79a47d669acb03e7b54a8afd128b23290449cdb77973ba6"
+            "url": "https://github.com/haga-rak/fluxzy.core/releases/download/v1.39.53.45682/fluxzy-cli-1.39.53.45682-win-x64.zip",
+            "sha256": "72c11b5786ebaa2fda56bdb5190497270cbfa5d41676d3e062b54b5bbcc95fb1"
           },
           "install": {
             "type": "portable",
@@ -26,8 +26,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/haga-rak/fluxzy.core/releases/download/v1.39.52.38106/fluxzy-cli-1.39.52.38106-win-arm64.zip",
-            "sha256": "9ab5fb1a175284f7afa6e5943da98ce64022183a4c0d62be0afb80a118c44992"
+            "url": "https://github.com/haga-rak/fluxzy.core/releases/download/v1.39.53.45682/fluxzy-cli-1.39.53.45682-win-arm64.zip",
+            "sha256": "c822d0da6c06e094c1256c0340429d4d8810725f9db83525c54ea680e97e2f83"
           },
           "install": {
             "type": "portable",

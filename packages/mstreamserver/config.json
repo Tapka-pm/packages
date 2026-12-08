@@ -4,23 +4,23 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "6.35.0"
+      "to": "6.35.1"
     },
-    "6.35.0": {
+    "6.35.1": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/IrosTheBeggar/mStream/releases/download/v6.35.0/mStream-6.35.0-win-x64.zip",
-            "sha256": "cb494000f286ce2fc29394ef83ba59412254345c301f259c96b61662d660e18d"
+            "url": "https://github.com/IrosTheBeggar/mStream/releases/download/v6.35.1/mStream-6.35.1-win-x64.zip",
+            "sha256": "f09872944879c06abe8252ca38915194eb3bfeff4e16cb8cc61f585a05ec97d6"
           },
           "install": {
             "type": "portable",
             "archive": "zip"
           },
           "commands": {
-            "mstream": "mStream-6.35.0-win-x64/mStream.exe"
+            "mstream": "mStream-6.35.1-win-x64/mStream.exe"
           }
         }
       }

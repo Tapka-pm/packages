@@ -4,23 +4,23 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.136.215"
+      "to": "1.137.5"
     },
-    "1.136.215": {
+    "1.137.5": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/laurentiu021/SystemManager/releases/download/v1.136.215/SysManager-v1.136.215.exe",
-            "sha256": "229ccf3af7fa72733f4435828fde069298dd861cdb27ff8fbb7827b362679e34"
+            "url": "https://github.com/laurentiu021/SystemManager/releases/download/v1.137.5/SysManager-v1.137.5.exe",
+            "sha256": "82cf0b9688ee182fb297440b48f88d9b6f653f5758c826655a9f3509802930d9"
           },
           "install": {
             "type": "portable",
             "script": "install.ps1"
           },
           "commands": {
-            "sysmanager": "SysManager-v1.136.215.exe"
+            "sysmanager": "SysManager-v1.137.5.exe"
           }
         }
       }

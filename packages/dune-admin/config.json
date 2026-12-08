@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.49.5"
+      "to": "0.50.0"
     },
-    "0.49.5": {
+    "0.50.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/Icehunter/dune-admin/releases/download/v0.49.5/dune-admin_windows_amd64.zip",
-            "sha256": "c9a4c2b2f10b454d21a1002a49a588395203e3f7a16bdc0ff5a0a463666c17c0"
+            "url": "https://github.com/Icehunter/dune-admin/releases/download/v0.50.0/dune-admin_windows_amd64.zip",
+            "sha256": "a373a04f8ff6e181e86a1f6b00f0409d62c9d41bb4dd3e492e547691280858b8"
           },
           "install": {
             "type": "portable",

@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "3.2.84"
+      "to": "3.2.87"
     },
-    "3.2.84": {
+    "3.2.87": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/open-cli-collective/slack-chat-api/releases/download/v3.2.84/slck_v3.2.84_windows_amd64.zip",
-            "sha256": "ea2dde3a6acb21d941b2bd9f9bf7b7befb0267ebb85afcf9ab4d1842524d3eff"
+            "url": "https://github.com/open-cli-collective/slack-chat-api/releases/download/v3.2.87/slck_v3.2.87_windows_amd64.zip",
+            "sha256": "75c7b9f11801d94af2cd53b9d6f1f28493cfa92d9776c820db2391d14c4916f4"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/open-cli-collective/slack-chat-api/releases/download/v3.2.84/slck_v3.2.84_windows_arm64.zip",
-            "sha256": "114071731d00cd155fac250d883de0a9609002852fcd7872702fda89ff13cce7"
+            "url": "https://github.com/open-cli-collective/slack-chat-api/releases/download/v3.2.87/slck_v3.2.87_windows_arm64.zip",
+            "sha256": "b4fc7ac39dc71fc4be6f9fc1e38d7a65b5884b08e1f329990a3e7e7028497dca"
           },
           "install": {
             "type": "portable",

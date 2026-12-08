@@ -4,9 +4,9 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.17.5"
+      "to": "1.17.6"
     },
-    "1.17.5": {
+    "1.17.6": {
       "type": "package",
       "dependencies": [
         "gopass"
@@ -14,8 +14,8 @@
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/gopasspw/gopass-jsonapi/releases/download/v1.17.5/gopass-jsonapi-1.17.5-windows-amd64.zip",
-            "sha256": "9b7ec57bcbf4fcf4ffcc5029f45937f42d87ebe402cb42f56926af23cdf036ff"
+            "url": "https://github.com/gopasspw/gopass-jsonapi/releases/download/v1.17.6/gopass-jsonapi-1.17.6-windows-amd64.zip",
+            "sha256": "ed24f4d8de8c805133679337a134d74295a5ec9514126ac097aa182ef319a516"
           },
           "install": {
             "type": "portable",
@@ -27,8 +27,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/gopasspw/gopass-jsonapi/releases/download/v1.17.5/gopass-jsonapi-1.17.5-windows-arm64.zip",
-            "sha256": "f75cc577f973bf7dce87c945cb99e10994bf103bac0a0e142b54d771190a783d"
+            "url": "https://github.com/gopasspw/gopass-jsonapi/releases/download/v1.17.6/gopass-jsonapi-1.17.6-windows-arm64.zip",
+            "sha256": "673f7949b5ceaca1cbe349d3a14496d5ca31704aef0a29006d3c36962c4fb75d"
           },
           "install": {
             "type": "portable",

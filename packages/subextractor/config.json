@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "2.0.1"
+      "to": "2.0.2"
     },
-    "2.0.1": {
+    "2.0.2": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/daisy-the-rabbit/SubExtractor/releases/download/v2.0.1/SubExtractor-v2.0.1.zip",
-            "sha256": "4326e53cf237e717d4c29da7d4fa81e267487411de1228ef32d935e5e7ecb493"
+            "url": "https://github.com/daisy-the-rabbit/SubExtractor/releases/download/v2.0.2/SubExtractor-v2.0.2.zip",
+            "sha256": "c777736a56979eb2db765ccbd62fa265819165a347b0a24583bf999672a4fc4f"
           },
           "install": {
             "type": "portable",

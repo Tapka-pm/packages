@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.3.11"
+      "to": "0.4.0"
     },
-    "0.3.11": {
+    "0.4.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/rvben/rumdl/releases/download/v0.3.11/rumdl-v0.3.11-x86_64-pc-windows-msvc.zip",
-            "sha256": "a25fe364ad7745f230b9146301a8d92f2e6934f3e890744f83918175e748525c"
+            "url": "https://github.com/rvben/rumdl/releases/download/v0.4.0/rumdl-v0.4.0-x86_64-pc-windows-msvc.zip",
+            "sha256": "7c913510431be257b948f8138e5a568ab7ba813ed80d446432096a633adb8f7a"
           },
           "install": {
             "type": "portable",

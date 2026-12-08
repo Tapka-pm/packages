@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.80.0"
+      "to": "0.82.0"
     },
-    "0.80.0": {
+    "0.82.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/oxc-project/oxc/releases/download/oxfmt_v0.80.0/oxfmt-x86_64-pc-windows-msvc.zip",
-            "sha256": "47c7e231c91239eaebd73a58ce9a916a61a9356b51791d7d2022169b1f90650f"
+            "url": "https://github.com/oxc-project/oxc/releases/download/oxfmt_v0.82.0/oxfmt-x86_64-pc-windows-msvc.zip",
+            "sha256": "526ed71867d29e5cc6548872a19576fa7d37b65e2c181628a923ad36d75a4b62"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/oxc-project/oxc/releases/download/oxfmt_v0.80.0/oxfmt-aarch64-pc-windows-msvc.zip",
-            "sha256": "fcc34c057f8ee91b61943599cbdc809ed3cc4c3c622931a92bd366654a60c700"
+            "url": "https://github.com/oxc-project/oxc/releases/download/oxfmt_v0.82.0/oxfmt-aarch64-pc-windows-msvc.zip",
+            "sha256": "42ab816284cd3a748c96eb11d2d786f64dd6ee2ebcf4a598e165a84d78f50870"
           },
           "install": {
             "type": "portable",

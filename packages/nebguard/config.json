@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "5.54.1"
+      "to": "5.57.0"
     },
-    "5.54.1": {
+    "5.57.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/nebinfra/nebguard-dist/releases/download/v5.54.1/nebguard_5.54.1_windows_amd64.zip",
-            "sha256": "57dced58803806c8ec7b637fd64d0cb885f53384d8e147cb10ba2f408c9e2442"
+            "url": "https://github.com/nebinfra/nebguard-dist/releases/download/v5.57.0/nebguard_5.57.0_windows_amd64.zip",
+            "sha256": "eff077bf78055a62ae2d731779595a15227f6c72099d2e18a24c22c087112b3e"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/nebinfra/nebguard-dist/releases/download/v5.54.1/nebguard_5.54.1_windows_arm64.zip",
-            "sha256": "2283e1d13cd5d897936357a6126784b140bee424bc353946979c43724b968878"
+            "url": "https://github.com/nebinfra/nebguard-dist/releases/download/v5.57.0/nebguard_5.57.0_windows_arm64.zip",
+            "sha256": "b5886984e7a456ae7c1c15be0e9e748f4ed5c7067570b37ac338959522820dd8"
           },
           "install": {
             "type": "portable",

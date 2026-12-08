@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.7.1"
+      "to": "1.7.2"
     },
-    "1.7.1": {
+    "1.7.2": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/MetanoicArmor/I2PChat-ng/releases/download/v1.7.1/I2PChat-windows-tui-x64-winget-v1.7.1.zip",
-            "sha256": "7661f176fd20489d33c222a445da826faee824fdb9bdb21506a0b0e9cf3ed0e0"
+            "url": "https://github.com/MetanoicArmor/I2PChat-ng/releases/download/v1.7.2/I2PChat-windows-tui-x64-winget-v1.7.2.zip",
+            "sha256": "f4ecc88fadb7fe086ca54c358c71b18ec9240d5428b6ee7ed19706c534f3ff39"
           },
           "install": {
             "type": "portable",
