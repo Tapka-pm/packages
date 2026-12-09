@@ -4,23 +4,23 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.2.104"
+      "to": "0.2.107"
     },
-    "0.2.104": {
+    "0.2.107": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/snapetech-org/slskr/releases/download/v0.2.104/slskr-v0.2.104-x86_64-pc-windows-msvc.zip",
-            "sha256": "c02661bd41d67ade2f5e3ada0f2dddf9d11c01868e2d8d368d49fe23c2446bed"
+            "url": "https://github.com/snapetech-org/slskr/releases/download/v0.2.107/slskr-v0.2.107-x86_64-pc-windows-msvc.zip",
+            "sha256": "6154f5c2783eda2a5e65aedc10db51d7b99d63df13bfeb06941241a6a7d38a8f"
           },
           "install": {
             "type": "portable",
             "archive": "zip"
           },
           "commands": {
-            "slskr": "slskr-v0.2.104-x86_64-pc-windows-msvc/slskr.exe"
+            "slskr": "slskr-v0.2.107-x86_64-pc-windows-msvc/slskr.exe"
           }
         }
       }

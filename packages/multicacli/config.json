@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.14.1"
+      "to": "0.14.2"
     },
-    "0.14.1": {
+    "0.14.2": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/multica-ai/multica/releases/download/v0.14.1/multica-cli-0.14.1-windows-amd64.zip",
-            "sha256": "3980ca2acd37cf446b02231854eed3db2f9bf3310c3f5b91a6f9634f6e369763"
+            "url": "https://github.com/multica-ai/multica/releases/download/v0.14.2/multica-cli-0.14.2-windows-amd64.zip",
+            "sha256": "e141e46db91f897e8c85b8b5ef1750759a4bfbef9de1fd7f969f4e341d790298"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/multica-ai/multica/releases/download/v0.14.1/multica-cli-0.14.1-windows-arm64.zip",
-            "sha256": "ef0078d4caee31f7375fcb462134c7d25fc6800832b187d875e4869a39e6006b"
+            "url": "https://github.com/multica-ai/multica/releases/download/v0.14.2/multica-cli-0.14.2-windows-arm64.zip",
+            "sha256": "037496f9efdff9e413a5c3023f5823a3972c5f600583eb8e4845495527f6a735"
           },
           "install": {
             "type": "portable",

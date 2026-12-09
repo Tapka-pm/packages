@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.38.0"
+      "to": "0.39.0"
     },
-    "0.38.0": {
+    "0.39.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/harumiWeb/xlflow/releases/download/v0.38.0/xlflow_windows_x86_64.zip",
-            "sha256": "7b1c2c8f600dcaaed44a5aee20efec3a11250eebf54a184ec40a4fa06debdfaa"
+            "url": "https://github.com/harumiWeb/xlflow/releases/download/v0.39.0/xlflow_windows_x86_64.zip",
+            "sha256": "448053c2c45f42af83f2bafde2d64796f250ec4c601e9e612557c5fabefbcd7b"
           },
           "install": {
             "type": "portable",

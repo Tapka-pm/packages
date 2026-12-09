@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "2.7.6"
+      "to": "2.8.0"
     },
-    "2.7.6": {
+    "2.8.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/drakkan/sftpgo/releases/download/v2.7.6/sftpgo_v2.7.6_windows_portable.zip",
-            "sha256": "af3994bb690962c7575858aee368a4c1d6fd4748b35770bb0773eb06408d504d"
+            "url": "https://github.com/drakkan/sftpgo/releases/download/v2.8.0/sftpgo_v2.8.0_windows_portable.zip",
+            "sha256": "d093d592827998e4a09a5f4040d267839c3d9433e5a2586e485e288862388adc"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/drakkan/sftpgo/releases/download/v2.7.6/sftpgo_v2.7.6_windows_portable.zip",
-            "sha256": "af3994bb690962c7575858aee368a4c1d6fd4748b35770bb0773eb06408d504d"
+            "url": "https://github.com/drakkan/sftpgo/releases/download/v2.8.0/sftpgo_v2.8.0_windows_portable.zip",
+            "sha256": "d093d592827998e4a09a5f4040d267839c3d9433e5a2586e485e288862388adc"
           },
           "install": {
             "type": "portable",

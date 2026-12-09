@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "2.1.9"
+      "to": "2.1.10"
     },
-    "2.1.9": {
+    "2.1.10": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/Martchus/syncthingtray/releases/download/v2.1.9/syncthingctl-2.1.9-x86_64-w64-mingw32.exe.zip",
-            "sha256": "c5bdd7e284d91642d61e0b4b3022759dfc63e33f5737eb7cbddcc40e334aa201"
+            "url": "https://github.com/Martchus/syncthingtray/releases/download/v2.1.10/syncthingctl-2.1.10-x86_64-w64-mingw32.exe.zip",
+            "sha256": "0f6cc669ee3836179454a9231a3e05b7872c77171cc55b79add5b672f16bd629"
           },
           "install": {
             "type": "portable",

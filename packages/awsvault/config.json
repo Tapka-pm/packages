@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "7.19.3"
+      "to": "7.19.4"
     },
-    "7.19.3": {
+    "7.19.4": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/ByteNess/aws-vault/releases/download/v7.19.3/aws-vault-windows-amd64.exe",
-            "sha256": "8113dd0c6e48ce28f468cbc50023489f6e988748d1783b797a206a03b6c654ec"
+            "url": "https://github.com/ByteNess/aws-vault/releases/download/v7.19.4/aws-vault-windows-amd64.exe",
+            "sha256": "ad67a9bd859b53b7527b427ba92436baee36ec67748ed6331b9963e063b11534"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/ByteNess/aws-vault/releases/download/v7.19.3/aws-vault-windows-arm64.exe",
-            "sha256": "5250486875e5380b17dce39d76e58edaafad7e0aefbfaae158db37b0a897818d"
+            "url": "https://github.com/ByteNess/aws-vault/releases/download/v7.19.4/aws-vault-windows-arm64.exe",
+            "sha256": "2a9c730709a3526d0cb743a473e189b5b7cfacac57c36d4dd2e79917f491d101"
           },
           "install": {
             "type": "portable",

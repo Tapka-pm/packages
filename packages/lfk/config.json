@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.19.23"
+      "to": "0.19.24"
     },
-    "0.19.23": {
+    "0.19.24": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/janosmiko/lfk/releases/download/v0.19.23/lfk_0.19.23_windows_amd64.zip",
-            "sha256": "be9342f292e315cccade53a539a1e24f09755e4d9b8a919e358cebd5bb0b9d48"
+            "url": "https://github.com/janosmiko/lfk/releases/download/v0.19.24/lfk_0.19.24_windows_amd64.zip",
+            "sha256": "5b318aa6c82e2a2e2de73dd78a36df6e4b1e5fc1ac9bca3a2bdd9ff93b66b206"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/janosmiko/lfk/releases/download/v0.19.23/lfk_0.19.23_windows_arm64.zip",
-            "sha256": "ac55b6abd229031cfb81363caab443a627d3b14f4ca92acb404f15017f0f7339"
+            "url": "https://github.com/janosmiko/lfk/releases/download/v0.19.24/lfk_0.19.24_windows_arm64.zip",
+            "sha256": "c0eaf91ac433d3638fa43481dda31d4caeb8aa0586bd27df50e809c525e5d760"
           },
           "install": {
             "type": "portable",

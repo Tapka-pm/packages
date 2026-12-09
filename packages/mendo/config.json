@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.5.2.0"
+      "to": "1.0.0.0"
     },
-    "0.5.2.0": {
+    "1.0.0.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/tanaton/mendo/releases/download/v0.5.2.0/mendo.zip",
-            "sha256": "8778ad7f148856439780b8ba09566221e467d632ac17f5d43a1580a819871300"
+            "url": "https://github.com/tanaton/mendo/releases/download/v1.0.0.0/mendo.zip",
+            "sha256": "b4ed2e4446aac3a18d4c5f017a39efade699ca00aa36f1c9cc5d4907c7b008d9"
           },
           "install": {
             "type": "portable",

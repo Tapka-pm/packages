@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.5.1"
+      "to": "0.5.2"
     },
-    "0.5.1": {
+    "0.5.2": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/ngris-edge/ngris/releases/download/v0.5.1/ngris_windows_amd64.zip",
-            "sha256": "85a063d1b4d52523300b02fae40465f4ed9d8181c5cef129e97896d75492d74c"
+            "url": "https://github.com/ngris-edge/ngris/releases/download/v0.5.2/ngris_windows_amd64.zip",
+            "sha256": "30da5dbb7c72ea438b518910df1f8b38ba57df66e2fd41446cf21e3dc04d3b6d"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/ngris-edge/ngris/releases/download/v0.5.1/ngris_windows_arm64.zip",
-            "sha256": "0aa2a1916225f8e5ed97e77f803427b3b89ad74e7e7e4b9b41f12e4d911ff782"
+            "url": "https://github.com/ngris-edge/ngris/releases/download/v0.5.2/ngris_windows_arm64.zip",
+            "sha256": "139aa86beb1813d167ac62af3630b33ee9f8ce2f938817013fe301d06c0b7aa6"
           },
           "install": {
             "type": "portable",

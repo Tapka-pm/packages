@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "3.0.9"
+      "to": "3.1.0"
     },
-    "3.0.9": {
+    "3.1.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/0xJacky/nginx-ui/releases/download/v3.0.9/nginx-ui-windows-64.zip",
-            "sha256": "0b419d8688fb1c4f7c93888f54da466ba0fef3842d0c5261c057f76db1b8e125"
+            "url": "https://github.com/0xJacky/nginx-ui/releases/download/v3.1.0/nginx-ui-windows-64.zip",
+            "sha256": "7c6e28e279ed52e5fec9d9eeb73ce8d7c4d9fef3eb6cfecce51298435225c277"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/0xJacky/nginx-ui/releases/download/v3.0.9/nginx-ui-windows-arm64-v8a.zip",
-            "sha256": "9ca2955feb2fe9eee1a876afb72cda1b6a0db3ce429382f3f7ae9d3a109bf4fe"
+            "url": "https://github.com/0xJacky/nginx-ui/releases/download/v3.1.0/nginx-ui-windows-arm64-v8a.zip",
+            "sha256": "fdd654e09a629803cbbde5035da61cce6e40cebb2a91371ef8781c2ff6320453"
           },
           "install": {
             "type": "portable",

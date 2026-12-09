@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "2.1.9"
+      "to": "2.1.10"
     },
-    "2.1.9": {
+    "2.1.10": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/Martchus/syncthingtray/releases/download/v2.1.9/syncthingtray-2.1.9-x86_64-w64-mingw32.exe.zip",
-            "sha256": "c20d74998cb84980b07cb00eca4c38d26643eaa69b8bef94f6841ded6c752cc5"
+            "url": "https://github.com/Martchus/syncthingtray/releases/download/v2.1.10/syncthingtray-2.1.10-x86_64-w64-mingw32.exe.zip",
+            "sha256": "65b6474b321cd438cbd226abb2700d3b764017cfdae77d9dcec1afb66f898305"
           },
           "install": {
             "type": "portable",
@@ -26,8 +26,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/Martchus/syncthingtray/releases/download/v2.1.9/syncthingtray-2.1.9-aarch64-w64-mingw32.exe.zip",
-            "sha256": "dbe3fd7b90e9bee17ddd2f39d3cdcdfc3821519d88f29a45385f7b5094adffb4"
+            "url": "https://github.com/Martchus/syncthingtray/releases/download/v2.1.10/syncthingtray-2.1.10-aarch64-w64-mingw32.exe.zip",
+            "sha256": "95e347fb14e4fa8e55e78e86793521cf0ad4be5c7e0f6f0c2ff4813976403305"
           },
           "install": {
             "type": "portable",

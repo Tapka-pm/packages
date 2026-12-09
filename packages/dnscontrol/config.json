@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "5.11.0"
+      "to": "5.12.0"
     },
-    "5.11.0": {
+    "5.12.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/DNSControl/dnscontrol/releases/download/v5.11.0/dnscontrol_5.11.0_windows_amd64.zip",
-            "sha256": "0aa2657e11dec753a34f794cb559f7d2f6ba7c9cb10617e7abfef5f4b19b5362"
+            "url": "https://github.com/DNSControl/dnscontrol/releases/download/v5.12.0/dnscontrol_5.12.0_windows_amd64.zip",
+            "sha256": "769c01236c1689b3670d11843eb28124dec918ea31a8cd91c6979423be9efe50"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/DNSControl/dnscontrol/releases/download/v5.11.0/dnscontrol_5.11.0_windows_arm64.zip",
-            "sha256": "7a4e9d54de1364572822464e8f8fd7808dccee2399bfd10da6ab11556c20ea7a"
+            "url": "https://github.com/DNSControl/dnscontrol/releases/download/v5.12.0/dnscontrol_5.12.0_windows_arm64.zip",
+            "sha256": "c582dd0d84c8bd3a28484f3626595ee55a9fe2551a39167d8ffc873580dc50c0"
           },
           "install": {
             "type": "portable",

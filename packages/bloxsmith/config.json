@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "3.212.0"
+      "to": "3.216.0"
     },
-    "3.212.0": {
+    "3.216.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/holland-built/bloxsmith/releases/download/v3.212.0/bloxsmith_3.212.0_windows_amd64.zip",
-            "sha256": "eec5ed6c7efe13a033bd7fdaff5812931af783ed9c0414536b37e257fda33ed7"
+            "url": "https://github.com/holland-built/bloxsmith/releases/download/v3.216.0/bloxsmith_3.216.0_windows_amd64.zip",
+            "sha256": "0a74dce5ac2288108481654ccbd55e37e6687fcec6bbc0bc4f6056d07fdca6ac"
           },
           "install": {
             "type": "portable",

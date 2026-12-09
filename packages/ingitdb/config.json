@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.71.1"
+      "to": "0.71.2"
     },
-    "0.71.1": {
+    "0.71.2": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/ingitdb/ingitdb-cli/releases/download/v0.71.1/ingitdb_0.71.1_windows_amd64.zip",
-            "sha256": "002dec12b7f39663bd35721ac496b9fcb7ac8d3d0c052e480eb4c2d5bf5c4173"
+            "url": "https://github.com/ingitdb/ingitdb-cli/releases/download/v0.71.2/ingitdb_0.71.2_windows_amd64.zip",
+            "sha256": "dd1d6b02df153f3210469f599a0489d0179543f827b69c717b37dd0ab45dfcb9"
           },
           "install": {
             "type": "portable",

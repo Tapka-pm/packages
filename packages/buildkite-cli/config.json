@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "3.71.0"
+      "to": "3.72.0"
     },
-    "3.71.0": {
+    "3.72.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/buildkite/cli/releases/download/v3.71.0/bk_3.71.0_windows_amd64.zip",
-            "sha256": "5bc0324539ad05cddf6f653f86a85882838dc06ee04867c60ad777c6b3901612"
+            "url": "https://github.com/buildkite/cli/releases/download/v3.72.0/bk_3.72.0_windows_amd64.zip",
+            "sha256": "7f7a8407a2516bd3cae100046e198e2f0e6db299fc54058b349dc054cf3a95bc"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/buildkite/cli/releases/download/v3.71.0/bk_3.71.0_windows_arm64.zip",
-            "sha256": "af5591c6cbfce3be08efa90aa6048aa76ce386363b8d84d79e8cd3dfa40b8f5b"
+            "url": "https://github.com/buildkite/cli/releases/download/v3.72.0/bk_3.72.0_windows_arm64.zip",
+            "sha256": "3ea38ea90add5a26958a042d031fb25268212c77295423258091f1a01ae84094"
           },
           "install": {
             "type": "portable",

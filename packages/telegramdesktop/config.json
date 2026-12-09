@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "7.5.1"
+      "to": "7.5.2"
     },
-    "7.5.1": {
+    "7.5.2": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/telegramdesktop/tdesktop/releases/download/v7.5.1/td-portable-win-x64-7.5.1.zip",
-            "sha256": "2d8ff4aa4f798beec6999daf41e1220b4fee3e824ac18b767dc5401cdb5d820e"
+            "url": "https://github.com/telegramdesktop/tdesktop/releases/download/v7.5.2/td-portable-win-x64-7.5.2.zip",
+            "sha256": "12d30e921985fe59bf07d261bba0f50d26cf42b2512880290e58518349e453ef"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/telegramdesktop/tdesktop/releases/download/v7.5.1/td-portable-win-arm-7.5.1.zip",
-            "sha256": "652683785ccb8ede1618b1376c35aa8f2c78e97fc64ebceb17926f97f179a09b"
+            "url": "https://github.com/telegramdesktop/tdesktop/releases/download/v7.5.2/td-portable-win-arm-7.5.2.zip",
+            "sha256": "38a5e245b99b286548b696aa9d7d1ca0f6f03bdb0795f696c6394d82784eccc7"
           },
           "install": {
             "type": "portable",

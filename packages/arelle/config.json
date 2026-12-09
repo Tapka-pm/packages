@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "2.48.0"
+      "to": "2.48.1"
     },
-    "2.48.0": {
+    "2.48.1": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/Arelle/Arelle/releases/download/2.48.0/arelle-win-2.48.0.zip",
-            "sha256": "188a2fd37c83ff98c6b8d1f4645485da9cea16f0bbd68e06739d4f3cca7b924a"
+            "url": "https://github.com/Arelle/Arelle/releases/download/2.48.1/arelle-win-2.48.1.zip",
+            "sha256": "374c94f50d06e79f25c3f1a8eafa2c3756defaf9fcfeca1ae22d565d40177e1c"
           },
           "install": {
             "type": "portable",

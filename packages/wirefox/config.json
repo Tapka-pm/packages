@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.0.10"
+      "to": "1.1.0"
     },
-    "1.0.10": {
+    "1.1.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/TalviFox/WireFox/releases/download/v1.0.10/WireFox.exe",
-            "sha256": "6465e4041befcf4eb44621566fb9601debde3cbd3977d297f7cf8bd990eb0830"
+            "url": "https://github.com/TalviFox/WireFox/releases/download/v1.1.0/WireFox.exe",
+            "sha256": "d1071958e2538d6e2604a907b2bfb641c6804cc861ba1a415c4b5599780c128d"
           },
           "install": {
             "type": "portable",

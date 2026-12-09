@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "3.0.12"
+      "to": "3.0.14"
     },
-    "3.0.12": {
+    "3.0.14": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/recastsystems/arwen/releases/download/v3.0.12/gpuwm-bridges-v3.0.12-win-x86_64.zip",
-            "sha256": "3b8c2f1f768620f84d0651c10180be55cd54c29bdb54c7f3846d055f898f68bc"
+            "url": "https://github.com/recastsystems/arwen/releases/download/v3.0.14/gpuwm-bridges-v3.0.14-win-x86_64.zip",
+            "sha256": "5b491ce1fd92d0c1bfa16a090e832907e527469be70154bf4fbf123c25a23d3b"
           },
           "install": {
             "type": "portable",

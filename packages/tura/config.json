@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.1.34"
+      "to": "0.1.37"
     },
-    "0.1.34": {
+    "0.1.37": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/Tura-AI/tura/releases/download/v0.1.34/tura-v0.1.34-windows-x64.zip",
-            "sha256": "e40b4e9ef5f0eb63326d6da5f8478b0d85e127cbe4516f612f6008270a934c94"
+            "url": "https://github.com/Tura-AI/tura/releases/download/v0.1.37/tura-v0.1.37-windows-x64.zip",
+            "sha256": "64852dab231abd9a659fb614967d651b947d696761837d0fb73acd5d8704325d"
           },
           "install": {
             "type": "portable",

@@ -4,36 +4,36 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.2.5"
+      "to": "1.2.6"
     },
-    "1.2.5": {
+    "1.2.6": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/unixwin/WinuxCmd/releases/download/v1.2.5/WinuxCmd-1.2.5-win-x64.zip",
-            "sha256": "71dd9e3d579a3046f4fe7059fe3a6f7d1a33b8af6376524aedc411bf35343b46"
+            "url": "https://github.com/unixwin/WinuxCmd/releases/download/v1.2.6/WinuxCmd-1.2.6-win-x64.zip",
+            "sha256": "4769df3ea9158d2d0ff7cb6bc4d300bc348ba9426afc844f2d8d9807520f67e3"
           },
           "install": {
             "type": "portable",
             "archive": "zip"
           },
           "commands": {
-            "winuxcmd": "WinuxCmd-1.2.5-win-x64/usr/bin/winuxcmd.exe"
+            "winuxcmd": "WinuxCmd-1.2.6-win-x64/usr/bin/winuxcmd.exe"
           }
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/unixwin/WinuxCmd/releases/download/v1.2.5/WinuxCmd-1.2.5-win-arm64.zip",
-            "sha256": "7844e4daa8db49591b28f45847c31d66f2fea9f00cf64b16010698795e8eaa29"
+            "url": "https://github.com/unixwin/WinuxCmd/releases/download/v1.2.6/WinuxCmd-1.2.6-win-arm64.zip",
+            "sha256": "530ab90a0099e5ad26e408e5ab11526f56bf46e89a13b7f7e3edfcd71b038c55"
           },
           "install": {
             "type": "portable",
             "archive": "zip"
           },
           "commands": {
-            "winuxcmd": "WinuxCmd-1.2.5-win-arm64/usr/bin/winuxcmd.exe"
+            "winuxcmd": "WinuxCmd-1.2.6-win-arm64/usr/bin/winuxcmd.exe"
           }
         }
       }

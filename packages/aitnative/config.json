@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.2.0"
+      "to": "1.2.2"
     },
-    "1.2.0": {
+    "1.2.2": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/weita2026/ait-native/releases/download/v1.2.0/ait-native-1.2.0-x86_64-pc-windows-msvc.zip",
-            "sha256": "09619799561c5f3f722de79bf1d1d28d415b0dc087c7d34263a1f0f96d1b9f04"
+            "url": "https://github.com/weita2026/ait-native/releases/download/v1.2.2/ait-native-1.2.2-x86_64-pc-windows-msvc.zip",
+            "sha256": "80335022001f6cd413edb1fe310ad3820374c6b8d594820461703b2a3797865d"
           },
           "install": {
             "type": "portable",
@@ -27,8 +27,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/weita2026/ait-native/releases/download/v1.2.0/ait-native-1.2.0-aarch64-pc-windows-msvc.zip",
-            "sha256": "f14905a5a80ba5ce4784e646e27c48078978df0eac59375a91cec86bcb09c996"
+            "url": "https://github.com/weita2026/ait-native/releases/download/v1.2.2/ait-native-1.2.2-aarch64-pc-windows-msvc.zip",
+            "sha256": "715b08ea427e6e1fc3762580952d37cb17c9fb0b81f45edfe2b4005a90f2a1ce"
           },
           "install": {
             "type": "portable",

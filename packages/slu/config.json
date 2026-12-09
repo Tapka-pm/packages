@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.105.0"
+      "to": "0.106.0"
     },
-    "0.105.0": {
+    "0.106.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/sikalabs/slu/releases/download/v0.105.0/slu.exe",
-            "sha256": "3911582c6726960a4d63464340b24c60896dcb78f56eaafa5a801739564e76b0"
+            "url": "https://github.com/sikalabs/slu/releases/download/v0.106.0/slu.exe",
+            "sha256": "16e5cd89fbc7ee25bae48f62178ed7a044f9c39e711fd32197135739a6e1c660"
           },
           "install": {
             "type": "portable",

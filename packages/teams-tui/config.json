@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.1.7"
+      "to": "0.1.8"
     },
-    "0.1.7": {
+    "0.1.8": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/craetive-australia/teams-tui/releases/download/v0.1.7/teams-tui-windows-amd64.exe.zip",
-            "sha256": "da2584624b5c6ef65f38d918e336b95e08cb1666c0d45f9a4fe69f94a041fd79"
+            "url": "https://github.com/craetive-australia/teams-tui/releases/download/v0.1.8/teams-tui-windows-amd64.exe.zip",
+            "sha256": "a4cfdeaf5f3601b926f902665de9a3749822eea9ade7edc878da9769e0789c99"
           },
           "install": {
             "type": "portable",

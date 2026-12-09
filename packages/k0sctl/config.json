@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.34.0"
+      "to": "0.35.0"
     },
-    "0.34.0": {
+    "0.35.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/k0sproject/k0sctl/releases/download/v0.34.0/k0sctl-win-amd64.exe",
-            "sha256": "ad381839a21a2018cae7f2cddfdc40a06cff4e82028ddbc878e0769ddc9fee63"
+            "url": "https://github.com/k0sproject/k0sctl/releases/download/v0.35.0/k0sctl-win-amd64.exe",
+            "sha256": "6ae26bef11edc61932bfd350d8452f8575917a811546ba7983639f77234abc05"
           },
           "install": {
             "type": "portable",

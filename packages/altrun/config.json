@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "2026.12.02"
+      "to": "2026.12.09"
     },
-    "2026.12.02": {
+    "2026.12.09": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/zhugecaomao/ALTRun/releases/download/2026.12.02/ALTRun_v2026.12.02.zip",
-            "sha256": "bc15a5aa1553748ff7452e463e13458cd01da38ba6a38273ded2811707c31bcc"
+            "url": "https://github.com/zhugecaomao/ALTRun/releases/download/2026.12.09/ALTRun_v2026.12.09.zip",
+            "sha256": "6c19f19b4453ed6c0108851308f53c4c33b00727a9b11d89f202219c30bb1cca"
           },
           "install": {
             "type": "portable",
