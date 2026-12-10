@@ -4,23 +4,23 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.0.8"
+      "to": "0.0.11"
     },
-    "0.0.8": {
+    "0.0.11": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/HenryXiaoYang/realtime-tex/releases/download/v0.0.8/rtex-x86_64-pc-windows-msvc.zip",
-            "sha256": "b36a2e5abc6216301d180d7b800b1dbbb34672b04946d0b25d227ce6f9590e54"
+            "url": "https://github.com/HenryXiaoYang/realtime-tex/releases/download/v0.0.11/rtex-x86_64-pc-windows-msvc.zip",
+            "sha256": "fa6ec4ed3b97ae0dc912f7dc9d6e5cc25471b2231098a3480cf726a877444431"
           },
           "install": {
             "type": "portable",
             "archive": "zip"
           },
           "commands": {
-            "rtex": "rtex-0.0.8-x86_64-pc-windows-msvc/bin/rtex.exe"
+            "rtex": "rtex-0.0.11-x86_64-pc-windows-msvc/bin/rtex.exe"
           }
         }
       }

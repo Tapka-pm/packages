@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "2.42.0"
+      "to": "2.43.0"
     },
-    "2.42.0": {
+    "2.43.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/render-oss/cli/releases/download/v2.42.0/cli_2.42.0_windows_amd64.zip",
-            "sha256": "c5de94158b97185357765d296dff517254e7175207cc52b50c41e06838227758"
+            "url": "https://github.com/render-oss/cli/releases/download/v2.43.0/cli_2.43.0_windows_amd64.zip",
+            "sha256": "796dd1a51a08d43e84ece037ed706f487825fd5b9805f2da78d388089bb349c7"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/render-oss/cli/releases/download/v2.42.0/cli_2.42.0_windows_arm64.zip",
-            "sha256": "8588a34f261486d20cd91bf320cabf85d17ce528a616eebcc0715c1462b08cb1"
+            "url": "https://github.com/render-oss/cli/releases/download/v2.43.0/cli_2.43.0_windows_arm64.zip",
+            "sha256": "25d59e22c9cfd184b91ccae581b9f12fc3c0ad47549bff84bf06862c570b027a"
           },
           "install": {
             "type": "portable",

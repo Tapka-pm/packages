@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.1.3"
+      "to": "1.2.0"
     },
-    "1.1.3": {
+    "1.2.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/nihitdev/yo-cli/releases/download/v1.1.3/yoo-windows-x86_64.exe",
-            "sha256": "e89134e98390b4c8652eb2679cb60495c2171e6e3e7940301c5fe5669e53293a"
+            "url": "https://github.com/nihitdev/yo-cli/releases/download/v1.2.0/yoo-windows-x86_64.exe",
+            "sha256": "050734848f2d5e3152fb9e250ab1d6d1dae0cecce0c36285e29526a657195e4c"
           },
           "install": {
             "type": "portable",

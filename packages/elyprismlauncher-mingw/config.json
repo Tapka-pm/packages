@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "11.0.2"
+      "to": "11.1.2"
     },
-    "11.0.2": {
+    "11.1.2": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "arm64": {
           "download": {
-            "url": "https://github.com/ElyPrismLauncher/Launcher/releases/download/11.0.2/PineconeMC-Windows-MinGW-arm64-Portable-11.0.2.zip",
-            "sha256": "deb33a0706f22146166ef3a1b793478402404aa625a6fcabc958e88b38fdacee"
+            "url": "https://github.com/ElyPrismLauncher/Launcher/releases/download/11.1.2/PineconeMC-Windows-MinGW-arm64-Portable-11.1.2.zip",
+            "sha256": "5f50a6a35c7700c97362c5e3ea0340bbf35d8cc2eae76fa8fd41bf2293e193c7"
           },
           "install": {
             "type": "portable",

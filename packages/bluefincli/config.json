@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.15.11"
+      "to": "0.15.12"
     },
-    "0.15.11": {
+    "0.15.12": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/tuna-os/bluefin-cli/releases/download/v0.15.11/bluefin-cli_0.15.11_windows_amd64.zip",
-            "sha256": "9325ffd4eb444077e00c2dbcdd4c665d1212e8da15c00361b3c9b59acd17024c"
+            "url": "https://github.com/tuna-os/bluefin-cli/releases/download/v0.15.12/bluefin-cli_0.15.12_windows_amd64.zip",
+            "sha256": "4b0198677a045323fdb81cf5c6512c31c56e5e0583b8b3b45ad221947b20554f"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/tuna-os/bluefin-cli/releases/download/v0.15.11/bluefin-cli_0.15.11_windows_arm64.zip",
-            "sha256": "e1af93424e9159a4b963cab764b2941843b4194d0f55ba43ac0ee5dc36f7e86c"
+            "url": "https://github.com/tuna-os/bluefin-cli/releases/download/v0.15.12/bluefin-cli_0.15.12_windows_arm64.zip",
+            "sha256": "96947089a02a8b00ed23c7e260950d8208222619ec8cff7c656c3f18c988151e"
           },
           "install": {
             "type": "portable",

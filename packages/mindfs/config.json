@@ -4,36 +4,36 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.5.9"
+      "to": "0.6.0"
     },
-    "0.5.9": {
+    "0.6.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/a9gent/mindfs/releases/download/v0.5.9/mindfs_v0.5.9_windows_amd64.zip",
-            "sha256": "bc97647dca3ea06638a64855e313f1608702529a5697301a722e4f875a3f1294"
+            "url": "https://github.com/a9gent/mindfs/releases/download/v0.6.0/mindfs_v0.6.0_windows_amd64.zip",
+            "sha256": "7de513a3c841cf82c0ae52e34f32ac00d0ae8029818c066db6a8b72f86760f25"
           },
           "install": {
             "type": "portable",
             "archive": "zip"
           },
           "commands": {
-            "mindfs": "mindfs_v0.5.9_windows_amd64/mindfs.exe"
+            "mindfs": "mindfs_v0.6.0_windows_amd64/mindfs.exe"
           }
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/a9gent/mindfs/releases/download/v0.5.9/mindfs_v0.5.9_windows_arm64.zip",
-            "sha256": "6bb9dce65c689595db07111a47f4d5be59fe81557a031bef441425a34f8d4832"
+            "url": "https://github.com/a9gent/mindfs/releases/download/v0.6.0/mindfs_v0.6.0_windows_arm64.zip",
+            "sha256": "a7fd1312ee94e5a30966bc9b11934b094d94007c9f16e02940b2fdec73c88919"
           },
           "install": {
             "type": "portable",
             "archive": "zip"
           },
           "commands": {
-            "mindfs": "mindfs_v0.5.9_windows_arm64/mindfs.exe"
+            "mindfs": "mindfs_v0.6.0_windows_arm64/mindfs.exe"
           }
         }
       }

@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.7.1"
+      "to": "0.8.0"
     },
-    "0.7.1": {
+    "0.8.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/excelano/slpc-rust/releases/download/v0.7.1/slipcase-x86_64-pc-windows-msvc.zip",
-            "sha256": "9387d46cf4dc927d05ae5a203ab66d997801dbb0a6af1734f37e504d815853fa"
+            "url": "https://github.com/excelano/slpc-rust/releases/download/v0.8.0/slipcase-x86_64-pc-windows-msvc.zip",
+            "sha256": "10392989b5eca6e501afc90491312562ed8e175366604bb7ece383885f15ab54"
           },
           "install": {
             "type": "portable",

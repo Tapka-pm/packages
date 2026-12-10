@@ -5,16 +5,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "26.5.0"
+      "to": "26.6.0"
     },
-    "26.5.0": {
+    "26.6.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/Ariane-s-Line/Ariane-Release/releases/download/26.5.0/Ariane-26.5.0-WINDOWS-x64.msi",
-            "sha256": "5df18c40d9dc206d4047717746b04ad9b975aa014c478cde7cebcac9a2979e74"
+            "url": "https://github.com/Ariane-s-Line/Ariane-Release/releases/download/26.6.0/Ariane-26.6.0-WINDOWS-x64.msi",
+            "sha256": "4dfcf0c37ed9c061c37c99673742dc42b186f4ebc00adc4f9e51f4d75462f790"
           },
           "install": {
             "type": "msi",

@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.14.7"
+      "to": "1.14.8"
     },
-    "1.14.7": {
+    "1.14.8": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/siderolabs/talos/releases/download/v1.14.7/talosctl-windows-amd64.exe",
-            "sha256": "7dcc418ffbd8a42a340a469c092ada4df38a0c980ec89e41fbc2009da3634743"
+            "url": "https://github.com/siderolabs/talos/releases/download/v1.14.8/talosctl-windows-amd64.exe",
+            "sha256": "25f704550b5a9a6c9c3af279b38cfbdca93795a9cc0d227aa82528fdf2ec5f3e"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/siderolabs/talos/releases/download/v1.14.7/talosctl-windows-arm64.exe",
-            "sha256": "2ee3d3bb8c91237f818dd178ef51a378ab80f4c0b75fb8d67c5f2233706af6ae"
+            "url": "https://github.com/siderolabs/talos/releases/download/v1.14.8/talosctl-windows-arm64.exe",
+            "sha256": "7bf201422d725fe8292feef7f0156b3da000a16f61037313a96ceb67faf5185b"
           },
           "install": {
             "type": "portable",

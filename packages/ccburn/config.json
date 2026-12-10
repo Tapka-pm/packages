@@ -4,23 +4,23 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.8.0"
+      "to": "0.9.0"
     },
-    "0.8.0": {
+    "0.9.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/JuanjoFuchs/ccburn/releases/download/v0.8.0/ccburn-0.8.0-windows-x64.exe",
-            "sha256": "9bbc3a2cd5e53a5eb626ece9f0f6c6116efa8b6a9fc33cd8ab44c60ee9e29f98"
+            "url": "https://github.com/JuanjoFuchs/ccburn/releases/download/v0.9.0/ccburn-0.9.0-windows-x64.exe",
+            "sha256": "22951ea1a4bc6d12ce17cb579915d63bf79decb8e77264ea4f54c9f3f11c86f7"
           },
           "install": {
             "type": "portable",
             "script": "install.ps1"
           },
           "commands": {
-            "ccburn": "ccburn-0.8.0-windows-x64.exe"
+            "ccburn": "ccburn-0.9.0-windows-x64.exe"
           }
         }
       }

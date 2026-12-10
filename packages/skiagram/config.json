@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.1.2"
+      "to": "0.2.0"
     },
-    "0.1.2": {
+    "0.2.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/TanvirAnjumApurbo/skiagram/releases/download/v0.1.2/skiagram-x86_64-pc-windows-msvc.zip",
-            "sha256": "de732e15bd0719a60483c33ff72dbeca72eccd2184cd5f220494872e57fdae1b"
+            "url": "https://github.com/TanvirAnjumApurbo/skiagram/releases/download/v0.2.0/skiagram-x86_64-pc-windows-msvc.zip",
+            "sha256": "88c4c109eaf4e63692120b1c942cc74d9ff0aa700355c6128f479f99a80cfe71"
           },
           "install": {
             "type": "portable",

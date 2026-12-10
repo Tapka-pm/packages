@@ -4,23 +4,23 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.49.1"
+      "to": "1.50.0"
     },
-    "1.49.1": {
+    "1.50.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/hrzlgnm/mdns-tui-browser/releases/download/v1.49.1/mdns-tui-browser-v1.49.1-Windows-x86_64.zip",
-            "sha256": "f8cafbeeba2391a0625b183fd2f5394dc0a5bd3abd476eb4f6c5bea852132721"
+            "url": "https://github.com/hrzlgnm/mdns-tui-browser/releases/download/v1.50.0/mdns-tui-browser-v1.50.0-Windows-x86_64.zip",
+            "sha256": "a8557d869a24e822e81061adb7b66649a30bf46a41d08f9404b88c2fa3ef33d1"
           },
           "install": {
             "type": "portable",
             "archive": "zip"
           },
           "commands": {
-            "mdns-tui-browser": "mdns-tui-browser-v1.49.1-Windows-x86_64/mdns-tui-browser.exe"
+            "mdns-tui-browser": "mdns-tui-browser-v1.50.0-Windows-x86_64/mdns-tui-browser.exe"
           }
         }
       }

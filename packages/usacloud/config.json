@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.22.12"
+      "to": "1.22.13"
     },
-    "1.22.12": {
+    "1.22.13": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/sacloud/usacloud/releases/download/v1.22.12/usacloud_windows-amd64.zip",
-            "sha256": "663126681b8d1a95705a30df750b75b9765d8cf4c183f11c6286b2cb3f7226f1"
+            "url": "https://github.com/sacloud/usacloud/releases/download/v1.22.13/usacloud_windows-amd64.zip",
+            "sha256": "cd30fb680c0451ba12766095aaabe0bdaa0dac25a6f7a928e1ddf1dc762dd9ae"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/sacloud/usacloud/releases/download/v1.22.12/usacloud_windows-arm64.zip",
-            "sha256": "b348b35d110a82b582c3d10c4584c88f2f2febbb0928158b75f0084c3a3d804c"
+            "url": "https://github.com/sacloud/usacloud/releases/download/v1.22.13/usacloud_windows-arm64.zip",
+            "sha256": "4dd25fc0545ad54d473d902cafe00ae09f9d4f4dac5cc6965492992ce4f31c06"
           },
           "install": {
             "type": "portable",

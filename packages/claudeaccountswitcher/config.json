@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.7.0"
+      "to": "0.7.1"
     },
-    "0.7.0": {
+    "0.7.1": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/SnlperStripes/claude-account-switcher/releases/download/v0.7.0/claude-account-switcher-windows-amd64.exe",
-            "sha256": "890931971c6f13ae520a14419531173736a1edc861bbd42d7a8291ac26f71bee"
+            "url": "https://github.com/SnlperStripes/claude-account-switcher/releases/download/v0.7.1/claude-account-switcher-windows-amd64.exe",
+            "sha256": "a466e5b59e9e5ca44be96879ddb6977ce6a7d3349c108f93f84d98c0e53d74db"
           },
           "install": {
             "type": "portable",

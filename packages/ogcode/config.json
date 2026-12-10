@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.62.0"
+      "to": "0.63.0"
     },
-    "0.62.0": {
+    "0.63.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/prasenjeet-symon/ogcode/releases/download/v0.62.0/ogcode_0.62.0_windows_x86_64.zip",
-            "sha256": "b198913d468e3eedadd2154bf26cf184bbc196e6d9bbf349c7232f52e0a599fc"
+            "url": "https://github.com/prasenjeet-symon/ogcode/releases/download/v0.63.0/ogcode_0.63.0_windows_x86_64.zip",
+            "sha256": "d71929cfe39a35b80987382a8bb43ea7d9bc85bbb7c4fac2e2e117f29f2394dd"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/prasenjeet-symon/ogcode/releases/download/v0.62.0/ogcode_0.62.0_windows_arm64.zip",
-            "sha256": "ca2ebda6f415b320d1bccaa14159bf0ffa81031a0bf0cd62b358359c3904d685"
+            "url": "https://github.com/prasenjeet-symon/ogcode/releases/download/v0.63.0/ogcode_0.63.0_windows_arm64.zip",
+            "sha256": "19e3c8cc596c997b03c9e2e8fc7639d46d72b51b5589d4715f77c2754a09eb6f"
           },
           "install": {
             "type": "portable",

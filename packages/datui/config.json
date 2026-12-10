@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.4.15"
+      "to": "0.5.0"
     },
-    "0.4.15": {
+    "0.5.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/derekwisong/datui/releases/download/v0.4.15/datui-v0.4.15-x86_64-pc-windows-msvc.zip",
-            "sha256": "aff79c06955a4988ca7cdaf592740f102e43055fbd9836f36fd362122d826a2e"
+            "url": "https://github.com/derekwisong/datui/releases/download/v0.5.0/datui-v0.5.0-x86_64-pc-windows-msvc.zip",
+            "sha256": "e06f8a07de30831162ba3ec077f29a5a587fba05678e285ad467ebcc93987c11"
           },
           "install": {
             "type": "portable",

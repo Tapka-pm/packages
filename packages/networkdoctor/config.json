@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "2.4.4"
+      "to": "2.4.5"
     },
-    "2.4.4": {
+    "2.4.5": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/heymaikol/network-doctor/releases/download/v2.4.4/netdoc_2.4.4_windows_amd64.zip",
-            "sha256": "c3b2b84b7826906788c5aed5dedcd9e4aa1af5c9e499f34fa74dd52499e7e3c8"
+            "url": "https://github.com/heymaikol/network-doctor/releases/download/v2.4.5/netdoc_2.4.5_windows_amd64.zip",
+            "sha256": "3563f9c4264812719a89fd012fa7c0fc972714c6755382cb19ecfcd3d6d6dc93"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/heymaikol/network-doctor/releases/download/v2.4.4/netdoc_2.4.4_windows_arm64.zip",
-            "sha256": "e6abd71dec47c929f11800149329e2938dd16faa680d6da77d3840d77283916a"
+            "url": "https://github.com/heymaikol/network-doctor/releases/download/v2.4.5/netdoc_2.4.5_windows_arm64.zip",
+            "sha256": "badc7bdf547da3638d84f93e4697233c4d72702119afd62fc447ab1ca9eca8e4"
           },
           "install": {
             "type": "portable",

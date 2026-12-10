@@ -4,23 +4,23 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "8.7.0"
+      "to": "8.7.1"
     },
-    "8.7.0": {
+    "8.7.1": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/alexbedca/Alexbed-Light-Media-Player/releases/download/v8.7.0/ALMP-v8.7.0-Portable.zip",
-            "sha256": "6e01bbe55a1a259a01a25cb1f69faa15bb1547a0d69e09dc6f64057fb829c50a"
+            "url": "https://github.com/alexbedca/Alexbed-Light-Media-Player/releases/download/v8.7.1/ALMP-v8.7.1-Portable.zip",
+            "sha256": "a3bea221fa5caab6a06d977b353edbe3f3204dac78b6edc54f925fadf2bb7d0e"
           },
           "install": {
             "type": "portable",
             "archive": "zip"
           },
           "commands": {
-            "almp": "ALMP-v8.7.0-Portable/ALMP.exe"
+            "almp": "ALMP-v8.7.1-Portable/ALMP.exe"
           }
         }
       }

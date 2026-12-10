@@ -4,23 +4,23 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.64.0"
+      "to": "0.65.0"
     },
-    "0.64.0": {
+    "0.65.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/solemnwarning/rehex/releases/download/0.64.0/rehex-0.64.0-win-x64.zip",
-            "sha256": "83c73bcb51b9e67f1e680d09378fe77b863eb343274b9d31dc66ec104ad1dbe2"
+            "url": "https://github.com/solemnwarning/rehex/releases/download/0.65.0/rehex-0.65.0-win-x64.zip",
+            "sha256": "8610addddcb44889535d8fd0f336c70ebba93807b84d194c64fa4f7788e8869d"
           },
           "install": {
             "type": "portable",
             "archive": "zip"
           },
           "commands": {
-            "rehex": "rehex-0.64.0/rehex.exe"
+            "rehex": "rehex-0.65.0/rehex.exe"
           }
         }
       }

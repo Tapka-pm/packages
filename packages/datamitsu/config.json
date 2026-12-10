@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.7.1"
+      "to": "0.7.3"
     },
-    "0.7.1": {
+    "0.7.3": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/datamitsu/datamitsu/releases/download/v0.7.1/datamitsu_0.7.1_windows_amd64.zip",
-            "sha256": "7b0d67e03afdd0a5eb1c571446bd3241d704d930cf0fa94590c25c3231f52c4e"
+            "url": "https://github.com/datamitsu/datamitsu/releases/download/v0.7.3/datamitsu_0.7.3_windows_amd64.zip",
+            "sha256": "aa5d5eb144fd7c7bca0c9efd89607734df0d50cbe09930dcfc5d5fd9f51de8e4"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/datamitsu/datamitsu/releases/download/v0.7.1/datamitsu_0.7.1_windows_arm64.zip",
-            "sha256": "00df0f6fad86ca25aea56fb0c5efb1434f448124af41ed04731d56ca8506d9e5"
+            "url": "https://github.com/datamitsu/datamitsu/releases/download/v0.7.3/datamitsu_0.7.3_windows_arm64.zip",
+            "sha256": "c3188d6d69e1dfe46be66901e90a2ff7c655e9235afbf5f992a51deb46f96704"
           },
           "install": {
             "type": "portable",

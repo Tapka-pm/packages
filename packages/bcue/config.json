@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.4.21"
+      "to": "1.4.22"
     },
-    "1.4.21": {
+    "1.4.22": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/ditotechnologies/brushcue/releases/download/brushcue-v1.4.21/bcue-1.4.21-windows-x86_64.zip",
-            "sha256": "b761150a227a32ff0c80c7bc43f68fc6054b99f1fd055a4f9aecc5c0aecc8656"
+            "url": "https://github.com/ditotechnologies/brushcue/releases/download/brushcue-v1.4.22/bcue-1.4.22-windows-x86_64.zip",
+            "sha256": "c281863673b7f33b62e5a31db4ddbaac503c7a9b1ca3cd3b81bd2bd623aedc12"
           },
           "install": {
             "type": "portable",

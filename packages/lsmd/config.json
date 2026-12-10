@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.9.3"
+      "to": "0.10.0"
     },
-    "0.9.3": {
+    "0.10.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/sanford/lsmd/releases/download/v0.9.3/lsmd-windows-x64.zip",
-            "sha256": "45443f9bf2bd5ad1611a4c9d0bb0842946879e11da05245894edd7b79a297033"
+            "url": "https://github.com/sanford/lsmd/releases/download/v0.10.0/lsmd-windows-x64.zip",
+            "sha256": "e0fca7fd69a01672f793aebd5b49d5be21631ba6811155646dbbdf290b2143dd"
           },
           "install": {
             "type": "portable",

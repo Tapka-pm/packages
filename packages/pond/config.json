@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.21.1"
+      "to": "0.22.1"
     },
-    "0.21.1": {
+    "0.22.1": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/tenequm/pond/releases/download/v0.21.1/pond-x86_64-pc-windows-msvc.zip",
-            "sha256": "ef461af85e0f6a5e8df0683817e4b3c1c361a757d797163929449e57272fe9d1"
+            "url": "https://github.com/tenequm/pond/releases/download/v0.22.1/pond-x86_64-pc-windows-msvc.zip",
+            "sha256": "d1ac6e001f51c8695b7981f21c9bc75016979dc6fa094319bfc19fe691b5d90c"
           },
           "install": {
             "type": "portable",
