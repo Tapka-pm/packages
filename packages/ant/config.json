@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "2.18.0"
+      "to": "2.19.0"
     },
-    "2.18.0": {
+    "2.19.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/anthropics/anthropic-cli/releases/download/v2.18.0/ant_2.18.0_windows_amd64.zip",
-            "sha256": "de0443527324025378c1f55ae6a9bb08edf4102499c8255572806ee5bc8c13df"
+            "url": "https://github.com/anthropics/anthropic-cli/releases/download/v2.19.0/ant_2.19.0_windows_amd64.zip",
+            "sha256": "b2319c2025603a76608e9db69f5e57b0bd42adafb41141997d0e8ba3e6db3368"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/anthropics/anthropic-cli/releases/download/v2.18.0/ant_2.18.0_windows_arm64.zip",
-            "sha256": "6e535d5732d442e693bff2b348ffe2d7ae1f4a707a96144ec7b12a45f4bd99ee"
+            "url": "https://github.com/anthropics/anthropic-cli/releases/download/v2.19.0/ant_2.19.0_windows_arm64.zip",
+            "sha256": "76dc4516d644123282cbb094826afbbd0a805038081783abb7ffa117e016705d"
           },
           "install": {
             "type": "portable",

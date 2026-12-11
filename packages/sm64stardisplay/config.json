@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.41"
+      "to": "1.42"
     },
-    "1.41": {
+    "1.42": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/aglab2/SM64StarDisplay/releases/download/1.41/StarManager.exe",
-            "sha256": "b2a0956f2a97565164054aaebde2dce8b49c6853c23c9bbf8f852a41281af8d7"
+            "url": "https://github.com/aglab2/SM64StarDisplay/releases/download/1.42/StarManager.exe",
+            "sha256": "0a1ddeb60cdaabb2035ee55c761403901cc97e31b7fa6f2e64d2138416a1442f"
           },
           "install": {
             "type": "portable",

@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.1.62"
+      "to": "1.1.66"
     },
-    "1.1.62": {
+    "1.1.66": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/open-cli-collective/newrelic-cli/releases/download/v1.1.62/nrq_v1.1.62_windows_amd64.zip",
-            "sha256": "7db3d60114a068f8d2ac2f6cf235f575caa6a237bc6c7e0c01a03cdba63ea6b5"
+            "url": "https://github.com/open-cli-collective/newrelic-cli/releases/download/v1.1.66/nrq_v1.1.66_windows_amd64.zip",
+            "sha256": "0ec38951577eb35408627e35e3b55a48a9e2dd2c6aab5d872e91c0d9932a98e7"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/open-cli-collective/newrelic-cli/releases/download/v1.1.62/nrq_v1.1.62_windows_arm64.zip",
-            "sha256": "75fa16eddb30204bb97a49619f9c0ab74c79a2c884273f44953542448c322ab5"
+            "url": "https://github.com/open-cli-collective/newrelic-cli/releases/download/v1.1.66/nrq_v1.1.66_windows_arm64.zip",
+            "sha256": "b622d1b24bfecb6a6902e9adc3f0167067e948a6c90bfa5c1843d31254a6346a"
           },
           "install": {
             "type": "portable",

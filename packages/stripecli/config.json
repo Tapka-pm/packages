@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.56.1"
+      "to": "1.56.2"
     },
-    "1.56.1": {
+    "1.56.2": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/stripe/stripe-cli/releases/download/v1.56.1/stripe_1.56.1_windows_x86_64.zip",
-            "sha256": "d133ef7fb93a75c6986d39445551437402e122fd9001458c506428aa852d77bf"
+            "url": "https://github.com/stripe/stripe-cli/releases/download/v1.56.2/stripe_1.56.2_windows_x86_64.zip",
+            "sha256": "e23bff1a7277eac818f57c9554a6ee76fbcefbba965915d7c1b383ca8398fedb"
           },
           "install": {
             "type": "portable",

@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.13.1"
+      "to": "0.13.2"
     },
-    "0.13.1": {
+    "0.13.2": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/stencil-hq/ovnfs/releases/download/v0.13.1/ovnfs_0.13.1_windows_amd64.zip",
-            "sha256": "81b96f97729c5c36895cb3205e01654a5177b0e9584120ac3abed57726cfbdd3"
+            "url": "https://github.com/stencil-hq/ovnfs/releases/download/v0.13.2/ovnfs_0.13.2_windows_amd64.zip",
+            "sha256": "cd0a236d418fb9b6f1e73b4df0a4b8663cf2f9c531cfd2872dc544ddc90b8b55"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/stencil-hq/ovnfs/releases/download/v0.13.1/ovnfs_0.13.1_windows_arm64.zip",
-            "sha256": "64e4a77fd1e5726ef93ede2d70854442b9664ebe7487d387a2b4e1c35ea1544a"
+            "url": "https://github.com/stencil-hq/ovnfs/releases/download/v0.13.2/ovnfs_0.13.2_windows_arm64.zip",
+            "sha256": "33598a5e759ea4ea8338a81a5d1460f47edbafb9be587414147f19120140a294"
           },
           "install": {
             "type": "portable",

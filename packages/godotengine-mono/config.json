@@ -4,38 +4,38 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "4.7.2"
+      "to": "4.8"
     },
-    "4.7.2": {
+    "4.8": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/godotengine/godot/releases/download/4.7.2-stable/Godot_v4.7.2-stable_mono_win64.zip",
-            "sha256": "a2a48473a7414c5f19fab690518caebb738c09ef9601f6bd2388676a7f53b3c0"
+            "url": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_mono_win64.zip",
+            "sha256": "b541d52f0da14d4e568d1bea2a60f3d3d35fd3598d9ccf18c831ba5b276dadf6"
           },
           "install": {
             "type": "portable",
             "archive": "zip"
           },
           "commands": {
-            "godot": "Godot_v4.7.2-stable_mono_win64/Godot_v4.7.2-stable_mono_win64.exe",
-            "godot_console": "Godot_v4.7.2-stable_mono_win64/Godot_v4.7.2-stable_mono_win64_console.exe"
+            "godot": "Godot_v4.8-stable_mono_win64/Godot_v4.8-stable_mono_win64.exe",
+            "godot_console": "Godot_v4.8-stable_mono_win64/Godot_v4.8-stable_mono_win64_console.exe"
           }
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/godotengine/godot/releases/download/4.7.2-stable/Godot_v4.7.2-stable_mono_windows_arm64.zip",
-            "sha256": "8c02d8c5cb459535ef2595f52ff3feb99744c7efff79d7c09855c267bbe91979"
+            "url": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_mono_windows_arm64.zip",
+            "sha256": "0e9fb7a6f07a0c4dc2750ff935800752dd5a3b799928b32c9044857efd11fdf6"
           },
           "install": {
             "type": "portable",
             "archive": "zip"
           },
           "commands": {
-            "godot": "Godot_v4.7.2-stable_mono_windows_arm64/Godot_v4.7.2-stable_mono_windows_arm64.exe",
-            "godot_console": "Godot_v4.7.2-stable_mono_windows_arm64/Godot_v4.7.2-stable_mono_windows_arm64_console.exe"
+            "godot": "Godot_v4.8-stable_mono_windows_arm64/Godot_v4.8-stable_mono_windows_arm64.exe",
+            "godot_console": "Godot_v4.8-stable_mono_windows_arm64/Godot_v4.8-stable_mono_windows_arm64_console.exe"
           }
         }
       }

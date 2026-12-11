@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "4.19.1"
+      "to": "4.20.0"
     },
-    "4.19.1": {
+    "4.20.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/cloudreve/cloudreve/releases/download/4.19.1/cloudreve_4.19.1_windows_amd64.zip",
-            "sha256": "bdfdfcff0dca6dcfd800ddc817b505c64abf7d069de67e366cb6d4d0b3f8d6ab"
+            "url": "https://github.com/cloudreve/cloudreve/releases/download/4.20.0/cloudreve_4.20.0_windows_amd64.zip",
+            "sha256": "18626c57d72e3f073db84d1a4db3f2dc3087a170ca5639cb163dd989be9b0fe8"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/cloudreve/cloudreve/releases/download/4.19.1/cloudreve_4.19.1_windows_arm64.zip",
-            "sha256": "9e3509611882bd8c01fc07eac13d32230c23e03c00c5c82e41d3f35012929538"
+            "url": "https://github.com/cloudreve/cloudreve/releases/download/4.20.0/cloudreve_4.20.0_windows_arm64.zip",
+            "sha256": "0463f488aa5d5b22a3b805ab7ff4f43c7b04b98c9baa893254c7a4aab7899828"
           },
           "install": {
             "type": "portable",

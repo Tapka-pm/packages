@@ -4,23 +4,23 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.17.0"
+      "to": "1.19.0"
     },
-    "1.17.0": {
+    "1.19.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/RSSNext/Folo/releases/download/desktop/v1.17.0/Folo-1.17.0-windows-x64.exe",
-            "sha256": "090536e268de045a36712c057d75848b226e9169ff43ed3024d1a5f9d4cacc3e"
+            "url": "https://github.com/RSSNext/Folo/releases/download/desktop/v1.19.0/Folo-1.19.0-windows-x64.exe",
+            "sha256": "5f17bacaba296f74dc39d44109cd88c4f5eff989499087a3d3a21a22ff5a0916"
           },
           "install": {
             "type": "portable",
             "script": "install.ps1"
           },
           "commands": {
-            "folo": "Folo-1.17.0-windows-x64.exe"
+            "folo": "Folo-1.19.0-windows-x64.exe"
           }
         }
       }

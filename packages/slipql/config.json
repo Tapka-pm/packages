@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.4.0"
+      "to": "0.4.1"
     },
-    "0.4.0": {
+    "0.4.1": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/excelano/slipql/releases/download/v0.4.0/slipql-x86_64-pc-windows-msvc.zip",
-            "sha256": "a2abe523636bdcb0c9717ac2849bcc6aef1856b09532707d5d26b7a85d532f0c"
+            "url": "https://github.com/excelano/slipql/releases/download/v0.4.1/slipql-x86_64-pc-windows-msvc.zip",
+            "sha256": "59be7ed2bb0b24cc5d470d72fc3aa1216f5b5e1bb1632bd438ea8daf13323991"
           },
           "install": {
             "type": "portable",

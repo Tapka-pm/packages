@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "2.8.0"
+      "to": "2.8.1"
     },
-    "2.8.0": {
+    "2.8.1": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/TASEmulators/fceux/releases/download/v2.8.0/fceux-2.8.0-win64.zip",
-            "sha256": "aca37e68216ea99a0e7e27090c907557b5196cea485d807f4834bbc88f9f8ff6"
+            "url": "https://github.com/TASEmulators/fceux/releases/download/v2.8.1/fceux-2.8.1-win64.zip",
+            "sha256": "415a49384af2c1be9039f95418acd55313d4293ca4938889765913ad3c52262c"
           },
           "install": {
             "type": "portable",

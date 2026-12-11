@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.10.0"
+      "to": "0.11.0"
     },
-    "0.10.0": {
+    "0.11.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/Vortrix5/sifty/releases/download/v0.10.0/sifty.exe",
-            "sha256": "9879b969cce9f1660c42dfd8e9a9772936830dfd7706b30c7e943b6812306935"
+            "url": "https://github.com/Vortrix5/sifty/releases/download/v0.11.0/sifty.exe",
+            "sha256": "477afbbe6d7242f20fc80c2381071db4bf43bf873bab78838700d4eca88bd365"
           },
           "install": {
             "type": "portable",

@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.62.0"
+      "to": "0.65.3"
     },
-    "0.62.0": {
+    "0.65.3": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/specscore/specscore-cli/releases/download/v0.62.0/specscore_0.62.0_windows_amd64.zip",
-            "sha256": "7e8348bc9ced164fc9b1cb6a099344b46de893e7f12508182012366568ef83da"
+            "url": "https://github.com/specscore/specscore-cli/releases/download/v0.65.3/specscore_0.65.3_windows_amd64.zip",
+            "sha256": "595089f5280ec593de6b6074fbac7469fcc2bf08974268e14b00b8ff6e745954"
           },
           "install": {
             "type": "portable",

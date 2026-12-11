@@ -4,38 +4,38 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "4.7.2"
+      "to": "4.8"
     },
-    "4.7.2": {
+    "4.8": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/godotengine/godot/releases/download/4.7.2-stable/Godot_v4.7.2-stable_win64.exe.zip",
-            "sha256": "731980f9608d61333e5baf54a2ef17210acc7a538446c0cb9969f002aca1e953"
+            "url": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_win64.exe.zip",
+            "sha256": "a7e86c1dcbf8a1846f5f26c3d35a2bdd222459b5fc74c52f13f4422941e38001"
           },
           "install": {
             "type": "portable",
             "archive": "zip"
           },
           "commands": {
-            "godot": "Godot_v4.7.2-stable_win64.exe",
-            "godot_console": "Godot_v4.7.2-stable_win64_console.exe"
+            "godot": "Godot_v4.8-stable_win64.exe",
+            "godot_console": "Godot_v4.8-stable_win64_console.exe"
           }
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/godotengine/godot/releases/download/4.7.2-stable/Godot_v4.7.2-stable_windows_arm64.exe.zip",
-            "sha256": "2d206e0b1d2366eb3508971c670c52333dcd7218b818102d77ca7ceaa86892ba"
+            "url": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_windows_arm64.exe.zip",
+            "sha256": "3fa3b3305fc8b419947a8e08a9cba71dd373ad1787434cc4999577090b633af5"
           },
           "install": {
             "type": "portable",
             "archive": "zip"
           },
           "commands": {
-            "godot": "Godot_v4.7.2-stable_windows_arm64.exe",
-            "godot_console": "Godot_v4.7.2-stable_windows_arm64_console.exe"
+            "godot": "Godot_v4.8-stable_windows_arm64.exe",
+            "godot_console": "Godot_v4.8-stable_windows_arm64_console.exe"
           }
         }
       }

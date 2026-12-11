@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "2026.11.1"
+      "to": "2026.11.2"
     },
-    "2026.11.1": {
+    "2026.11.2": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/bitwarden/clients/releases/download/cli-v2026.11.1/bw-bit-windows-2026.11.1.zip",
-            "sha256": "23a3e34fdd11ec30ad0f5c9f3f89275f26567c64b2cbf7bb9b3d059805afedd4"
+            "url": "https://github.com/bitwarden/clients/releases/download/cli-v2026.11.2/bw-bit-windows-2026.11.2.zip",
+            "sha256": "01badda1fdf7242dc76df6d059f44fca9be888133868a87cd8af2c21e6d6fd09"
           },
           "install": {
             "type": "portable",

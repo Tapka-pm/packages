@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.1.27"
+      "to": "0.1.31"
     },
-    "0.1.27": {
+    "0.1.31": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/open-cli-collective/hubspot-cli/releases/download/v0.1.27/hspt_0.1.27_windows_amd64.zip",
-            "sha256": "c253b61e756758be8a4c1261c91ca97dfbb3343993456810f24859aad68c1168"
+            "url": "https://github.com/open-cli-collective/hubspot-cli/releases/download/v0.1.31/hspt_0.1.31_windows_amd64.zip",
+            "sha256": "eab1bce15dff7c46c17e1a8a0b5d802f793c184ffd1b27bf3e32fe12532772fa"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/open-cli-collective/hubspot-cli/releases/download/v0.1.27/hspt_0.1.27_windows_arm64.zip",
-            "sha256": "983152fcf8a86cf4e8080e971056ccb252dd9317dcc34b4daea018bf01751c63"
+            "url": "https://github.com/open-cli-collective/hubspot-cli/releases/download/v0.1.31/hspt_0.1.31_windows_arm64.zip",
+            "sha256": "2fdb867222663f57b989ed490a49198be6a833a3022582d249484c141f2bf977"
           },
           "install": {
             "type": "portable",

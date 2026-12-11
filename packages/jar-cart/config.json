@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.6.2"
+      "to": "0.6.3"
     },
-    "0.6.2": {
+    "0.6.3": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/Sudhanshu-Ambastha/jar-cart/releases/download/v0.6.2/jar-cart-x86_64-windows.zip",
-            "sha256": "d9cdbda59e461b5700c1c7c21a18aba418289d2e0d47268c89053d4b621aba58"
+            "url": "https://github.com/Sudhanshu-Ambastha/jar-cart/releases/download/v0.6.3/jar-cart-x86_64-windows.zip",
+            "sha256": "190fbd14cef06295bbf81b2ee98a0700dabe0afed48011983780b01935bef1bc"
           },
           "install": {
             "type": "portable",

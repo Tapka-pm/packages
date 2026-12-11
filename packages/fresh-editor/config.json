@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.5.9"
+      "to": "0.5.11"
     },
-    "0.5.9": {
+    "0.5.11": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/sinelaw/fresh/releases/download/v0.5.9/fresh-editor-x86_64-pc-windows-msvc.zip",
-            "sha256": "dbc6b71e493e187694b527245361e3e1b56e2d2459f7354b758b49199688c685"
+            "url": "https://github.com/sinelaw/fresh/releases/download/v0.5.11/fresh-editor-x86_64-pc-windows-msvc.zip",
+            "sha256": "87aa0036fcd38c5cfc01bc46ef5da6761e6e08320c39f6a9befc096a4ce536a1"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/sinelaw/fresh/releases/download/v0.5.9/fresh-editor-aarch64-pc-windows-msvc.zip",
-            "sha256": "5f463993f1d106886df23eed52689626da4b91f6ba25d915e0d2ee6cffc301bb"
+            "url": "https://github.com/sinelaw/fresh/releases/download/v0.5.11/fresh-editor-aarch64-pc-windows-msvc.zip",
+            "sha256": "6c04a38ec069ee282943c40078a375deae21997d207276a19a683ddb03a544c7"
           },
           "install": {
             "type": "portable",

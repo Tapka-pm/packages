@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "2026.09.16.1"
+      "to": "2026.12.10"
     },
-    "2026.09.16.1": {
+    "2026.12.10": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/adamtheturtle/doccmd/releases/download/2026.09.16.1/doccmd-windows.exe",
-            "sha256": "2903dbb8cbed8814684974d7cc909935aaf544a052b3da1636e8daa61c16649b"
+            "url": "https://github.com/adamtheturtle/doccmd/releases/download/2026.12.10/doccmd-windows.exe",
+            "sha256": "d4824540f72969f748b42f11420ce7d58a23e58bd94c59301cb6b4feea6e66de"
           },
           "install": {
             "type": "portable",

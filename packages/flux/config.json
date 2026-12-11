@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "2.10.1"
+      "to": "2.10.2"
     },
-    "2.10.1": {
+    "2.10.2": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/fluxcd/flux2/releases/download/v2.10.1/flux_2.10.1_windows_amd64.zip",
-            "sha256": "acb91b95222166bf0f2f62f81ea0bbbe7f271732700f5db164de306dd4efbdf3"
+            "url": "https://github.com/fluxcd/flux2/releases/download/v2.10.2/flux_2.10.2_windows_amd64.zip",
+            "sha256": "8e2fdf1fa83045fc0fda14ea0cbb22f335c56ef42713c147b45ee8e76817775f"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/fluxcd/flux2/releases/download/v2.10.1/flux_2.10.1_windows_arm64.zip",
-            "sha256": "95bfc91322caa740cac418880252d2d889e527cd6a506d3de7d065f3be73ba4f"
+            "url": "https://github.com/fluxcd/flux2/releases/download/v2.10.2/flux_2.10.2_windows_arm64.zip",
+            "sha256": "0b4332443a3c8b8d27742b4a89ff07214c0f4566beafd6ffb4f0638ceafb84a3"
           },
           "install": {
             "type": "portable",

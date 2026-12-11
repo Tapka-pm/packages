@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.0.102"
+      "to": "0.0.107"
     },
-    "0.0.102": {
+    "0.0.107": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/browseros-ai/BrowserOS/releases/download/claw-server/v0.0.102/browseros-claw-server-rust-resources-windows-x64.zip",
-            "sha256": "f3b7920f65b1fee7162dc6ca7f1d56a13b94657d219dfb6a73045458dd5014a5"
+            "url": "https://github.com/browseros-ai/BrowserOS/releases/download/claw-server/v0.0.107/browseros-claw-server-rust-resources-windows-x64.zip",
+            "sha256": "caee57bede51daf96c76ec01a7a62789e8b62423fa55d082fea4903ffe06b243"
           },
           "install": {
             "type": "portable",

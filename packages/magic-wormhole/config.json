@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.25.0"
+      "to": "0.25.0.1"
     },
-    "0.25.0": {
+    "0.25.0.1": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/aquacash5/magic-wormhole-exe/releases/download/0.25.0/wormhole.exe",
-            "sha256": "e3c61133509ade3385a96792928bc60835c43bc96d7a8f5a9853778226ce7a5b"
+            "url": "https://github.com/aquacash5/magic-wormhole-exe/releases/download/0.25.0.1/wormhole.exe",
+            "sha256": "a08509ff46f7ede69fa8e283ee6d11cd32d8b899ab952a7f0dd35464d62bc412"
           },
           "install": {
             "type": "portable",

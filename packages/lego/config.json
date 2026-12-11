@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "5.9.0"
+      "to": "5.10.0"
     },
-    "5.9.0": {
+    "5.10.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/go-acme/lego/releases/download/v5.9.0/lego_v5.9.0_windows_amd64.zip",
-            "sha256": "26c4856233de4a4a56bda21dd77c2fd8a5580f7f595f8e897d7d587ff5ce58eb"
+            "url": "https://github.com/go-acme/lego/releases/download/v5.10.0/lego_v5.10.0_windows_amd64.zip",
+            "sha256": "f7c401071f655acfb9410ffa88811abd801d7faf33852559b2112ada1ab272a3"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/go-acme/lego/releases/download/v5.9.0/lego_v5.9.0_windows_arm64.zip",
-            "sha256": "f534ec3aa210eb63460f55093ea0ef956353dedeeb8b1102549a4470905cb0f6"
+            "url": "https://github.com/go-acme/lego/releases/download/v5.10.0/lego_v5.10.0_windows_arm64.zip",
+            "sha256": "1498982deb16a9a02da5d9c08b65c3bec2135952f590204fbbd46ac4de14a737"
           },
           "install": {
             "type": "portable",

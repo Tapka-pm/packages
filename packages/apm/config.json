@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.40.0"
+      "to": "0.40.1"
     },
-    "0.40.0": {
+    "0.40.1": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/microsoft/apm/releases/download/v0.40.0/apm-windows-x86_64.zip",
-            "sha256": "53fcc3a560e16f13da2c215ebb3d2c04dfdfa63d286efaef48e80527b58bbe4e"
+            "url": "https://github.com/microsoft/apm/releases/download/v0.40.1/apm-windows-x86_64.zip",
+            "sha256": "9b9fee4b559f7814ef9050c7b14c766e27e3b9a581f1678c28b1730ac764ca4a"
           },
           "install": {
             "type": "portable",

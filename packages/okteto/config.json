@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "3.25.0"
+      "to": "3.26.0"
     },
-    "3.25.0": {
+    "3.26.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/okteto/okteto/releases/download/3.25.0/okteto.exe",
-            "sha256": "b1cbc19998eefef2bf56a1d4340836259c218fc697dbf10a0a52316ac5f664c9"
+            "url": "https://github.com/okteto/okteto/releases/download/3.26.0/okteto.exe",
+            "sha256": "645dbd44aa0fb4737c2d569075b04d5225fb6b634d91002a49e2de926e883a3f"
           },
           "install": {
             "type": "portable",

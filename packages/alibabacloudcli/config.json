@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "3.6.2"
+      "to": "3.6.3"
     },
-    "3.6.2": {
+    "3.6.3": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/aliyun/aliyun-cli/releases/download/v3.6.2/aliyun-cli-windows-3.6.2-amd64.zip",
-            "sha256": "b7677f1f0d2c26c18a5bea14ae3a612d1dcfba4e5f74ac1eb95bb7b30be02f85"
+            "url": "https://github.com/aliyun/aliyun-cli/releases/download/v3.6.3/aliyun-cli-windows-3.6.3-amd64.zip",
+            "sha256": "0a91868520eda3dd03259d072e447b120f12c4c5301ce59e0039a8932a5f4270"
           },
           "install": {
             "type": "portable",

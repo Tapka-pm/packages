@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.0.71"
+      "to": "1.0.72"
     },
-    "1.0.71": {
+    "1.0.72": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/DingTalk-Real-AI/dingtalk-workspace-cli/releases/download/v1.0.71/dws-windows-amd64.zip",
-            "sha256": "8d9e0f00d7f58104bbf523bde55fa3517086b1396ce3412d4a6b86ddb895bd56"
+            "url": "https://github.com/DingTalk-Real-AI/dingtalk-workspace-cli/releases/download/v1.0.72/dws-windows-amd64.zip",
+            "sha256": "36b6fa6b8fe63ded419de89f3adaa8f5c668383bec6b6a6d0d4b5da6e8d14433"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/DingTalk-Real-AI/dingtalk-workspace-cli/releases/download/v1.0.71/dws-windows-arm64.zip",
-            "sha256": "11b284aac2a97537afda6acc07a0e7335dfb60be48f21f000eefc8b5aa36671b"
+            "url": "https://github.com/DingTalk-Real-AI/dingtalk-workspace-cli/releases/download/v1.0.72/dws-windows-arm64.zip",
+            "sha256": "6f7d614256edef63abd1f8a9088503c76e09274ca5b8e903dc8d6369906853d2"
           },
           "install": {
             "type": "portable",

@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.68.0"
+      "to": "0.69.0"
     },
-    "0.68.0": {
+    "0.69.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/gagarin-cloud/gg/releases/download/v0.68.0/gg_0.68.0_windows_amd64.zip",
-            "sha256": "b73a2c4c0fc39602ab194c7d28c87ba2eb1c12824bf375da87f4e5bb4d7cbba8"
+            "url": "https://github.com/gagarin-cloud/gg/releases/download/v0.69.0/gg_0.69.0_windows_amd64.zip",
+            "sha256": "6b5080b9b0ba0e2b855891b2532de51d5b811402577c1bac1fd577696449751b"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/gagarin-cloud/gg/releases/download/v0.68.0/gg_0.68.0_windows_arm64.zip",
-            "sha256": "8f262bd45dc58c57092398185290e680470052612a471939fdc8b51c1d87cdd4"
+            "url": "https://github.com/gagarin-cloud/gg/releases/download/v0.69.0/gg_0.69.0_windows_arm64.zip",
+            "sha256": "119846860dc5a025859b911a30f3bdfd9caf3d4d163d8d719dd65f520fcb0492"
           },
           "install": {
             "type": "portable",

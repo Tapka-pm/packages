@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.33.3"
+      "to": "1.33.4"
     },
-    "1.33.3": {
+    "1.33.4": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/ardanlabs/kronk/releases/download/v1.33.3/kronk_1.33.3_windows_amd64.zip",
-            "sha256": "2c9a3851db528e16ee47f61c5aa7163da4251aeb1ddcdc8e2895b5551917f790"
+            "url": "https://github.com/ardanlabs/kronk/releases/download/v1.33.4/kronk_1.33.4_windows_amd64.zip",
+            "sha256": "e979efe6f8fe60ede5fdb2c255dd398c6f7118fbf65a4594635f0e1622fc0757"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/ardanlabs/kronk/releases/download/v1.33.3/kronk_1.33.3_windows_arm64.zip",
-            "sha256": "c33ce1c9c6d19481da9b8e9ffd2bc2ba2f202fef594af36a95ba1975fb749d33"
+            "url": "https://github.com/ardanlabs/kronk/releases/download/v1.33.4/kronk_1.33.4_windows_arm64.zip",
+            "sha256": "759180a3c3f28f0cbd4c60eabb2b7ebc6b48affb7ba6b85f588268a747103279"
           },
           "install": {
             "type": "portable",
