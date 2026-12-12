@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.4.6"
+      "to": "0.4.7"
     },
-    "0.4.6": {
+    "0.4.7": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/gifnksm/souko/releases/download/v0.4.6/souko-v0.4.6-x86_64-pc-windows-msvc.zip",
-            "sha256": "d8a35cf388ca27b72cccd95c896957645f43240774d31136db97e146eedf299b"
+            "url": "https://github.com/gifnksm/souko/releases/download/v0.4.7/souko-v0.4.7-x86_64-pc-windows-msvc.zip",
+            "sha256": "f2c4221dd91978ff6d8449eba0578dc5f09fc7af9d2d109bac2081febf4c430f"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/gifnksm/souko/releases/download/v0.4.6/souko-v0.4.6-aarch64-pc-windows-msvc.zip",
-            "sha256": "a7c900440efb70741c6045375915ccf68a476f32ee5fbc7093cf1187c833aa99"
+            "url": "https://github.com/gifnksm/souko/releases/download/v0.4.7/souko-v0.4.7-aarch64-pc-windows-msvc.zip",
+            "sha256": "41922ae3a4348bc1c61245146b941b498f0a0350b36f3918075b6c7b5eeda91c"
           },
           "install": {
             "type": "portable",

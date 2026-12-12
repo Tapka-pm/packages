@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "2026.12.2"
+      "to": "2026.12.3"
     },
-    "2026.12.2": {
+    "2026.12.3": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/vouch-sh/vouch/releases/download/v2026.12.2/vouch-v2026.12.2-x86_64-pc-windows-msvc.zip",
-            "sha256": "da8375e87c8ad76d12e819b7bfd8f067bc08faee4272696a3c81cce943fbef44"
+            "url": "https://github.com/vouch-sh/vouch/releases/download/v2026.12.3/vouch-v2026.12.3-x86_64-pc-windows-msvc.zip",
+            "sha256": "b4bb2dfc3dc7ca5e1a95852b7835c4ff9586b72b85c50ba7dfb21303aebcb35d"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/vouch-sh/vouch/releases/download/v2026.12.2/vouch-v2026.12.2-aarch64-pc-windows-msvc.zip",
-            "sha256": "89283b5506393e442d3e696d63b3cb804b7de1f7d653a04772168ea3a5698894"
+            "url": "https://github.com/vouch-sh/vouch/releases/download/v2026.12.3/vouch-v2026.12.3-aarch64-pc-windows-msvc.zip",
+            "sha256": "5b15ee2bf2f41c72e469a1e2809f422bda3a921d582de7bde45524de3fa30bba"
           },
           "install": {
             "type": "portable",

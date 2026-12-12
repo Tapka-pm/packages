@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "2.25.0"
+      "to": "2.26.0"
     },
-    "2.25.0": {
+    "2.26.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/GoogleContainerTools/skaffold/releases/download/v2.25.0/skaffold-windows-amd64.exe",
-            "sha256": "4ca20b716f4756b0f5e2a06b13bf9cb189ebc8e6978665f274f8fd23fbcf47d6"
+            "url": "https://github.com/GoogleContainerTools/skaffold/releases/download/v2.26.0/skaffold-windows-amd64.exe",
+            "sha256": "7a5ce21a55fb668d4fc629dec727d7d56a3a38a5be886e614fcaff74ee5fc28a"
           },
           "install": {
             "type": "portable",

@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "2.3.1872"
+      "to": "2.3.1923"
     },
-    "2.3.1872": {
+    "2.3.1923": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/xecrets/xecrets-cli/releases/download/v2.3.1872/XecretsCli-Win-x64-2.3.1872.zip",
-            "sha256": "53cc9f1892ab2912827601449ec4f4537af2e57b91cd537e6067746205c9a80f"
+            "url": "https://github.com/xecrets/xecrets-cli/releases/download/v2.3.1923/XecretsCli-Win-x64-2.3.1923.zip",
+            "sha256": "bf2093780f032ba96b654d5bd4216f7cd5e154ca1bcaec976903d14fa23f515b"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/xecrets/xecrets-cli/releases/download/v2.3.1872/XecretsCli-Win-arm64-2.3.1872.zip",
-            "sha256": "ed3db09df16cbe1c8850022233efde31c3d61815ac51e4fe9b4948472096d586"
+            "url": "https://github.com/xecrets/xecrets-cli/releases/download/v2.3.1923/XecretsCli-Win-arm64-2.3.1923.zip",
+            "sha256": "ac53ea1419ab9d1ef54877d7db538d4003c98b97c35892f0c367853b4354585a"
           },
           "install": {
             "type": "portable",

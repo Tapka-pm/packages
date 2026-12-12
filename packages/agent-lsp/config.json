@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.27.0"
+      "to": "0.27.1"
     },
-    "0.27.0": {
+    "0.27.1": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/blackwell-systems/agent-lsp/releases/download/v0.27.0/agent-lsp_windows_amd64.zip",
-            "sha256": "aabe5013c10209bdbf1edb869aa2649c30bc6bb019ac0a1cc04097b131984bbe"
+            "url": "https://github.com/blackwell-systems/agent-lsp/releases/download/v0.27.1/agent-lsp_windows_amd64.zip",
+            "sha256": "51c0e9bf061a819f774053c9c27977dfac53d4f9921abb25cd891d8e5772a5aa"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/blackwell-systems/agent-lsp/releases/download/v0.27.0/agent-lsp_windows_arm64.zip",
-            "sha256": "c013156a7cbf91c94b92538ad0c46815871dc6eadf15bc12a04e605fc44767ff"
+            "url": "https://github.com/blackwell-systems/agent-lsp/releases/download/v0.27.1/agent-lsp_windows_arm64.zip",
+            "sha256": "81d969a067ef67b6bd67562bcdc8070402fe76f5a9a17f341445a7d663a74c0f"
           },
           "install": {
             "type": "portable",

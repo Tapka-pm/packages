@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.3.7"
+      "to": "0.3.8"
     },
-    "0.3.7": {
+    "0.3.8": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/monkey1wizard/Golem-Agents-Legion/releases/download/v0.3.7/gal-v0.3.7-windows-x64.zip",
-            "sha256": "ba3959170ddd108b9d28ee0d99909a483cc96f42e0d592288ac505755a018b69"
+            "url": "https://github.com/monkey1wizard/Golem-Agents-Legion/releases/download/v0.3.8/gal-v0.3.8-windows-x64.zip",
+            "sha256": "95544857bdfc6309669d0a488c17baa6e6adfcf8dba875dd8cbff42bb69524bf"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/monkey1wizard/Golem-Agents-Legion/releases/download/v0.3.7/gal-v0.3.7-windows-arm64.zip",
-            "sha256": "5bb0b275d31ca42c78d10a1bb0f6f613599bf24ad941c86f63a97bef3f05e300"
+            "url": "https://github.com/monkey1wizard/Golem-Agents-Legion/releases/download/v0.3.8/gal-v0.3.8-windows-arm64.zip",
+            "sha256": "81c72ccbf7a99d1f1b2dd4394aaa044d6ce50ed93bc57852da62e43fc58722fe"
           },
           "install": {
             "type": "portable",

@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.9.16"
+      "to": "0.9.17"
     },
-    "0.9.16": {
+    "0.9.17": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/BelalovBM/claude-code-traffic-light/releases/download/v0.9.16/ClaudeCodeTrafficLight.exe",
-            "sha256": "275818f6827e1fba26fd9a5be630efb5fb2286effce51c89b85ca044a3bbccba"
+            "url": "https://github.com/BelalovBM/claude-code-traffic-light/releases/download/v0.9.17/ClaudeCodeTrafficLight.exe",
+            "sha256": "ca394b4459dab5e1fd977e65fa9dd1b86f8bfb0e7863d0e180800a582f0de7a7"
           },
           "install": {
             "type": "portable",

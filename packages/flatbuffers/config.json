@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "25.12.19"
+      "to": "26.12.11"
     },
-    "25.12.19": {
+    "26.12.11": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/google/flatbuffers/releases/download/v25.12.19/Windows.flatc.binary.zip",
-            "sha256": "fff9445c9db907227bc64b54cc98743084c4949282aa4e576cff6a955724ddc8"
+            "url": "https://github.com/google/flatbuffers/releases/download/v26.12.11/Windows.flatc.binary.zip",
+            "sha256": "941472ec6cddf8c08ffca6ad93d7b2894bfa58c57bac658ac3f059ecd148bb2f"
           },
           "install": {
             "type": "portable",

@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "2.1.10"
+      "to": "2.1.11"
     },
-    "2.1.10": {
+    "2.1.11": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/legowerewolf/AO3fetch/releases/download/v2.1.10/ao3fetch-v2.1.10-windows-amd64.zip",
-            "sha256": "0f27a262d3795aa8bc126ca262e1730ee8e0c96ab76dd711ab19bba17e28d7f5"
+            "url": "https://github.com/legowerewolf/AO3fetch/releases/download/v2.1.11/ao3fetch-v2.1.11-windows-amd64.zip",
+            "sha256": "9e5ceb0e90290672bbee42645b12394f2893b17e4287a2e96eb61d6aed5c7636"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/legowerewolf/AO3fetch/releases/download/v2.1.10/ao3fetch-v2.1.10-windows-arm64.zip",
-            "sha256": "5f0e8cad70a824653ffef69019810c48984ccaba5733b70a5b1d8272392afbcb"
+            "url": "https://github.com/legowerewolf/AO3fetch/releases/download/v2.1.11/ao3fetch-v2.1.11-windows-arm64.zip",
+            "sha256": "c72dcb51bb576d935f72641bc9e6ec7f699c9a491422ec51bbd6472aded21ca8"
           },
           "install": {
             "type": "portable",

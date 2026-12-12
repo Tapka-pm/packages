@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.1.4"
+      "to": "0.1.5"
     },
-    "0.1.4": {
+    "0.1.5": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/gifnksm/foton/releases/download/v0.1.4/foton-v0.1.4-x86_64-pc-windows-msvc.zip",
-            "sha256": "059471e7e43617c71fc76875b67677bb51a893aef920b14183e0d1f20772067a"
+            "url": "https://github.com/gifnksm/foton/releases/download/v0.1.5/foton-v0.1.5-x86_64-pc-windows-msvc.zip",
+            "sha256": "2b7a5900f64f7e8a2602b9e5784c3f54e195a2821149aeaf321f1bcba5efaf70"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/gifnksm/foton/releases/download/v0.1.4/foton-v0.1.4-aarch64-pc-windows-msvc.zip",
-            "sha256": "c6e04a59f7f1a116c84983e7a39bf6fcf0bd74ce6f3822ab9ab758e43f6d9c7d"
+            "url": "https://github.com/gifnksm/foton/releases/download/v0.1.5/foton-v0.1.5-aarch64-pc-windows-msvc.zip",
+            "sha256": "3a025c488f7aa1e8aa214d77c4cd2f06a7feb9a0f76fbd60a02f993698295920"
           },
           "install": {
             "type": "portable",

@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.3.6"
+      "to": "0.3.7"
     },
-    "0.3.6": {
+    "0.3.7": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/Wangnov/codex-threadripper/releases/download/v0.3.6/codex-threadripper-x86_64-pc-windows-msvc.zip",
-            "sha256": "be3c64909c86870fd40592241505fcb52af05fdf97b82ecbb724996a38f474f5"
+            "url": "https://github.com/Wangnov/codex-threadripper/releases/download/v0.3.7/codex-threadripper-x86_64-pc-windows-msvc.zip",
+            "sha256": "68e28ca7d8d889ed98a1e58e6c69a194b2c709873abc42f242c38485cdedd52b"
           },
           "install": {
             "type": "portable",

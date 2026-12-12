@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.2.2"
+      "to": "0.2.4"
     },
-    "0.2.2": {
+    "0.2.4": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/abemedia/stagelint/releases/download/v0.2.2/stagelint-0.2.2-x86_64-pc-windows-gnu.zip",
-            "sha256": "97dbd9d35812b0e73acde267ea2359c7004c597b6e083c43517d1b9e496d3ade"
+            "url": "https://github.com/abemedia/stagelint/releases/download/v0.2.4/stagelint-0.2.4-x86_64-pc-windows-gnu.zip",
+            "sha256": "b90c1f8aa62e95786e0499e987363c3c203e88a34f901a40767c33fab14a7960"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/abemedia/stagelint/releases/download/v0.2.2/stagelint-0.2.2-aarch64-pc-windows-gnullvm.zip",
-            "sha256": "2a7d6b9c0f6854c391400227f293237ad26848ba600450d0e9060e4c33788e5d"
+            "url": "https://github.com/abemedia/stagelint/releases/download/v0.2.4/stagelint-0.2.4-aarch64-pc-windows-gnullvm.zip",
+            "sha256": "cb6c17d1f222b797b69579c9dc2cafaf366d905154f5d754b43e956ac6934628"
           },
           "install": {
             "type": "portable",

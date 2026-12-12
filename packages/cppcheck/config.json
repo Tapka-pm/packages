@@ -5,16 +5,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "2.22.0"
+      "to": "2.23.0"
     },
-    "2.22.0": {
+    "2.23.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/cppcheck-opensource/cppcheck/releases/download/2.22.0/cppcheck-2.22.0-x64-Setup.msi",
-            "sha256": "3929162bab7e71d1b9b18708ec054fb0188bfc8ea1660979ed95837f5a9f547b"
+            "url": "https://github.com/cppcheck-opensource/cppcheck/releases/download/2.23.0/cppcheck-2.23.0-x64-Setup.msi",
+            "sha256": "538b608bf1db0cea30b08a8b56bdff45ac6e3a434c95418968e5a28fea5ad943"
           },
           "install": {
             "type": "msi",
