@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "2.2.2"
+      "to": "2.3.0"
     },
-    "2.2.2": {
+    "2.3.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/ayoisaiah/f2/releases/download/v2.2.2/f2_2.2.2_windows_amd64.zip",
-            "sha256": "64eba7ddbadeca9cd5657b344058311f3c42d342c5e88f93a68d8f07fb8d0a53"
+            "url": "https://github.com/ayoisaiah/f2/releases/download/v2.3.0/f2_2.3.0_windows_amd64.zip",
+            "sha256": "3e56459d0b0cf28ca8a69dbfc84856395b794068bd81c4c9ad4fb841a505ef35"
           },
           "install": {
             "type": "portable",

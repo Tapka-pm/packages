@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.37.11"
+      "to": "0.37.12"
     },
-    "0.37.11": {
+    "0.37.12": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/patchloom/patchloom/releases/download/patchloom-v0.37.11/patchloom-x86_64-pc-windows-msvc.zip",
-            "sha256": "530b2ab177187837b52e66c56c41b2034436a8178292e016b6b06f5703697a46"
+            "url": "https://github.com/patchloom/patchloom/releases/download/patchloom-v0.37.12/patchloom-x86_64-pc-windows-msvc.zip",
+            "sha256": "3ad9ac3e855b4c8dc357cf9461aa2d0ed85ff12731ce2a05e82bc30ea10ec8a3"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/patchloom/patchloom/releases/download/patchloom-v0.37.11/patchloom-aarch64-pc-windows-msvc.zip",
-            "sha256": "da5e1003cd1b7db75b99e8abb93cbc4bee2d94211873a9311043f77fbe04a36f"
+            "url": "https://github.com/patchloom/patchloom/releases/download/patchloom-v0.37.12/patchloom-aarch64-pc-windows-msvc.zip",
+            "sha256": "439e606c769b4299490e3d69d59cf5c3b7dce149f028d127249b08aa4c332715"
           },
           "install": {
             "type": "portable",

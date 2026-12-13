@@ -4,36 +4,36 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "2.21.0"
+      "to": "2.23.0"
     },
-    "2.21.0": {
+    "2.23.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/feci/parley-deck-skill/releases/download/v2.21.0/parley-deck-skill-v2.21.0-windows-x64.exe",
-            "sha256": "b40ef224b735c4dc469940103babd6733d7c9fb6ca5e6632aafaab8b5f197c7f"
+            "url": "https://github.com/feci/parley-deck-skill/releases/download/v2.23.0/parley-deck-skill-v2.23.0-windows-x64.exe",
+            "sha256": "ae3f4ed65e4dc8dc2f3df551d1bb6843f051e08f68e471b7987482191a4490ed"
           },
           "install": {
             "type": "portable",
             "script": "install.ps1"
           },
           "commands": {
-            "parley-deck-skill": "parley-deck-skill-v2.21.0-windows-x64.exe"
+            "parley-deck-skill": "parley-deck-skill-v2.23.0-windows-x64.exe"
           }
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/feci/parley-deck-skill/releases/download/v2.21.0/parley-deck-skill-v2.21.0-windows-arm64.exe",
-            "sha256": "d0f5ec2d1d3596541d37af74633df0ba02da8e61fba6b5a500e8d386942fb28a"
+            "url": "https://github.com/feci/parley-deck-skill/releases/download/v2.23.0/parley-deck-skill-v2.23.0-windows-arm64.exe",
+            "sha256": "d29dcfbf60031ab8198db679641df6f18bac9c01a85fd478168f36f5dcfef757"
           },
           "install": {
             "type": "portable",
             "script": "install.ps1"
           },
           "commands": {
-            "parley-deck-skill": "parley-deck-skill-v2.21.0-windows-arm64.exe"
+            "parley-deck-skill": "parley-deck-skill-v2.23.0-windows-arm64.exe"
           }
         }
       }

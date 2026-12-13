@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.172.1"
+      "to": "0.172.2"
     },
-    "0.172.1": {
+    "0.172.2": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/gohugoio/hugo/releases/download/v0.172.1/hugo_0.172.1_windows-amd64.zip",
-            "sha256": "1e2bb51f560fe3ad1a59ca562623955fb0d1cde24da0840f3a350f465bc4642e"
+            "url": "https://github.com/gohugoio/hugo/releases/download/v0.172.2/hugo_0.172.2_windows-amd64.zip",
+            "sha256": "c1fe46a50ec1bf51b9ec65b5e87d3ee7791462ff32a49b3e0ff791589437adbb"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/gohugoio/hugo/releases/download/v0.172.1/hugo_0.172.1_windows-arm64.zip",
-            "sha256": "d02400e221315c8ed630dcab1cf4d954539bbcd0852c2ac72f788986b9ec3588"
+            "url": "https://github.com/gohugoio/hugo/releases/download/v0.172.2/hugo_0.172.2_windows-arm64.zip",
+            "sha256": "cd1f0217343c4d1c556de64f54f7541451ebc0716c39206781de08c8cd9c6972"
           },
           "install": {
             "type": "portable",

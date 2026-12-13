@@ -4,36 +4,36 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.10.2"
+      "to": "0.10.3"
     },
-    "0.10.2": {
+    "0.10.3": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/SosomLab/nexa-beep/releases/download/v0.10.2/nexa-beep-0.10.2-windows-x64-portable.zip",
-            "sha256": "65bb547b53ea6db63c8475cd76fb637fcf8ed41422a853e6287462bbc8702322"
+            "url": "https://github.com/SosomLab/nexa-beep/releases/download/v0.10.3/nexa-beep-0.10.3-windows-x64-portable.zip",
+            "sha256": "95960ee1ad300bfcf154f27fe9fb2313f211bf6ab18cce8fc131d2f5e0da0e6a"
           },
           "install": {
             "type": "portable",
             "archive": "zip"
           },
           "commands": {
-            "nexa-beep": "nexa-beep-0.10.2-windows-x64-portable/nexa-beep.exe"
+            "nexa-beep": "nexa-beep-0.10.3-windows-x64-portable/nexa-beep.exe"
           }
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/SosomLab/nexa-beep/releases/download/v0.10.2/nexa-beep-0.10.2-windows-arm64-portable.zip",
-            "sha256": "67527f8beda2db3b523a3b2f7f676f98bf4e2ea2dc0068245ec1d4329c362b3f"
+            "url": "https://github.com/SosomLab/nexa-beep/releases/download/v0.10.3/nexa-beep-0.10.3-windows-arm64-portable.zip",
+            "sha256": "fdf823694c2c8266b6a18b453d7a1f993d71e86afb744a8209d50ecbdc1d7d4c"
           },
           "install": {
             "type": "portable",
             "archive": "zip"
           },
           "commands": {
-            "nexa-beep": "nexa-beep-0.10.2-windows-arm64-portable/nexa-beep.exe"
+            "nexa-beep": "nexa-beep-0.10.3-windows-arm64-portable/nexa-beep.exe"
           }
         }
       }

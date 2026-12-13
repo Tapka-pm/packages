@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.4.0"
+      "to": "1.5.0"
     },
-    "1.4.0": {
+    "1.5.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/mpospisil/gleanvolt/releases/download/v1.4.0/gleanvolt-1.4.0-win-x64.zip",
-            "sha256": "4d36486db0bee800ab14b4f51b3fa9f43296e7d545c636a112af9094da42e60e"
+            "url": "https://github.com/mpospisil/gleanvolt/releases/download/v1.5.0/gleanvolt-1.5.0-win-x64.zip",
+            "sha256": "6ba99e51be3f863b1c98bb841c1f8272f4298834ee4053fb0df395f0d01a4258"
           },
           "install": {
             "type": "portable",

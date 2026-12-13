@@ -4,36 +4,36 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "158.0.8127.107"
+      "to": "159.0.8154.58"
     },
-    "158.0.8127.107": {
+    "159.0.8154.58": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/ungoogled-software/ungoogled-chromium-windows/releases/download/158.0.8127.107-1.1/ungoogled-chromium_158.0.8127.107-1.1_windows_x64.zip",
-            "sha256": "962185d5444fd0fa852b0d4ccbf1773a55c1797394621c087c85464cfc7b3cb4"
+            "url": "https://github.com/ungoogled-software/ungoogled-chromium-windows/releases/download/159.0.8154.58-1.1/ungoogled-chromium_159.0.8154.58-1.1_windows_x64.zip",
+            "sha256": "2d0d7967644adf1c96c668bb998fef14ff631c7cfc6ccd9af451a7dd49326d83"
           },
           "install": {
             "type": "portable",
             "archive": "zip"
           },
           "commands": {
-            "chrome": "ungoogled-chromium_158.0.8127.107-1.1_windows_x64/chrome.exe"
+            "chrome": "ungoogled-chromium_159.0.8154.58-1.1_windows_x64/chrome.exe"
           }
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/ungoogled-software/ungoogled-chromium-windows/releases/download/158.0.8127.107-1.1/ungoogled-chromium_158.0.8127.107-1.1_windows_arm64.zip",
-            "sha256": "dc7c65d10f880cc6e449bec2b92ad725d958a6e28d987957daf9d52019ca3ed9"
+            "url": "https://github.com/ungoogled-software/ungoogled-chromium-windows/releases/download/159.0.8154.58-1.1/ungoogled-chromium_159.0.8154.58-1.1_windows_arm64.zip",
+            "sha256": "868364c7ac8a79bebee2da0281a6f1cb0c85d550e4209a8e07c45ba4f62930c1"
           },
           "install": {
             "type": "portable",
             "archive": "zip"
           },
           "commands": {
-            "chrome": "ungoogled-chromium_158.0.8127.107-1.1_windows_arm64/chrome.exe"
+            "chrome": "ungoogled-chromium_159.0.8154.58-1.1_windows_arm64/chrome.exe"
           }
         }
       }

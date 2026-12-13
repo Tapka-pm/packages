@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.26.4"
+      "to": "0.27.0"
     },
-    "0.26.4": {
+    "0.27.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/termaxa/termaxa/releases/download/v0.26.4/termaxa-windows-x86_64.exe",
-            "sha256": "82766441fc54e78e97fb48aadebb424ddaca18f62be8c6b1b4166739ee754fef"
+            "url": "https://github.com/termaxa/termaxa/releases/download/v0.27.0/termaxa-windows-x86_64.exe",
+            "sha256": "d8e468f4c0e01c257e9177221610d7ccce0adeeb0dbbedabc9c35ebe64d9b329"
           },
           "install": {
             "type": "portable",

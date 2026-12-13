@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "2.5.1"
+      "to": "2.5.2"
     },
-    "2.5.1": {
+    "2.5.2": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/MBrassey/agtop/releases/download/v2.5.1/agtop-windows-x86_64.zip",
-            "sha256": "f9391f21c64d7dba622d3b8d77310a8c4b402332f6760ce309eb95fbdee0dc46"
+            "url": "https://github.com/MBrassey/agtop/releases/download/v2.5.2/agtop-windows-x86_64.zip",
+            "sha256": "d9f0e7f72863ec89e127af5c97eb48e523c817b8a509c3b23a178ded91b77273"
           },
           "install": {
             "type": "portable",

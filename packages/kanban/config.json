@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.13.1"
+      "to": "0.13.2"
     },
-    "0.13.1": {
+    "0.13.2": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/kanban-rs/kanban/releases/download/v0.13.1/kanban-v0.13.1-x86_64-pc-windows-msvc.zip",
-            "sha256": "42c43637e10497cb2998d407469d2fbb75bef73b704d9813d780e666b3b04684"
+            "url": "https://github.com/kanban-rs/kanban/releases/download/v0.13.2/kanban-v0.13.2-x86_64-pc-windows-msvc.zip",
+            "sha256": "d44de26d9c9e1a6b87101b99c2f46ca89c4754f080c48c7963e3235bd3b53367"
           },
           "install": {
             "type": "portable",

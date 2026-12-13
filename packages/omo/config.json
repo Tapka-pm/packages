@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "5.1.107"
+      "to": "5.1.109"
     },
-    "5.1.107": {
+    "5.1.109": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/code-yeongyu/oh-my-openagent/releases/download/v5.1.107/omo-windows-x64.exe",
-            "sha256": "dc79863b8b4e5d7bc55d7cf796d09cb82aff38fd1743f22d89a84a2191902789"
+            "url": "https://github.com/code-yeongyu/oh-my-openagent/releases/download/v5.1.109/omo-windows-x64.exe",
+            "sha256": "dfbd88d4bcd8d372782a480ea7811c06bd09ce39932f4f55fad4eedb9c9342fa"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/code-yeongyu/oh-my-openagent/releases/download/v5.1.107/omo-windows-arm64.exe",
-            "sha256": "bbc2c2cfe4c3c7ffeddfd251f44ba5bdd134e3289536155bb7b014be25b7940b"
+            "url": "https://github.com/code-yeongyu/oh-my-openagent/releases/download/v5.1.109/omo-windows-arm64.exe",
+            "sha256": "f21caad1342403dfa8d1032de6bce5c8cec4e5efddd5280fc793a23be2628c62"
           },
           "install": {
             "type": "portable",
