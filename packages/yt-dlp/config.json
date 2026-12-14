@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "2026.12.06"
+      "to": "2026.12.12"
     },
-    "2026.12.06": {
+    "2026.12.12": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.06/yt-dlp.exe",
-            "sha256": "ac8abef21e2c2a6a341cff7969b05497aad40390b22beb5ab1bd1cdcf8792df5"
+            "url": "https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.12/yt-dlp.exe",
+            "sha256": "4ecf269cf8d492df9a1e5c8b52658a2b531bb18cb7739045229707fa3d8c76b6"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.06/yt-dlp_arm64.exe",
-            "sha256": "c573b573e0a12d6889ab9c39a96377026cfb31b50503499f9793cca69c0f6c82"
+            "url": "https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.12/yt-dlp_arm64.exe",
+            "sha256": "3d672ebda85418e572033f6239c9f93f1c93b0db4f85460a84e62333e3e2a229"
           },
           "install": {
             "type": "portable",

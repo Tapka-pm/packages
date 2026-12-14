@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "2.5.0"
+      "to": "2.5.1"
     },
-    "2.5.0": {
+    "2.5.1": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/timkicker/podliner/releases/download/v2.5.0/podliner-win-x64.exe",
-            "sha256": "bd34675332cfa3671d227ccb8b035f9f237d7ce34f7eee038bfddcac932fdd1b"
+            "url": "https://github.com/timkicker/podliner/releases/download/v2.5.1/podliner-win-x64.exe",
+            "sha256": "a82d435f4a21232a615cd21ea4386b54ab1d5c1fe4efd8bb0a3d9ddbff2e876f"
           },
           "install": {
             "type": "portable",

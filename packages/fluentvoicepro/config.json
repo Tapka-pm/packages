@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.6.7"
+      "to": "1.6.9"
     },
-    "1.6.7": {
+    "1.6.9": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/nickotmazgin/fluentvoice-pro/releases/download/v1.6.7/FluentVoicePro-1.6.7-portable-win64.zip",
-            "sha256": "2b79e676e5ad49b2e83bba2a73636604abbca73c3181d8f8bfb01db281450e1f"
+            "url": "https://github.com/nickotmazgin/fluentvoice-pro/releases/download/v1.6.9/FluentVoicePro-1.6.9-portable-win64.zip",
+            "sha256": "42e47e4bf379e03281193c10795945587bd07242b95bfae1585f4f80158ab480"
           },
           "install": {
             "type": "portable",

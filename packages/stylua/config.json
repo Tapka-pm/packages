@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "2.6.0"
+      "to": "2.7.0"
     },
-    "2.6.0": {
+    "2.7.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/JohnnyMorganz/StyLua/releases/download/v2.6.0/stylua-windows-x86_64.zip",
-            "sha256": "fd13b4014e3b779c244bbc03f2c282e357f15bc526de6a6fa5ecbc447538313c"
+            "url": "https://github.com/JohnnyMorganz/StyLua/releases/download/v2.7.0/stylua-windows-x86_64.zip",
+            "sha256": "137708771affeb81cafae6f16fdc34c8c180a9948f7fb1782379bc46edc43c50"
           },
           "install": {
             "type": "portable",

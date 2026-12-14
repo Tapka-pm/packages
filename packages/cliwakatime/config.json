@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "2.28.4"
+      "to": "2.28.5"
     },
-    "2.28.4": {
+    "2.28.5": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/wakatime/wakatime-cli/releases/download/v2.28.4/wakatime-cli-windows-amd64.zip",
-            "sha256": "76f90160dd5268f3b74be2aa75323c9387e79db0874cae71269d1d74c88dd661"
+            "url": "https://github.com/wakatime/wakatime-cli/releases/download/v2.28.5/wakatime-cli-windows-amd64.zip",
+            "sha256": "ab72bd0b49835fc20975193aa6a239ee3397e718f2a600354a03a9f4f24f2650"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/wakatime/wakatime-cli/releases/download/v2.28.4/wakatime-cli-windows-arm64.zip",
-            "sha256": "d3d1d6df9383160fa7a95b592890d60bc39098e1dd72344609729dcb0ab18454"
+            "url": "https://github.com/wakatime/wakatime-cli/releases/download/v2.28.5/wakatime-cli-windows-arm64.zip",
+            "sha256": "9d930b3193846d26a7dd3d51116341bc99973749b85a6bac84a1ccd965059a1c"
           },
           "install": {
             "type": "portable",

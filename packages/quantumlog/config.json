@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.1.0"
+      "to": "0.4.1"
     },
-    "0.1.0": {
+    "0.4.1": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/janpereira-dev/quantum_log/releases/download/v0.1.0/qlog_0.1.0_windows_amd64.zip",
-            "sha256": "fe408003b65a933f825f4d1e862daa177435ec07ea8a534d8800f2afb4af528f"
+            "url": "https://github.com/janpereira-dev/quantum_log/releases/download/v0.4.1/qlog_0.4.1_windows_amd64.zip",
+            "sha256": "069e1e0eb1fae9628d8b9e92bdbe9d35e0ef5a6a08f59e27de5d7d2eec989af5"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/janpereira-dev/quantum_log/releases/download/v0.1.0/qlog_0.1.0_windows_arm64.zip",
-            "sha256": "cbed08f3eb61467baf4d0da9b8ec80c4c7f6906597f09e86a78e9f4b466e4a02"
+            "url": "https://github.com/janpereira-dev/quantum_log/releases/download/v0.4.1/qlog_0.4.1_windows_arm64.zip",
+            "sha256": "064207ca28b5692f82e7f2f7c4d77a75a2dc783abd8ec69f48c2e6a25a736c89"
           },
           "install": {
             "type": "portable",

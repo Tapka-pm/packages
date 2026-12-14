@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.2.6"
+      "to": "1.2.7"
     },
-    "1.2.6": {
+    "1.2.7": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/Syngnat/GoNavi/releases/download/v1.2.6/GoNavi-1.2.6-Windows-Amd64-Portable.zip",
-            "sha256": "3af8478cd4cf4b788b668ddcf86e081df704e21502bcf26724f008925f5a7117"
+            "url": "https://github.com/Syngnat/GoNavi/releases/download/v1.2.7/GoNavi-1.2.7-Windows-Amd64-Portable.zip",
+            "sha256": "bbb21f816c7a186733909a6b0638df0f48454912d2ac1d1fe1181d0dc0458c9d"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/Syngnat/GoNavi/releases/download/v1.2.6/GoNavi-1.2.6-Windows-Arm64-Portable.zip",
-            "sha256": "a54416213e672caae5a10888208cebbe9036b02a1adf5137415a557705cebfc7"
+            "url": "https://github.com/Syngnat/GoNavi/releases/download/v1.2.7/GoNavi-1.2.7-Windows-Arm64-Portable.zip",
+            "sha256": "7b55105217db163a22954eab8ac3ec6f544a2a4169ea3bf04f9308cc7526f046"
           },
           "install": {
             "type": "portable",

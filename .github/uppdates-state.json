@@ -1,7 +1,7 @@
 {
   "checkpoints": [
     {
-      "since": "2026-12-13T19:15:55.920696Z",
+      "since": "2026-12-14T21:11:13.404818Z",
       "repositories": [
         "099popovb2c/opentoolbox",
         "0x192/universal-android-debloater",
@@ -65,13 +65,13 @@
       ]
     },
     {
-      "since": "2026-12-13T19:15:56.945026Z",
+      "since": "2026-12-14T21:11:15.688183Z",
       "repositories": [
         "abemedia/stagelint"
       ]
     },
     {
-      "since": "2026-12-13T19:15:57.257776Z",
+      "since": "2026-12-14T21:11:16.089258Z",
       "repositories": [
         "adamtheturtle/doccmd",
         "adamtheturtle/literalizer-cli",
@@ -119,7 +119,6 @@
         "alire-project/alire",
         "alirezagsm/trayy-windows",
         "alistert/openjazz",
-        "alistgo/alist",
         "aliyun/aliyun-cli",
         "allankoechke/which-win"
       ]
@@ -131,7 +130,13 @@
       ]
     },
     {
-      "since": "2026-12-13T19:15:59.789703Z",
+      "since": "2026-12-13T19:15:57.257776Z",
+      "repositories": [
+        "alistgo/alist"
+      ]
+    },
+    {
+      "since": "2026-12-14T21:11:18.937415Z",
       "repositories": [
         "allanrbo/filesremote",
         "allenbijo/quickssh-terminal",
@@ -191,7 +196,7 @@
       ]
     },
     {
-      "since": "2026-12-13T19:16:03.820474Z",
+      "since": "2026-12-14T21:11:21.662405Z",
       "repositories": [
         "aquaproj/aqua",
         "aquasecurity/trivy",
@@ -211,7 +216,6 @@
         "arndawg/tmux-windows",
         "arndawg/zellij-windows",
         "artempyanykh/marksman",
-        "artexis10/endstate",
         "arturo-lang/arturo",
         "aryanbhosale/pick",
         "aryanbhosale/sh-guard",
@@ -250,13 +254,19 @@
       ]
     },
     {
+      "since": "2026-12-13T19:16:03.820474Z",
+      "repositories": [
+        "artexis10/endstate"
+      ]
+    },
+    {
       "since": "2026-12-03T04:00:03.918140Z",
       "repositories": [
         "asdfjkl/jfxchess"
       ]
     },
     {
-      "since": "2026-12-13T19:16:06.042047Z",
+      "since": "2026-12-14T21:11:23.593485Z",
       "repositories": [
         "autobrr/sfvbrr",
         "autohandai/code-cli",
@@ -311,7 +321,7 @@
       ]
     },
     {
-      "since": "2026-12-13T19:16:07.764297Z",
+      "since": "2026-12-14T21:11:24.903238Z",
       "repositories": [
         "ayoisaiah/f2"
       ]
@@ -341,7 +351,7 @@
       ]
     },
     {
-      "since": "2026-12-13T19:16:09.260425Z",
+      "since": "2026-12-14T21:11:26.835707Z",
       "repositories": [
         "benji377/tooka",
         "benjibutten/micmixer",
@@ -416,7 +426,7 @@
       ]
     },
     {
-      "since": "2026-12-13T19:16:14.233428Z",
+      "since": "2026-12-14T21:11:33.034484Z",
       "repositories": [
         "brightbraincoder/optimus-releases",
         "brightspace/bmx",
@@ -476,7 +486,7 @@
       ]
     },
     {
-      "since": "2026-12-13T19:16:15.387819Z",
+      "since": "2026-12-14T21:11:34.745987Z",
       "repositories": [
         "cclavin/pios",
         "ccoors/valeronoi",
@@ -531,7 +541,7 @@
       ]
     },
     {
-      "since": "2026-12-13T19:16:15.578144Z",
+      "since": "2026-12-14T21:11:35.140205Z",
       "repositories": [
         "classicoldsong/apollo",
         "claudiodangelis/qrcp",
@@ -591,7 +601,7 @@
       ]
     },
     {
-      "since": "2026-12-13T19:16:22.655310Z",
+      "since": "2026-12-14T21:11:42.920493Z",
       "repositories": [
         "corsinvest/cv4pve-vdi",
         "cosineai/cli",
@@ -656,7 +666,7 @@
       ]
     },
     {
-      "since": "2026-12-13T19:16:24.494290Z",
+      "since": "2026-12-14T21:11:45.903466Z",
       "repositories": [
         "datalust/seq-forwarder",
         "datalust/seqcli",
@@ -716,7 +726,7 @@
       ]
     },
     {
-      "since": "2026-12-13T19:16:24.896311Z",
+      "since": "2026-12-14T21:11:46.616676Z",
       "repositories": [
         "diorser/litemonitor",
         "direnv/direnv",
@@ -776,7 +786,7 @@
       ]
     },
     {
-      "since": "2026-12-13T19:16:25.898005Z",
+      "since": "2026-12-14T21:11:48.683167Z",
       "repositories": [
         "easy-install/easy-install",
         "easytier/easytier",
@@ -841,7 +851,7 @@
       ]
     },
     {
-      "since": "2026-12-13T19:16:26.821363Z",
+      "since": "2026-12-14T21:11:51.006702Z",
       "repositories": [
         "esengine/deepseek-reasonix",
         "espensev/themetoggle",
@@ -901,7 +911,7 @@
       ]
     },
     {
-      "since": "2026-12-13T19:16:27.256192Z",
+      "since": "2026-12-14T21:11:51.697757Z",
       "repositories": [
         "fasterinnerlooper/mdterm",
         "fastfetch-cli/fastfetch",
@@ -953,25 +963,25 @@
       ]
     },
     {
-      "since": "2026-12-13T19:16:33.442390Z",
+      "since": "2026-12-14T21:11:53.609464Z",
       "repositories": [
         "fernandotonon/qtmesheditor"
       ]
     },
     {
-      "since": "2026-12-13T19:16:33.620458Z",
+      "since": "2026-12-14T21:11:53.961583Z",
       "repositories": [
         "flowscripter/example-host-application"
       ]
     },
     {
-      "since": "2026-12-13T19:16:33.818041Z",
+      "since": "2026-12-14T21:11:54.304533Z",
       "repositories": [
         "flowscripter/flowscripter-io-cli"
       ]
     },
     {
-      "since": "2026-12-13T19:16:34.011080Z",
+      "since": "2026-12-14T21:11:54.647866Z",
       "repositories": [
         "forgelabssoft/driveforge",
         "forkgram/tdesktop",
@@ -1026,7 +1036,7 @@
       ]
     },
     {
-      "since": "2026-12-13T19:16:36.158204Z",
+      "since": "2026-12-14T21:11:55.680370Z",
       "repositories": [
         "git-ecosystem/git-credential-manager",
         "git-fire/git-fire",
@@ -1086,7 +1096,7 @@
       ]
     },
     {
-      "since": "2026-12-13T19:16:38.810159Z",
+      "since": "2026-12-14T21:11:56.784302Z",
       "repositories": [
         "gorecodecom/goregraph",
         "goreleaser/goreleaser",
@@ -1151,7 +1161,7 @@
       ]
     },
     {
-      "since": "2026-12-13T19:16:39.664165Z",
+      "since": "2026-12-14T21:11:57.771390Z",
       "repositories": [
         "handruin/spdif-ka",
         "haowang02/agent-session-cleaner",
@@ -1210,13 +1220,13 @@
       ]
     },
     {
-      "since": "2026-12-13T19:16:42.688291Z",
+      "since": "2026-12-14T21:11:58.541286Z",
       "repositories": [
         "henryxiaoyang/realtime-tex"
       ]
     },
     {
-      "since": "2026-12-13T19:16:42.884061Z",
+      "since": "2026-12-14T21:11:58.856229Z",
       "repositories": [
         "hoang-long2012/diskinfo",
         "hoijunkim/flip",
@@ -1281,7 +1291,7 @@
       ]
     },
     {
-      "since": "2026-12-13T19:16:44.083431Z",
+      "since": "2026-12-14T21:12:01.290546Z",
       "repositories": [
         "igorbayerl/nanovision",
         "igorls/context-builder",
@@ -1341,7 +1351,7 @@
       ]
     },
     {
-      "since": "2026-12-13T19:16:44.487992Z",
+      "since": "2026-12-14T21:12:02.166109Z",
       "repositories": [
         "ja-ortiz-uniandes/git-crypt-windows-builds",
         "jabba-team/jabba",
@@ -1406,7 +1416,7 @@
       ]
     },
     {
-      "since": "2026-12-13T19:16:45.452717Z",
+      "since": "2026-12-14T21:12:04.809027Z",
       "repositories": [
         "jishnuteegala/git-chunks",
         "jishnuteegala/stalelink",
@@ -1466,7 +1476,7 @@
       ]
     },
     {
-      "since": "2026-12-13T19:16:46.576832Z",
+      "since": "2026-12-14T21:12:08.385775Z",
       "repositories": [
         "justsenger/exhyperv",
         "jvonscheidt/ibkr-etaxstatement",
@@ -1526,7 +1536,7 @@
       ]
     },
     {
-      "since": "2026-12-13T19:16:48.115220Z",
+      "since": "2026-12-14T21:12:09.068623Z",
       "repositories": [
         "knifmelti/wau-settings-gui",
         "koalafacts/heroparser",
@@ -1591,10 +1601,9 @@
       ]
     },
     {
-      "since": "2026-12-13T19:16:49.296792Z",
+      "since": "2026-12-14T21:12:10.029695Z",
       "repositories": [
         "leazoot/clift",
-        "leduftw/monad",
         "leeter/winmtr-refresh",
         "leg0/greymd",
         "legendary-gl/legendary",
@@ -1644,6 +1653,12 @@
       ]
     },
     {
+      "since": "2026-12-13T19:16:49.296792Z",
+      "repositories": [
+        "leduftw/monad"
+      ]
+    },
+    {
       "since": "2026-12-04T05:24:10.996472Z",
       "repositories": [
         "libvips/build-win64-mxe"
@@ -1656,7 +1671,7 @@
       ]
     },
     {
-      "since": "2026-12-13T19:16:50.364635Z",
+      "since": "2026-12-14T21:12:11.449900Z",
       "repositories": [
         "louishitchcock/serialmonitor",
         "louisjrdev/media-cli",
@@ -1721,7 +1736,7 @@
       ]
     },
     {
-      "since": "2026-12-13T19:16:53.025709Z",
+      "since": "2026-12-14T21:12:12.799453Z",
       "repositories": [
         "mantej-singh/stt-cli",
         "mantougg/awem",
@@ -1781,7 +1796,7 @@
       ]
     },
     {
-      "since": "2026-12-13T19:16:54.903756Z",
+      "since": "2026-12-14T21:12:13.798363Z",
       "repositories": [
         "merbanan/rtl_433",
         "mercator-ocean/copernicus-marine-toolbox",
@@ -1841,7 +1856,7 @@
       ]
     },
     {
-      "since": "2026-12-13T19:16:55.727765Z",
+      "since": "2026-12-14T21:12:15.833218Z",
       "repositories": [
         "miragecze/migrato",
         "misitebao/misitebao",
@@ -1901,7 +1916,7 @@
       ]
     },
     {
-      "since": "2026-12-13T19:16:57.626787Z",
+      "since": "2026-12-14T21:12:17.359175Z",
       "repositories": [
         "mukunku/parquetviewer",
         "mulhamna/jira-commands",
@@ -1971,7 +1986,7 @@
       ]
     },
     {
-      "since": "2026-12-13T19:17:00.102495Z",
+      "since": "2026-12-14T21:12:20.026554Z",
       "repositories": [
         "nextdns/nextdns",
         "nextest-rs/nextest",
@@ -2031,7 +2046,7 @@
       ]
     },
     {
-      "since": "2026-12-13T19:17:00.676366Z",
+      "since": "2026-12-14T21:12:21.998759Z",
       "repositories": [
         "odinocano/3va",
         "officedev/microsoft-365-agents-toolkit",
@@ -2072,7 +2087,6 @@
         "opendsc/opendsc",
         "openpubkey/opkssh",
         "openrundev/openrun",
-        "openselena/open-omni",
         "opentofu/opentofu",
         "opsly/homebrew-cli",
         "optiscaler-client/optiscaler-client",
@@ -2091,7 +2105,13 @@
       ]
     },
     {
-      "since": "2026-12-13T19:17:02.914089Z",
+      "since": "2026-12-13T19:17:00.676366Z",
+      "repositories": [
+        "openselena/open-omni"
+      ]
+    },
+    {
+      "since": "2026-12-14T21:12:23.116064Z",
       "repositories": [
         "ordinlabs/wsm-cli",
         "orgmentem/papio",
@@ -2156,7 +2176,7 @@
       ]
     },
     {
-      "since": "2026-12-13T19:17:04.644127Z",
+      "since": "2026-12-14T21:12:24.043519Z",
       "repositories": [
         "pdfcpu/pdfcpu",
         "peanut996/cloudflarewarpspeedtest",
@@ -2211,7 +2231,7 @@
       ]
     },
     {
-      "since": "2026-12-13T19:17:04.977742Z",
+      "since": "2026-12-14T21:12:25.291332Z",
       "repositories": [
         "prometheus-community/windows_exporter",
         "promethyxx/oxyon",
@@ -2271,7 +2291,7 @@
       ]
     },
     {
-      "since": "2026-12-13T19:17:05.407817Z",
+      "since": "2026-12-14T21:12:27.129743Z",
       "repositories": [
         "ratomirjovanovic/pandaward",
         "raycarrot/raymancontrolpanel",
@@ -2347,7 +2367,7 @@
       ]
     },
     {
-      "since": "2026-12-13T19:17:08.790040Z",
+      "since": "2026-12-14T21:12:29.878563Z",
       "repositories": [
         "roethlar/blit",
         "rohitkumarnaidu/forgevena",
@@ -2406,7 +2426,7 @@
       ]
     },
     {
-      "since": "2026-12-13T19:17:10.925558Z",
+      "since": "2026-12-14T21:12:32.450670Z",
       "repositories": [
         "salvatoresorvillo/vistacare",
         "samsidparty/oberonremote",
@@ -2471,7 +2491,7 @@
       ]
     },
     {
-      "since": "2026-12-13T19:17:11.763659Z",
+      "since": "2026-12-14T21:12:34.440723Z",
       "repositories": [
         "sharevox/sharevox",
         "sharkdp/hexyl",
@@ -2536,7 +2556,7 @@
       ]
     },
     {
-      "since": "2026-12-13T19:17:14.734068Z",
+      "since": "2026-12-14T21:12:36.994940Z",
       "repositories": [
         "slidict/wip",
         "sluicesync/sluice",
@@ -2596,7 +2616,7 @@
       ]
     },
     {
-      "since": "2026-12-13T19:17:15.855797Z",
+      "since": "2026-12-14T21:12:38.725218Z",
       "repositories": [
         "splunk/acs-cli",
         "sputt/wabbitemu",
@@ -2661,7 +2681,7 @@
       ]
     },
     {
-      "since": "2026-12-13T19:17:20.310834Z",
+      "since": "2026-12-14T21:12:40.797979Z",
       "repositories": [
         "suzuki-shunsuke/pinact",
         "svenstaro/miniserve",
@@ -2721,7 +2741,7 @@
       ]
     },
     {
-      "since": "2026-12-13T19:17:21.551101Z",
+      "since": "2026-12-14T21:12:42.962415Z",
       "repositories": [
         "teradata-labs/loom",
         "termaxa/termaxa",
@@ -2781,7 +2801,7 @@
       ]
     },
     {
-      "since": "2026-12-13T19:17:22.485060Z",
+      "since": "2026-12-14T21:12:46.739482Z",
       "repositories": [
         "tofuutils/tenv",
         "tolgamorf/env2op-cli",
@@ -2841,7 +2861,7 @@
       ]
     },
     {
-      "since": "2026-12-13T19:17:26.158861Z",
+      "since": "2026-12-14T21:12:47.850292Z",
       "repositories": [
         "urlscan/urlscan-cli",
         "urwithajit9/evnx",
@@ -2865,7 +2885,6 @@
         "vectorsolus/gitfuse",
         "veirt/weathr",
         "ventoy/ventoy",
-        "vercel-labs/zerolang",
         "versent/saml2aws",
         "version-fox/vfox",
         "very-good-software-ltd/markdown-style",
@@ -2895,13 +2914,19 @@
       ]
     },
     {
+      "since": "2026-12-13T19:17:26.158861Z",
+      "repositories": [
+        "vercel-labs/zerolang"
+      ]
+    },
+    {
       "since": "2026-12-09T18:04:19.030751Z",
       "repositories": [
         "verdictan/packages"
       ]
     },
     {
-      "since": "2026-12-13T19:17:26.838257Z",
+      "since": "2026-12-14T21:12:49.811573Z",
       "repositories": [
         "vriesdemichael/bitbucket-data-center-cli",
         "vruttant/termai",
@@ -2966,7 +2991,7 @@
       ]
     },
     {
-      "since": "2026-12-13T19:17:29.283853Z",
+      "since": "2026-12-14T21:12:53.084470Z",
       "repositories": [
         "xcompassionate/pageturn",
         "xecrets/xecrets-cli",
@@ -3024,7 +3049,7 @@
       ]
     },
     {
-      "since": "2026-12-13T19:17:30.453488Z",
+      "since": "2026-12-14T21:12:54.729364Z",
       "repositories": [
         "xyproto/algernon"
       ]
@@ -3036,7 +3061,7 @@
       ]
     },
     {
-      "since": "2026-12-13T19:17:30.839749Z",
+      "since": "2026-12-14T21:12:55.285823Z",
       "repositories": [
         "yhirose/culebra",
         "yitsushi/totp-cli",
@@ -3096,7 +3121,7 @@
       ]
     },
     {
-      "since": "2026-12-13T19:17:31.689551Z",
+      "since": "2026-12-14T21:12:56.809021Z",
       "repositories": [
         "zzy-min/qling"
       ]
@@ -3138,7 +3163,8 @@
     ],
     "3899/ncmm": [
       460434080,
-      470907851
+      470907851,
+      481068614
     ],
     "3ll3d00d/beqdesigner": [
       367249692
@@ -3247,7 +3273,8 @@
     ],
     "adamtheturtle/doccmd": [
       390335964,
-      477398158
+      477398158,
+      481718907
     ],
     "adamtheturtle/literalizer-cli": [
       458428283
@@ -3339,11 +3366,6 @@
       477994322
     ],
     "aitherium/aither-adk": [
-      473125915,
-      475624539,
-      475579992,
-      475559514,
-      475495722,
       475453905,
       475444220,
       475366278,
@@ -3370,7 +3392,12 @@
       477985560,
       477965846,
       477646369,
-      479857967
+      479857967,
+      480673723,
+      479981149,
+      479918363,
+      479899054,
+      479889962
     ],
     "ajeetdsouza/zoxide": [
       348947357,
@@ -3409,7 +3436,9 @@
       466336379,
       455392077,
       480427951,
-      479884014
+      479884014,
+      481811894,
+      481573190
     ],
     "alibaba/open-code-review": [
       467225575,
@@ -3442,7 +3471,8 @@
       451010115,
       476574416,
       474515766,
-      477487951
+      477487951,
+      480934306
     ],
     "allankoechke/which-win": [
       352133089
@@ -3494,7 +3524,8 @@
       478938963,
       478296991,
       480089978,
-      479822275
+      479822275,
+      480770235
     ],
     "amdphreak/evolution-engine": [
       300115417
@@ -3581,12 +3612,6 @@
       305859071
     ],
     "anyrayhq/install": [
-      467666971,
-      467463005,
-      467383859,
-      466070671,
-      464741024,
-      471125897,
       471125096,
       471082542,
       471081652,
@@ -3612,7 +3637,13 @@
       478166980,
       478165176,
       476975376,
-      480196976
+      480196976,
+      481499073,
+      481499079,
+      481497050,
+      481229455,
+      481227793,
+      480197972
     ],
     "aoguai/qqtoexcel": [
       163501350
@@ -3826,7 +3857,9 @@
       471065198,
       472072676,
       474760498,
-      479413694
+      479413694,
+      480168227,
+      480158319
     ],
     "avrdudes/avrdude": [
       386860639
@@ -3863,7 +3896,8 @@
     "ayoisaiah/f2": [
       261216797,
       479213148,
-      477698797
+      477698797,
+      480184782
     ],
     "ayoisaiah/focus": [
       137786531
@@ -3971,7 +4005,9 @@
       467645594,
       466194235,
       451510430,
-      467709475
+      467709475,
+      480759729,
+      480649960
     ],
     "bergerpascal/msix_commander": [
       25851655
@@ -4066,7 +4102,8 @@
       322870862
     ],
     "blankspruce/gersemi": [
-      401102223
+      401102223,
+      480626554
     ],
     "blinue/magpie": [
       415565705
@@ -4148,7 +4185,8 @@
       475344476,
       474371928,
       478154366,
-      477935129
+      477935129,
+      479830578
     ],
     "brightblock/hyprlayer-cli": [
       450583446
@@ -4203,7 +4241,9 @@
       474698040,
       476155085,
       476074721,
-      478021021
+      478021021,
+      480998805,
+      480920421
     ],
     "buildmodeone/oph-cli": [
       444074744
@@ -4499,12 +4539,6 @@
       428119061
     ],
     "co2-lab/anchors": [
-      470639712,
-      470631492,
-      470612749,
-      472203363,
-      474197602,
-      474158622,
       473182217,
       473104105,
       472987884,
@@ -4530,7 +4564,13 @@
       477468644,
       477418838,
       477407423,
-      479628639
+      479628639,
+      481828064,
+      481789603,
+      481728754,
+      481696649,
+      479810720,
+      479800648
     ],
     "co2water/agentegress": [
       436228719
@@ -4558,7 +4598,12 @@
       478055663,
       479156401,
       480232541,
-      480035971
+      480035971,
+      481875699,
+      481836681,
+      481720484,
+      481059732,
+      480645640
     ],
     "codectory/autoactions": [
       204553038
@@ -4574,7 +4619,8 @@
       474278405
     ],
     "codezeno/claude-code-usage-monitor": [
-      462989777
+      462989777,
+      480439656
     ],
     "coldhighsun/aiusagemonitor": [
       441341530
@@ -4737,7 +4783,8 @@
     ],
     "cycl0o0/opendeezer": [
       353954842,
-      479247279
+      479247279,
+      480194138
     ],
     "cyclonedx/cyclonedx-cli": [
       358917103
@@ -4784,7 +4831,13 @@
       477775388,
       477755883,
       479032271,
-      479388451
+      479388451,
+      481146943,
+      480996163,
+      480854324,
+      480632659,
+      480443862,
+      480320080
     ],
     "danielpalme/reportgenerator": [
       468279946,
@@ -5051,7 +5104,8 @@
     "ditotechnologies/brushcue": [
       463008972,
       468739971,
-      474715758
+      474715758,
+      480914463
     ],
     "divverent/aaaaxy": [
       414713733
@@ -5158,7 +5212,8 @@
       465159132,
       471608375,
       474154464,
-      479813248
+      479813248,
+      479908085
     ],
     "dr-noob/cpufetch": [
       258981773
@@ -5276,7 +5331,8 @@
       441328409
     ],
     "eitsupi/arf": [
-      452792028
+      452792028,
+      480620562
     ],
     "eksctl-io/eksctl": [
       451722815,
@@ -5373,7 +5429,6 @@
       340166558
     ],
     "ericcurtin/inferrs": [
-      466261072,
       466200927,
       466187355,
       465909621,
@@ -5403,12 +5458,15 @@
       480061628,
       479991384,
       479929411,
-      479404208
+      479404208,
+      480929009,
+      480333453
     ],
     "ericfitz/agentbus": [
       463943135,
       473153890,
-      476222088
+      476222088,
+      480873655
     ],
     "erickutcher/httpdownloader": [
       268872315
@@ -5566,7 +5624,8 @@
       465690162,
       464127565,
       470864362,
-      479939585
+      479939585,
+      481098772
     ],
     "fastfetch-cli/fastfetch": [
       461339180
@@ -5589,7 +5648,8 @@
       473634653,
       476047540,
       476318094,
-      479041494
+      479041494,
+      481013011
     ],
     "feci/parley-deck-cli": [
       429943354,
@@ -5922,7 +5982,11 @@
       478243912,
       477931381,
       479449280,
-      478778334
+      478778334,
+      482099654,
+      481909550,
+      481676313,
+      481381660
     ],
     "getsops/sops": [
       358471161
@@ -6068,7 +6132,8 @@
       462148724,
       469943288,
       471228846,
-      479208941
+      479208941,
+      480404506
     ],
     "go-shiori/shiori": [
       250348827
@@ -6428,7 +6493,8 @@
     ],
     "heniokhos-systems/kernrift": [
       440532302,
-      480631595
+      480631595,
+      481697375
     ],
     "heniokhos-systems/mlrift": [
       362535119
@@ -6507,8 +6573,6 @@
       370338079
     ],
     "holland-built/bloxsmith": [
-      475599672,
-      475515558,
       475449956,
       475363498,
       475293260,
@@ -6538,7 +6602,9 @@
       477604397,
       479901974,
       479612040,
-      479491825
+      479491825,
+      480296625,
+      480069552
     ],
     "holographichat/yae": [
       377093966
@@ -6609,7 +6675,8 @@
     ],
     "hyeonbungi/sync-ai-clis": [
       347839514,
-      471364101
+      471364101,
+      481193486
     ],
     "hynetworks/hysteria": [
       445727906
@@ -6621,7 +6688,8 @@
       450846675
     ],
     "i2van/winnumtip": [
-      459671363
+      459671363,
+      480634166
     ],
     "iamazeem/spancopy": [
       214126438
@@ -6805,7 +6873,8 @@
     "ishii-masaki-646/gyazo-mcp-server": [
       389646572,
       466025011,
-      474751879
+      474751879,
+      481514671
     ],
     "ishizakahiroshi/many-ai-cli": [
       453758815,
@@ -6908,10 +6977,13 @@
     ],
     "janosmiko/lfk": [
       465041038,
-      473216666
+      473216666,
+      481321574
     ],
     "janpereira-dev/quantum_log": [
-      373374411
+      373374411,
+      480885929,
+      480808171
     ],
     "jantari/rewinged": [
       351839578
@@ -7028,7 +7100,8 @@
       289554202
     ],
     "jmrplens/gitlab-mcp-server": [
-      454712522
+      454712522,
+      480445872
     ],
     "jmrplens/libgen-mcp": [
       404196754
@@ -7050,7 +7123,8 @@
       188297815
     ],
     "johnnymorganz/stylua": [
-      409001009
+      409001009,
+      480519855
     ],
     "johnperky/resolutionfilemanager": [
       460849335
@@ -7120,7 +7194,10 @@
       475897447,
       477299026,
       480032852,
-      479513554
+      479513554,
+      480823522,
+      480475803,
+      480406430
     ],
     "jschell/heic-convert": [
       285507431
@@ -7157,7 +7234,8 @@
       451083451
     ],
     "junegunn/fzf": [
-      437549791
+      437549791,
+      481655123
     ],
     "justarchinet/archisteamfarm": [
       423706074,
@@ -7394,7 +7472,8 @@
       420777458,
       470477439,
       478861915,
-      478044490
+      478044490,
+      480157591
     ],
     "kubewall/kubewall": [
       380733446
@@ -7569,7 +7648,9 @@
       473389607,
       474709108,
       478464937,
-      478333965
+      478333965,
+      482030024,
+      481400338
     ],
     "libredsc/dsc-databricks": [
       363509351
@@ -7613,7 +7694,8 @@
     ],
     "liukaizheng/zevria": [
       459855326,
-      470907422
+      470907422,
+      480156817
     ],
     "livekit/livekit-cli": [
       466984853,
@@ -7683,7 +7765,9 @@
       437338678
     ],
     "luals/lua-language-server": [
-      411259873
+      411259873,
+      480263299,
+      480226575
     ],
     "luanti-org/luanti": [
       463739252
@@ -7719,7 +7803,9 @@
       474793699,
       477473562,
       476645874,
-      478438843
+      478438843,
+      480940321,
+      480248530
     ],
     "lupeydev/cge-ripper": [
       397803875
@@ -7950,7 +8036,8 @@
     ],
     "max-sixty/worktrunk": [
       453833402,
-      473174021
+      473174021,
+      480887905
     ],
     "maximumadhd/roblox-studio-mod-manager": [
       449350722,
@@ -8039,7 +8126,9 @@
       466871234,
       465195751,
       473372933,
-      476913441
+      476913441,
+      481576088,
+      480617505
     ],
     "microsoft/applicationinspector": [
       444678178
@@ -8131,7 +8220,8 @@
       373994739
     ],
     "mikefarah/yq": [
-      438743172
+      438743172,
+      480065479
     ],
     "milanm/aztree": [
       408913787
@@ -8252,10 +8342,12 @@
       434619578
     ],
     "mq1/tinywiibackupmanager": [
-      441728455
+      441728455,
+      480355217
     ],
     "mr-karan/doggo": [
-      420373474
+      420373474,
+      481146521
     ],
     "mr1cecream/modbreeze": [
       107368664
@@ -8335,7 +8427,8 @@
     ],
     "mwo-dk/coxswain": [
       462195019,
-      471210293
+      471210293,
+      480370836
     ],
     "mycode83/godirb": [
       381245132
@@ -8423,7 +8516,8 @@
       480188638,
       480164212,
       480064349,
-      479717282
+      479717282,
+      481235649
     ],
     "nebinfra/nebguard-dist": [
       466623040,
@@ -8528,7 +8622,8 @@
       403654144
     ],
     "nickotmazgin/fluentvoice-pro": [
-      438250179
+      438250179,
+      480491418
     ],
     "nicoavanzdev/dtach-rs": [
       317693831
@@ -8670,7 +8765,8 @@
     "oipoistar/tinta": [
       466135403,
       454016173,
-      479029208
+      479029208,
+      480449809
     ],
     "okabe-rintarou-0/jboxtransfercli": [
       151851611
@@ -9146,7 +9242,8 @@
       472245481,
       473914590,
       475087143,
-      476591448
+      476591448,
+      480226498
     ],
     "pratham15541/disktracker": [
       355163139
@@ -9197,7 +9294,9 @@
       468839936,
       468800270,
       468782212,
-      468770945
+      468770945,
+      481096056,
+      481021132
     ],
     "putnam/binmerge": [
       146162360
@@ -9224,7 +9323,8 @@
     "qilang-project/qi": [
       466494141,
       443696346,
-      477627327
+      477627327,
+      481592571
     ],
     "qingchencloud/cftunnel": [
       397259849
@@ -9307,7 +9407,8 @@
     ],
     "ransh2014/gt7telemtrace": [
       466600024,
-      453714108
+      453714108,
+      480458758
     ],
     "ransome1/sleek": [
       466764553,
@@ -9508,7 +9609,9 @@
       471957168,
       473789989,
       475426172,
-      479688678
+      479688678,
+      480862066,
+      480329043
     ],
     "router-for-me/cliproxyapi": [
       468744533,
@@ -9523,7 +9626,9 @@
       475066175,
       479165630,
       479052500,
-      478376787
+      478376787,
+      480675686,
+      480480302
     ],
     "rpaasch/aulasync": [
       433546343
@@ -9613,7 +9718,8 @@
       375658244
     ],
     "s205109/ahkflowapp": [
-      324788223
+      324788223,
+      480543134
     ],
     "s42yt/fresh": [
       465369289
@@ -9748,7 +9854,8 @@
     "sebastienrousseau/stratos": [
       422671793,
       469622173,
-      479257625
+      479257625,
+      480626233
     ],
     "securecloudgroup/smartbrain_3000": [
       430968412
@@ -9852,7 +9959,8 @@
     "shreyam1008/dbterm": [
       388151394,
       470949791,
-      470918525
+      470918525,
+      480572310
     ],
     "shrimpbrime/sb-ssd-temps-releases": [
       462011292
@@ -10062,7 +10170,8 @@
       466856424,
       466130468,
       457638180,
-      478852732
+      478852732,
+      480539582
     ],
     "sosomlab/nexa-beep": [
       454556437,
@@ -10368,7 +10477,8 @@
     "syngnat/gonavi": [
       465859780,
       462383403,
-      471265746
+      471265746,
+      480553734
     ],
     "sztheory/exifcleaner": [
       440201170
@@ -10450,7 +10560,8 @@
       467195382
     ],
     "taurusxin/ncmdump": [
-      252242979
+      252242979,
+      481325937
     ],
     "taygunsavas/git-tangle": [
       288990503
@@ -10619,7 +10730,8 @@
       346232386
     ],
     "timkicker/podliner": [
-      449185079
+      449185079,
+      479900783
     ],
     "timokoessler/2faguard": [
       408933690
@@ -10714,7 +10826,8 @@
       173562946
     ],
     "tree-sitter/tree-sitter": [
-      437519490
+      437519490,
+      480955693
     ],
     "trzsz/lrzsz-win32": [
       132399947
@@ -10929,7 +11042,8 @@
       480122695,
       480104382,
       480074220,
-      479912307
+      479912307,
+      481488320
     ],
     "versent/saml2aws": [
       205710423
@@ -10979,7 +11093,8 @@
       434741848
     ],
     "vmvarela/sql-pipe": [
-      410544451
+      410544451,
+      481139082
     ],
     "voidtools/es": [
       454185353
@@ -11059,7 +11174,8 @@
       209160155
     ],
     "wakatime/wakatime-cli": [
-      435806600
+      435806600,
+      481068066
     ],
     "walles/moor": [
       463796686
@@ -11092,7 +11208,8 @@
     "weita2026/ait-native": [
       473816539,
       469820559,
-      430978013
+      430978013,
+      481993434
     ],
     "wep-56/tlegado": [
       401891801
@@ -11142,7 +11259,8 @@
       469883555,
       468783439,
       470490079,
-      479991379
+      479991379,
+      480770784
     ],
     "wixtoolset/wix": [
       424826876
@@ -11179,7 +11297,10 @@
       480003769,
       479943434,
       479930614,
-      479918842
+      479918842,
+      481130721,
+      480956468,
+      480567964
     ],
     "x-motemen/ghq": [
       432843858
@@ -11329,13 +11450,16 @@
     ],
     "yanming-lxb/pytexmk": [
       447075313,
-      470119556
+      470119556,
+      481278049
     ],
     "yannh/kubeconform": [
       334579843
     ],
     "yashau/prick": [
-      450755186
+      450755186,
+      480672695,
+      480658295
     ],
     "yatli/fvim": [
       148117965
@@ -11393,7 +11517,8 @@
     ],
     "yt-dlp/yt-dlp": [
       470792064,
-      456135755
+      456135755,
+      479954157
     ],
     "yutat23/lsoff": [
       444334392

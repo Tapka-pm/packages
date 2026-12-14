@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.5.0"
+      "to": "1.6.0"
     },
-    "1.5.0": {
+    "1.6.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/fasterinnerlooper/mdterm/releases/download/v1.5.0/mdterm-win-x64.zip",
-            "sha256": "fe18c529e70c330cbfadeb1f43d4a3c49f620836b10d9aae5d93ec3c883f0e2f"
+            "url": "https://github.com/fasterinnerlooper/mdterm/releases/download/v1.6.0/mdterm-win-x64.zip",
+            "sha256": "cbe32f69aa4886e58778a7dd30d800d451d3876026b2088b6fda42c97caac741"
           },
           "install": {
             "type": "portable",

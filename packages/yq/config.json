@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "4.54.3"
+      "to": "4.55.1"
     },
-    "4.54.3": {
+    "4.55.1": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/mikefarah/yq/releases/download/v4.54.3/yq_windows_amd64.exe",
-            "sha256": "066ea0a09a282e47588ec1e1867280ff5ede458f7183617a2d99012e4e34f18a"
+            "url": "https://github.com/mikefarah/yq/releases/download/v4.55.1/yq_windows_amd64.exe",
+            "sha256": "a9d709afb70d6ac5dc1a4e710560158c856b62041ca2759aa7fdb2b1f8929878"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/mikefarah/yq/releases/download/v4.54.3/yq_windows_arm64.exe",
-            "sha256": "a0c37ad85f4dafdabeaaf46127e408356fd480b7096e3a41e5dede2f3e46080d"
+            "url": "https://github.com/mikefarah/yq/releases/download/v4.55.1/yq_windows_arm64.exe",
+            "sha256": "61df85a6fb61fbd44fd3f73032463ebbdbe9ba630e46ab46bd0820b82ef6d1a7"
           },
           "install": {
             "type": "portable",

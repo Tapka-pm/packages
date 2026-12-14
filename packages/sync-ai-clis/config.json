@@ -5,16 +5,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.5.0"
+      "to": "0.5.1"
     },
-    "0.5.0": {
+    "0.5.1": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/hyeonbungi/sync-ai-clis/releases/download/v0.5.0/sync-ai-clis-x86_64-pc-windows-msvc.msi",
-            "sha256": "d280cadb8574d172350e3376cb599b6deded9a24f61b22fb025571b7b5575dbd"
+            "url": "https://github.com/hyeonbungi/sync-ai-clis/releases/download/v0.5.1/sync-ai-clis-x86_64-pc-windows-msvc.msi",
+            "sha256": "1f54c9b9a61eb5890b9c10e778bf2efac52128a40474e3d30c25de927daec4da"
           },
           "install": {
             "type": "msi",
