@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.17.3"
+      "to": "1.18.0"
     },
-    "1.17.3": {
+    "1.18.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/JRpersonal/streborn/releases/download/v1.17.3/STR-Windows.exe",
-            "sha256": "220a74969f6ead68a7871c4a0653f94cf07ddd8e3482edd3c0fff82462a549b5"
+            "url": "https://github.com/JRpersonal/streborn/releases/download/v1.18.0/STR-Windows.exe",
+            "sha256": "2919fd93c9fb0739a234afe392bedd1e660d04dfe2906c4ae3388671110fa338"
           },
           "install": {
             "type": "portable",

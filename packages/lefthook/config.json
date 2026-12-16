@@ -4,36 +4,36 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "2.3.2"
+      "to": "2.3.3"
     },
-    "2.3.2": {
+    "2.3.3": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/evilmartians/lefthook/releases/download/v2.3.2/lefthook_2.3.2_Windows_x86_64.exe",
-            "sha256": "8d32b83d93abf30d89de7d45151ab4311cf97c187d7e7db8ddec9549d4517558"
+            "url": "https://github.com/evilmartians/lefthook/releases/download/v2.3.3/lefthook_2.3.3_Windows_x86_64.exe",
+            "sha256": "145a1ebd724a9d3ef032fd8f3267a44dd5198756c73c05502894e3d35fb6a036"
           },
           "install": {
             "type": "portable",
             "script": "install.ps1"
           },
           "commands": {
-            "lefthook": "lefthook_2.3.2_Windows_x86_64.exe"
+            "lefthook": "lefthook_2.3.3_Windows_x86_64.exe"
           }
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/evilmartians/lefthook/releases/download/v2.3.2/lefthook_2.3.2_Windows_arm64.exe",
-            "sha256": "db03af9e4df31611121d6690c834c7368f4f48eb01b580097a22a877f750612c"
+            "url": "https://github.com/evilmartians/lefthook/releases/download/v2.3.3/lefthook_2.3.3_Windows_arm64.exe",
+            "sha256": "98880171ff195b1be75628b964259bb65210938f0a6946362ede56d89d3dbc6c"
           },
           "install": {
             "type": "portable",
             "script": "install.ps1"
           },
           "commands": {
-            "lefthook": "lefthook_2.3.2_Windows_arm64.exe"
+            "lefthook": "lefthook_2.3.3_Windows_arm64.exe"
           }
         }
       }

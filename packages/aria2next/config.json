@@ -4,36 +4,36 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "3.1.4"
+      "to": "3.1.5"
     },
-    "3.1.4": {
+    "3.1.5": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/AnInsomniacy/aria2-next/releases/download/v3.1.4/aria2-next-3.1.4-windows-x86_64.exe",
-            "sha256": "96807543d0e7661caa92b053e4713b74fd97fe02958b1061a49d568bd3209ea2"
+            "url": "https://github.com/AnInsomniacy/aria2-next/releases/download/v3.1.5/aria2-next-3.1.5-windows-x86_64.exe",
+            "sha256": "d75ad2c0df54f55bfbbac368b891328e4d5cedafce2b7f78ce58663474b5b9ca"
           },
           "install": {
             "type": "portable",
             "script": "install.ps1"
           },
           "commands": {
-            "aria2-next": "aria2-next-3.1.4-windows-x86_64.exe"
+            "aria2-next": "aria2-next-3.1.5-windows-x86_64.exe"
           }
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/AnInsomniacy/aria2-next/releases/download/v3.1.4/aria2-next-3.1.4-windows-arm64.exe",
-            "sha256": "e5373e90db54b3981d0771e6c4598504279091924aca03a91467e33128f49fff"
+            "url": "https://github.com/AnInsomniacy/aria2-next/releases/download/v3.1.5/aria2-next-3.1.5-windows-arm64.exe",
+            "sha256": "b76095d5485cfde81c761dc1acbc75018d97172b35a8f545a705a39294d6366a"
           },
           "install": {
             "type": "portable",
             "script": "install.ps1"
           },
           "commands": {
-            "aria2-next": "aria2-next-3.1.4-windows-arm64.exe"
+            "aria2-next": "aria2-next-3.1.5-windows-arm64.exe"
           }
         }
       }

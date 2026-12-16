@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.11.0"
+      "to": "0.12.0"
     },
-    "0.11.0": {
+    "0.12.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/pvolok/dekit/releases/download/v0.11.0/dekit-x86_64-pc-windows-msvc.zip",
-            "sha256": "ddaf8c8f5f6642701b4c4f733dde5586f1d5ca8f8d6000e69e31172a9fa37d9e"
+            "url": "https://github.com/pvolok/dekit/releases/download/v0.12.0/dekit-x86_64-pc-windows-msvc.zip",
+            "sha256": "e27b65befa0ef6142c5e0705401defdb890d1dae65e961fab4da9a448bb2a734"
           },
           "install": {
             "type": "portable",

@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.5.33"
+      "to": "0.5.34"
     },
-    "0.5.33": {
+    "0.5.34": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/superfly/flyctl/releases/download/v0.5.33/flyctl_0.5.33_Windows_x86_64.zip",
-            "sha256": "157406c6cfabaeef436140f3711bfa7f595b676bfd9c935feec3dd9861e56b30"
+            "url": "https://github.com/superfly/flyctl/releases/download/v0.5.34/flyctl_0.5.34_Windows_x86_64.zip",
+            "sha256": "dc2120e389ef21d3de0c64154758344b2ba4fe4c4714de25a5bd6915e260b8c6"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/superfly/flyctl/releases/download/v0.5.33/flyctl_0.5.33_Windows_arm64.zip",
-            "sha256": "aebd166c4caceda3d76b3dee6a6d2003543f6a3e4a37d187bcc3d9331b74cabb"
+            "url": "https://github.com/superfly/flyctl/releases/download/v0.5.34/flyctl_0.5.34_Windows_arm64.zip",
+            "sha256": "4ae61e7a5479ee90f56317805d7d029bd7aa8313242c0a0b1c76e08e25237d1c"
           },
           "install": {
             "type": "portable",

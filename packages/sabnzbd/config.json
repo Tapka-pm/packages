@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "5.1.3"
+      "to": "5.2.0"
     },
-    "5.1.3": {
+    "5.2.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/sabnzbd/sabnzbd/releases/download/5.1.3/SABnzbd-5.1.3-win64-bin.zip",
-            "sha256": "62733e427534a1afec6a64b89dd06253f1a3cf51cb189d980f4e759c04f8d7eb"
+            "url": "https://github.com/sabnzbd/sabnzbd/releases/download/5.2.0/SABnzbd-5.2.0-win64-bin.zip",
+            "sha256": "04600154ed1e6ac54caf6cda5167a2c559b5464325881a1ee7b27e305bbc908f"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/sabnzbd/sabnzbd/releases/download/5.1.3/SABnzbd-5.1.3-win-arm64-bin.zip",
-            "sha256": "22a738b294ea952fba8dde210eada5a57e6c16965a5d6a1fb1e29918a642af23"
+            "url": "https://github.com/sabnzbd/sabnzbd/releases/download/5.2.0/SABnzbd-5.2.0-win-arm64-bin.zip",
+            "sha256": "946a628aac5439c6e61b68713cc71d17b879911574d6ac84b414584aec141e89"
           },
           "install": {
             "type": "portable",

@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "282"
+      "to": "283"
     },
-    "282": {
+    "283": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/mostlygeek/llama-swap/releases/download/v282/llama-swap_282_windows_amd64.zip",
-            "sha256": "d5d2eea487f06311119a2add87243cb5d2e309ae0ecf199813d6cdaa76f26ef4"
+            "url": "https://github.com/mostlygeek/llama-swap/releases/download/v283/llama-swap_283_windows_amd64.zip",
+            "sha256": "1c84e90b09f0186ffcd377374dc36e8226aad1e7daa209615edef6dc3d6c733d"
           },
           "install": {
             "type": "portable",

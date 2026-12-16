@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.79.1"
+      "to": "0.80.0"
     },
-    "0.79.1": {
+    "0.80.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/stacklok/toolhive/releases/download/v0.79.1/toolhive_0.79.1_windows_amd64.zip",
-            "sha256": "9c3f656aec6c5eece01a8380fa0859db5fc8c43d817f44a48940219dcb80e9be"
+            "url": "https://github.com/stacklok/toolhive/releases/download/v0.80.0/toolhive_0.80.0_windows_amd64.zip",
+            "sha256": "dcab1fb8a5b05be35a40b232de49227f819c6a764bd87f2cec7404255ebfb110"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/stacklok/toolhive/releases/download/v0.79.1/toolhive_0.79.1_windows_arm64.zip",
-            "sha256": "b91787bd80a39e583e0d858dbbfa3f3461d7b4b0b49f9265984ac861c3800ed9"
+            "url": "https://github.com/stacklok/toolhive/releases/download/v0.80.0/toolhive_0.80.0_windows_arm64.zip",
+            "sha256": "b4f7bb531029970dfd1d82a03103b34c276f4f9414e231828a212235391bc42c"
           },
           "install": {
             "type": "portable",

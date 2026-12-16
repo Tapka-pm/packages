@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "15.28.1"
+      "to": "15.29.4"
     },
-    "15.28.1": {
+    "15.29.4": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/AmariahAK/atlarix-releases/releases/download/v15.28.1/atlarix-cli-windows-x64.zip",
-            "sha256": "8ed5fa8025140673a9de9b8547ca4fab02796ef3acd4f62bc0e5db47535a2e8c"
+            "url": "https://github.com/AmariahAK/atlarix-releases/releases/download/v15.29.4/atlarix-cli-windows-x64.zip",
+            "sha256": "da77c3b35b60b1926fb28c9fd1aae11a515cc6d2d46a2a9beb80b2db30fa0090"
           },
           "install": {
             "type": "portable",

@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "4.2.1"
+      "to": "4.2.2"
     },
-    "4.2.1": {
+    "4.2.2": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/oipoistar/tinta/releases/download/v4.2.1/tinta.exe",
-            "sha256": "16aa3f24fc4f592213886167e918469d510a600992e956ee4f0aa7a56de50d09"
+            "url": "https://github.com/oipoistar/tinta/releases/download/v4.2.2/tinta.exe",
+            "sha256": "7a539d359691abe68d9d70da3876415d6cc894e2d663be7a03deb4754ccb6789"
           },
           "install": {
             "type": "portable",

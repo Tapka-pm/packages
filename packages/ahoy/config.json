@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "3.0.2"
+      "to": "3.1.0"
     },
-    "3.0.2": {
+    "3.1.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/ahoy-cli/ahoy/releases/download/v3.0.2/ahoy-bin-windows-amd64.exe",
-            "sha256": "507fc33e081b5dfb8553d5bfec021b524f67331a31621004ff44fa717310d9e1"
+            "url": "https://github.com/ahoy-cli/ahoy/releases/download/v3.1.0/ahoy-bin-windows-amd64.exe",
+            "sha256": "f105c60ecfb5ff839072875889ef7b09d9ff65dd1923d331cb3b02f7f9dc8a6d"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/ahoy-cli/ahoy/releases/download/v3.0.2/ahoy-bin-windows-arm64.exe",
-            "sha256": "dc17dd3f5a361f9e63b189e9d9a66359d4028fb6e656053c176f010b7ff564db"
+            "url": "https://github.com/ahoy-cli/ahoy/releases/download/v3.1.0/ahoy-bin-windows-arm64.exe",
+            "sha256": "8859c3f850c2932ca2b081bfb805a96a5dec51f1ecf6bf27f8f521fba1484c80"
           },
           "install": {
             "type": "portable",

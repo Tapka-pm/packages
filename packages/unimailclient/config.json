@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.2.0"
+      "to": "0.3.1"
     },
-    "0.2.0": {
+    "0.3.1": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/unimails/unimail-client/releases/download/v0.2.0/unimail-client_windows_amd64.zip",
-            "sha256": "df41b4b76d6309dc8fc3261fa74dbefd78dd4ca3462245a0ed9777ec431a76f9"
+            "url": "https://github.com/unimails/unimail-client/releases/download/v0.3.1/unimail-client_windows_amd64.zip",
+            "sha256": "ad078acfbb4c5500e95af5fcd7f4e8c37045e52c799b644c14b30a3c83750991"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/unimails/unimail-client/releases/download/v0.2.0/unimail-client_windows_arm64.zip",
-            "sha256": "704cf37251c8be321b373847336b7ecd3849fafb3d6651e9d901840e5600203a"
+            "url": "https://github.com/unimails/unimail-client/releases/download/v0.3.1/unimail-client_windows_arm64.zip",
+            "sha256": "158fc634230575069c42b0f3431b606bb25e344362e90df614b822faec4e85fb"
           },
           "install": {
             "type": "portable",

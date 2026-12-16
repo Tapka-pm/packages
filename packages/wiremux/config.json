@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.11.21"
+      "to": "0.11.23"
     },
-    "0.11.21": {
+    "0.11.23": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/wiremuxhq/wiremux/releases/download/v0.11.21/wiremux-x86_64-pc-windows-msvc.zip",
-            "sha256": "02a42c3ab5bb9f1ee3fedf9137d817b8866887661d3b5c2c2796b41739f4f45b"
+            "url": "https://github.com/wiremuxhq/wiremux/releases/download/v0.11.23/wiremux-x86_64-pc-windows-msvc.zip",
+            "sha256": "7ebaee1d18eb39cda1d21dbc7164875e528339a2641de24e74537ecdff2a12ca"
           },
           "install": {
             "type": "portable",

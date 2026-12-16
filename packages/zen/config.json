@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.4.0"
+      "to": "1.4.1"
     },
-    "1.4.0": {
+    "1.4.1": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/zenvara-platform/cli/releases/download/1.4.0/zen-win-x64.zip",
-            "sha256": "44df2ec6b62fa1a61296195d41c320e66a1b335eb3c782a32012d51ba7541153"
+            "url": "https://github.com/zenvara-platform/cli/releases/download/1.4.1/zen-win-x64.zip",
+            "sha256": "70e0f3fe7ad6a71b5edc6d56aebb2f77e82c21e2d1d9d0a274a5fb99050f9670"
           },
           "install": {
             "type": "portable",

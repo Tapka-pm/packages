@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.11.0"
+      "to": "0.12.1"
     },
-    "0.11.0": {
+    "0.12.1": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/ractive/saturnus/releases/download/v0.11.0/saturnus-v0.11.0-x86_64-pc-windows-msvc.zip",
-            "sha256": "9b2935b1af18e06ca4e75a709c9a3bc10569ca2f5e44f22003c57800d5e97145"
+            "url": "https://github.com/ractive/saturnus/releases/download/v0.12.1/saturnus-v0.12.1-x86_64-pc-windows-msvc.zip",
+            "sha256": "74650007c14c3a6c2fbcf614ff6d77f510cdfa29b378eabb128c8b577f76ed71"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/ractive/saturnus/releases/download/v0.11.0/saturnus-v0.11.0-aarch64-pc-windows-msvc.zip",
-            "sha256": "b8dbfba2200ba8f80688c73374435ea32e30655e1e46a1dad4b40669ec0345a0"
+            "url": "https://github.com/ractive/saturnus/releases/download/v0.12.1/saturnus-v0.12.1-aarch64-pc-windows-msvc.zip",
+            "sha256": "36363ea3702e86c008905ea561feecfcb58884be6d13f522c943ab1dc2f62195"
           },
           "install": {
             "type": "portable",
