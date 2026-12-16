@@ -4,36 +4,36 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "2.14.0"
+      "to": "2.14.1"
     },
-    "2.14.0": {
+    "2.14.1": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/mockzilla/mockzilla/releases/download/v2.14.0/mockzilla-v2.14.0-windows-amd64.exe",
-            "sha256": "628a3fd672cadb0fa9133abb7bf5c2b4f174961f1d598fb08c6c779259392a59"
+            "url": "https://github.com/mockzilla/mockzilla/releases/download/v2.14.1/mockzilla-v2.14.1-windows-amd64.exe",
+            "sha256": "9e3006bb08386b8b5e48231ba681ace2862f3bbef88aaf4627b4bfabc070e854"
           },
           "install": {
             "type": "portable",
             "script": "install.ps1"
           },
           "commands": {
-            "mockzilla": "mockzilla-v2.14.0-windows-amd64.exe"
+            "mockzilla": "mockzilla-v2.14.1-windows-amd64.exe"
           }
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/mockzilla/mockzilla/releases/download/v2.14.0/mockzilla-v2.14.0-windows-arm64.exe",
-            "sha256": "f379825821dde38c721d9c39d7d0169112c6af6077cd91ede75115b59a34e3b2"
+            "url": "https://github.com/mockzilla/mockzilla/releases/download/v2.14.1/mockzilla-v2.14.1-windows-arm64.exe",
+            "sha256": "d1c7d34793f4b4ab55911587972f693d02e1bbbe197d818628436baf4f0782c7"
           },
           "install": {
             "type": "portable",
             "script": "install.ps1"
           },
           "commands": {
-            "mockzilla": "mockzilla-v2.14.0-windows-arm64.exe"
+            "mockzilla": "mockzilla-v2.14.1-windows-arm64.exe"
           }
         }
       }

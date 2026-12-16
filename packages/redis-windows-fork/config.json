@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "8.10.3"
+      "to": "8.12.2"
     },
-    "8.10.3": {
+    "8.12.2": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/taizod1024/redis-windows-fork/releases/download/8.10.3/Redis-8.10.3-Windows-x64-msys2.zip",
-            "sha256": "af95f20d99afaf9db6e5dce97c8d23101e35f33220b9bb4b2e6e2d8c2ff28c2a"
+            "url": "https://github.com/taizod1024/redis-windows-fork/releases/download/8.12.2/Redis-8.12.2-Windows-x64-msys2.zip",
+            "sha256": "9e5fc1048463ffed75fc673f3d4173c0bfcd118d6cb5d484bb212d8b3062eb9b"
           },
           "install": {
             "type": "portable",

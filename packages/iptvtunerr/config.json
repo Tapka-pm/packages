@@ -4,23 +4,23 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.1.98"
+      "to": "0.2.0"
     },
-    "0.1.98": {
+    "0.2.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/snapetech-org/iptvtunerr/releases/download/v0.1.98/iptv-tunerr-v0.1.98-windows-amd64.zip",
-            "sha256": "c096788ff7c5929000aeaa92a932adc4bf80945fa7a61b511b36b3c74d94dc3a"
+            "url": "https://github.com/snapetech-org/iptvtunerr/releases/download/v0.2.0/iptv-tunerr-v0.2.0-windows-amd64.zip",
+            "sha256": "78e86ff1a8fd22e9a209fbd673549a2f8d8a222c159d00d868f768176d4e2130"
           },
           "install": {
             "type": "portable",
             "archive": "zip"
           },
           "commands": {
-            "iptv-tunerr": "iptv-tunerr-v0.1.98-windows-amd64/iptv-tunerr.exe"
+            "iptv-tunerr": "iptv-tunerr-v0.2.0-windows-amd64/iptv-tunerr.exe"
           }
         }
       }

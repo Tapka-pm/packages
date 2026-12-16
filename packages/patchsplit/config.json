@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.5.0"
+      "to": "1.5.2"
     },
-    "1.5.0": {
+    "1.5.2": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/zitzhen/patchsplit/releases/download/v1.5.0/patchsplit-windows-x86_64.zip",
-            "sha256": "42a5117a7cd7268af645740e38a5cc11669f63589d078127ea4fd8946fb472b3"
+            "url": "https://github.com/zitzhen/patchsplit/releases/download/v1.5.2/patchsplit-windows-x86_64.zip",
+            "sha256": "3e14f508d1d2ef50a8c735a057673114e6b3997a5a1e569e3083dec0710c45b6"
           },
           "install": {
             "type": "portable",

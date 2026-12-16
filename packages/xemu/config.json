@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.8.140"
+      "to": "0.8.141"
     },
-    "0.8.140": {
+    "0.8.141": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/xemu-project/xemu/releases/download/v0.8.140/xemu-win-x86_64-release.zip",
-            "sha256": "16032d96f752ef9c7b7872b5341800914497f0695ec47640fe0c1a404fb2c896"
+            "url": "https://github.com/xemu-project/xemu/releases/download/v0.8.141/xemu-win-x86_64-release.zip",
+            "sha256": "41e17e305b5b3e80d3a6d4336000077b362a2e38689684fd682a87090682a1c5"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/xemu-project/xemu/releases/download/v0.8.140/xemu-win-aarch64-release.zip",
-            "sha256": "1223b8d75c3357730b5c59e4e338e6f7be627a64577d812c5df2edc0ced90af3"
+            "url": "https://github.com/xemu-project/xemu/releases/download/v0.8.141/xemu-win-aarch64-release.zip",
+            "sha256": "68aa9332e0fa5e293eccfab45cdf2de3a488751b85b44ca3611b5ed3870317fd"
           },
           "install": {
             "type": "portable",

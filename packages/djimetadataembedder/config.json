@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "2.20.0"
+      "to": "2.20.1"
     },
-    "2.20.0": {
+    "2.20.1": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/CallMarcus/dji-drone-metadata-embedder/releases/download/v2.20.0/dji-embed.exe",
-            "sha256": "654fefc6892e0fba8c1853296ff69ecf6ec4c297a119744573e94d5a859df211"
+            "url": "https://github.com/CallMarcus/dji-drone-metadata-embedder/releases/download/v2.20.1/dji-embed.exe",
+            "sha256": "39f3c9bfc4d86cc5940c6839b179816b57b114c2c0d1a3e1dd272570fbed0818"
           },
           "install": {
             "type": "portable",

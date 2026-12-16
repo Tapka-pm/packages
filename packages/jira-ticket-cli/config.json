@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.3.191"
+      "to": "1.3.194"
     },
-    "1.3.191": {
+    "1.3.194": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/open-cli-collective/atlassian-cli/releases/download/jtk-v1.3.191/jtk_1.3.191_windows_amd64.zip",
-            "sha256": "fe9729fc81d7275a4770b9da7bc465972ba67007343b3ddf7909c2706c9976f9"
+            "url": "https://github.com/open-cli-collective/atlassian-cli/releases/download/jtk-v1.3.194/jtk_1.3.194_windows_amd64.zip",
+            "sha256": "5c3d9020bec9d8706e9f369aa897f98bdafa963125b6bce0d901b6aa4011b025"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/open-cli-collective/atlassian-cli/releases/download/jtk-v1.3.191/jtk_1.3.191_windows_arm64.zip",
-            "sha256": "83ef4055592d984a1e4850cdfca7444bd12816b7ef7ff8236a223252f8d0625d"
+            "url": "https://github.com/open-cli-collective/atlassian-cli/releases/download/jtk-v1.3.194/jtk_1.3.194_windows_arm64.zip",
+            "sha256": "95e398ed772f9fd55d104fefcf0aa9b3c9ab072feece310626f8e7a76cb66e57"
           },
           "install": {
             "type": "portable",
