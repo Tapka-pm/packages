@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.365.0"
+      "to": "0.366.0"
     },
-    "0.365.0": {
+    "0.366.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/planetscale/cli/releases/download/v0.365.0/pscale_0.365.0_windows_amd64.zip",
-            "sha256": "7b37a124dd29297c243cd21468d0c092c0412c3cd49ea328684cb9fc24a03623"
+            "url": "https://github.com/planetscale/cli/releases/download/v0.366.0/pscale_0.366.0_windows_amd64.zip",
+            "sha256": "ec099fb7ca787ff318c7edafb41d3fdb8fa607342573fecdf58cdd52ce93ce7a"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/planetscale/cli/releases/download/v0.365.0/pscale_0.365.0_windows_arm64.zip",
-            "sha256": "7bcc833a2a5003c997b2169a3a425a5db37da529ac851992708ef21e53731541"
+            "url": "https://github.com/planetscale/cli/releases/download/v0.366.0/pscale_0.366.0_windows_arm64.zip",
+            "sha256": "6c7a0e501f49e55923bf0e636c083bad9db651c0755c2e1a2efe40ec07d51030"
           },
           "install": {
             "type": "portable",

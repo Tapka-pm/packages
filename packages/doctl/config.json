@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "2.18.0"
+      "to": "2.19.0"
     },
-    "2.18.0": {
+    "2.19.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/digitalocean/doctl/releases/download/v2.18.0/doctl-2.18.0-windows-amd64.zip",
-            "sha256": "4c707036f2d1d2bd7d204539bc4aef4195aec81f80d51c403ddd6262ec85f23c"
+            "url": "https://github.com/digitalocean/doctl/releases/download/v2.19.0/doctl-2.19.0-windows-amd64.zip",
+            "sha256": "3b1cfc7dedcad3d26e0cc633cd2345e48448232bd8d69c7820745c42863e3575"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/digitalocean/doctl/releases/download/v2.18.0/doctl-2.18.0-windows-arm64.zip",
-            "sha256": "436a9a1fc115b0737851b5d29cc107898624501d338e47ad8aa41ec5ad5038bd"
+            "url": "https://github.com/digitalocean/doctl/releases/download/v2.19.0/doctl-2.19.0-windows-arm64.zip",
+            "sha256": "38657f41da0f9e383495429221eb875f46e392e80501b254e562d86875171cf1"
           },
           "install": {
             "type": "portable",

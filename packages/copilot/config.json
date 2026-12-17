@@ -4,9 +4,9 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.0.127"
+      "to": "1.0.128"
     },
-    "1.0.127": {
+    "1.0.128": {
       "type": "package",
       "dependencies": [
         "powershell"
@@ -14,8 +14,8 @@
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/github/copilot-cli/releases/download/v1.0.127/copilot-win32-x64.zip",
-            "sha256": "f69c2f743bb9ae99e8b7b6fc6af4d756c0067c96160119264fe4b037598e9355"
+            "url": "https://github.com/github/copilot-cli/releases/download/v1.0.128/copilot-win32-x64.zip",
+            "sha256": "1ae82eb2df4861f198b94fab2c4293fff50ea54a2c212d11698019ce3b32c034"
           },
           "install": {
             "type": "portable",
@@ -27,8 +27,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/github/copilot-cli/releases/download/v1.0.127/copilot-win32-arm64.zip",
-            "sha256": "4adf62256a93eb8e483d4a3398c6b198ef949092040c90467b73834267a25f15"
+            "url": "https://github.com/github/copilot-cli/releases/download/v1.0.128/copilot-win32-arm64.zip",
+            "sha256": "0190e44c74fa3db35f86763f9436124322e224d2326e00b07fece6b0b43fb579"
           },
           "install": {
             "type": "portable",

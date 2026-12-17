@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.18.0"
+      "to": "0.18.1"
     },
-    "0.18.0": {
+    "0.18.1": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/cue-lang/cue/releases/download/v0.18.0/cue_v0.18.0_windows_amd64.zip",
-            "sha256": "c2b17fc673b1395704cf4db657327c5f9da831edab5164531ec315ba05bb95b4"
+            "url": "https://github.com/cue-lang/cue/releases/download/v0.18.1/cue_v0.18.1_windows_amd64.zip",
+            "sha256": "90e90e51bdfdaa55922071b0df2ca40b9cef9f8b72d3e803c711b0b1368465e5"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/cue-lang/cue/releases/download/v0.18.0/cue_v0.18.0_windows_arm64.zip",
-            "sha256": "77e3ec0cb46bfbbf76967bd1bbdb94769084ddf489d77504f0c6a26e51d5ac82"
+            "url": "https://github.com/cue-lang/cue/releases/download/v0.18.1/cue_v0.18.1_windows_arm64.zip",
+            "sha256": "72b8c53078c15f8d13c525aee30ba08390f26ff6d94fcb8e96fd7d651c0b9a25"
           },
           "install": {
             "type": "portable",

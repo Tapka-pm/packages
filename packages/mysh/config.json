@@ -5,16 +5,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.11.0"
+      "to": "0.12.0"
     },
-    "0.11.0": {
+    "0.12.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/atani/mysh/releases/download/v0.11.0/mysh-windows-x64.msi",
-            "sha256": "f11a396cbf4b3907dc23198af6fea10c614f2d7d47b47e1e97414be25cdcb10c"
+            "url": "https://github.com/atani/mysh/releases/download/v0.12.0/mysh-windows-x64.msi",
+            "sha256": "4db50c3ab10bdf7c024bc13175450e5b3e3a5c6f85ac5322e0b7cd84a06b444e"
           },
           "install": {
             "type": "msi",
@@ -24,8 +24,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/atani/mysh/releases/download/v0.11.0/mysh-windows-arm64.msi",
-            "sha256": "9d059655307cedd04a7d13ace036e66190bc5b141aa2fa4fe409070d38960f6b"
+            "url": "https://github.com/atani/mysh/releases/download/v0.12.0/mysh-windows-arm64.msi",
+            "sha256": "14a671b9f7a24b2cebebf7f19556e6bfda425c264ed64941cef66a00e900e633"
           },
           "install": {
             "type": "msi",

@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.30.2"
+      "to": "1.30.3"
     },
-    "1.30.2": {
+    "1.30.3": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/rigsmith/rigsmith/releases/download/v1.30.2/rig_1.30.2_windows_amd64.zip",
-            "sha256": "484b2ba021db993c5069a410ab2d539bc48336087dc33142527511d2a4567da3"
+            "url": "https://github.com/rigsmith/rigsmith/releases/download/v1.30.3/rig_1.30.3_windows_amd64.zip",
+            "sha256": "9622f07499590e229d4ad731fe3d5e66aecaaad1a8d96d9bd80abb1c7194db5e"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/rigsmith/rigsmith/releases/download/v1.30.2/rig_1.30.2_windows_arm64.zip",
-            "sha256": "7379c3c4884bc47d1e83ab6d8c6c8f57951c53dd2ab3a961b680e30dd23d4486"
+            "url": "https://github.com/rigsmith/rigsmith/releases/download/v1.30.3/rig_1.30.3_windows_arm64.zip",
+            "sha256": "41d2bc3e571e113d1f72ffb11179825a44a9b63710a07db23e95f3f0c2617a41"
           },
           "install": {
             "type": "portable",

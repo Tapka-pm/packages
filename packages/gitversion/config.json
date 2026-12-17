@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "7.0.1"
+      "to": "7.0.2"
     },
-    "7.0.1": {
+    "7.0.2": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/GitTools/GitVersion/releases/download/7.0.1/gitversion-win-x64-7.0.1.zip",
-            "sha256": "cd36b85f02a47a96fe3399091dfb3e042e3a31b6db1a74adacd9372735278d51"
+            "url": "https://github.com/GitTools/GitVersion/releases/download/7.0.2/gitversion-win-x64-7.0.2.zip",
+            "sha256": "4cb89e423554f14247561ea6968cfa53076a64a33db8ea9809a458d5e936e4c4"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/GitTools/GitVersion/releases/download/7.0.1/gitversion-win-arm64-7.0.1.zip",
-            "sha256": "47da643e283a556c816f9f9a90bf7de8c7b348140a951ff887797214d970475f"
+            "url": "https://github.com/GitTools/GitVersion/releases/download/7.0.2/gitversion-win-arm64-7.0.2.zip",
+            "sha256": "7453b0ac2dcf7a66ec873ecabbdfcda98d5e5567f19ee2d2b9e07d054af0a992"
           },
           "install": {
             "type": "portable",

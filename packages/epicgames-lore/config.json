@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.15.0"
+      "to": "0.16.0"
     },
-    "0.15.0": {
+    "0.16.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/EpicGames/lore/releases/download/v0.15.0/lore-v0.15.0-x86_64-pc-windows-msvc.zip",
-            "sha256": "c5cf10c6927a88aa39bb61c7cf280dc0daf30549d60bc46dc4e8305bc71a9442"
+            "url": "https://github.com/EpicGames/lore/releases/download/v0.16.0/lore-v0.16.0-x86_64-pc-windows-msvc.zip",
+            "sha256": "ec89e5a9112924f9c0c0add8b68f7121b6d093e6fbe30d778b8ab145b7664324"
           },
           "install": {
             "type": "portable",

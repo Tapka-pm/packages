@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.14.3"
+      "to": "1.15.0"
     },
-    "1.14.3": {
+    "1.15.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/FrodeHus/elevate/releases/download/v1.14.3/elevate-cli-1.14.3-win-x64.zip",
-            "sha256": "a7d6262ec622212c42edf2173b0cbfad292fd77c9096abeb0463078fdc603a22"
+            "url": "https://github.com/FrodeHus/elevate/releases/download/v1.15.0/elevate-cli-1.15.0-win-x64.zip",
+            "sha256": "12a2d01665ef35a271153b15063d0bb20fa52a7503822f03c355381a20f55ae7"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/FrodeHus/elevate/releases/download/v1.14.3/elevate-cli-1.14.3-win-arm64.zip",
-            "sha256": "c85d5550e1a593a829e69ea0129b5eb5111942def9b212854274be055366a55f"
+            "url": "https://github.com/FrodeHus/elevate/releases/download/v1.15.0/elevate-cli-1.15.0-win-arm64.zip",
+            "sha256": "0aa2ea7fb0657c120a09adad1e8d766442ac17a8f46fdd5759d06516bd55e532"
           },
           "install": {
             "type": "portable",

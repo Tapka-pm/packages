@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.814.4"
+      "to": "1.814.5"
     },
-    "1.814.4": {
+    "1.814.5": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/speakeasy-api/speakeasy/releases/download/v1.814.4/speakeasy_windows_amd64.zip",
-            "sha256": "68fee570d53127df1e081372f5c06d8aa9f7e31b7d06fd2113b6c59756c1b2e2"
+            "url": "https://github.com/speakeasy-api/speakeasy/releases/download/v1.814.5/speakeasy_windows_amd64.zip",
+            "sha256": "1d0bd892df0693d9a01a95c9d1940b051c9180eff993fd0b4d0c1e069e4b09e1"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/speakeasy-api/speakeasy/releases/download/v1.814.4/speakeasy_windows_arm64.zip",
-            "sha256": "d7c22a977d6d69800ed062c0b64bf7f127b7b4bf4add9d4200802adac46d09a9"
+            "url": "https://github.com/speakeasy-api/speakeasy/releases/download/v1.814.5/speakeasy_windows_arm64.zip",
+            "sha256": "34b52f1dd6b7d4e47754f5b1736022c49e125ae2e06aaa87c49962df042ea885"
           },
           "install": {
             "type": "portable",

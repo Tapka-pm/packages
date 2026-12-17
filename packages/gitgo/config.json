@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.11.0"
+      "to": "1.12.0"
     },
-    "1.11.0": {
+    "1.12.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/Huerte/GitGo/releases/download/v1.11.0/gitgo.exe",
-            "sha256": "33c08b7cdbfdbe8f96a62d80d8da8902b5634f77c3966f858ed52999a3613da9"
+            "url": "https://github.com/Huerte/GitGo/releases/download/v1.12.0/gitgo.exe",
+            "sha256": "9d89fa36701bf719d0a227d0a86767da2534561d28a2df50d096e091805c1fd7"
           },
           "install": {
             "type": "portable",

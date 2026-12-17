@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "2.9.5"
+      "to": "2.9.6"
     },
-    "2.9.5": {
+    "2.9.6": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/deminimis/minimalfirewall/releases/download/v2.9.5/Minimal.Firewall.exe",
-            "sha256": "0110a19a58bf48680941af40f75d6e97ae60315f4fa57c32db6dd43b2bdb59f2"
+            "url": "https://github.com/deminimis/minimalfirewall/releases/download/v2.9.6/Minimal.Firewall.exe",
+            "sha256": "c1e8b676a0cc9f62e316cc2a3154c2219f9d42f285ab049bb34b0ae11609db17"
           },
           "install": {
             "type": "portable",

@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.9"
+      "to": "0.10"
     },
-    "0.9": {
+    "0.10": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/hdrover/discord-drover/releases/download/v0.9/drover-v0.9.zip",
-            "sha256": "9bd4f5e27ccd0e195ea0ffc5822d3057d8aad700b44b97067ab91fdb67c861a1"
+            "url": "https://github.com/hdrover/discord-drover/releases/download/v0.10/drover-v0.10.zip",
+            "sha256": "83df66ca35c6667f4421b43c69a8275dc0cedfe2f5c79ae67ec851bef73b2b12"
           },
           "install": {
             "type": "portable",

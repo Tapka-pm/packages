@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.1.7"
+      "to": "0.1.9"
     },
-    "0.1.7": {
+    "0.1.9": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/nassiharel/klim/releases/download/v0.1.7/klim_0.1.7_windows_amd64.zip",
-            "sha256": "594334c89ad753e4b4dfe44b3dea6721fea9b755ec63512dee762cc88e85ae6f"
+            "url": "https://github.com/nassiharel/klim/releases/download/v0.1.9/klim_0.1.9_windows_amd64.zip",
+            "sha256": "e9a779ad2b3ba8de07197874e5c8993d0711c79594b1099c3c7449177bfecacc"
           },
           "install": {
             "type": "portable",
