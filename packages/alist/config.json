@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "3.68.0"
+      "to": "3.70.0"
     },
-    "3.68.0": {
+    "3.70.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/AlistGo/alist/releases/download/v3.68.0/alist-windows-amd64.zip",
-            "sha256": "378bc867261301fa00dced606440c01c551a290fa8d6d82a6de64356dd83a1df"
+            "url": "https://github.com/AlistGo/alist/releases/download/v3.70.0/alist-windows-amd64.zip",
+            "sha256": "2c4765dc122402f08da79369afa8ec662280bf0daa7f4a71778059ed0b77b29b"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/AlistGo/alist/releases/download/v3.68.0/alist-windows-arm64.zip",
-            "sha256": "a86ef36fb115f61a63ae8d244a0f944f517d5b546aa20faeac8d9fcb0a6a0826"
+            "url": "https://github.com/AlistGo/alist/releases/download/v3.70.0/alist-windows-arm64.zip",
+            "sha256": "52e33c7e57b9243160a8d6e8266ac7d0f2ded6357c94572b45f826939589a2e6"
           },
           "install": {
             "type": "portable",

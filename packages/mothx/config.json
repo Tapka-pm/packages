@@ -4,36 +4,36 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.3.108"
+      "to": "1.3.109"
     },
-    "1.3.108": {
+    "1.3.109": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/oschina/mothx/releases/download/v1.3.108/mothx-1.3.108-windows-amd64.zip",
-            "sha256": "23d7a3d97aebf8f9a124d65b428e9cd91ec52d17fdfc50e354820eb04e8663a7"
+            "url": "https://github.com/oschina/mothx/releases/download/v1.3.109/mothx-1.3.109-windows-amd64.zip",
+            "sha256": "3476b5360d36f1efbb5f1ceda7bdd741a9993d9e64a6a870c37a8b91b7242a13"
           },
           "install": {
             "type": "portable",
             "archive": "zip"
           },
           "commands": {
-            "mothx": "mothx-1.3.108-windows-amd64/mothx.exe"
+            "mothx": "mothx-1.3.109-windows-amd64/mothx.exe"
           }
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/oschina/mothx/releases/download/v1.3.108/mothx-1.3.108-windows-arm64.zip",
-            "sha256": "cff9d3712807293c8030bc01d9099aeaa41ec5116dc918acf5452ca9442a780d"
+            "url": "https://github.com/oschina/mothx/releases/download/v1.3.109/mothx-1.3.109-windows-arm64.zip",
+            "sha256": "5f51c254f3c9a51a565ab1bf0bab8205f38fad75bc7ebd7ba6ee146f85223a4d"
           },
           "install": {
             "type": "portable",
             "archive": "zip"
           },
           "commands": {
-            "mothx": "mothx-1.3.108-windows-arm64/mothx.exe"
+            "mothx": "mothx-1.3.109-windows-arm64/mothx.exe"
           }
         }
       }

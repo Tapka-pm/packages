@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.13.11"
+      "to": "1.13.12"
     },
-    "1.13.11": {
+    "1.13.12": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_windows_amd64.zip",
-            "sha256": "69c12bbd6b32a1f65bf7450a81085beae105ba40a06fc9d71f3009eac91182f0"
+            "url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_windows_amd64.zip",
+            "sha256": "94cda459f6162a50fe1885dfc56ef38fd5407bccc61eea54bad82259d8397489"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_windows_arm64.zip",
-            "sha256": "33e9dababe43f41d4a497e8a6c463a60776a3285fb7d99a4daa3b0a5ba2b36e0"
+            "url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_windows_arm64.zip",
+            "sha256": "cedb739ff68b08641bb4943ae33b599c45e3a4dc9a6a4191d9415bd10bf972a5"
           },
           "install": {
             "type": "portable",

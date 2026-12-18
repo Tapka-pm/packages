@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "3.1.6"
+      "to": "3.1.7"
     },
-    "3.1.6": {
+    "3.1.7": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/sigstore/cosign/releases/download/v3.1.6/cosign-windows-amd64.exe",
-            "sha256": "0a5abb35f16b18266d6f3991cb69f8933c4449c1eafb475ae57bde554b273ddf"
+            "url": "https://github.com/sigstore/cosign/releases/download/v3.1.7/cosign-windows-amd64.exe",
+            "sha256": "be12bfd0f59136ea1c044edbca976a15b448a931239c58e020edc90dd6721695"
           },
           "install": {
             "type": "portable",

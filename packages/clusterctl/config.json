@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.15.0"
+      "to": "1.15.1"
     },
-    "1.15.0": {
+    "1.15.1": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/kubernetes-sigs/cluster-api/releases/download/v1.15.0/clusterctl-windows-amd64.exe",
-            "sha256": "6bb45e083baf35a839f548a99eb8a5a1e8fe7c8c598322488e4dfcb95ab98acc"
+            "url": "https://github.com/kubernetes-sigs/cluster-api/releases/download/v1.15.1/clusterctl-windows-amd64.exe",
+            "sha256": "104348c43d462869c2096f5599ab66f7105b46273a9e6c3d603ed6f885cb9e0e"
           },
           "install": {
             "type": "portable",

@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.8.3"
+      "to": "1.8.4"
     },
-    "1.8.3": {
+    "1.8.4": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/xrmghost/xrmghost/releases/download/v1.8.3/xrmghost-cli-1.8.3-full.zip",
-            "sha256": "aed8ff994adc257dc049b088cabc2bf46f84437092c015aa350c20031f2e132f"
+            "url": "https://github.com/xrmghost/xrmghost/releases/download/v1.8.4/xrmghost-cli-1.8.4-full.zip",
+            "sha256": "9c7798066305112ed710553074cd3facf5106c3231763a8f47e2432d9e6c2733"
           },
           "install": {
             "type": "portable",

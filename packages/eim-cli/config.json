@@ -4,9 +4,9 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.23.0"
+      "to": "0.23.4"
     },
-    "0.23.0": {
+    "0.23.4": {
       "type": "package",
       "dependencies": [
         "git"
@@ -14,8 +14,8 @@
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/espressif/idf-im-ui/releases/download/v0.23.0/eim-cli-windows-x64.exe",
-            "sha256": "9df628feb65ff3a54e79c854ec069fefcc20f2599eaa5561879a019d286678b6"
+            "url": "https://github.com/espressif/idf-im-ui/releases/download/v0.23.4/eim-cli-windows-x64.exe",
+            "sha256": "9e64ca9903ff0480cc3a6a121e001012f063e42025c9d02de489a5f6b0a7f65c"
           },
           "install": {
             "type": "portable",

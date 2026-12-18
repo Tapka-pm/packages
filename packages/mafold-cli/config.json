@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.9.201"
+      "to": "0.9.203"
     },
-    "0.9.201": {
+    "0.9.203": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/mafold-lab/mafold-cli/releases/download/v0.9.201/mafold-x86_64-pc-windows-msvc.exe",
-            "sha256": "cae71d88bdac6ec93a99e55a3c72de9acb4007351d2afce07882483cf4b850a7"
+            "url": "https://github.com/mafold-lab/mafold-cli/releases/download/v0.9.203/mafold-x86_64-pc-windows-msvc.exe",
+            "sha256": "a96d93653977cc67c4531024de065008f0033de169eb5ddc5f3ec85b3e65a24d"
           },
           "install": {
             "type": "portable",

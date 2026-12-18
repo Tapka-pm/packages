@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "7.7.0"
+      "to": "7.8.0"
     },
-    "7.7.0": {
+    "7.8.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/lxc/incus/releases/download/v7.7.0/bin.windows.incus.x86_64.exe",
-            "sha256": "1074e4bc3014f2f442322687d749c69b53963ebf40177cce5729d90306dea938"
+            "url": "https://github.com/lxc/incus/releases/download/v7.8.0/bin.windows.incus.x86_64.exe",
+            "sha256": "d3ac852831f9a3b871078e5a0d172088ef8166d77d0d9f2281677d2a824ae3cd"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/lxc/incus/releases/download/v7.7.0/bin.windows.incus.aarch64.exe",
-            "sha256": "4c70032cebcb1e872e63ba95f2ce584731dd56b2757dcf7d4e3c3d88aa4b6882"
+            "url": "https://github.com/lxc/incus/releases/download/v7.8.0/bin.windows.incus.aarch64.exe",
+            "sha256": "56ae7cda2634c64910a953fc5c12769cfe037c473cf99fe30203f15484ed37e6"
           },
           "install": {
             "type": "portable",

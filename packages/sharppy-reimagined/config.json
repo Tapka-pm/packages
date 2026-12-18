@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "3.11.4"
+      "to": "3.11.5"
     },
-    "3.11.4": {
+    "3.11.5": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/ShianMike/SHARPpy-Reimagined/releases/download/v3.11.4/SHARPpy-Reimagined-v3.11.4-windows-x64.zip",
-            "sha256": "cebb75ec1cb281c026bc06eed6848868873d10114b36cc0b947bd182ab1f5f9c"
+            "url": "https://github.com/ShianMike/SHARPpy-Reimagined/releases/download/v3.11.5/SHARPpy-Reimagined-v3.11.5-windows-x64.zip",
+            "sha256": "42b231e6492c391268ebdb50ef4a7d6cb9919facc3bbc1c6d9d1e7105ac46531"
           },
           "install": {
             "type": "portable",

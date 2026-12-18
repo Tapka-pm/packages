@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.122.1"
+      "to": "0.124.0"
     },
-    "0.122.1": {
+    "0.124.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/anchore/grype/releases/download/v0.122.1/grype_0.122.1_windows_amd64.zip",
-            "sha256": "24e19d6378782d2da343b80c632e342bcdd3bd1bf44e415a0ff81cf85ce1043a"
+            "url": "https://github.com/anchore/grype/releases/download/v0.124.0/grype_0.124.0_windows_amd64.zip",
+            "sha256": "e9d699622f579ee1b0d59b2bac2a1acdde839a47f7fe38226310c694c278bcbb"
           },
           "install": {
             "type": "portable",

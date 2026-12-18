@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.18.0"
+      "to": "0.19.0"
     },
-    "0.18.0": {
+    "0.19.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/bitcraze/cfcli/releases/download/0.18.0/cfcli-x86_64-pc-windows-msvc.zip",
-            "sha256": "dc0babccb7a67337d4659e35ba41c75823de8a44e92ff2c6eca724691ac6d50b"
+            "url": "https://github.com/bitcraze/cfcli/releases/download/0.19.0/cfcli-x86_64-pc-windows-msvc.zip",
+            "sha256": "59d0bfc2f8bd92c257bc39c40e466b6b4fcb1b476707bb65c65a51ce4fe4b549"
           },
           "install": {
             "type": "portable",

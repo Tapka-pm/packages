@@ -4,23 +4,23 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "2.19.9"
+      "to": "2.19.10"
     },
-    "2.19.9": {
+    "2.19.10": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/walles/moor/releases/download/v2.19.9/moor-v2.19.9-windows-amd64.exe",
-            "sha256": "d7df4c94ffd4563960b5abb1a6602f7c4918ad812bea13a8d30bf03781d474f1"
+            "url": "https://github.com/walles/moor/releases/download/v2.19.10/moor-v2.19.10-windows-amd64.exe",
+            "sha256": "2e4bc7adf10da7707cae0f43cb68958058de2f09778a3f41e188dedca4fa391c"
           },
           "install": {
             "type": "portable",
             "script": "install.ps1"
           },
           "commands": {
-            "moor": "moor-v2.19.9-windows-amd64.exe"
+            "moor": "moor-v2.19.10-windows-amd64.exe"
           }
         }
       }

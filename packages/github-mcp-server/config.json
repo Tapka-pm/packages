@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "2.3.0"
+      "to": "2.4.1"
     },
-    "2.3.0": {
+    "2.4.1": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/github/github-mcp-server/releases/download/v2.3.0/github-mcp-server_Windows_x86_64.zip",
-            "sha256": "15b658171f82622975f9d72037c7ad1ce8a5124cd1d516925c19c908a5b646d8"
+            "url": "https://github.com/github/github-mcp-server/releases/download/v2.4.1/github-mcp-server_Windows_x86_64.zip",
+            "sha256": "afd67ae06e307298d63335ff9621d2294e50bcdd05acf96f2437686593c87c99"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/github/github-mcp-server/releases/download/v2.3.0/github-mcp-server_Windows_arm64.zip",
-            "sha256": "0476af53024a9d9256737592b1e4b70cfb7bd815fd9d43cec4213b6b74856abf"
+            "url": "https://github.com/github/github-mcp-server/releases/download/v2.4.1/github-mcp-server_Windows_arm64.zip",
+            "sha256": "9f6a832917c337c781418643ff53ff4782dd2bc99e319c4d32c24d80f2cd5020"
           },
           "install": {
             "type": "portable",

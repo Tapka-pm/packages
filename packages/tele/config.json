@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "2.1.8"
+      "to": "2.1.9"
     },
-    "2.1.8": {
+    "2.1.9": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/sorokin-vladimir/tele/releases/download/v2.1.8/tele_windows_amd64.zip",
-            "sha256": "461c5b5399042552240cf7b6e5a70e4e82f20746c54761e3f20e6d03d61dd637"
+            "url": "https://github.com/sorokin-vladimir/tele/releases/download/v2.1.9/tele_windows_amd64.zip",
+            "sha256": "53710fb6943942270dee3eb0ce440b54d3d2d09de8a291014a16c7bbca15ba8a"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/sorokin-vladimir/tele/releases/download/v2.1.8/tele_windows_arm64.zip",
-            "sha256": "c1a4a5ad00aed035ec0c2df04495ae2c7d34e61ac9b90244b7de822ff992fbfe"
+            "url": "https://github.com/sorokin-vladimir/tele/releases/download/v2.1.9/tele_windows_arm64.zip",
+            "sha256": "4085e54212943c3ae12c92d5b6ceff21b27145dbb15f1bb972ca5a92b560f6c6"
           },
           "install": {
             "type": "portable",

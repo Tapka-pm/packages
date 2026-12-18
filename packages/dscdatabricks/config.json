@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.6.0"
+      "to": "0.7.0"
     },
-    "0.6.0": {
+    "0.7.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/LibreDsc/dsc-databricks/releases/download/v0.6.0/dsc_databricks_0.6.0_windows_amd64.zip",
-            "sha256": "6cf906e50404f16728259f52ec498bf5f9b5f223d804ac857abd16fe857e517e"
+            "url": "https://github.com/LibreDsc/dsc-databricks/releases/download/v0.7.0/dsc_databricks_0.7.0_windows_amd64.zip",
+            "sha256": "9350e0fa94e5f8dacc6523ba9a4b38d6a9f8e36414f491919357f66e3606bee4"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/LibreDsc/dsc-databricks/releases/download/v0.6.0/dsc_databricks_0.6.0_windows_arm64.zip",
-            "sha256": "fd77416d423e4106e566860f34c10d90d70527087682c556847a9b3856a950ae"
+            "url": "https://github.com/LibreDsc/dsc-databricks/releases/download/v0.7.0/dsc_databricks_0.7.0_windows_arm64.zip",
+            "sha256": "192d77491192fbb6b6650e29cca1c66cde557db6b3cc7345666a3337a9025b04"
           },
           "install": {
             "type": "portable",

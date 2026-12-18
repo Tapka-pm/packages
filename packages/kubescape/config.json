@@ -4,36 +4,36 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "4.0.21"
+      "to": "4.0.23"
     },
-    "4.0.21": {
+    "4.0.23": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/kubescape/kubescape/releases/download/v4.0.21/kubescape_4.0.21_windows_amd64.exe",
-            "sha256": "5a820c1ddd9c6694e1c0e3d246334a750dd22c87ef42a9ff7d54e1ba786ddff0"
+            "url": "https://github.com/kubescape/kubescape/releases/download/v4.0.23/kubescape_4.0.23_windows_amd64.exe",
+            "sha256": "2abecddfe9b8ad46362a2e8e7509ef32289205f8919f19a932d12bf6ff505e36"
           },
           "install": {
             "type": "portable",
             "script": "install.ps1"
           },
           "commands": {
-            "kubescape": "kubescape_4.0.21_windows_amd64.exe"
+            "kubescape": "kubescape_4.0.23_windows_amd64.exe"
           }
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/kubescape/kubescape/releases/download/v4.0.21/kubescape_4.0.21_windows_arm64.exe",
-            "sha256": "bfce9aae975d1a1c76b4e629506588a5c7f4cd92a1ed750e38c750d14ee436f1"
+            "url": "https://github.com/kubescape/kubescape/releases/download/v4.0.23/kubescape_4.0.23_windows_arm64.exe",
+            "sha256": "1f26cde8fdbadb4ed89b8ae38f40cb27305d77cf32efe06c3e4785c467d55060"
           },
           "install": {
             "type": "portable",
             "script": "install.ps1"
           },
           "commands": {
-            "kubescape": "kubescape_4.0.21_windows_arm64.exe"
+            "kubescape": "kubescape_4.0.23_windows_arm64.exe"
           }
         }
       }

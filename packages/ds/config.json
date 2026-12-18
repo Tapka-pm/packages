@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.6.2"
+      "to": "1.6.3"
     },
-    "1.6.2": {
+    "1.6.3": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/delivery-station/ds/releases/download/v1.6.2/ds-windows-amd64.zip",
-            "sha256": "98787be7f3117a63540ecd61bda3c80e610b4e8cdf278abc8a2ce2ebf68dd3de"
+            "url": "https://github.com/delivery-station/ds/releases/download/v1.6.3/ds-windows-amd64.zip",
+            "sha256": "12c54da2cc9ece0897062d8a837c0534d0b1c9d0dded784994cc3d231269b573"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/delivery-station/ds/releases/download/v1.6.2/ds-windows-arm64.zip",
-            "sha256": "02cd518a735f5615d7cce5b1998aa83358dfd329c9486ed73ca9ddaeb2e01a07"
+            "url": "https://github.com/delivery-station/ds/releases/download/v1.6.3/ds-windows-arm64.zip",
+            "sha256": "965a836fcc9f140d247eeb64ee793bf1ff84f95764345ee34966b9b921059f89"
           },
           "install": {
             "type": "portable",
