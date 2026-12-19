@@ -5,16 +5,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.1.141"
+      "to": "0.1.143"
     },
-    "0.1.141": {
+    "0.1.143": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/fileman/Hisui.PDF/releases/download/v0.1.141/HisuiPDF-0.1.141-win-x64.msi",
-            "sha256": "cd82d3c412ec7ace7c5266548e23f1fa925d5dbd034ab86da843d9167f2009ec"
+            "url": "https://github.com/fileman/Hisui.PDF/releases/download/v0.1.143/HisuiPDF-0.1.143-win-x64.msi",
+            "sha256": "b14add362f49f66b4a781f3a39f5891481e877960e9c80ee8732c0ebf539da44"
           },
           "install": {
             "type": "msi",

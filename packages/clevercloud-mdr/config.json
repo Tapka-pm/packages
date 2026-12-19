@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.7.1"
+      "to": "0.8.0"
     },
-    "0.7.1": {
+    "0.8.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/CleverCloud/mdr/releases/download/v0.7.1/mdr-x86_64-pc-windows-msvc.zip",
-            "sha256": "d70257a7a20cf40b95b486f9fc89ae090bd9b5baf00cf8eb272535d8b500fef2"
+            "url": "https://github.com/CleverCloud/mdr/releases/download/v0.8.0/mdr-x86_64-pc-windows-msvc.zip",
+            "sha256": "1da12cefa7f6835b3e457e5c82f04f6cb8b8c8e6b2a54890c6a29adbbebbc060"
           },
           "install": {
             "type": "portable",

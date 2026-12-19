@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.2.58"
+      "to": "1.2.59"
     },
-    "1.2.58": {
+    "1.2.59": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/flowscripter/example-host-application/releases/download/v1.2.58/example-host-application_Windows_x64.zip",
-            "sha256": "4c6b86638046cd2479ab9b89b6708c7aa7eb31330403a09fd0b3071f86cc5410"
+            "url": "https://github.com/flowscripter/example-host-application/releases/download/v1.2.59/example-host-application_Windows_x64.zip",
+            "sha256": "67731e55ceae47325c254e2141966e17b6706b524afea5b9444d5cb4bbb6d71a"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/flowscripter/example-host-application/releases/download/v1.2.58/example-host-application_Windows_arm64.zip",
-            "sha256": "808b188b82903f6bc3543990c7243cbc9ff9da01cea84ea95dbac1c34b88b954"
+            "url": "https://github.com/flowscripter/example-host-application/releases/download/v1.2.59/example-host-application_Windows_arm64.zip",
+            "sha256": "a3466db0e4bd497d12cb2f94cc99ae545b18efdc59e1abff6c0b545c790349b4"
           },
           "install": {
             "type": "portable",

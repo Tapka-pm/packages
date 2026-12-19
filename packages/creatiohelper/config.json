@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.3.12"
+      "to": "1.3.14"
     },
-    "1.3.12": {
+    "1.3.14": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/fejdraus/CreatioHelper/releases/download/desktop-v1.3.12/CreatioHelper-Desktop-win-x64-1.3.12.zip",
-            "sha256": "ddf1f3498ae8f1bbd8bb954277beab701d9d782eda47da033f0243cba2da6525"
+            "url": "https://github.com/fejdraus/CreatioHelper/releases/download/desktop-v1.3.14/CreatioHelper-Desktop-win-x64-1.3.14.zip",
+            "sha256": "238328f63a281e037e3c8958e024fd1932829089b1f2d60fcb29b464b354b931"
           },
           "install": {
             "type": "portable",

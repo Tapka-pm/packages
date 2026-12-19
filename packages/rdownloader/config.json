@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.58.0"
+      "to": "1.59.0"
     },
-    "1.58.0": {
+    "1.59.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/degoya/rDownloader/releases/download/v1.58.0/rdownloader-windows-x86_64.zip",
-            "sha256": "77c6a57355394e088a6be8281d8f16679043557d331580252e2fae0c6de3d1d3"
+            "url": "https://github.com/degoya/rDownloader/releases/download/v1.59.0/rdownloader-windows-x86_64.zip",
+            "sha256": "65be6a8d6366ca2bbd61e8d62b0052d5b14f25f922dec8a3f1d2c115eb297985"
           },
           "install": {
             "type": "portable",

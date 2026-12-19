@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "2.82.0"
+      "to": "2.83.0"
     },
-    "2.82.0": {
+    "2.83.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/phrase/phrase-cli/releases/download/2.82.0/phrase_windows_amd64.exe",
-            "sha256": "19bc4b628266d50e078699d26cc3b38c24ecab6c80c6c1a8b0d9d0eea7c3434e"
+            "url": "https://github.com/phrase/phrase-cli/releases/download/2.83.0/phrase_windows_amd64.exe",
+            "sha256": "8d44321a9f039d475c8511ea7ff2aec539c08055feca6ab194c98ef7f59b028c"
           },
           "install": {
             "type": "portable",

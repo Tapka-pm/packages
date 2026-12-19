@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "43.9.2"
+      "to": "43.10.0"
     },
-    "43.9.2": {
+    "43.10.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/electron/electron/releases/download/v43.9.2/electron-v43.9.2-win32-x64.zip",
-            "sha256": "fbb58f5b5d0d013079875225d875444ae0909d90218f7a394b3a4bb40e2ade2b"
+            "url": "https://github.com/electron/electron/releases/download/v43.10.0/electron-v43.10.0-win32-x64.zip",
+            "sha256": "3cdd8d3321b68fabc54ff336bffa619a7b545d124cdb56a560f101bac68ad789"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/electron/electron/releases/download/v43.9.2/electron-v43.9.2-win32-arm64.zip",
-            "sha256": "168c7c2e9d472f78c5dc18b5a2a1aec48b64e5235002ca2f5697f5e3493fe1c5"
+            "url": "https://github.com/electron/electron/releases/download/v43.10.0/electron-v43.10.0-win32-arm64.zip",
+            "sha256": "c950c48d6070ff272c61b82546adc549ba356c1f64e2fa1055d72fcfce0fdb75"
           },
           "install": {
             "type": "portable",

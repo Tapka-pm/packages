@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "7.9.0"
+      "to": "7.10.0"
     },
-    "7.9.0": {
+    "7.10.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/Kilo-Org/kilocode/releases/download/v7.9.0/kilo-windows-x64-baseline.zip",
-            "sha256": "6fa71d051a8edd087590d46acf39da0171d2a57a293c0b4d1143d46af82e88c8"
+            "url": "https://github.com/Kilo-Org/kilocode/releases/download/v7.10.0/kilo-windows-x64-baseline.zip",
+            "sha256": "bfd7cd3ad3750ab21a418804ed8fcd13de7a87742f3168e6d31daf35acae3a46"
           },
           "install": {
             "type": "portable",

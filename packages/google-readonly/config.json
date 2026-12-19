@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "3.0.22"
+      "to": "3.0.25"
     },
-    "3.0.22": {
+    "3.0.25": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/open-cli-collective/google-cli/releases/download/v3.0.22/gro_v3.0.22_windows_amd64.zip",
-            "sha256": "e4eede0b331d411411b7cd037c19489d9b02d9b3bc47ce6ba87a91c8d55ca99a"
+            "url": "https://github.com/open-cli-collective/google-cli/releases/download/v3.0.25/gro_v3.0.25_windows_amd64.zip",
+            "sha256": "0136cedb9fb3d165394b1bb6095fea0ed3c60522794980a0422f9cb69ce0a011"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/open-cli-collective/google-cli/releases/download/v3.0.22/gro_v3.0.22_windows_arm64.zip",
-            "sha256": "31760e19b695ba176cd9ca53544e5f85ad02c022afea6156ef3c4a037a192b9f"
+            "url": "https://github.com/open-cli-collective/google-cli/releases/download/v3.0.25/gro_v3.0.25_windows_arm64.zip",
+            "sha256": "0529b1c7cab0e4070c54af06e9657fc31574733e6e4ac06d1e7bd971745b75ec"
           },
           "install": {
             "type": "portable",

@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "37.0"
+      "to": "37.1"
     },
-    "37.0": {
+    "37.1": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/protocolbuffers/protobuf/releases/download/v37.0/protoc-37.0-win64.zip",
-            "sha256": "52c6d9c7e3172f1b4fdd4fe4701f6f743acd95a0cb8cbc8d780cf540ce98ec54"
+            "url": "https://github.com/protocolbuffers/protobuf/releases/download/v37.1/protoc-37.1-win64.zip",
+            "sha256": "45c8ba4bd45cee831504da9a1bd410e5c50e3a48bf658553de5586071e7640c0"
           },
           "install": {
             "type": "portable",

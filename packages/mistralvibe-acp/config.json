@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "3.2.2"
+      "to": "3.2.7"
     },
-    "3.2.2": {
+    "3.2.7": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/mistralai/mistral-vibe/releases/download/v3.2.2/vibe-acp-windows-x86_64-3.2.2.zip",
-            "sha256": "ea96fcfb0014e0f908ddc102065016e9dcdbf0f98981641ee8a253819badf34e"
+            "url": "https://github.com/mistralai/mistral-vibe/releases/download/v3.2.7/vibe-acp-windows-x86_64-3.2.7.zip",
+            "sha256": "fbb5020ae0ea96ff409fbd1997efc4263e125c608215525e27ae5a44a6ea9440"
           },
           "install": {
             "type": "portable",

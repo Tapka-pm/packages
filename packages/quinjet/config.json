@@ -4,9 +4,9 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.0.101"
+      "to": "0.0.103"
     },
-    "0.0.101": {
+    "0.0.103": {
       "type": "package",
       "dependencies": [
         "git"
@@ -14,8 +14,8 @@
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/pulkitxm/quinjet/releases/download/v0.0.101/quinjet-windows-x86_64.zip",
-            "sha256": "ed3ffdf531bade96a1285e7821d387f396ba5056460d832723cc34de3ccebad2"
+            "url": "https://github.com/pulkitxm/quinjet/releases/download/v0.0.103/quinjet-windows-x86_64.zip",
+            "sha256": "f4ed0e909cbfdcedf33e7263730990fb9d262dddfba5f572e813fe79919cf521"
           },
           "install": {
             "type": "portable",

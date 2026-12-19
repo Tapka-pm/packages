@@ -4,36 +4,36 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "10.34.3"
+      "to": "10.34.4"
     },
-    "10.34.3": {
+    "10.34.4": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/Azure/azure-storage-azcopy/releases/download/v10.34.3/azcopy_windows_amd64_10.34.3.zip",
-            "sha256": "90643658a49dc458b0aa730b4f4a140fb146679557d7382197c3ce7c5f3435da"
+            "url": "https://github.com/Azure/azure-storage-azcopy/releases/download/v10.34.4/azcopy_windows_amd64_10.34.4.zip",
+            "sha256": "9e3f3a7e98b9478e4075088c0ac6fdf4686ca689b117124fb86d02f90432baf0"
           },
           "install": {
             "type": "portable",
             "archive": "zip"
           },
           "commands": {
-            "azcopy": "azcopy_windows_amd64_10.34.3/azcopy.exe"
+            "azcopy": "azcopy_windows_amd64_10.34.4/azcopy.exe"
           }
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/Azure/azure-storage-azcopy/releases/download/v10.34.3/azcopy_windows_arm64_10.34.3.zip",
-            "sha256": "f760f63052b133ce477d5f9d5511ce4b4f29c1f6448b834bd1bf98ad51a32340"
+            "url": "https://github.com/Azure/azure-storage-azcopy/releases/download/v10.34.4/azcopy_windows_arm64_10.34.4.zip",
+            "sha256": "b3d203f83696e91affe1739c83e2eca7936d99902d5af11acd75087b70a6f7bd"
           },
           "install": {
             "type": "portable",
             "archive": "zip"
           },
           "commands": {
-            "azcopy": "azcopy_windows_arm64_10.34.3/azcopy.exe"
+            "azcopy": "azcopy_windows_arm64_10.34.4/azcopy.exe"
           }
         }
       }

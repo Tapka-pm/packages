@@ -4,36 +4,36 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.0.10"
+      "to": "1.0.12"
     },
-    "1.0.10": {
+    "1.0.12": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/Aureliolo/steamship/releases/download/v1.0.10/steamship-1.0.10-x86_64-pc-windows-msvc.zip",
-            "sha256": "c0a84970c25ab073f4c4e7373902439b7843ddb37f8d50d3e3a5bb4ca91bc4c5"
+            "url": "https://github.com/Aureliolo/steamship/releases/download/v1.0.12/steamship-1.0.12-x86_64-pc-windows-msvc.zip",
+            "sha256": "ade485a3fb93f25caa59fb62769063928738728ac36b944e17163ceda6bf0133"
           },
           "install": {
             "type": "portable",
             "archive": "zip"
           },
           "commands": {
-            "steamship": "steamship-1.0.10-x86_64-pc-windows-msvc/steamship.exe"
+            "steamship": "steamship-1.0.12-x86_64-pc-windows-msvc/steamship.exe"
           }
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/Aureliolo/steamship/releases/download/v1.0.10/steamship-1.0.10-aarch64-pc-windows-msvc.zip",
-            "sha256": "c5780e9eae04c08c6a944451411b8359d8b2df21de7b785ee734895b76627e5c"
+            "url": "https://github.com/Aureliolo/steamship/releases/download/v1.0.12/steamship-1.0.12-aarch64-pc-windows-msvc.zip",
+            "sha256": "bb92f007365ad62a972d47334bd3cc929ea60641e19c4d4267503373ba4907e9"
           },
           "install": {
             "type": "portable",
             "archive": "zip"
           },
           "commands": {
-            "steamship": "steamship-1.0.10-aarch64-pc-windows-msvc/steamship.exe"
+            "steamship": "steamship-1.0.12-aarch64-pc-windows-msvc/steamship.exe"
           }
         }
       }

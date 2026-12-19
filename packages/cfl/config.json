@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.3.121"
+      "to": "1.3.126"
     },
-    "1.3.121": {
+    "1.3.126": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/open-cli-collective/atlassian-cli/releases/download/cfl-v1.3.121/cfl_1.3.121_windows_amd64.zip",
-            "sha256": "4ccee993913918c3f101ab325b5976156229d9ca0eb3df3fecae0831ec25110b"
+            "url": "https://github.com/open-cli-collective/atlassian-cli/releases/download/cfl-v1.3.126/cfl_1.3.126_windows_amd64.zip",
+            "sha256": "ae060c1bd9a54b4e2ad8d771ac98582eaca5f503374052c30dd0cacdf8798206"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/open-cli-collective/atlassian-cli/releases/download/cfl-v1.3.121/cfl_1.3.121_windows_arm64.zip",
-            "sha256": "979482de4cd231de436a4530b97c8ea691144e88d1c3ef859ac8ddb7c6a96238"
+            "url": "https://github.com/open-cli-collective/atlassian-cli/releases/download/cfl-v1.3.126/cfl_1.3.126_windows_arm64.zip",
+            "sha256": "01b9a516d3f9a47fcdecbbfb1bbc70a94a416bef53210d960db5ff5871e40149"
           },
           "install": {
             "type": "portable",

@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.42.8"
+      "to": "0.43.1"
     },
-    "0.42.8": {
+    "0.43.1": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/avivsinai/bitbucket-cli/releases/download/v0.42.8/bkt_0.42.8_windows_x86_64.zip",
-            "sha256": "e37df846b5bc30ba5f298e52b2c913afbfb79e4a1e79db83649a598ab9abe5c2"
+            "url": "https://github.com/avivsinai/bitbucket-cli/releases/download/v0.43.1/bkt_0.43.1_windows_x86_64.zip",
+            "sha256": "b159bbe13077eacb8a9a3be14939cbe7b0f8f7d5b37619d282927e91d992d22e"
           },
           "install": {
             "type": "portable",

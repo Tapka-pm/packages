@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "18.28.0"
+      "to": "18.29.0"
     },
-    "18.28.0": {
+    "18.29.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/atuinsh/atuin/releases/download/v18.28.0/atuin-x86_64-pc-windows-msvc.zip",
-            "sha256": "5b1a9e2f726201a734c462a812f41c50525dacda4750c39635816777e68d5ab0"
+            "url": "https://github.com/atuinsh/atuin/releases/download/v18.29.0/atuin-x86_64-pc-windows-msvc.zip",
+            "sha256": "6a3e95c13e06f3c9e9fbffe5c8c1c505af202943b88dbcc7be4e1d97f661b343"
           },
           "install": {
             "type": "portable",

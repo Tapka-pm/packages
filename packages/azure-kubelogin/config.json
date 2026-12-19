@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.2.22"
+      "to": "0.2.23"
     },
-    "0.2.22": {
+    "0.2.23": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/Azure/kubelogin/releases/download/v0.2.22/kubelogin-win-amd64.zip",
-            "sha256": "62839abfdaddc35dc460bfe1d40f2c569c168b7aa090e2c831776e84f95402b9"
+            "url": "https://github.com/Azure/kubelogin/releases/download/v0.2.23/kubelogin-win-amd64.zip",
+            "sha256": "5a2e51d41e0ea8107c959d35d42ff2ac9cdb22b0586faddee34186bac2ee6342"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/Azure/kubelogin/releases/download/v0.2.22/kubelogin-win-arm64.zip",
-            "sha256": "c978ec3db0f040bcc30fe7f89b995c7b4a27f677e0f893ba6e92d84c5313ec11"
+            "url": "https://github.com/Azure/kubelogin/releases/download/v0.2.23/kubelogin-win-arm64.zip",
+            "sha256": "1844de8f18925d3dec5917f15f5a1f1ae2624994a31aeca1996339813b99ecd7"
           },
           "install": {
             "type": "portable",

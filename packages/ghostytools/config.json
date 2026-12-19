@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "8.0.23"
+      "to": "8.0.24"
     },
-    "8.0.23": {
+    "8.0.24": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/Ghostshadowplays/Ghosty-Tools/releases/download/v8.0.23/GhostyTools-Windows-x64.exe",
-            "sha256": "3a5cb70d85a32dd1d5dc322c0cbac2b94a9f290d030bb531b8a86b9402723d88"
+            "url": "https://github.com/Ghostshadowplays/Ghosty-Tools/releases/download/v8.0.24/GhostyTools-Windows-x64.exe",
+            "sha256": "6505deee1c45c22e9be62ded14a1de993002efebe29c5cb378748f0ccbad7537"
           },
           "install": {
             "type": "portable",
