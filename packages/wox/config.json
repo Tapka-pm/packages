@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "2.5.2"
+      "to": "2.5.3"
     },
-    "2.5.2": {
+    "2.5.3": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/Wox-launcher/Wox/releases/download/v2.5.2/wox-windows-amd64.exe",
-            "sha256": "63efc103ac357e0956e6c949ea2c1fd15a1e253020e206ed25ed8f85d73132a9"
+            "url": "https://github.com/Wox-launcher/Wox/releases/download/v2.5.3/wox-windows-amd64.exe",
+            "sha256": "540566258527f4f3c3ade38dd50db3cb382aced292733126ea9772ea902ec1e7"
           },
           "install": {
             "type": "portable",

@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.7.3"
+      "to": "0.7.4"
     },
-    "0.7.3": {
+    "0.7.4": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/eitsupi/arf/releases/download/v0.7.3/arf-console-x86_64-pc-windows-msvc.zip",
-            "sha256": "e2c66b42bcbc77f38b8064d2b751cb349a846929c8acf908a5089cd7a416b49d"
+            "url": "https://github.com/eitsupi/arf/releases/download/v0.7.4/arf-console-x86_64-pc-windows-msvc.zip",
+            "sha256": "5c429e56fd2c0807f5d4055d15dcdda855a7860e10d33b49695403f09276b7ff"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/eitsupi/arf/releases/download/v0.7.3/arf-console-aarch64-pc-windows-msvc.zip",
-            "sha256": "1b368d6d34fe8876a22557b37f00ab922bb8b23726e532f8d2d6bed29b541583"
+            "url": "https://github.com/eitsupi/arf/releases/download/v0.7.4/arf-console-aarch64-pc-windows-msvc.zip",
+            "sha256": "7a5b37195465d42008045d2dbac45845a716cea99f7ae3f6a4c0154ac4aef864"
           },
           "install": {
             "type": "portable",

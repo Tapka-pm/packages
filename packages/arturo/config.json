@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.11.0"
+      "to": "0.11.1"
     },
-    "0.11.0": {
+    "0.11.1": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/arturo-lang/arturo/releases/download/v0.11.0/arturo-0.11.0-windows-amd64.zip",
-            "sha256": "82695978ccd516fecb1424c789eaf77687c0ab0115b2dff28ea8d7f1b5bea2a6"
+            "url": "https://github.com/arturo-lang/arturo/releases/download/v0.11.1/arturo-0.11.1-windows-amd64.zip",
+            "sha256": "43918adb539a9a0cf571cca00e8491e52ed0394dd692b5d0e02bb9dc9bd0e3d7"
           },
           "install": {
             "type": "portable",

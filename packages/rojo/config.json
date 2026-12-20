@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "7.8.0"
+      "to": "7.8.1"
     },
-    "7.8.0": {
+    "7.8.1": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/rojo-rbx/rojo/releases/download/v7.8.0/rojo-7.8.0-windows-x86_64.zip",
-            "sha256": "e0030779d582ab3f1c93eedbe2255ce018225e85c306405e750eccb37366da5a"
+            "url": "https://github.com/rojo-rbx/rojo/releases/download/v7.8.1/rojo-7.8.1-windows-x86_64.zip",
+            "sha256": "24e97b03021afe7a24f32823098bb32b050f79b861d2eeb7247c1e491f146ee4"
           },
           "install": {
             "type": "portable",

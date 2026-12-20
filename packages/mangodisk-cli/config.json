@@ -4,23 +4,23 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "3.0.1"
+      "to": "3.0.2"
     },
-    "3.0.1": {
+    "3.0.2": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/harry0703/MangoDisk/releases/download/v3.0.1/MangoDisk-3.0.1-windows-cli.exe",
-            "sha256": "b2777979943dc2da83f842101008d0668f2049f63472dcff9b57d3419b1b77b2"
+            "url": "https://github.com/harry0703/MangoDisk/releases/download/v3.0.2/MangoDisk-3.0.2-windows-cli.exe",
+            "sha256": "a18ed67bdcacfc79edcad3dfa0350f5655f0a75851541e0aea110f29f84cc91a"
           },
           "install": {
             "type": "portable",
             "script": "install.ps1"
           },
           "commands": {
-            "mangodisk": "MangoDisk-3.0.1-windows-cli.exe"
+            "mangodisk": "MangoDisk-3.0.2-windows-cli.exe"
           }
         }
       }

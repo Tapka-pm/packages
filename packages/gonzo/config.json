@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.5.1"
+      "to": "0.5.2"
     },
-    "0.5.1": {
+    "0.5.2": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/control-theory/gonzo/releases/download/v0.5.1/gonzo-0.5.1-windows-amd64.zip",
-            "sha256": "1915af0f65f9e56f58a8b1b8ee049d64057ada473ccbdcbe7bf499e1a4404749"
+            "url": "https://github.com/control-theory/gonzo/releases/download/v0.5.2/gonzo-0.5.2-windows-amd64.zip",
+            "sha256": "7f452a6c00bc107a87a4c0bb5ce4bddb175d12aa6e6e05e95eebf173a7337255"
           },
           "install": {
             "type": "portable",

@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "26.12.109"
+      "to": "26.12.110"
     },
-    "26.12.109": {
+    "26.12.110": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/owayo/depup/releases/download/v26.12.109/depup-x86_64-pc-windows-msvc.zip",
-            "sha256": "22beaaa990b4447314bf8b61f5079dcf4d12d5225342013a7818230c8529ba6b"
+            "url": "https://github.com/owayo/depup/releases/download/v26.12.110/depup-x86_64-pc-windows-msvc.zip",
+            "sha256": "a5fc6293385480bea4d9ab8b5b7d1adbad1907f4fe7ed9d595548c4542937dd2"
           },
           "install": {
             "type": "portable",

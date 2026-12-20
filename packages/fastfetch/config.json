@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "2.73.0"
+      "to": "2.73.1"
     },
-    "2.73.0": {
+    "2.73.1": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.0/fastfetch-windows-amd64.zip",
-            "sha256": "a2f8e903b6b853bbd4452aa930428aa0dcdd32a62712b8f57bd4336c5c298eb9"
+            "url": "https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.1/fastfetch-windows-amd64.zip",
+            "sha256": "1fa6d2e258d128c4853aa28e1adaa66e67aaa407efa87b30a4d742c71f3e593c"
           },
           "install": {
             "type": "portable",
@@ -26,8 +26,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.0/fastfetch-windows-aarch64.zip",
-            "sha256": "9c98fd0e966b38fdc1b850efb392ceff454c0aa5a79842b6a9348a393a15872b"
+            "url": "https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.1/fastfetch-windows-aarch64.zip",
+            "sha256": "bde398dfd7c917506a1277519e7f7f7cf23a826b97c5c06458b02ad9e7ee7882"
           },
           "install": {
             "type": "portable",

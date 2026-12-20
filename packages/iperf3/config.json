@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "3.22.1"
+      "to": "3.22.2"
     },
-    "3.22.1": {
+    "3.22.2": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/ar51an/iperf3-win-builds/releases/download/3.22.1/iperf-3.22.1-win64.zip",
-            "sha256": "e6e4121d5bff91d13a07dc84c7cadf222cca93a5adcec3df21a03ca384604962"
+            "url": "https://github.com/ar51an/iperf3-win-builds/releases/download/3.22.2/iperf-3.22.2-win64.zip",
+            "sha256": "9f72d0526ce9c8768a3ec5b3fc2e6ed4ec2a45412c5522a9e267941d429c25af"
           },
           "install": {
             "type": "portable",

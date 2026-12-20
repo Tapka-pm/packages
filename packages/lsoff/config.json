@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.1.6"
+      "to": "0.1.7"
     },
-    "0.1.6": {
+    "0.1.7": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/yutat23/lsoff/releases/download/v0.1.6/lsoff-windows-amd64.exe",
-            "sha256": "08c55b21e2fb05baa994931055064900ef383556fa624c9e2149a6205a08bf2f"
+            "url": "https://github.com/yutat23/lsoff/releases/download/v0.1.7/lsoff-windows-amd64.exe",
+            "sha256": "ed7bc08507a64481a9d2d644bc1278821b417ff13a20ee34fddc2f7ac65f512c"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/yutat23/lsoff/releases/download/v0.1.6/lsoff-windows-arm64.exe",
-            "sha256": "dcd7c54f0a0358759895d50e14ec14c899b1633b7a67089d915831800149bee8"
+            "url": "https://github.com/yutat23/lsoff/releases/download/v0.1.7/lsoff-windows-arm64.exe",
+            "sha256": "876e14b4cbf02e88912302c4833f999f5ebda9352ba9dd6ba73c0831777d7169"
           },
           "install": {
             "type": "portable",

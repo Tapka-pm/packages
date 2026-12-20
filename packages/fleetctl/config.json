@@ -4,36 +4,36 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "5.0.0"
+      "to": "5.0.1"
     },
-    "5.0.0": {
+    "5.0.1": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/fleetdm/fleet/releases/download/fleet-v5.0.0/fleetctl_v5.0.0_windows_amd64.zip",
-            "sha256": "823676483fe3baaca1ca0fa60c0398cfed34c086652a136af01746736fb2593f"
+            "url": "https://github.com/fleetdm/fleet/releases/download/fleet-v5.0.1/fleetctl_v5.0.1_windows_amd64.zip",
+            "sha256": "25be6d21928958cb45d55e45592bfe21573a055620a5908ee857b5b72b368142"
           },
           "install": {
             "type": "portable",
             "archive": "zip"
           },
           "commands": {
-            "fleetctl": "fleetctl_v5.0.0_windows_amd64/fleetctl.exe"
+            "fleetctl": "fleetctl_v5.0.1_windows_amd64/fleetctl.exe"
           }
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/fleetdm/fleet/releases/download/fleet-v5.0.0/fleetctl_v5.0.0_windows_arm64.zip",
-            "sha256": "b3a13422d547bb0e0325c6ea28366b14fc60f0a2fe170c06562bd428895050ce"
+            "url": "https://github.com/fleetdm/fleet/releases/download/fleet-v5.0.1/fleetctl_v5.0.1_windows_arm64.zip",
+            "sha256": "600fac6f5330dadf3954bd7d74e72d2db238f57255b143d9a5014844dda8a68d"
           },
           "install": {
             "type": "portable",
             "archive": "zip"
           },
           "commands": {
-            "fleetctl": "fleetctl_v5.0.0_windows_arm64/fleetctl.exe"
+            "fleetctl": "fleetctl_v5.0.1_windows_arm64/fleetctl.exe"
           }
         }
       }

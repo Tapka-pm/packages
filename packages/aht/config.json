@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.17.3"
+      "to": "0.17.4"
     },
-    "0.17.3": {
+    "0.17.4": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/havurgiray/agent-history-tether/releases/download/v0.17.3/aht-0.17.3-windows-x64.zip",
-            "sha256": "6567844890fcf0327cac75927443579f754b2fd6593c5540b514228b483d3104"
+            "url": "https://github.com/havurgiray/agent-history-tether/releases/download/v0.17.4/aht-0.17.4-windows-x64.zip",
+            "sha256": "fa681e6b953717bf2a02af05c9022a83f8fbec5ffce4fd9858e1055145889f73"
           },
           "install": {
             "type": "portable",
@@ -26,8 +26,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/havurgiray/agent-history-tether/releases/download/v0.17.3/aht-0.17.3-windows-arm64.zip",
-            "sha256": "b8dbee328fd06462bdac7e821a6180842084949e36b4647ecc0e7753ec181545"
+            "url": "https://github.com/havurgiray/agent-history-tether/releases/download/v0.17.4/aht-0.17.4-windows-arm64.zip",
+            "sha256": "2d73de92de8ef335baa1f24c80df297220eb6a198096517847f4705ddaac9a41"
           },
           "install": {
             "type": "portable",

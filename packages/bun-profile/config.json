@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.4.5"
+      "to": "1.5.0"
     },
-    "1.4.5": {
+    "1.5.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/oven-sh/bun/releases/download/bun-v1.4.5/bun-windows-x64-profile.zip",
-            "sha256": "0221f96252b6d664bde3a129a528c72d85a2a8f02825098a5aa9e2fd4ae9c527"
+            "url": "https://github.com/oven-sh/bun/releases/download/bun-v1.5.0/bun-windows-x64-profile.zip",
+            "sha256": "dcd197b96756328542a13bab3c7ef76e15e80c557f413be34c69d4973b6e9a08"
           },
           "install": {
             "type": "portable",
@@ -27,8 +27,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/oven-sh/bun/releases/download/bun-v1.4.5/bun-windows-aarch64-profile.zip",
-            "sha256": "3f090abf011a652249ed89659ccfefe179fb13fb45db6dadb9f3579f5ffde3d1"
+            "url": "https://github.com/oven-sh/bun/releases/download/bun-v1.5.0/bun-windows-aarch64-profile.zip",
+            "sha256": "7c6b7e524050e5145e4909e306cf0affdaac7b13003b1943f33891ee6c2bcd34"
           },
           "install": {
             "type": "portable",

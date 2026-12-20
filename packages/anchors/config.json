@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.2.110"
+      "to": "0.2.111"
     },
-    "0.2.110": {
+    "0.2.111": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/co2-lab/anchors/releases/download/v0.2.110/anchors_0.2.110_windows_amd64.zip",
-            "sha256": "53c184dfa41069832784ff5c988ae2acea3da07b1c05d3f895e34628cbd7d8f8"
+            "url": "https://github.com/co2-lab/anchors/releases/download/v0.2.111/anchors_0.2.111_windows_amd64.zip",
+            "sha256": "e42a858df9acba6e5ad7e91e034630148222a868a6a83dd340f5fad0e348375b"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/co2-lab/anchors/releases/download/v0.2.110/anchors_0.2.110_windows_arm64.zip",
-            "sha256": "42ba68e18e99370b2c4bff00dc432553689cd1f6ec66baf8b4870be9d3c21acd"
+            "url": "https://github.com/co2-lab/anchors/releases/download/v0.2.111/anchors_0.2.111_windows_arm64.zip",
+            "sha256": "b0f8214307043ae408f03b9df4a1263dafbca5b92ddae08638dd2feeaf4f4b14"
           },
           "install": {
             "type": "portable",
