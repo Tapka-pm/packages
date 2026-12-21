@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.2.3"
+      "to": "0.2.4"
     },
-    "0.2.3": {
+    "0.2.4": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/alex37529/voxspica/releases/download/v0.2.3/VoxSpica-0.2.3-win64.zip",
-            "sha256": "a3c8cecb6b3e1d9b32a9295eaa4477f384f155fe0dfed4eb43c2104e5aaa36f4"
+            "url": "https://github.com/alex37529/voxspica/releases/download/v0.2.4/VoxSpica-0.2.4-win64.zip",
+            "sha256": "fb82fb09392d562b3fbe9627341e5dae0bc7d669a1e14e04ec09cd6c2a1f8849"
           },
           "install": {
             "type": "portable",

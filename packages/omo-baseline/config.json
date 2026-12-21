@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "5.1.160"
+      "to": "5.1.167"
     },
-    "5.1.160": {
+    "5.1.167": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/code-yeongyu/oh-my-openagent/releases/download/v5.1.160/omo-windows-x64-baseline.exe",
-            "sha256": "f7358c6dfaadbb3ff8a845ab0fd83d50aaa513988cc368a71ce0ea53f91a4886"
+            "url": "https://github.com/code-yeongyu/oh-my-openagent/releases/download/v5.1.167/omo-windows-x64-baseline.exe",
+            "sha256": "a42d293c2c77f655c87aebbea8307e9e6588eec39275bb7fb8c1606d960f6056"
           },
           "install": {
             "type": "portable",

@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.66.0"
+      "to": "1.66.1"
     },
-    "1.66.0": {
+    "1.66.1": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/openai/openai-cli/releases/download/v1.66.0/openai_1.66.0_windows_amd64.zip",
-            "sha256": "52ff368d69458a019787363b3ca0d4491020ff09c013fd68a27daba9e645e597"
+            "url": "https://github.com/openai/openai-cli/releases/download/v1.66.1/openai_1.66.1_windows_amd64.zip",
+            "sha256": "47af6cbde484c363ca015544fb396cc9acf92e7902fb1217491249f632bb2634"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/openai/openai-cli/releases/download/v1.66.0/openai_1.66.0_windows_arm64.zip",
-            "sha256": "33c282a44aada15b24627e5270f21c45cc70d9e00265000b0073fd42ebbb0854"
+            "url": "https://github.com/openai/openai-cli/releases/download/v1.66.1/openai_1.66.1_windows_arm64.zip",
+            "sha256": "237081db43f6afb8af91c5f40221438847f7cb7f8cf945901c51207dc4defd15"
           },
           "install": {
             "type": "portable",

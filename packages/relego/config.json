@@ -4,36 +4,36 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.15.2"
+      "to": "0.19.0"
     },
-    "0.15.2": {
+    "0.19.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/krusty93/relego/releases/download/cli%2Fv0.15.2/relego-0.15.2-win-x64.exe",
-            "sha256": "9a64d7192ee799865c4c304d6d1439c453dfae7a72dda96555fd3219d6381f0f"
+            "url": "https://github.com/krusty93/relego/releases/download/cli/v0.19.0/relego-0.19.0-win-x64.exe",
+            "sha256": "d0fb888569d10571f224ca8f627b8b0ef1d6fea8d0493bd19cd010443c92062d"
           },
           "install": {
             "type": "portable",
             "script": "install.ps1"
           },
           "commands": {
-            "relego": "relego-0.15.2-win-x64.exe"
+            "relego": "relego-0.19.0-win-x64.exe"
           }
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/krusty93/relego/releases/download/cli%2Fv0.15.2/relego-0.15.2-win-arm64.exe",
-            "sha256": "943a016ba1630a833e56c770e062d1b65c6643d0d0c3eec1d44763d47560ac2e"
+            "url": "https://github.com/krusty93/relego/releases/download/cli/v0.19.0/relego-0.19.0-win-arm64.exe",
+            "sha256": "60f434a7ad0752565228529f4758529e49ed73db2c2e070d9cabaf0957e09e8c"
           },
           "install": {
             "type": "portable",
             "script": "install.ps1"
           },
           "commands": {
-            "relego": "relego-0.15.2-win-arm64.exe"
+            "relego": "relego-0.19.0-win-arm64.exe"
           }
         }
       }

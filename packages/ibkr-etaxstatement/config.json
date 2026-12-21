@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.5.0"
+      "to": "0.6.0"
     },
-    "0.5.0": {
+    "0.6.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/jvonscheidt/ibkr-etaxstatement/releases/download/v0.5.0/ibkr-etaxstatement.exe",
-            "sha256": "26671fd9f16435b3cc5b9dba6e4c1537ba605e5086638980e3f55346eb3271ae"
+            "url": "https://github.com/jvonscheidt/ibkr-etaxstatement/releases/download/v0.6.0/ibkr-etaxstatement.exe",
+            "sha256": "dfdb396e4835a0f8dfb5ed4fc6d5e72e56b0a93d539bc52c86a72a715eb008c6"
           },
           "install": {
             "type": "portable",

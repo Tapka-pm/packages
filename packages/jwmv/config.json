@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.1.0"
+      "to": "2.0.0"
     },
-    "1.1.0": {
+    "2.0.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/stescobedo92/jwmv/releases/download/v1.1.0/jwmv-win-x64.zip",
-            "sha256": "eb712bfe07cb718e69ab617e7893dfa7517905573f7a2f13acd4c80de5f3d85c"
+            "url": "https://github.com/stescobedo92/jwmv/releases/download/v2.0.0/jwmv-win-x64.zip",
+            "sha256": "7158dac068eae3dde3eb5676d89975986ef33eacd41f85605fb99b227551b801"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/stescobedo92/jwmv/releases/download/v1.1.0/jwmv-win-arm64.zip",
-            "sha256": "c94c5e87070ee52da14bb330d370525eea1219ed0cadfe24827d27dabd460441"
+            "url": "https://github.com/stescobedo92/jwmv/releases/download/v2.0.0/jwmv-win-arm64.zip",
+            "sha256": "fcb8853f544454f1e3ae6c09f9e1a21f585859004794425c942e1bec11fae4fc"
           },
           "install": {
             "type": "portable",

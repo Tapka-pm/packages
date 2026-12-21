@@ -4,24 +4,24 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "2.40.0"
+      "to": "3.0.0"
     },
-    "2.40.0": {
+    "3.0.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/mwo-dk/coxswain/releases/download/v2.40.0/coxswain-terminal-v2.40.0-x86_64-pc-windows-msvc.zip",
-            "sha256": "30df71f7dd8177734b1dacf2502fac986664d1ca5c6196d41cbd8b480aa0f795"
+            "url": "https://github.com/mwo-dk/coxswain/releases/download/v3.0.0/coxswain-terminal-v3.0.0-x86_64-pc-windows-msvc.zip",
+            "sha256": "d9a6a30a96b0a9c43afbd83a900864567307b4fe62f82f91a80cc14a06b1b6d3"
           },
           "install": {
             "type": "portable",
             "archive": "zip"
           },
           "commands": {
-            "cox": "coxswain-terminal-v2.40.0-x86_64-pc-windows-msvc/cox.exe",
-            "coxswain": "coxswain-terminal-v2.40.0-x86_64-pc-windows-msvc/coxswain.exe"
+            "cox": "coxswain-terminal-v3.0.0-x86_64-pc-windows-msvc/cox.exe",
+            "coxswain": "coxswain-terminal-v3.0.0-x86_64-pc-windows-msvc/coxswain.exe"
           }
         }
       }

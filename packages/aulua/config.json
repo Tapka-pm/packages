@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.14.0"
+      "to": "0.14.1"
     },
-    "0.14.0": {
+    "0.14.1": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/karoterra/aviutl2-aulua/releases/download/v0.14.0/aulua-v0.14.0-windows-x64.zip",
-            "sha256": "814caa59b276a2d5f28c421c7259cb0d5e0373bf853d524600383bd2e2661fe9"
+            "url": "https://github.com/karoterra/aviutl2-aulua/releases/download/v0.14.1/aulua-v0.14.1-windows-x64.zip",
+            "sha256": "fed05c5e21b283f97895267e6238998b6defacd6c183cbde5d87592a00db4da9"
           },
           "install": {
             "type": "portable",

@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.1.11"
+      "to": "1.1.12"
     },
-    "1.1.11": {
+    "1.1.12": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/stuncloud/UWSCR/releases/download/1.1.11/UWSCRx64.zip",
-            "sha256": "b3b7c39c6eec70e1d701c769c8094c56c129ce14735c53ed7d20a2dbfcb86c87"
+            "url": "https://github.com/stuncloud/UWSCR/releases/download/1.1.12/UWSCRx64.zip",
+            "sha256": "b0f1f676ddaa4a3cccacc1a6833f73bcfae3a118b8b16bb438d958d12d738689"
           },
           "install": {
             "type": "portable",

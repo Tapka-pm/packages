@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.10.1"
+      "to": "0.11.0"
     },
-    "0.10.1": {
+    "0.11.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/cerberauth/jwtop/releases/download/v0.10.1/jwtop_Windows_x86_64.zip",
-            "sha256": "17257d0558f9b733675bc36efd6e43719d6e6410c9218f36ac8283039f85bf1e"
+            "url": "https://github.com/cerberauth/jwtop/releases/download/v0.11.0/jwtop_Windows_x86_64.zip",
+            "sha256": "0c71a9eb0b4e726b36018ab172281fb86064070894439916207ee99c12305d5f"
           },
           "install": {
             "type": "portable",

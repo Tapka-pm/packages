@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "2.7.0"
+      "to": "2.8.0"
     },
-    "2.7.0": {
+    "2.8.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/sulkyjp/zenithFiler_update/releases/download/v2.7.0/ZenithFiler_v2.7.0.zip",
-            "sha256": "0416e3a8df6cbad200ee6a794449ca99f5ffa3fee25f166e6e4dd32d333f9765"
+            "url": "https://github.com/sulkyjp/zenithFiler_update/releases/download/v2.8.0/ZenithFiler_v2.8.0.zip",
+            "sha256": "0a375930386c32ac0eb6296d3b7cca9964c5855f3706e012b24a09258780e9ff"
           },
           "install": {
             "type": "portable",

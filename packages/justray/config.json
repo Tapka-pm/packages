@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.9.7"
+      "to": "1.9.8"
     },
-    "1.9.7": {
+    "1.9.8": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/luynrs/justray/releases/download/v1.9.7/justray-1.9.7-windows-amd64.zip",
-            "sha256": "a82165a2bc9b1874edca360047bc5b2cd6457ace39e2e4c1f20426022bef05a3"
+            "url": "https://github.com/luynrs/justray/releases/download/v1.9.8/justray-1.9.8-windows-amd64.zip",
+            "sha256": "39fee9b063fb5ada106dc2dbeb672548c7d07adc980947b553851a9ac80e6875"
           },
           "install": {
             "type": "portable",
@@ -26,8 +26,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/luynrs/justray/releases/download/v1.9.7/justray-1.9.7-windows-arm64.zip",
-            "sha256": "f7bd3236ee634078124fc9cccf0beba21b9bc060244140c1d1bb2a55b8ce4e57"
+            "url": "https://github.com/luynrs/justray/releases/download/v1.9.8/justray-1.9.8-windows-arm64.zip",
+            "sha256": "fcd7df3250a36897fe750686ca885515af8cbffdd2701dfcc596bd80a090f02d"
           },
           "install": {
             "type": "portable",

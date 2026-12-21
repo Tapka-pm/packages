@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.4.619"
+      "to": "1.4.622"
     },
-    "1.4.619": {
+    "1.4.622": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/danielmiessler/Fabric/releases/download/v1.4.619/fabric_Windows_x86_64.zip",
-            "sha256": "a86208bb4a8c921eb4fcb73a776f33cc35edf23f2cac12c428a7bff978a057b1"
+            "url": "https://github.com/danielmiessler/Fabric/releases/download/v1.4.622/fabric_Windows_x86_64.zip",
+            "sha256": "7bbb448f466cd38b347082b6139d684faec0aa1a152ff3d34c74c8a8f811753c"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/danielmiessler/Fabric/releases/download/v1.4.619/fabric_Windows_arm64.zip",
-            "sha256": "297a638540f376c9d8243fceea15aa9d5a083ffa7f5bc2f5bc80a2fb99eada25"
+            "url": "https://github.com/danielmiessler/Fabric/releases/download/v1.4.622/fabric_Windows_arm64.zip",
+            "sha256": "49825eb3b5ee5cc141ee62608086a8212cae5d2d487d3d59c519571fa4165f33"
           },
           "install": {
             "type": "portable",

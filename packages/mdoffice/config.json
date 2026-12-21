@@ -4,23 +4,23 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.2.2"
+      "to": "0.3.0"
     },
-    "0.2.2": {
+    "0.3.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/markdown-office/mdoffice/releases/download/v0.2.2/mdoffice-0.2.2-windows-x64.exe",
-            "sha256": "b83b8b215eaa4af9279ef582ba87246283c267b38c9d687dbca03558fd929da2"
+            "url": "https://github.com/markdown-office/mdoffice/releases/download/v0.3.0/mdoffice-0.3.0-windows-x64.exe",
+            "sha256": "0830744e4d306b52b955df85b1e2700fbf0e9d4dbed5a0a35c0010589d482364"
           },
           "install": {
             "type": "portable",
             "script": "install.ps1"
           },
           "commands": {
-            "mdoffice": "mdoffice-0.2.2-windows-x64.exe"
+            "mdoffice": "mdoffice-0.3.0-windows-x64.exe"
           }
         }
       }

@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.35.9"
+      "to": "0.35.10"
     },
-    "0.35.9": {
+    "0.35.10": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/aqua5230/usage/releases/download/v0.35.9/usage-windows.zip",
-            "sha256": "a1259f6c490ffb376c3d027a8ad910dbf242583925952b96c61bcfabd3c2b76c"
+            "url": "https://github.com/aqua5230/usage/releases/download/v0.35.10/usage-windows.zip",
+            "sha256": "15a8735bb0689e8ae481388ea0471c966ecfed2bf858061565027c88fb5134b0"
           },
           "install": {
             "type": "portable",

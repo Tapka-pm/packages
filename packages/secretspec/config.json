@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.21.0"
+      "to": "0.22.0"
     },
-    "0.21.0": {
+    "0.22.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/cachix/secretspec/releases/download/v0.21.0/secretspec-x86_64-pc-windows-msvc.zip",
-            "sha256": "c652e88eb8be9a1937313380b852e9465431ea84fa7aa4f9d9fbea1c7de03325"
+            "url": "https://github.com/cachix/secretspec/releases/download/v0.22.0/secretspec-x86_64-pc-windows-msvc.zip",
+            "sha256": "53f02e909bd07ba508ee51958336e51999e9885370321507a46b22c09022df5e"
           },
           "install": {
             "type": "portable",

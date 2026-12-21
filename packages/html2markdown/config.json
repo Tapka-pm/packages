@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "2.5.2"
+      "to": "2.5.3"
     },
-    "2.5.2": {
+    "2.5.3": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/JohannesKaufmann/html-to-markdown/releases/download/v2.5.2/html-to-markdown_Windows_x86_64.zip",
-            "sha256": "1edde415802a0e6a3bc6dcbf8bdcb6eddb792b1702b4f60cfa1a18ba07023aeb"
+            "url": "https://github.com/JohannesKaufmann/html-to-markdown/releases/download/v2.5.3/html-to-markdown_Windows_x86_64.zip",
+            "sha256": "f6e31dbf614eee3359a81b5bcbe7c7a34e4f3d2c574bee596552d5a2508baa53"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/JohannesKaufmann/html-to-markdown/releases/download/v2.5.2/html-to-markdown_Windows_arm64.zip",
-            "sha256": "e662fd4a803e4270580963799f6b47c44c4781ce74132db7f1aff467588fb678"
+            "url": "https://github.com/JohannesKaufmann/html-to-markdown/releases/download/v2.5.3/html-to-markdown_Windows_arm64.zip",
+            "sha256": "50b863ac0b4dcac519c6c9fffb42fe8e24b499e8ad513e4bfa9b9a2bdd85021d"
           },
           "install": {
             "type": "portable",

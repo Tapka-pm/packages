@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "3.0.2"
+      "to": "3.1.0"
     },
-    "3.0.2": {
+    "3.1.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/bjarneo/cliamp/releases/download/v3.0.2/cliamp-windows-amd64.zip",
-            "sha256": "f5d5a9626fc42ccaf09d64252193b959d27e540f41554f36f30235dc7595be12"
+            "url": "https://github.com/bjarneo/cliamp/releases/download/v3.1.0/cliamp-windows-amd64.zip",
+            "sha256": "e08a10c0123cf4d9f5621644bada89143c8dc60ee8fe806e1a478e62f7c9b015"
           },
           "install": {
             "type": "portable",
