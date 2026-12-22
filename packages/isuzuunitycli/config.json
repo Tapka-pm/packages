@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "4.4.2"
+      "to": "4.5.0"
     },
-    "4.4.2": {
+    "4.5.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/isuzu-shiranui/UnityMCP/releases/download/v4.4.2/isuzu-unity-cli-win-x64.exe",
-            "sha256": "52cdad07d3d2cf707cc59b0aefb60bc6bfb91fe4ceffc83d814a2b4f4756387a"
+            "url": "https://github.com/isuzu-shiranui/UnityMCP/releases/download/v4.5.0/isuzu-unity-cli-win-x64.exe",
+            "sha256": "78d46b92b685272f5b6e42be5e4028b8063d7e63087050897969c015f637e990"
           },
           "install": {
             "type": "portable",

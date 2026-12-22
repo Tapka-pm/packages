@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.0.73"
+      "to": "0.0.74"
     },
-    "0.0.73": {
+    "0.0.74": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/PatrickMatthiesen/oh-my-dot/releases/download/v0.0.73/oh-my-dot_windows_x86_64.zip",
-            "sha256": "18553b4653c2912402f62416dbe4ff7b631eac6107b21e9042d7d09080a98388"
+            "url": "https://github.com/PatrickMatthiesen/oh-my-dot/releases/download/v0.0.74/oh-my-dot_windows_x86_64.zip",
+            "sha256": "bbdaaf5a55cf6c6ea2a8222210491116abafc6b4beaf63805f473e98f8099621"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/PatrickMatthiesen/oh-my-dot/releases/download/v0.0.73/oh-my-dot_windows_arm64.zip",
-            "sha256": "bd7f3f912a57ee7b229c8cc4d621bdc751042fc33c173e98b6cbc77951d0ed8b"
+            "url": "https://github.com/PatrickMatthiesen/oh-my-dot/releases/download/v0.0.74/oh-my-dot_windows_arm64.zip",
+            "sha256": "ee835c347ea1b7576e6846fd7753b9ce40b389100f1bf6787ce1fb48576e5f96"
           },
           "install": {
             "type": "portable",

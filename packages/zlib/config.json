@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.0.18"
+      "to": "0.0.19"
     },
-    "0.0.18": {
+    "0.0.19": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/heartleo/zlib/releases/download/v0.0.18/zlib_0.0.18_windows_x86_64.zip",
-            "sha256": "48446066ebc335cf34da9e74d9c213bc0897efa32794c7b8e278489c303e9694"
+            "url": "https://github.com/heartleo/zlib/releases/download/v0.0.19/zlib_0.0.19_windows_x86_64.zip",
+            "sha256": "5459632be8952489f3a13ee084f4ff41193a48674772f02b66bb52516c836499"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/heartleo/zlib/releases/download/v0.0.18/zlib_0.0.18_windows_arm64.zip",
-            "sha256": "5d78a3f4f845ce66968bd9815dca71b72d08ead758f04d2d9a5b159761564d9d"
+            "url": "https://github.com/heartleo/zlib/releases/download/v0.0.19/zlib_0.0.19_windows_arm64.zip",
+            "sha256": "11d09de7fc421e0d98b2f2dc082960ebdb294816376147ef42765ccfc01fd1e4"
           },
           "install": {
             "type": "portable",

@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "4.3.3"
+      "to": "4.4.0"
     },
-    "4.3.3": {
+    "4.4.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/Azure/azqr/releases/download/v.4.3.3/azqr-win-amd64.zip",
-            "sha256": "d47fe57c8eb2efb9ceb56597a7543c256382fee38bf0fd4445b4c69105098aef"
+            "url": "https://github.com/Azure/azqr/releases/download/v.4.4.0/azqr-win-amd64.zip",
+            "sha256": "a08e94ebb91f36dc1432d91b17194e93d922acfc1decda61149f29e2288dd821"
           },
           "install": {
             "type": "portable",

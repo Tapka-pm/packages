@@ -4,36 +4,36 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.18.0"
+      "to": "0.19.0"
     },
-    "0.18.0": {
+    "0.19.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/gittuf/gittuf/releases/download/v0.18.0/gittuf_0.18.0_windows_amd64.exe",
-            "sha256": "de1e53c2d22a3177ebede3a829247bca1e469df89e8cc7c32a0bab677b677d23"
+            "url": "https://github.com/gittuf/gittuf/releases/download/v0.19.0/gittuf_0.19.0_windows_amd64.exe",
+            "sha256": "3d388aea18ffd151e4f4f72492743b9f2fe6519bfd7cf0c75d7ce6cfaad4a83b"
           },
           "install": {
             "type": "portable",
             "script": "install.ps1"
           },
           "commands": {
-            "gittuf": "gittuf_0.18.0_windows_amd64.exe"
+            "gittuf": "gittuf_0.19.0_windows_amd64.exe"
           }
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/gittuf/gittuf/releases/download/v0.18.0/gittuf_0.18.0_windows_arm64.exe",
-            "sha256": "a4e30f29cacafab793da569fe1aac47214697a0e88d4538b934fef11b6dfd1f8"
+            "url": "https://github.com/gittuf/gittuf/releases/download/v0.19.0/gittuf_0.19.0_windows_arm64.exe",
+            "sha256": "ca5eee05a6ea579aa4dd6a3e74e8740c30b076bef56eda05f5b175a5385b1c9c"
           },
           "install": {
             "type": "portable",
             "script": "install.ps1"
           },
           "commands": {
-            "gittuf": "gittuf_0.18.0_windows_arm64.exe"
+            "gittuf": "gittuf_0.19.0_windows_arm64.exe"
           }
         }
       }

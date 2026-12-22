@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.0.1"
+      "to": "0.0.2"
     },
-    "0.0.1": {
+    "0.0.2": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/CatBraaain/runx/releases/download/v0.0.1/runx.exe",
-            "sha256": "e8b06e53440ea65a8fef53dadac4564cb3d0e1a675d39a8365951c1b9957f9f9"
+            "url": "https://github.com/CatBraaain/runx/releases/download/v0.0.2/runx.exe",
+            "sha256": "b0776c880720da24f7964c9ac338f3ddccf580f221b09e30b60e014a4f7b2d97"
           },
           "install": {
             "type": "portable",

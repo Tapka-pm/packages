@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.1.0"
+      "to": "0.1.1"
     },
-    "0.1.0": {
+    "0.1.1": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/deif/iectl/releases/download/v0.1.0/iectl_0.1.0_windows_amd64.zip",
-            "sha256": "bc783e8f264eabb645b3d422a392083acdf7767288d4611c650dd1f8363ba52f"
+            "url": "https://github.com/deif/iectl/releases/download/v0.1.1/iectl_0.1.1_windows_amd64.zip",
+            "sha256": "5bacd937aa8ea0e5cd127b08dbf8b330e1bd2a6d4a8a3a7781d0557a43d3a03c"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/deif/iectl/releases/download/v0.1.0/iectl_0.1.0_windows_arm64.zip",
-            "sha256": "945ab0dc30de8eec57e18303bbd9875f24d91deeec3e333ee37dedfb7e97b8e8"
+            "url": "https://github.com/deif/iectl/releases/download/v0.1.1/iectl_0.1.1_windows_arm64.zip",
+            "sha256": "6a231594c99fc5508ad0ddee7cfab5361e8d3c75e24239a07a09b33ad5f6a116"
           },
           "install": {
             "type": "portable",

@@ -4,23 +4,23 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "8.1.0"
+      "to": "8.2.0"
     },
-    "8.1.0": {
+    "8.2.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/farag2/Sophia-Script-for-Windows/releases/download/8.1.0/Sophia.Script.for.Windows.11.v8.1.0_WinGet.exe",
-            "sha256": "76652955f45c3e5c5c72362c62ea180df467df63da4c4a2affbffafc8115b329"
+            "url": "https://github.com/farag2/Sophia-Script-for-Windows/releases/download/8.2.0/Sophia.Script.for.Windows.11.v8.2.0_WinGet.exe",
+            "sha256": "b6a4a472c9ad1e2daefdbb3c55945fe67eb071a1a600e069a61be7c248b84168"
           },
           "install": {
             "type": "portable",
             "script": "install.ps1"
           },
           "commands": {
-            "sophiascript": "Sophia.Script.for.Windows.11.v8.1.0_WinGet.exe"
+            "sophiascript": "Sophia.Script.for.Windows.11.v8.2.0_WinGet.exe"
           }
         }
       }

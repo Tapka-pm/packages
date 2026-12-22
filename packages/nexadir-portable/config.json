@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.30.2"
+      "to": "0.30.3"
     },
-    "0.30.2": {
+    "0.30.3": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/SosomLab/nexa-dir3/releases/download/v0.30.2/nexa-dir-0.30.2-windows-x64-portable.zip",
-            "sha256": "b296954547dc8803be9b393a3ea82f7ea7d89c87769f071089ef197fec0887b4"
+            "url": "https://github.com/SosomLab/nexa-dir3/releases/download/v0.30.3/nexa-dir-0.30.3-windows-x64-portable.zip",
+            "sha256": "d35b0503fa2972dcaf5d06e971b32d39b1cad56bf8fb7d5f39deab195027c9d4"
           },
           "install": {
             "type": "portable",

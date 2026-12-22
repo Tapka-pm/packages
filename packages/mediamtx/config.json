@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.22.1"
+      "to": "1.23.0"
     },
-    "1.22.1": {
+    "1.23.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/bluenviron/mediamtx/releases/download/v1.22.1/mediamtx_v1.22.1_windows_amd64.zip",
-            "sha256": "6e089bab90e6bc95ac1493665935c27c6f0c317df085785f14ed704c366b80a2"
+            "url": "https://github.com/bluenviron/mediamtx/releases/download/v1.23.0/mediamtx_v1.23.0_windows_amd64.zip",
+            "sha256": "4bd2a2d5347c9644faa1479aacfb6bd7d376870f4b27a60de829ac8d3c5a1534"
           },
           "install": {
             "type": "portable",

@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "2.2.0"
+      "to": "2.3.0"
     },
-    "2.2.0": {
+    "2.3.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/mdzip-project/mdzip-cli/releases/download/v2.2.0/mdz-v2.2.0-win-x64.zip",
-            "sha256": "1c3438173a7aaaec637c493038bebc46feab78566aa440593e7dee49bc1b9e1c"
+            "url": "https://github.com/mdzip-project/mdzip-cli/releases/download/v2.3.0/mdz-v2.3.0-win-x64.zip",
+            "sha256": "e7ea6d6c41b92e1206e4e0ebb62fca82388d58036dc9527f01a756e459402861"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/mdzip-project/mdzip-cli/releases/download/v2.2.0/mdz-v2.2.0-win-arm64.zip",
-            "sha256": "9b7bea7b4946d38a5d0f35f4fd3637f3f399aa7be0de00d9995d97f0fd3d82d4"
+            "url": "https://github.com/mdzip-project/mdzip-cli/releases/download/v2.3.0/mdz-v2.3.0-win-arm64.zip",
+            "sha256": "1b3c45ac4af06789e120f70840423c3e06402f900476f1b6e72a86a70bd4c2c5"
           },
           "install": {
             "type": "portable",

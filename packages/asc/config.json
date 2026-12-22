@@ -4,23 +4,23 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "7.21.3"
+      "to": "7.21.5"
     },
-    "7.21.3": {
+    "7.21.5": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/rorkai/App-Store-Connect-CLI/releases/download/7.21.3/asc_7.21.3_windows_amd64.exe",
-            "sha256": "5ff9a34bc253fbe8027a892e4dbb991311bd55973f0ec52bddb423468b3ad4a6"
+            "url": "https://github.com/rorkai/App-Store-Connect-CLI/releases/download/7.21.5/asc_7.21.5_windows_amd64.exe",
+            "sha256": "a352e8447d5e9db7b0746cd9987a02e4f672c874de5a26ce0f5ce428ec663242"
           },
           "install": {
             "type": "portable",
             "script": "install.ps1"
           },
           "commands": {
-            "asc": "asc_7.21.3_windows_amd64.exe"
+            "asc": "asc_7.21.5_windows_amd64.exe"
           }
         }
       }

@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.20.0"
+      "to": "1.21.0"
     },
-    "1.20.0": {
+    "1.21.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/YelovSK/Dameview/releases/download/v1.20.0/Dameview.exe",
-            "sha256": "65b1846f5de0e46b55de395694713413bb5768469f76afb9f69da3bdefc7fb81"
+            "url": "https://github.com/YelovSK/Dameview/releases/download/v1.21.0/Dameview.exe",
+            "sha256": "1cddda407a4b73ebed540298c162de3dfe39395c05971f4139a31ead551c2c72"
           },
           "install": {
             "type": "portable",
