@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.5.5"
+      "to": "1.5.6"
     },
-    "1.5.5": {
+    "1.5.6": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/3667808244/EazyMake/releases/download/v1.5.5/ezmk-windows-x64.zip",
-            "sha256": "310d62dfec7d907fe3e73bf955091d9ed3791f059c8b63eaca77b424b28c5536"
+            "url": "https://github.com/3667808244/EazyMake/releases/download/v1.5.6/ezmk-windows-x64.zip",
+            "sha256": "df77d10adc86247a6c4b43f333677fe4f9214a9d1dac3657953ebd9a3ba48667"
           },
           "install": {
             "type": "portable",

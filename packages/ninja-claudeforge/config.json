@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "2026.4.1111"
+      "to": "2026.4.1221"
     },
-    "2026.4.1111": {
+    "2026.4.1221": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/JanusMael/ClaudeForge/releases/download/v2026.4.1111/ClaudeForge-win-x64.zip",
-            "sha256": "9ee12e848193361f3f9d8cf1e6ce48978c0b54af3848af26c557ede24cedb270"
+            "url": "https://github.com/JanusMael/ClaudeForge/releases/download/v2026.4.1221/ClaudeForge-win-x64.zip",
+            "sha256": "c35b56e769a6b0224360d892ba1aef11f90b4810c8ff3636a819d3025f358272"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/JanusMael/ClaudeForge/releases/download/v2026.4.1111/ClaudeForge-win-arm64.zip",
-            "sha256": "898975c3fa3e512e70b16e7f13be74d43cc089c5a0b90989159d8e7362f3bc48"
+            "url": "https://github.com/JanusMael/ClaudeForge/releases/download/v2026.4.1221/ClaudeForge-win-arm64.zip",
+            "sha256": "074323271f55e6303b76308b934f04145bf65fa23b71c0ca425ab167fd8404e9"
           },
           "install": {
             "type": "portable",

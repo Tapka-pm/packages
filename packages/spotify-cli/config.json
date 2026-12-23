@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.1.24"
+      "to": "0.1.30"
     },
-    "0.1.24": {
+    "0.1.30": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/open-cli-collective/spotify-cli/releases/download/v0.1.24/sptfy_v0.1.24_windows_amd64.zip",
-            "sha256": "a9b0779afc344c788e21a59842c4d297b3c980ef88b7830cd56ca4fbdbb4fec2"
+            "url": "https://github.com/open-cli-collective/spotify-cli/releases/download/v0.1.30/sptfy_v0.1.30_windows_amd64.zip",
+            "sha256": "34cbf7a0c5167674670dd44ef87eafc6195f19df5db7bd3f317da887b4023dc8"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/open-cli-collective/spotify-cli/releases/download/v0.1.24/sptfy_v0.1.24_windows_arm64.zip",
-            "sha256": "f898389a9f7473ebef5380807ed45552c8cf8dcbb294c12d53b6c47a29787087"
+            "url": "https://github.com/open-cli-collective/spotify-cli/releases/download/v0.1.30/sptfy_v0.1.30_windows_arm64.zip",
+            "sha256": "7d80c4ac578321ba2b505eb269479476465bf0ae181a45b417323053146175d4"
           },
           "install": {
             "type": "portable",

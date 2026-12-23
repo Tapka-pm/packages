@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.107.55"
+      "to": "0.107.56"
     },
-    "0.107.55": {
+    "0.107.56": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/Stack-Cairn/K-brain/releases/download/v0.107.55/k-brain-windows-x64.exe",
-            "sha256": "ced004f256d5ac3a7d8462416d252c75dc932b443108dd1e2a0fadd57719c737"
+            "url": "https://github.com/Stack-Cairn/K-brain/releases/download/v0.107.56/k-brain-windows-x64.exe",
+            "sha256": "a5fd6bde96b6a77b64308679d853b907cb3be86052d7bf883e5b0cd714161149"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/Stack-Cairn/K-brain/releases/download/v0.107.55/k-brain-windows-arm64.exe",
-            "sha256": "4f62c2b29eb1a4f1eff518d56ecaa0b337c3ef447a2bf6dd9b78a86301ff7d14"
+            "url": "https://github.com/Stack-Cairn/K-brain/releases/download/v0.107.56/k-brain-windows-arm64.exe",
+            "sha256": "17cc1d71f158ab3ace7596e6826845ab2caa3a4c97208103f5a307e71e7ee13e"
           },
           "install": {
             "type": "portable",

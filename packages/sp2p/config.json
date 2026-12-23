@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.10.0"
+      "to": "0.10.1"
     },
-    "0.10.0": {
+    "0.10.1": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/zyno-io/sp2p/releases/download/v0.10.0/sp2p_windows_amd64.zip",
-            "sha256": "28db7507ed60c202cbfa203e624100ec0e8fb89fb5fd5fd1d7cbc71feae16a8e"
+            "url": "https://github.com/zyno-io/sp2p/releases/download/v0.10.1/sp2p_windows_amd64.zip",
+            "sha256": "a38bcf10384705cebfdec110b0353469b1ebbb7e1e9c3d91483e72740ec4ab74"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/zyno-io/sp2p/releases/download/v0.10.0/sp2p_windows_arm64.zip",
-            "sha256": "aae0e2e812637d085285bae30585048829860f8a55eb4b860ca260c972cd182e"
+            "url": "https://github.com/zyno-io/sp2p/releases/download/v0.10.1/sp2p_windows_arm64.zip",
+            "sha256": "10bded7538c3c3a846e94a8708fbc0cfc714c96775e2b9e171dd5fcb0032ac1b"
           },
           "install": {
             "type": "portable",

@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.19.34"
+      "to": "1.19.35"
     },
-    "1.19.34": {
+    "1.19.35": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-windows-amd64-v1.19.34.zip",
-            "sha256": "f6b855de8722781caea62686f0301f89625fc558d48c1103ffdd98dad7f7f488"
+            "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.35/mihomo-windows-amd64-v1.19.35.zip",
+            "sha256": "802bfedf75c9ae55dbf8140941467dffb38750e802a2332dc3f6ad66fc436a18"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-windows-arm64-v1.19.34.zip",
-            "sha256": "076cb04a21377675bcf009b8d1dd83006ce2464aa537e37bce1faf6d3504f554"
+            "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.35/mihomo-windows-arm64-v1.19.35.zip",
+            "sha256": "1c97ca17a867bad9a5052cb3a3e2773c7ae6da814acb662c6047549ed7c243d2"
           },
           "install": {
             "type": "portable",

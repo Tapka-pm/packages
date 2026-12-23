@@ -4,23 +4,23 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "2.0.0"
+      "to": "2.1.0"
     },
-    "2.0.0": {
+    "2.1.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/containers/podman-tui/releases/download/v2.0.0/podman-tui-release-windows_amd64.zip",
-            "sha256": "5ff23f19ea6acefdd5873282389fc02618acd6c28c527bf41d49b495a0dfb59d"
+            "url": "https://github.com/containers/podman-tui/releases/download/v2.1.0/podman-tui-release-windows_amd64.zip",
+            "sha256": "5872bd10b5908428f21b68e500946346e323b21e7dbd9104caa69cfdbb767ff4"
           },
           "install": {
             "type": "portable",
             "archive": "zip"
           },
           "commands": {
-            "podman-tui": "podman-tui-v2.0.0/podman-tui.exe"
+            "podman-tui": "podman-tui-v2.1.0/podman-tui.exe"
           }
         }
       }

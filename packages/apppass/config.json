@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "2.0.0"
+      "to": "2.1.0"
     },
-    "2.0.0": {
+    "2.1.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/stescobedo92/apppass/releases/download/v2.0.0/apppass-x86_64-pc-windows-msvc.zip",
-            "sha256": "5276a7641bafb3b93aff4b160916982660f1018497f862cba6eeccc2a5285d54"
+            "url": "https://github.com/stescobedo92/apppass/releases/download/v2.1.0/apppass-x86_64-pc-windows-msvc.zip",
+            "sha256": "4d8c94c13b90175c7986892c52da93f8667eede46327addbba389a3f425d11a1"
           },
           "install": {
             "type": "portable",

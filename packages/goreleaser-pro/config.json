@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "2.20.6"
+      "to": "2.20.7"
     },
-    "2.20.6": {
+    "2.20.7": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/goreleaser/goreleaser-pro/releases/download/v2.20.6/goreleaser-pro_Windows_x86_64.zip",
-            "sha256": "bdf3156a7663d1e07f8b8416a02e931ac577b36a84fec24260a20c0beb5f43e7"
+            "url": "https://github.com/goreleaser/goreleaser-pro/releases/download/v2.20.7/goreleaser-pro_Windows_x86_64.zip",
+            "sha256": "be76b76945b9e93b594c6cf15e0b2bfe981d81550d0fb2f76e99c1c6604d2825"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/goreleaser/goreleaser-pro/releases/download/v2.20.6/goreleaser-pro_Windows_arm64.zip",
-            "sha256": "e7282c6409eb6c92c8b49d5c00623224caca1c32322923ef525ef8e2fb18504f"
+            "url": "https://github.com/goreleaser/goreleaser-pro/releases/download/v2.20.7/goreleaser-pro_Windows_arm64.zip",
+            "sha256": "398ed295c71be9e878b937eb579e98a5d75abc55f030c57e1c0262f70a8be405"
           },
           "install": {
             "type": "portable",

@@ -4,36 +4,36 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "5.1"
+      "to": "5.2"
     },
-    "5.1": {
+    "5.2": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/Genymobile/scrcpy/releases/download/v5.1/scrcpy-win64-v5.1.zip",
-            "sha256": "c605b06a5875f54dcceecc499dcee0eca0e3102ecfacf738660c12dbcbdc78d4"
+            "url": "https://github.com/Genymobile/scrcpy/releases/download/v5.2/scrcpy-win64-v5.2.zip",
+            "sha256": "f5f70ed1f7fa09577f1b6d79743623bfd52f325c5e4d3c37eec6771d8234e0fa"
           },
           "install": {
             "type": "portable",
             "archive": "zip"
           },
           "commands": {
-            "scrcpy": "scrcpy-win64-v5.1/scrcpy.exe"
+            "scrcpy": "scrcpy-win64-v5.2/scrcpy.exe"
           }
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/Genymobile/scrcpy/releases/download/v5.1/scrcpy-winarm64-v5.1.zip",
-            "sha256": "d8ef91552640f896fd79a8d09e0ed7b8dac7fc43263e26e4203b680c7a287ddc"
+            "url": "https://github.com/Genymobile/scrcpy/releases/download/v5.2/scrcpy-winarm64-v5.2.zip",
+            "sha256": "c29af4472dc33d1258188de00f576f8237b654a14e32593b04552bfa3b6c97d4"
           },
           "install": {
             "type": "portable",
             "archive": "zip"
           },
           "commands": {
-            "scrcpy": "scrcpy-winarm64-v5.1/scrcpy.exe"
+            "scrcpy": "scrcpy-winarm64-v5.2/scrcpy.exe"
           }
         }
       }

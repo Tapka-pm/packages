@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.2.4"
+      "to": "1.2.5"
     },
-    "1.2.4": {
+    "1.2.5": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/Orama-Interactive/Pixelorama/releases/download/v1.2.4/Pixelorama-Windows-64bit.zip",
-            "sha256": "8ce63c264338b88fd36527f8edb3b7f6bba614d92451efc406ef7ce45b41da85"
+            "url": "https://github.com/Orama-Interactive/Pixelorama/releases/download/v1.2.5/Pixelorama-Windows-64bit.zip",
+            "sha256": "23b7a783ebd51e3ff939ccebb6713dec2c649943493bb7650202e138d25285a6"
           },
           "install": {
             "type": "portable",

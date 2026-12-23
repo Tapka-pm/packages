@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "2.2.0"
+      "to": "2.3.0"
     },
-    "2.2.0": {
+    "2.3.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/Snesnopic/chisel/releases/download/v2.2.0/chsl-windows-x64.zip",
-            "sha256": "da9b8a52ac1030d53e14b9b6020edcbd0f91a5e17dd41ab1a04e16ad0f427752"
+            "url": "https://github.com/Snesnopic/chisel/releases/download/v2.3.0/chsl-windows-x64.zip",
+            "sha256": "af5e83b63c83bed86600abb0d33e152f9043e43790da4fb2828f1ac8523c28c8"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/Snesnopic/chisel/releases/download/v2.2.0/chsl-windows-arm64.zip",
-            "sha256": "19251aa33901e72c3fe8393b472226dfe460ce8ad465790de7c6874e43af3069"
+            "url": "https://github.com/Snesnopic/chisel/releases/download/v2.3.0/chsl-windows-arm64.zip",
+            "sha256": "b1fa4c27fd615ccc33bf4af89416d6404c821fcc16ff3f2644bbc2d4591d641c"
           },
           "install": {
             "type": "portable",

@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "3.0.0"
+      "to": "3.1.0"
     },
-    "3.0.0": {
+    "3.1.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/Graphixa/FontGet/releases/download/v3.0.0/fontget_3.0.0_windows_amd64.zip",
-            "sha256": "66e300c1a950e1ca60b166f5c8b0a35800eefaf75835adda8c31700b63f629be"
+            "url": "https://github.com/Graphixa/FontGet/releases/download/v3.1.0/fontget_3.1.0_windows_amd64.zip",
+            "sha256": "74664e6483f0952020ff5ee4820a988d259f217ef74adeefc16e3cdfb00721d8"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/Graphixa/FontGet/releases/download/v3.0.0/fontget_3.0.0_windows_arm64.zip",
-            "sha256": "e865a709d0784c84583afdea9647d892c9397a98ade50be322c619f0efb92f63"
+            "url": "https://github.com/Graphixa/FontGet/releases/download/v3.1.0/fontget_3.1.0_windows_arm64.zip",
+            "sha256": "8efc8ede3bef5d03562f3582b6afd888c6eb116685d9c43796f1ec5f3b066f4a"
           },
           "install": {
             "type": "portable",

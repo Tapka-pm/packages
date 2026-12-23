@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "2.8.0"
+      "to": "2.8.1"
     },
-    "2.8.0": {
+    "2.8.1": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/google/osv-scanner/releases/download/v2.8.0/osv-scanner_windows_amd64.exe",
-            "sha256": "ab2fb619a98d3288f99d275e4076054abf70d0acdc79b27a88c083533d2aed47"
+            "url": "https://github.com/google/osv-scanner/releases/download/v2.8.1/osv-scanner_windows_amd64.exe",
+            "sha256": "aa70d283726977941ff7a0f227601f763b359b68d81f24e8514e7fe7b90809af"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/google/osv-scanner/releases/download/v2.8.0/osv-scanner_windows_arm64.exe",
-            "sha256": "ad51a823ef7550f29cd6d7d31167ee4943e1f97d8acfdcc6864334381aa4fd1e"
+            "url": "https://github.com/google/osv-scanner/releases/download/v2.8.1/osv-scanner_windows_arm64.exe",
+            "sha256": "b69ad6146847a06e01047dd1f67512745fd725289b67394235608943f6a087d9"
           },
           "install": {
             "type": "portable",

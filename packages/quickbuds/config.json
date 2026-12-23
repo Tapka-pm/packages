@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "6.6.3"
+      "to": "6.6.4"
     },
-    "6.6.3": {
+    "6.6.4": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/spizganed/QuickBuds/releases/download/v6.6.3/QuickBuds6.6.3-windows-x64.zip",
-            "sha256": "da8e601fc28006587cd318f8efd23e78a2c22efe3bb5f3e607204fba270528df"
+            "url": "https://github.com/spizganed/QuickBuds/releases/download/v6.6.4/QuickBuds6.6.4-windows-x64.zip",
+            "sha256": "a0330c9dadbde9441986e4e717a07e6ae6d40df7519e8886e995f9bab6ea7e1d"
           },
           "install": {
             "type": "portable",

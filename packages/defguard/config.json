@@ -5,16 +5,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "2.2.3"
+      "to": "2.2.4"
     },
-    "2.2.3": {
+    "2.2.4": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/DefGuard/client/releases/download/v2.2.3/Defguard_2.2.3_x64_en-US.msi",
-            "sha256": "c456b62708df800a29c895bd5d8cb77aa0e7eb4e360bab98fec7133b80157ecf"
+            "url": "https://github.com/DefGuard/client/releases/download/v2.2.4/Defguard_2.2.4_x64_en-US.msi",
+            "sha256": "759f8492e6ceebd7f3de067b06939c942d5761627ae46f8bae71d648190c8fb1"
           },
           "install": {
             "type": "msi",

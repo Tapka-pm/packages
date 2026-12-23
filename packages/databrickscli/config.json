@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.32.0"
+      "to": "1.33.0"
     },
-    "1.32.0": {
+    "1.33.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/databricks/cli/releases/download/v1.32.0/databricks_cli_1.32.0_windows_amd64.zip",
-            "sha256": "2b4aa59472676e8ed595b9b5b4bcb9a8df9842d73c30aea4b6af93ec82716b72"
+            "url": "https://github.com/databricks/cli/releases/download/v1.33.0/databricks_cli_1.33.0_windows_amd64.zip",
+            "sha256": "42854beffc9dccb4268476f1865967a4cac451823de9852e5509dcd834abbaa0"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/databricks/cli/releases/download/v1.32.0/databricks_cli_1.32.0_windows_arm64.zip",
-            "sha256": "f1426e9e5cc287c915e387563c5bb5911743706b752d23dc4f315ff612d377e6"
+            "url": "https://github.com/databricks/cli/releases/download/v1.33.0/databricks_cli_1.33.0_windows_arm64.zip",
+            "sha256": "6ed9fd00d2a7f2ac1ea3415b0aeada1d80bc0e8bd6850f283c1f83d326ecab6f"
           },
           "install": {
             "type": "portable",

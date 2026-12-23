@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.12.1"
+      "to": "1.12.2"
     },
-    "1.12.1": {
+    "1.12.2": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/tombi-toml/tombi/releases/download/v1.12.1/tombi-cli-1.12.1-x86_64-pc-windows-msvc.zip",
-            "sha256": "0eb30c574f434a2037e7785d5a9de54574d5424bc9249826493003aa33a39d40"
+            "url": "https://github.com/tombi-toml/tombi/releases/download/v1.12.2/tombi-cli-1.12.2-x86_64-pc-windows-msvc.zip",
+            "sha256": "8f5bd1dd53b61e7f2af11de195798bcb940b12ad02096e8f5caffa42cd806d32"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/tombi-toml/tombi/releases/download/v1.12.1/tombi-cli-1.12.1-aarch64-pc-windows-msvc.zip",
-            "sha256": "c403075596df5ab524cc8dfc44ce143d3f35e79f156ffe8d39d8d47b4d831638"
+            "url": "https://github.com/tombi-toml/tombi/releases/download/v1.12.2/tombi-cli-1.12.2-aarch64-pc-windows-msvc.zip",
+            "sha256": "8c29b0c0507ae883da28992122ea84c015d707df44926727ada98c5b4bd1391d"
           },
           "install": {
             "type": "portable",

@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.8.4"
+      "to": "1.8.5"
     },
-    "1.8.4": {
+    "1.8.5": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/inbjo/MirrorProxy/releases/download/v1.8.4/mirrorproxy-client-x86_64-pc-windows-msvc.zip",
-            "sha256": "1a31e3317d22e3d39593c1ac3410ae56616f70f1a447c9227583c5cb62dbfc82"
+            "url": "https://github.com/inbjo/MirrorProxy/releases/download/v1.8.5/mirrorproxy-client-x86_64-pc-windows-msvc.zip",
+            "sha256": "6e86d070eed432b5213f8353ebf06a21037ac0be58002ecd5edd84a3c90e0bf0"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/inbjo/MirrorProxy/releases/download/v1.8.4/mirrorproxy-client-aarch64-pc-windows-msvc.zip",
-            "sha256": "ce7e702211638fb8bf6ac32270c5ab6b85eb1d48ebfa9cc60ebccfc0aafadd05"
+            "url": "https://github.com/inbjo/MirrorProxy/releases/download/v1.8.5/mirrorproxy-client-aarch64-pc-windows-msvc.zip",
+            "sha256": "f5be4a73c3f216575caf21ad524bb317cfea02a55908906cf615d82cbc7401ee"
           },
           "install": {
             "type": "portable",

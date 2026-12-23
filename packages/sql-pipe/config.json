@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.28.2"
+      "to": "0.30.0"
     },
-    "0.28.2": {
+    "0.30.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/vmvarela/sql-pipe/releases/download/v0.28.2/sql-pipe-x86_64-windows.exe",
-            "sha256": "8d8cb5b20917c659a3bca186c6c760674cb525b60a8b72ebed7b3519796a0795"
+            "url": "https://github.com/vmvarela/sql-pipe/releases/download/v0.30.0/sql-pipe-x86_64-windows.exe",
+            "sha256": "716ceedcdfc4bf16adec80e6dc114933d4d98bff7f551c4c0697040b3232592a"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/vmvarela/sql-pipe/releases/download/v0.28.2/sql-pipe-aarch64-windows.exe",
-            "sha256": "092d6dee11e0b00144a7322c5928ed8c80c3d0d90ab4b8caf2266b0d5a753f59"
+            "url": "https://github.com/vmvarela/sql-pipe/releases/download/v0.30.0/sql-pipe-aarch64-windows.exe",
+            "sha256": "dae15ee6c18b537f68ee83b3480f558df359556f960868ba2a5fea4a71b35de6"
           },
           "install": {
             "type": "portable",

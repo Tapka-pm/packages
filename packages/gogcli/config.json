@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.49.0"
+      "to": "0.50.0"
     },
-    "0.49.0": {
+    "0.50.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/openclaw/gogcli/releases/download/v0.49.0/gogcli_0.49.0_windows_amd64.zip",
-            "sha256": "dfe8230952079bfae38af8b5baaa2a18957c2dca0c0ae1af102e12c4c1811665"
+            "url": "https://github.com/openclaw/gogcli/releases/download/v0.50.0/gogcli_0.50.0_windows_amd64.zip",
+            "sha256": "ea2ccab534460e7e01aad92378322cd0aa7db98f05603e63d8dcf4c0c7131051"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/openclaw/gogcli/releases/download/v0.49.0/gogcli_0.49.0_windows_arm64.zip",
-            "sha256": "a9a4848260f48df82e1622fff737007ea5d401a807730be492ac1a53def9b242"
+            "url": "https://github.com/openclaw/gogcli/releases/download/v0.50.0/gogcli_0.50.0_windows_arm64.zip",
+            "sha256": "2bceeb7574dfe51519a633619409a73266b42c78cf4477e1425178410ba8fd6c"
           },
           "install": {
             "type": "portable",

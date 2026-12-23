@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "5.11.0"
+      "to": "5.11.1"
     },
-    "5.11.0": {
+    "5.11.1": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/webcodr/jwtd/releases/download/v5.11.0/jwtd-windows-amd64.zip",
-            "sha256": "6324e3a3157c9922e2b2597b56a12f9c019bb6604a160291173d096dfd8df3f2"
+            "url": "https://github.com/webcodr/jwtd/releases/download/v5.11.1/jwtd-windows-amd64.zip",
+            "sha256": "093aa74aa5b0df74da74280b07c5d4212b1bafba1c09e4b470841909db24252e"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/webcodr/jwtd/releases/download/v5.11.0/jwtd-windows-arm64.zip",
-            "sha256": "13e7bc7253824a4bf784a00dc26e7dfd6a7901c7ca2b0cdb33efd57761206783"
+            "url": "https://github.com/webcodr/jwtd/releases/download/v5.11.1/jwtd-windows-arm64.zip",
+            "sha256": "ebdbdcbf88d38adc71beda27f1782b397bdd54adbe37199836cee99e69703452"
           },
           "install": {
             "type": "portable",
