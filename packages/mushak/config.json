@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.0.13"
+      "to": "0.0.14"
     },
-    "0.0.13": {
+    "0.0.14": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/divyangchauhan/Mushak/releases/download/v0.0.13/mushak.exe",
-            "sha256": "6516f85b33b8d6ec37d247b578aff7a937973d0031ec15e06a919eca62c42b6d"
+            "url": "https://github.com/divyangchauhan/Mushak/releases/download/v0.0.14/mushak.exe",
+            "sha256": "41f90faa577e8a3548b29da29e3c99908a91432e0b826757bd5d4c3b5f15b255"
           },
           "install": {
             "type": "portable",

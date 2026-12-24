@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.27.1"
+      "to": "1.28.0"
     },
-    "1.27.1": {
+    "1.28.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/jens-duttke/usage-monitor-for-claude/releases/download/v1.27.1/UsageMonitorForClaude.exe",
-            "sha256": "4653c64d26a8ab47209e9cb670cebc7af9952eec824478d816b9f26171f34b94"
+            "url": "https://github.com/jens-duttke/usage-monitor-for-claude/releases/download/v1.28.0/UsageMonitorForClaude.exe",
+            "sha256": "37921c5cc6c2528c23fc54dfbf38c83c6c64b5c23c3b1c3b279f9d4b681deda9"
           },
           "install": {
             "type": "portable",

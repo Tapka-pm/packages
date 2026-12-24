@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "16"
+      "to": "17"
     },
-    "16": {
+    "17": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/tadis174/ILens/releases/download/v16/ILens-windows-x64.zip",
-            "sha256": "99968178f8b0a844ba88fe0fa29e87e8cc98d140a3ae782dac46c401784c190b"
+            "url": "https://github.com/tadis174/ILens/releases/download/v17/ILens-windows-x64.zip",
+            "sha256": "3e6be0ff5ab1cf2d51ace333d5ed7c3be76aa5562093fbd804a7b8304ddd407c"
           },
           "install": {
             "type": "portable",

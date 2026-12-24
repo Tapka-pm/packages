@@ -4,9 +4,9 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "4.43.1"
+      "to": "4.44.0"
     },
-    "4.43.1": {
+    "4.44.0": {
       "type": "package",
       "dependencies": [
         "ffmpeg"
@@ -14,15 +14,15 @@
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/synapseq-foundation/synapseq/releases/download/v4.43.1/synapseq-v4.43.1-windows-amd64.zip",
-            "sha256": "74c78649d617a8e896af23f866d2f8592362d4ed1dfab0bf0f626bde4ccfdee0"
+            "url": "https://github.com/synapseq-foundation/synapseq/releases/download/v4.44.0/synapseq-v4.44.0-windows-amd64.zip",
+            "sha256": "7be6fe3d82371934edd046b205c8b62f7b98a454cc636116c49cbab9c7af2f77"
           },
           "install": {
             "type": "portable",
             "archive": "zip"
           },
           "commands": {
-            "synapseq": "synapseq-v4.43.1-windows-amd64.exe"
+            "synapseq": "synapseq-v4.44.0-windows-amd64.exe"
           }
         }
       }

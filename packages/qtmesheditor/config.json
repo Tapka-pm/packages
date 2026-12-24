@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "4.1.0"
+      "to": "4.2.0"
     },
-    "4.1.0": {
+    "4.2.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/fernandotonon/QtMeshEditor/releases/download/4.1.0/QtMeshEditor-4.1.0-bin-Windows.zip",
-            "sha256": "8a906460eb25693f1774e66da778a4947442b47a78d5425396b64c165743ff51"
+            "url": "https://github.com/fernandotonon/QtMeshEditor/releases/download/4.2.0/QtMeshEditor-4.2.0-bin-Windows.zip",
+            "sha256": "b81a5fa2f7830e4408198c074554639c5e4e68121fc66e92a8a7eef291ce2711"
           },
           "install": {
             "type": "portable",

@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.11.986"
+      "to": "0.11.990"
     },
-    "0.11.986": {
+    "0.11.990": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/anyrayHQ/install/releases/download/connect-v0.11.986/anyray-connect-windows-x64.exe",
-            "sha256": "f5b23782bd9b294b0ccaa94f05363528c6d91b0b63c73c2701afd67b06f78d8e"
+            "url": "https://github.com/anyrayHQ/install/releases/download/connect-v0.11.990/anyray-connect-windows-x64.exe",
+            "sha256": "67e2c7e0160a7b354395c303a6342afd27429045fdc696a8304090fce25b5b01"
           },
           "install": {
             "type": "portable",

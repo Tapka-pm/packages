@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "2.40.3"
+      "to": "2.40.4"
     },
-    "2.40.3": {
+    "2.40.4": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/coder/coder/releases/download/v2.40.3/coder_2.40.3_windows_amd64.zip",
-            "sha256": "4e0c16ee5d76c781ea7d8b809e23c7d2ef5114e44f76f17435736a45fbe0bccb"
+            "url": "https://github.com/coder/coder/releases/download/v2.40.4/coder_2.40.4_windows_amd64.zip",
+            "sha256": "8e85ffbe3dc3482ba0b4c85980ceaad0dfab186de0546055ac41cb5b00ddc9b0"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/coder/coder/releases/download/v2.40.3/coder_2.40.3_windows_arm64.zip",
-            "sha256": "0108e0f47c1e15303c1e71faddb1ec9e0d1ae0fb2a1232bf5715f4b969f33609"
+            "url": "https://github.com/coder/coder/releases/download/v2.40.4/coder_2.40.4_windows_arm64.zip",
+            "sha256": "5deb6477130d837d7efbf2ace02788b38e29dca79597fe59cd80269379976c0e"
           },
           "install": {
             "type": "portable",

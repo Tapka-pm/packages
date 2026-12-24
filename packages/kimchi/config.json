@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.70.0"
+      "to": "1.70.1"
     },
-    "1.70.0": {
+    "1.70.1": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/getkimchi/kimchi/releases/download/v1.70.0/kimchi_windows_amd64.zip",
-            "sha256": "9b49b6976b07e2ae0262cb936aaf3f856c928fb1bfd7e7cbacea5358bf01a6b5"
+            "url": "https://github.com/getkimchi/kimchi/releases/download/v1.70.1/kimchi_windows_amd64.zip",
+            "sha256": "05d0369b13b638b9cac1323e702e4d2d71847ff950c9cf2ac074796e94310b3d"
           },
           "install": {
             "type": "portable",

@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.19.39"
+      "to": "1.19.45"
     },
-    "1.19.39": {
+    "1.19.45": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/danstis/rmstale/releases/download/v1.19.39/rmstale_1.19.39_Windows_x86_64.zip",
-            "sha256": "b7bffc92a01ec56dee3ee4908993ba6f83187c960caa6e78588a31db41861a21"
+            "url": "https://github.com/danstis/rmstale/releases/download/v1.19.45/rmstale_1.19.45_Windows_x86_64.zip",
+            "sha256": "8d615a5ff3167935972b95c0eac3f0aee36ce3543869f20c8cd71945e5bf7b18"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/danstis/rmstale/releases/download/v1.19.39/rmstale_1.19.39_Windows_arm64.zip",
-            "sha256": "ebaf1bf92751a9b0233f21e62b6b121441331ecbf91e2de2faa5c89dc6517779"
+            "url": "https://github.com/danstis/rmstale/releases/download/v1.19.45/rmstale_1.19.45_Windows_arm64.zip",
+            "sha256": "80bacb92c9e205e4adc7e18bc8f36b6082fa6fd18fbc905527b10286a48952b7"
           },
           "install": {
             "type": "portable",

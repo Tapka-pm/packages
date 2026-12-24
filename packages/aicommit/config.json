@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.1.2"
+      "to": "1.0.0"
     },
-    "0.1.2": {
+    "1.0.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/russmckendrick/aicommit/releases/download/v0.1.2/aic-windows-amd64.exe",
-            "sha256": "5dc46fcc86216956e2104b076d2a4a5cc17331fdb9a326565959b8cf15b23543"
+            "url": "https://github.com/russmckendrick/aicommit/releases/download/v1.0.0/aic-windows-amd64.exe",
+            "sha256": "a3e20e680948178fb681c8814ac80a3ddc09293570ac579037c7c60548e66a0b"
           },
           "install": {
             "type": "portable",

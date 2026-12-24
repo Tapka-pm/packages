@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.11.6"
+      "to": "0.11.8"
     },
-    "0.11.6": {
+    "0.11.8": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/nubjs/nub/releases/download/v0.11.6/nub-win32-x64.zip",
-            "sha256": "0b9bb0197182b2323fc6d3b1e2bf36fa5224de1d767df48a258d2b6d203dbf39"
+            "url": "https://github.com/nubjs/nub/releases/download/v0.11.8/nub-win32-x64.zip",
+            "sha256": "cf538afa2c14fa8a361cdc550a45e086e83dcb2b51ef3a2ee50d6b970253adbf"
           },
           "install": {
             "type": "portable",
@@ -27,8 +27,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/nubjs/nub/releases/download/v0.11.6/nub-win32-arm64.zip",
-            "sha256": "cd7da7aa50da693695bf6bc741b28e4435d392e72fabc5439824ab6a27fada95"
+            "url": "https://github.com/nubjs/nub/releases/download/v0.11.8/nub-win32-arm64.zip",
+            "sha256": "35f4b81142c62bffb56a7b711f3a0e36cc39ba486d0e7e18d46057572558857e"
           },
           "install": {
             "type": "portable",

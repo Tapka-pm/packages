@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "2.0.1"
+      "to": "2.0.2"
     },
-    "2.0.1": {
+    "2.0.2": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/hrydgard/ppsspp/releases/download/v2.0.1/PPSSPP-v2.0.1-Windows-x64.zip",
-            "sha256": "99cf39eb734f3815cbaa777478f4f72b1c3c689a28dd37af11f77b6b4b010157"
+            "url": "https://github.com/hrydgard/ppsspp/releases/download/v2.0.2/PPSSPP-v2.0.2-Windows-x64.zip",
+            "sha256": "2daea2ef643667d199978168d4a45d15dea50a37d0136a6f5283a68855250b0c"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/hrydgard/ppsspp/releases/download/v2.0.1/PPSSPP-v2.0.1-Windows-ARM64.zip",
-            "sha256": "8c50f8f2fc80fa14d467ffa86db4276596d6330f9fc3ce6155f75cd6f51bd496"
+            "url": "https://github.com/hrydgard/ppsspp/releases/download/v2.0.2/PPSSPP-v2.0.2-Windows-ARM64.zip",
+            "sha256": "618e791a4683a14e69c4f22f13484212a92c28e9118e46f39f970b6f84e6f0f7"
           },
           "install": {
             "type": "portable",

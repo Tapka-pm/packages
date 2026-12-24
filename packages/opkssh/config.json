@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.20.0"
+      "to": "0.21.0"
     },
-    "0.20.0": {
+    "0.21.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/openpubkey/opkssh/releases/download/v0.20.0/opkssh-windows-amd64.exe",
-            "sha256": "96c1ef2bb17aa5254a3a2c2f4a2418682ebbeaef54c346b8deaa6deec5dd189e"
+            "url": "https://github.com/openpubkey/opkssh/releases/download/v0.21.0/opkssh-windows-amd64.exe",
+            "sha256": "6ca07e921382e37f26757c656d1ce3e733601bec03da671a73eda5f9f8cfc26d"
           },
           "install": {
             "type": "portable",

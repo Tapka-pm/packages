@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.8.0"
+      "to": "1.8.5"
     },
-    "1.8.0": {
+    "1.8.5": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/gravitl/netmaker/releases/download/v1.8.0/nmctl-windows-amd64.exe",
-            "sha256": "063c32e57ec3bef7e3f7d743969311f9d68d3ed0ac37e09bf023c7a0a8286ae6"
+            "url": "https://github.com/gravitl/netmaker/releases/download/v1.8.5/nmctl-windows-amd64.exe",
+            "sha256": "6389167a5bd1902fa7f826035c99f074502f30af330d728438cad053bcb15037"
           },
           "install": {
             "type": "portable",

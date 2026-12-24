@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "4.2.1"
+      "to": "4.2.2"
     },
-    "4.2.1": {
+    "4.2.2": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/superyngo/wenget/releases/download/v4.2.1/wenget-windows-x86_64.exe",
-            "sha256": "1352504470d1686d5a28411a34c5b061ae8c94853658a18a1a5703dca031f6c8"
+            "url": "https://github.com/superyngo/wenget/releases/download/v4.2.2/wenget-windows-x86_64.exe",
+            "sha256": "82a1ee2d06ede27aa21c6127c84755eebd7396fb142805227c683d7e62664e68"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/superyngo/wenget/releases/download/v4.2.1/wenget-windows-aarch64.exe",
-            "sha256": "89193e728a85ec15ed5a30ec0b0ed9c5f555d1d699b827d1c2c2a9a10d336fa5"
+            "url": "https://github.com/superyngo/wenget/releases/download/v4.2.2/wenget-windows-aarch64.exe",
+            "sha256": "ec17bcba0737b914e7fa4c1771632201dffbba01499f015dd51ace57a2f3a0a1"
           },
           "install": {
             "type": "portable",

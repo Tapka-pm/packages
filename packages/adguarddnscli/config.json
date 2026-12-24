@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.2.2"
+      "to": "0.2.3"
     },
-    "0.2.2": {
+    "0.2.3": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/AdguardTeam/AdGuardDNSCLI/releases/download/v0.2.2/AdGuardDNSCLI_windows_amd64.zip",
-            "sha256": "9cbb207b194bed3786e71418448604ef558afd2003a4737d49ed4a4524c1743e"
+            "url": "https://github.com/AdguardTeam/AdGuardDNSCLI/releases/download/v0.2.3/AdGuardDNSCLI_windows_amd64.zip",
+            "sha256": "c0456bfab2f81090152a3fb52cbaa26aca2f3b1a1713e6f8a52e9436c95fdbce"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/AdguardTeam/AdGuardDNSCLI/releases/download/v0.2.2/AdGuardDNSCLI_windows_arm64.zip",
-            "sha256": "ccdaa22d14f8bdd085f9d895a94d94731e81cf5737f4da5417e8995bbe84d7ec"
+            "url": "https://github.com/AdguardTeam/AdGuardDNSCLI/releases/download/v0.2.3/AdGuardDNSCLI_windows_arm64.zip",
+            "sha256": "277aaa8426b882bffe3ef0992dd334adc304db3cac2fae25edf74f077d376bf2"
           },
           "install": {
             "type": "portable",

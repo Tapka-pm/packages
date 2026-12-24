@@ -4,36 +4,36 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.22.0"
+      "to": "0.23.0"
     },
-    "0.22.0": {
+    "0.23.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/mozilla/sccache/releases/download/v0.22.0/sccache-v0.22.0-x86_64-pc-windows-msvc.zip",
-            "sha256": "4a66f4175d9492f1b8912113713a4656521f90b9b3cd0189e2ce0f5ccd16ce7d"
+            "url": "https://github.com/mozilla/sccache/releases/download/v0.23.0/sccache-v0.23.0-x86_64-pc-windows-msvc.zip",
+            "sha256": "7c206a459043cedd80071427ab405001db4dc839fef9eb39989f24246d3d201e"
           },
           "install": {
             "type": "portable",
             "archive": "zip"
           },
           "commands": {
-            "sccache": "sccache-v0.22.0-x86_64-pc-windows-msvc/sccache.exe"
+            "sccache": "sccache-v0.23.0-x86_64-pc-windows-msvc/sccache.exe"
           }
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/mozilla/sccache/releases/download/v0.22.0/sccache-v0.22.0-aarch64-pc-windows-msvc.zip",
-            "sha256": "04b9c9eb406089d13deebc0135dcb9f29acba52c201b78f8a4d11c93486d1e9d"
+            "url": "https://github.com/mozilla/sccache/releases/download/v0.23.0/sccache-v0.23.0-aarch64-pc-windows-msvc.zip",
+            "sha256": "5164ab83df4848a9654d41f68aaedfcbbe9791a13332fcd7379f784ceeace4fc"
           },
           "install": {
             "type": "portable",
             "archive": "zip"
           },
           "commands": {
-            "sccache": "sccache-v0.22.0-aarch64-pc-windows-msvc/sccache.exe"
+            "sccache": "sccache-v0.23.0-aarch64-pc-windows-msvc/sccache.exe"
           }
         }
       }
