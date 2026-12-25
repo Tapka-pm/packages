@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "14.0"
+      "to": "15.0"
     },
-    "14.0": {
+    "15.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/PolarGoose/BluetoothDevicePairing/releases/download/v14.0/BluetoothDevicePairing.zip",
-            "sha256": "4bf4476fcd3e143c8143488e14bc82bd52caecd38091cc9cab7d5fe4b1f63839"
+            "url": "https://github.com/PolarGoose/BluetoothDevicePairing/releases/download/v15.0/BluetoothDevicePairing.zip",
+            "sha256": "72b957dc6b8fe064f444bc21ad9dd68756027500d92d7f0a5207a8fc52f539f3"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/PolarGoose/BluetoothDevicePairing/releases/download/v14.0/BluetoothDevicePairing.zip",
-            "sha256": "4bf4476fcd3e143c8143488e14bc82bd52caecd38091cc9cab7d5fe4b1f63839"
+            "url": "https://github.com/PolarGoose/BluetoothDevicePairing/releases/download/v15.0/BluetoothDevicePairing.zip",
+            "sha256": "72b957dc6b8fe064f444bc21ad9dd68756027500d92d7f0a5207a8fc52f539f3"
           },
           "install": {
             "type": "portable",

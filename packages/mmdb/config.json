@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.11.5"
+      "to": "1.13.0"
     },
-    "1.11.5": {
+    "1.13.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/internetdata/mmdb/releases/download/v1.11.5/mmdb_1.11.5_windows_amd64.zip",
-            "sha256": "7e9e7093c5ea569d93ab6dab6ee2d8224968be2c1d00a84e6e8a657908ed62bc"
+            "url": "https://github.com/internetdata/mmdb/releases/download/v1.13.0/mmdb_1.13.0_windows_amd64.zip",
+            "sha256": "dab8f74cd084038ed98dd64b6161220a098f3966caf558959cbff0402ec376cf"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/internetdata/mmdb/releases/download/v1.11.5/mmdb_1.11.5_windows_arm64.zip",
-            "sha256": "70971342ed769563e437f5fb66f4325118c0573d7f3396ba3f1eadf8a688774f"
+            "url": "https://github.com/internetdata/mmdb/releases/download/v1.13.0/mmdb_1.13.0_windows_arm64.zip",
+            "sha256": "529a510d9f4258f7c1369fe0735088044ef717b8bc15e92186d61e2cb4009b9f"
           },
           "install": {
             "type": "portable",

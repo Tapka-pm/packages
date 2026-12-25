@@ -4,36 +4,36 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "2.17.0"
+      "to": "2.19.0"
     },
-    "2.17.0": {
+    "2.19.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/mockzilla/mockzilla/releases/download/v2.17.0/mockzilla-v2.17.0-windows-amd64.exe",
-            "sha256": "605207fe4d77bbc8f53717470b799580c79a12db24ebb39ee79ba8928600e2b3"
+            "url": "https://github.com/mockzilla/mockzilla/releases/download/v2.19.0/mockzilla-v2.19.0-windows-amd64.exe",
+            "sha256": "3ecfcf675afb7f43f9501cce7717cc68efde7edbf6c38f4adb7de727aaec0a87"
           },
           "install": {
             "type": "portable",
             "script": "install.ps1"
           },
           "commands": {
-            "mockzilla": "mockzilla-v2.17.0-windows-amd64.exe"
+            "mockzilla": "mockzilla-v2.19.0-windows-amd64.exe"
           }
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/mockzilla/mockzilla/releases/download/v2.17.0/mockzilla-v2.17.0-windows-arm64.exe",
-            "sha256": "33b271e836aa4d4a1ced9313a04aa9e9af4dd209a549be43a5ddce24e7d6d080"
+            "url": "https://github.com/mockzilla/mockzilla/releases/download/v2.19.0/mockzilla-v2.19.0-windows-arm64.exe",
+            "sha256": "58abbe2359f3ba74e440da1bca421366d0f5da27ad51d2b2f3f51048e55993da"
           },
           "install": {
             "type": "portable",
             "script": "install.ps1"
           },
           "commands": {
-            "mockzilla": "mockzilla-v2.17.0-windows-arm64.exe"
+            "mockzilla": "mockzilla-v2.19.0-windows-arm64.exe"
           }
         }
       }

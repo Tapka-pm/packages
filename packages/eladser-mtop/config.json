@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.8.0"
+      "to": "1.9.0"
     },
-    "1.8.0": {
+    "1.9.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/eladser/mtop/releases/download/v1.8.0/mtop_1.8.0_windows_amd64.zip",
-            "sha256": "ecfa3305211686353e52d3ab2f3fdcb81fa165619597ed762576c31e654f3e54"
+            "url": "https://github.com/eladser/mtop/releases/download/v1.9.0/mtop_1.9.0_windows_amd64.zip",
+            "sha256": "ae76c48d6060dab2cc32e66870b425955b28ef79d9abab42d7fe5f36615b8af3"
           },
           "install": {
             "type": "portable",

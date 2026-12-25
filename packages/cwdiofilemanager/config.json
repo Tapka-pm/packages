@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.1.10"
+      "to": "0.1.12"
     },
-    "0.1.10": {
+    "0.1.12": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/cwdio/cwdio/releases/download/v0.1.10/cwdio-0.1.10-win32-x64-portable.zip",
-            "sha256": "e29d4c91c8b9349eed1ad1a4c3452324a399a4934cede36c3b32be6c254bd3ec"
+            "url": "https://github.com/cwdio/cwdio/releases/download/v0.1.12/cwdio-0.1.12-win32-x64-portable.zip",
+            "sha256": "7f2f60bdfeefdd2c5cece0484ad881fff44972e897f0e54d11f8ff3d60c6f213"
           },
           "install": {
             "type": "portable",

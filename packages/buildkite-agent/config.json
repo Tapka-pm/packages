@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "4.24.0"
+      "to": "4.25.0"
     },
-    "4.24.0": {
+    "4.25.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/buildkite/agent/releases/download/v4.24.0/buildkite-agent-windows-amd64-4.24.0.zip",
-            "sha256": "bb0aa871de244a1d380fc862810bb48677a34a2f2bdcb32726b61777b96471c0"
+            "url": "https://github.com/buildkite/agent/releases/download/v4.25.0/buildkite-agent-windows-amd64-4.25.0.zip",
+            "sha256": "5b23a93882313c8ac184997206b3219fd9609337c446878e211f3a49f253c4be"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/buildkite/agent/releases/download/v4.24.0/buildkite-agent-windows-arm64-4.24.0.zip",
-            "sha256": "6af7e19a3b9ae0de0b2f73ae111e3b037d1210a61dd9b531ae341bd1d7aab47f"
+            "url": "https://github.com/buildkite/agent/releases/download/v4.25.0/buildkite-agent-windows-arm64-4.25.0.zip",
+            "sha256": "67eadc451b7ad8f3928b0ffba29aed544cd096b8bc4b880d62adf1d8a64b8822"
           },
           "install": {
             "type": "portable",

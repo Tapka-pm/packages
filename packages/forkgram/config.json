@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "7.5.3"
+      "to": "7.5.4"
     },
-    "7.5.3": {
+    "7.5.4": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/forkgram/tdesktop/releases/download/v7.5.3/Telegram.zip",
-            "sha256": "e625cf2f8ac2817e5f5def610970df39da496ebd1d8033449f1c46e9ce956b5c"
+            "url": "https://github.com/forkgram/tdesktop/releases/download/v7.5.4/Telegram.zip",
+            "sha256": "ea44ae2fcf5e4a45a11415dfdefcbe5b8bbde2d28856acf8d8d4664db1ee1218"
           },
           "install": {
             "type": "portable",

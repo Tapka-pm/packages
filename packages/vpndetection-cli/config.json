@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "2.1.4"
+      "to": "2.2.0"
     },
-    "2.1.4": {
+    "2.2.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/vpndetection-io/cli/releases/download/v2.1.4/vpndetection_2.1.4_windows_amd64.zip",
-            "sha256": "ad19b4f967c58d7899e7db639a356194c3f64791fc35b84f56651b94d41a09cf"
+            "url": "https://github.com/vpndetection-io/cli/releases/download/v2.2.0/vpndetection_2.2.0_windows_amd64.zip",
+            "sha256": "02f650acca675390cbce628791e42ba7577bd65c54a9677d72a50f3f21fa2698"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/vpndetection-io/cli/releases/download/v2.1.4/vpndetection_2.1.4_windows_arm64.zip",
-            "sha256": "5e5f75192bde843c1054ef5210e09bbb7ecbb5297ddce04c0876ff62f1c05dee"
+            "url": "https://github.com/vpndetection-io/cli/releases/download/v2.2.0/vpndetection_2.2.0_windows_arm64.zip",
+            "sha256": "116cc9e771166dc8de423fb30900ca5abeb335be289f0af02cfe1b331c7a9d99"
           },
           "install": {
             "type": "portable",

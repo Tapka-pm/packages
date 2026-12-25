@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "4.7.1"
+      "to": "4.7.2"
     },
-    "4.7.1": {
+    "4.7.2": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/ForgeLabsSoft/driveforge/releases/download/v4.7.1/DriveForge.exe",
-            "sha256": "2e8163952726e662007e406030e7ad50d30ddbfd1faf12e39403fd0529f9ac54"
+            "url": "https://github.com/ForgeLabsSoft/driveforge/releases/download/v4.7.2/DriveForge.exe",
+            "sha256": "ab4928b4739536139875fc6ccef5e0fd456e8fcf71b2606d3c73bd0b03dc32d6"
           },
           "install": {
             "type": "portable",

@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.1.2.1"
+      "to": "1.2.0.0"
     },
-    "1.1.2.1": {
+    "1.2.0.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/mjishnu/Raven/releases/download/v1.1.2.1/Raven-v1.1.2.1-win-x64-self-contained.zip",
-            "sha256": "56a57095d71000f95315a7641e484d344f2c91afab08f4b4e9e1872a1c699767"
+            "url": "https://github.com/mjishnu/Raven/releases/download/v1.2.0.0/Raven-v1.2.0.0-win-x64-self-contained.zip",
+            "sha256": "64eb233fd48b4f2be69e46539c5a83c4ed43f9deaff22cd2ceb48ebf28782abc"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/mjishnu/Raven/releases/download/v1.1.2.1/Raven-v1.1.2.1-win-arm64-self-contained.zip",
-            "sha256": "1a1cfb8a81653e000878cca4cb9107e1bfed4a5b611bf933c91082136642ac53"
+            "url": "https://github.com/mjishnu/Raven/releases/download/v1.2.0.0/Raven-v1.2.0.0-win-arm64-self-contained.zip",
+            "sha256": "42af1e7274162d2f8af4956d7e6e5417c3a56ccb979adb328b1d29f1a9308bd3"
           },
           "install": {
             "type": "portable",

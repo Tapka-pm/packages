@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "3.0.0"
+      "to": "3.0.1"
     },
-    "3.0.0": {
+    "3.0.1": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/ahmedthebest31/ClipType/releases/download/v3.0.0/ClipType-Windows-x64.exe",
-            "sha256": "0c5f3b4bb61102392f9da55b81639cf1287d69ea0931cdb5fc18d8b43472500f"
+            "url": "https://github.com/ahmedthebest31/ClipType/releases/download/v3.0.1/ClipType-Windows-x64.exe",
+            "sha256": "0d8e3c393b03b736692c95d529ac5164358bbc9eaf074db02f9ca6e216986215"
           },
           "install": {
             "type": "portable",
