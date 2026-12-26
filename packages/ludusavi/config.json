@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.31.0"
+      "to": "0.32.1"
     },
-    "0.31.0": {
+    "0.32.1": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/mtkennerly/ludusavi/releases/download/v0.31.0/ludusavi-v0.31.0-win64.zip",
-            "sha256": "f47a8ad8c708f01d2eb124704973beffab205e292f5287a10fc4a101f8d68706"
+            "url": "https://github.com/mtkennerly/ludusavi/releases/download/v0.32.1/ludusavi-v0.32.1-win64.zip",
+            "sha256": "54d7f2d086f42cb6713d5910f7596e57c26f7276d74efe5580fc1445f9c7998c"
           },
           "install": {
             "type": "portable",

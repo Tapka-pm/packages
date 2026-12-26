@@ -5,16 +5,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "5.1.13"
+      "to": "5.1.14"
     },
-    "5.1.13": {
+    "5.1.14": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/Arylmera/Token-Dashboard/releases/download/v5.1.13/Token.Dashboard_5.1.13_x64_en-US.msi",
-            "sha256": "247297c999e137801d57d2e724659f649027c634c4b0ab30d4e673b3afda4405"
+            "url": "https://github.com/Arylmera/Token-Dashboard/releases/download/v5.1.14/Token.Dashboard_5.1.14_x64_en-US.msi",
+            "sha256": "9788b5adb6209996e3b5570bada45275536918a44105ab0f21eaf79e494a9e39"
           },
           "install": {
             "type": "msi",

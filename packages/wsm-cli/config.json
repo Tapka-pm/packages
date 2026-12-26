@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "2.7.13"
+      "to": "3.0.1"
     },
-    "2.7.13": {
+    "3.0.1": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/ordinlabs/wsm-cli/releases/download/v2.7.13/wsm-cli_2.7.13_windows_amd64.zip",
-            "sha256": "0ba53a9eafbb3d4eda5625f987610c538385fdf243867277e16023d0d6a67f0e"
+            "url": "https://github.com/ordinlabs/wsm-cli/releases/download/v3.0.1/wsm-cli_3.0.1_windows_amd64.zip",
+            "sha256": "2545487e781917fa2ad6007b934b8e4320d58d32ef62e5aa209317ad72338c27"
           },
           "install": {
             "type": "portable",

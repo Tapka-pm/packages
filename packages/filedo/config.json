@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "2612161400"
+      "to": "2612260100"
     },
-    "2612161400": {
+    "2612260100": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/SerZhyAle/FileDO/releases/download/v2612161400/FileDO-2612161400-windows-x64.zip",
-            "sha256": "f62117e3075945a32719128c502bb309b1ab1e9c1f6e7f3ae093451efdcc5ce4"
+            "url": "https://github.com/SerZhyAle/FileDO/releases/download/v2612260100/FileDO-2612260100-windows-x64.zip",
+            "sha256": "f202ed687a634c9fc0b26dda5f0cdfd1abf9595a50b2cfb4dd0d756ea303fc13"
           },
           "install": {
             "type": "portable",

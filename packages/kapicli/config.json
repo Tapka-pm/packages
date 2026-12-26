@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.4.0"
+      "to": "1.5.0"
     },
-    "1.4.0": {
+    "1.5.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/neokapi/neokapi/releases/download/v1.4.0/kapi-cli_1.4.0_windows_amd64.zip",
-            "sha256": "c66614cb87640e0638183af6c042889eaad0d6410c1ddf105c62bd9ac2af0c09"
+            "url": "https://github.com/neokapi/neokapi/releases/download/v1.5.0/kapi-cli_1.5.0_windows_amd64.zip",
+            "sha256": "8ccf75cba738c793f66ece072f4e295ac962fb183ca18e3c4b8edff9e7fb3ab6"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/neokapi/neokapi/releases/download/v1.4.0/kapi-cli_1.4.0_windows_arm64.zip",
-            "sha256": "9c74ec83458ba94da5f71c6988463c49dbbd4fbf5052ec131035646b46cf307e"
+            "url": "https://github.com/neokapi/neokapi/releases/download/v1.5.0/kapi-cli_1.5.0_windows_arm64.zip",
+            "sha256": "45fc0f1961666416eb8fbfe87578ab15eac2bb13b1b99fcb3d23a94535b77ff2"
           },
           "install": {
             "type": "portable",
