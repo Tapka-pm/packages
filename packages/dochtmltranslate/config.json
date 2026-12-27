@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "26.1212.0218"
+      "to": "26.1226.1521"
     },
-    "26.1212.0218": {
+    "26.1226.1521": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/SerZhyAle/doc-html-translate/releases/download/v26.1212.0218/doc-html-translate-26.1212.0218-windows-x64.zip",
-            "sha256": "9bdc2a8f1d400f7554b3453afa930766ebb18aca666513ef5d5c4982439beddd"
+            "url": "https://github.com/SerZhyAle/doc-html-translate/releases/download/v26.1226.1521/doc-html-translate-26.1226.1521-windows-x64.zip",
+            "sha256": "082f205dc93dc592a974d4e91366d07953e71d089b428ffb74da9b98a1dbb51a"
           },
           "install": {
             "type": "portable",

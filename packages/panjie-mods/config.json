@@ -4,36 +4,36 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "5.2.0"
+      "to": "5.5.0"
     },
-    "5.2.0": {
+    "5.5.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/panjie/mods/releases/download/v5.2.0/mods_5.2.0_Windows_x86_64.zip",
-            "sha256": "de0e3a0f4a57de9d7071df7def96546c44c13eda675e6f14de7e8e04b490efcc"
+            "url": "https://github.com/panjie/mods/releases/download/v5.5.0/mods_5.5.0_Windows_x86_64.zip",
+            "sha256": "2eacb864bfa5f4be9429047d0885be5c9058e0929cb7a2365b8f3efb2d6d4877"
           },
           "install": {
             "type": "portable",
             "archive": "zip"
           },
           "commands": {
-            "mods": "mods_5.2.0_Windows_x86_64/mods.exe"
+            "mods": "mods_5.5.0_Windows_x86_64/mods.exe"
           }
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/panjie/mods/releases/download/v5.2.0/mods_5.2.0_Windows_arm64.zip",
-            "sha256": "7cddcb54a70db655025efb99eda88e5c930dd1fd594099e7580a8a6a073cb637"
+            "url": "https://github.com/panjie/mods/releases/download/v5.5.0/mods_5.5.0_Windows_arm64.zip",
+            "sha256": "01dbe38942dd10675cb3bf6c571ed4332d404595d2a2345058087897e278d282"
           },
           "install": {
             "type": "portable",
             "archive": "zip"
           },
           "commands": {
-            "mods": "mods_5.2.0_Windows_arm64/mods.exe"
+            "mods": "mods_5.5.0_Windows_arm64/mods.exe"
           }
         }
       }

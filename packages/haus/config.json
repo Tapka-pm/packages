@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.18.0"
+      "to": "0.19.0"
     },
-    "0.18.0": {
+    "0.19.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/kevinboss/haus/releases/download/v0.18.0/haus.exe",
-            "sha256": "6c3bed929537cfe9711e15a476be6887439353006e644985162cf06d7e50da46"
+            "url": "https://github.com/kevinboss/haus/releases/download/v0.19.0/haus.exe",
+            "sha256": "3e14de618aa1cca897f4569d7564518001d833a832a1f6fde2846c5d6d8b92d2"
           },
           "install": {
             "type": "portable",

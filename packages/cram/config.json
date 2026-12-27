@@ -4,24 +4,24 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "2.0.0"
+      "to": "2.0.1"
     },
-    "2.0.0": {
+    "2.0.1": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/lukr54/cram/releases/download/v2.0.0/cram-v2.0.0-x86_64-pc-windows-gnu.zip",
-            "sha256": "8c2dad3e3a05b491ab30ffe095759ecb170bbf4aa9d64fa79be93180bb8513bb"
+            "url": "https://github.com/lukr54/cram/releases/download/v2.0.1/cram-v2.0.1-x86_64-pc-windows-gnu.zip",
+            "sha256": "ddc4e15ec2484336e884ebcbe6eded0befa7c1383c1cdaafcf442e8142ad8569"
           },
           "install": {
             "type": "portable",
             "archive": "zip"
           },
           "commands": {
-            "cram-extract": "cram-v2.0.0-x86_64-pc-windows-gnu/cram-extract.exe",
-            "cram": "cram-v2.0.0-x86_64-pc-windows-gnu/cram.exe"
+            "cram-extract": "cram-v2.0.1-x86_64-pc-windows-gnu/cram-extract.exe",
+            "cram": "cram-v2.0.1-x86_64-pc-windows-gnu/cram.exe"
           }
         }
       }

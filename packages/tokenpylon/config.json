@@ -4,36 +4,36 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.7.0"
+      "to": "0.7.1"
     },
-    "0.7.0": {
+    "0.7.1": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/AndrewFribush/tokenpylon-releases/releases/download/v0.7.0/tokenpylon_0.7.0_windows_amd64.zip",
-            "sha256": "6880b885c89c205f18328898199795b74aed7b8f12076ba96513b67944042ee8"
+            "url": "https://github.com/AndrewFribush/tokenpylon-releases/releases/download/v0.7.1/tokenpylon_0.7.1_windows_amd64.zip",
+            "sha256": "e9ff3b5a96e08396d318ff08297a613f2ec38561c3e79f09bc58477cf40302ef"
           },
           "install": {
             "type": "portable",
             "archive": "zip"
           },
           "commands": {
-            "tokenpylon": "tokenpylon_0.7.0_windows_amd64/tokenpylon.exe"
+            "tokenpylon": "tokenpylon_0.7.1_windows_amd64/tokenpylon.exe"
           }
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/AndrewFribush/tokenpylon-releases/releases/download/v0.7.0/tokenpylon_0.7.0_windows_arm64.zip",
-            "sha256": "941438b32e6afa767f221dc24ce12816807a8d43e9dd4030fab57f5c3b34d3b5"
+            "url": "https://github.com/AndrewFribush/tokenpylon-releases/releases/download/v0.7.1/tokenpylon_0.7.1_windows_arm64.zip",
+            "sha256": "e61d261b0fdc8573ddab26da58d26de503e83cc8aa47232d265954c84c41301f"
           },
           "install": {
             "type": "portable",
             "archive": "zip"
           },
           "commands": {
-            "tokenpylon": "tokenpylon_0.7.0_windows_arm64/tokenpylon.exe"
+            "tokenpylon": "tokenpylon_0.7.1_windows_arm64/tokenpylon.exe"
           }
         }
       }

@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.8.1"
+      "to": "1.9.0"
     },
-    "1.8.1": {
+    "1.9.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/floatpane/matcha/releases/download/v1.8.1/matcha_1.8.1_windows_amd64.zip",
-            "sha256": "2899cee2e373b8787f73ec5be7c438237d841b506e6921b1458d9f8f27e012a2"
+            "url": "https://github.com/floatpane/matcha/releases/download/v1.9.0/matcha_1.9.0_windows_amd64.zip",
+            "sha256": "08988518b5ce12832fcf76d7f3f4ceb00531b38b50c2768ccbaa6c2728b9245e"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/floatpane/matcha/releases/download/v1.8.1/matcha_1.8.1_windows_arm64.zip",
-            "sha256": "ea817065f8fb87ddc75d97d6e2560a21a9e251ce6186558400f44b79f6b0410a"
+            "url": "https://github.com/floatpane/matcha/releases/download/v1.9.0/matcha_1.9.0_windows_arm64.zip",
+            "sha256": "b70ca4f4b806d5b682627c44be6fe3ad8166ffb4a512fc3724f9baa9697b140e"
           },
           "install": {
             "type": "portable",

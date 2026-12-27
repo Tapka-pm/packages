@@ -4,23 +4,23 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.0.1"
+      "to": "1.1.0"
     },
-    "1.0.1": {
+    "1.1.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/jvonscheidt/m3u-viewer/releases/download/v1.0.1/m3u-viewer-v1.0.1-x86_64-pc-windows-msvc.zip",
-            "sha256": "ae7a84fe82a5d8a0b86756f9c2d224fff185470712b92ff4d5c77d752cc9ba07"
+            "url": "https://github.com/jvonscheidt/m3u-viewer/releases/download/v1.1.0/m3u-viewer-v1.1.0-x86_64-pc-windows-msvc.zip",
+            "sha256": "38357dae44a74c389f160ca062f0982eb827358fdfa70105313b1833824d6f9f"
           },
           "install": {
             "type": "portable",
             "archive": "zip"
           },
           "commands": {
-            "m3u-viewer": "m3u-viewer-v1.0.1-x86_64-pc-windows-msvc/m3u-viewer.exe"
+            "m3u-viewer": "m3u-viewer-v1.1.0-x86_64-pc-windows-msvc/m3u-viewer.exe"
           }
         }
       }

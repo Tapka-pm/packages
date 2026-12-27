@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.14.0"
+      "to": "1.15.0"
     },
-    "1.14.0": {
+    "1.15.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/haZiinstinct/VoZii/releases/download/v1.14.0/VoZii.exe",
-            "sha256": "8c11c410638f85d9c213859eda8d48adb63a23d9a1f895bbbe3e1a324e590519"
+            "url": "https://github.com/haZiinstinct/VoZii/releases/download/v1.15.0/VoZii.exe",
+            "sha256": "2774ce19f5a700071297345732af216b62385de0609aad8c5e20db9d7b250dfa"
           },
           "install": {
             "type": "portable",

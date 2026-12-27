@@ -4,40 +4,40 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.2.1"
+      "to": "1.2.2"
     },
-    "1.2.1": {
+    "1.2.2": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/trzsz/trzsz-go/releases/download/v1.2.1/trzsz_1.2.1_windows_x86_64.zip",
-            "sha256": "3c88645d69b5a75b7258beceed361df33923ac0deab50e7e51837f2b0f0022f9"
+            "url": "https://github.com/trzsz/trzsz-go/releases/download/v1.2.2/trzsz_1.2.2_windows_x86_64.zip",
+            "sha256": "48ae6a2234bddc28612f205aa9373d3d1e92857bcb965acdf457bca6041582fd"
           },
           "install": {
             "type": "portable",
             "archive": "zip"
           },
           "commands": {
-            "trz": "trzsz_1.2.1_windows_x86_64/trz.exe",
-            "trzsz": "trzsz_1.2.1_windows_x86_64/trzsz.exe",
-            "tsz": "trzsz_1.2.1_windows_x86_64/tsz.exe"
+            "trz": "trzsz_1.2.2_windows_x86_64/trz.exe",
+            "trzsz": "trzsz_1.2.2_windows_x86_64/trzsz.exe",
+            "tsz": "trzsz_1.2.2_windows_x86_64/tsz.exe"
           }
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/trzsz/trzsz-go/releases/download/v1.2.1/trzsz_1.2.1_windows_aarch64.zip",
-            "sha256": "cc4ec00dcdb8ad7a2f1343bd471c7bc6ea8987aaaf635dd4e753a4eb60d3af21"
+            "url": "https://github.com/trzsz/trzsz-go/releases/download/v1.2.2/trzsz_1.2.2_windows_aarch64.zip",
+            "sha256": "678179563d1a03915746b5e126c27fbee657667cd01e63a6fbc7bf4c9f653c1e"
           },
           "install": {
             "type": "portable",
             "archive": "zip"
           },
           "commands": {
-            "trz": "trzsz_1.2.1_windows_aarch64/trz.exe",
-            "trzsz": "trzsz_1.2.1_windows_aarch64/trzsz.exe",
-            "tsz": "trzsz_1.2.1_windows_aarch64/tsz.exe"
+            "trz": "trzsz_1.2.2_windows_aarch64/trz.exe",
+            "trzsz": "trzsz_1.2.2_windows_aarch64/trzsz.exe",
+            "tsz": "trzsz_1.2.2_windows_aarch64/tsz.exe"
           }
         }
       }

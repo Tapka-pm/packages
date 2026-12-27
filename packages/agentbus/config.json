@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.28.0"
+      "to": "1.29.0"
     },
-    "1.28.0": {
+    "1.29.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/ericfitz/agentbus/releases/download/v1.28.0/agentbus-v1.28.0-windows-amd64.zip",
-            "sha256": "f51f24f9075150b9de2aee5a5d7990fea09890c23933ca65f01faafd9cb4305f"
+            "url": "https://github.com/ericfitz/agentbus/releases/download/v1.29.0/agentbus-v1.29.0-windows-amd64.zip",
+            "sha256": "cd589a2588060fa3a1539d079aaaa8a4867255006443fd8203145314333a6d6d"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/ericfitz/agentbus/releases/download/v1.28.0/agentbus-v1.28.0-windows-arm64.zip",
-            "sha256": "a4e7075d3c296d23cfd28a1738f431d601a21761eff37b89e7cb91ed2bebb9b8"
+            "url": "https://github.com/ericfitz/agentbus/releases/download/v1.29.0/agentbus-v1.29.0-windows-arm64.zip",
+            "sha256": "8ca8e6953ad4e007eefea9ca1cd8ebadd4c26ea46cfa8d7a7f0f7e88bc374bd1"
           },
           "install": {
             "type": "portable",
