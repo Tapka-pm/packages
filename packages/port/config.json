@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "3.0.4"
+      "to": "3.0.5"
     },
-    "3.0.4": {
+    "3.0.5": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/kevinboss/port/releases/download/v3.0.4/port.exe",
-            "sha256": "a8401c79a4453e62264b2c8739576af806707954923201f6b6aabb34e05cbb1e"
+            "url": "https://github.com/kevinboss/port/releases/download/v3.0.5/port.exe",
+            "sha256": "e269a5c7d1e624d66ac60b5673cedae44356dcf6700f38ff185b8742d1b2aac3"
           },
           "install": {
             "type": "portable",

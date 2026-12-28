@@ -4,24 +4,24 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "3.08"
+      "to": "3.09"
     },
-    "3.08": {
+    "3.09": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/nu774/qaac/releases/download/v3.08/qaac_3.08.zip",
-            "sha256": "915ff0b2b4319e0b7c2599b84b3e928898cc0eabcb442d2842127a9aa59632cd"
+            "url": "https://github.com/nu774/qaac/releases/download/v3.09/qaac_3.09.zip",
+            "sha256": "54f6ce51d41e212fb6c70d94d507d2029082f6423a3f8f9b7b4873dca7d871f1"
           },
           "install": {
             "type": "portable",
             "archive": "zip"
           },
           "commands": {
-            "qaac": "qaac_3.08/x64/qaac64.exe",
-            "refalac": "qaac_3.08/x64/refalac64.exe"
+            "qaac": "qaac_3.09/x64/qaac64.exe",
+            "refalac": "qaac_3.09/x64/refalac64.exe"
           }
         }
       }

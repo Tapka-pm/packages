@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "2.2.3"
+      "to": "2.2.4"
     },
-    "2.2.3": {
+    "2.2.4": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/wavelog/WaveLogGate/releases/download/v2.2.3/WavelogGate-windows-amd64-x64.exe",
-            "sha256": "f6422530d691d6f09be6747895c0150aeab99c020f9a795cadfb832ba4609235"
+            "url": "https://github.com/wavelog/WaveLogGate/releases/download/v2.2.4/WavelogGate-windows-amd64-x64.exe",
+            "sha256": "6c4b00541b2141a3337861727203ec48b8c9114d03728a8c1189cb082b2562d3"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/wavelog/WaveLogGate/releases/download/v2.2.3/WavelogGate-windows-arm64.exe",
-            "sha256": "8bd8670fd5fe779ef7fd4fec010ad17dc76338233e4d352457993a15445281a2"
+            "url": "https://github.com/wavelog/WaveLogGate/releases/download/v2.2.4/WavelogGate-windows-arm64.exe",
+            "sha256": "0c60dcabeb0456ac50ebe75d0a7d36dd8b05f1be2c9ee440d086ef5749c48e23"
           },
           "install": {
             "type": "portable",

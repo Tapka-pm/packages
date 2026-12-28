@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.13.0"
+      "to": "0.13.1"
     },
-    "0.13.0": {
+    "0.13.1": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/Blinue/Magpie/releases/download/v0.13.0/Magpie-v0.13.0-x64.zip",
-            "sha256": "a3f774dce9d2e050fb0934c362d51d8db459a2e79e6f937bdb86852312899a9e"
+            "url": "https://github.com/Blinue/Magpie/releases/download/v0.13.1/Magpie-v0.13.1-x64.zip",
+            "sha256": "8a23bbaff3283e18624f946dd1c6b408cef69f0ab4a42efaf215d816eb89f838"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/Blinue/Magpie/releases/download/v0.13.0/Magpie-v0.13.0-ARM64.zip",
-            "sha256": "3f1d4f8fade6da13402ac4ea739867d60f0dee50e4c4fa56aab508eab0109551"
+            "url": "https://github.com/Blinue/Magpie/releases/download/v0.13.1/Magpie-v0.13.1-ARM64.zip",
+            "sha256": "9d67e929757f0970ccd6d53c22c35249ce40578781671c09d687945377c65d58"
           },
           "install": {
             "type": "portable",

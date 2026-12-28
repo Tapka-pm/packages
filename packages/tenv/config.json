@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "4.16.9"
+      "to": "4.17.0"
     },
-    "4.16.9": {
+    "4.17.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/tofuutils/tenv/releases/download/v4.16.9/tenv_v4.16.9_Windows_x86_64.zip",
-            "sha256": "ee08dc687e3e97c7ef493a6a6da53b48acfa67f0589e227aee2d3f471bd188c9"
+            "url": "https://github.com/tofuutils/tenv/releases/download/v4.17.0/tenv_v4.17.0_Windows_x86_64.zip",
+            "sha256": "622ac271bdf4f7cfc09a8011ccdbb44f7a35884d44f9e5efbbf39ac81ada365e"
           },
           "install": {
             "type": "portable",
@@ -31,8 +31,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/tofuutils/tenv/releases/download/v4.16.9/tenv_v4.16.9_Windows_arm64.zip",
-            "sha256": "ea4a2b25732f55cd5e2c095d62e3f6620cf680064dcacd5d4659f2df25d0bbb8"
+            "url": "https://github.com/tofuutils/tenv/releases/download/v4.17.0/tenv_v4.17.0_Windows_arm64.zip",
+            "sha256": "d012c4a5bf2dbc663f9450652c043141d987d6afcca03d6fe892f5bb8be28294"
           },
           "install": {
             "type": "portable",

@@ -4,36 +4,36 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "2.5.16"
+      "to": "2.5.18"
     },
-    "2.5.16": {
+    "2.5.18": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/auscaster/scafld/releases/download/v2.5.16/scafld_2.5.16_windows_amd64.exe",
-            "sha256": "6102e52029f834a522ad4b65a232f8c3e738f8c82f663a48a960a912d88f6ead"
+            "url": "https://github.com/auscaster/scafld/releases/download/v2.5.18/scafld_2.5.18_windows_amd64.exe",
+            "sha256": "28330ef64ef0fe477235a7f78d2118426221e5a2b7eb143a4217e020e8a061a8"
           },
           "install": {
             "type": "portable",
             "script": "install.ps1"
           },
           "commands": {
-            "scafld": "scafld_2.5.16_windows_amd64.exe"
+            "scafld": "scafld_2.5.18_windows_amd64.exe"
           }
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/auscaster/scafld/releases/download/v2.5.16/scafld_2.5.16_windows_arm64.exe",
-            "sha256": "e128b3d4cbddca082a6a38e09baf77a88acf49a4bee2ee5208a751f455d27652"
+            "url": "https://github.com/auscaster/scafld/releases/download/v2.5.18/scafld_2.5.18_windows_arm64.exe",
+            "sha256": "9e549bf8ca5496a1edc41bb048aad2dcf3f72a54d493caead9919aa065e85eca"
           },
           "install": {
             "type": "portable",
             "script": "install.ps1"
           },
           "commands": {
-            "scafld": "scafld_2.5.16_windows_arm64.exe"
+            "scafld": "scafld_2.5.18_windows_arm64.exe"
           }
         }
       }
