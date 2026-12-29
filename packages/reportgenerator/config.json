@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "5.6.4"
+      "to": "5.6.5"
     },
-    "5.6.4": {
+    "5.6.5": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/danielpalme/ReportGenerator/releases/download/v5.6.4/ReportGenerator_5.6.4.zip",
-            "sha256": "e56fed2c54410384e21c6ae949b3bb53cd6eeb7b1667efee29aec5ec41d76e16"
+            "url": "https://github.com/danielpalme/ReportGenerator/releases/download/v5.6.5/ReportGenerator_5.6.5.zip",
+            "sha256": "ef8eeba7373328200ba153c475b53041b78efbef3114c239b757ec3eb89ad66c"
           },
           "install": {
             "type": "portable",

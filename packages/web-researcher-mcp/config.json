@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.53.1"
+      "to": "1.54.1"
     },
-    "1.53.1": {
+    "1.54.1": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/zoharbabin/web-researcher-mcp/releases/download/v1.53.1/web-researcher-mcp_1.53.1_windows_amd64.zip",
-            "sha256": "be82cd088ae983a9d19f0ef6b09e0c3390895077ae41b6aa2bc4c6b5dc55249c"
+            "url": "https://github.com/zoharbabin/web-researcher-mcp/releases/download/v1.54.1/web-researcher-mcp_1.54.1_windows_amd64.zip",
+            "sha256": "7c3fd756e28c71106aa19e961fa88165d1aed2ed24328824c71daadb86481cb4"
           },
           "install": {
             "type": "portable",

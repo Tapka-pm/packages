@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.15.0"
+      "to": "0.17.0"
     },
-    "0.15.0": {
+    "0.17.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/shreyam1008/dbterm/releases/download/v0.15.0/dbterm-windows-amd64.exe",
-            "sha256": "bc1e2bd31612fca99afdbc92a6e11007aa4d0382dd171fa664492a945d9f6394"
+            "url": "https://github.com/shreyam1008/dbterm/releases/download/v0.17.0/dbterm-windows-amd64.exe",
+            "sha256": "a3d2ee32a3897ebee597b3e9cf36722a9024c6a08a7d82798cb2dc2947d0c8c9"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/shreyam1008/dbterm/releases/download/v0.15.0/dbterm-windows-arm64.exe",
-            "sha256": "de9550cbd11fa1eddb01de459c3c87d9ec802f6f34a2c44a7bb5ad8d92ad1bb8"
+            "url": "https://github.com/shreyam1008/dbterm/releases/download/v0.17.0/dbterm-windows-arm64.exe",
+            "sha256": "af08ee7f9998793487d8091782a81ee98b7aca989e8edc14afeb7dc1c9d30353"
           },
           "install": {
             "type": "portable",

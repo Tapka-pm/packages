@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.19.18"
+      "to": "0.19.19"
     },
-    "0.19.18": {
+    "0.19.19": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/aimotrens/impulsar/releases/download/v0.19.18/impulsar_windows_amd64.zip",
-            "sha256": "fbc90e9734a41ef669f6bcab5bb9cc9fb1966608167d92a3b4e83c0a2c788ed6"
+            "url": "https://github.com/aimotrens/impulsar/releases/download/v0.19.19/impulsar_windows_amd64.zip",
+            "sha256": "8626281403b2943276789163ddfe390a80cd21affee67ced524dbf3c7248acc3"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/aimotrens/impulsar/releases/download/v0.19.18/impulsar_windows_arm64.zip",
-            "sha256": "4fe721d508f211b42e781f5f67347ecbd92d32a3fd08d1c7c0464203477d379e"
+            "url": "https://github.com/aimotrens/impulsar/releases/download/v0.19.19/impulsar_windows_arm64.zip",
+            "sha256": "920276ade0fe6bbe22545dd7c68252665fea81b5b554804c2fd60a25ad36d950"
           },
           "install": {
             "type": "portable",

@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.15.0"
+      "to": "0.15.1"
     },
-    "0.15.0": {
+    "0.15.1": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/roblillack/tdoc/releases/download/v0.15.0/tdoc-windows-x86_64.exe",
-            "sha256": "936239c05e6085b26aa4a1a65eaf19e422b0f5bfc811ffa56946565c39c37c2a"
+            "url": "https://github.com/roblillack/tdoc/releases/download/v0.15.1/tdoc-windows-x86_64.exe",
+            "sha256": "abf98c40a34b691e6c1aad5b577f24b0951bdaac18fb976dbce5421b712e0e50"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/roblillack/tdoc/releases/download/v0.15.0/tdoc-windows-aarch64.exe",
-            "sha256": "e63c27bc12e687e520564cedc7e144b9552f8f220745fce49fc5967e20ff08e4"
+            "url": "https://github.com/roblillack/tdoc/releases/download/v0.15.1/tdoc-windows-aarch64.exe",
+            "sha256": "ecb8c391509a6f694e16cfce6078fe8f7061fbc13d092cb9c285226836632ba8"
           },
           "install": {
             "type": "portable",

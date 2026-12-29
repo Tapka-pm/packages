@@ -5,16 +5,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.4.13"
+      "to": "0.4.15"
     },
-    "0.4.13": {
+    "0.4.15": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/jatoran/continuity/releases/download/v0.4.13/continuity-0.4.13-setup.msi",
-            "sha256": "63a96f2f3c1f31271c671373a2bf1a362e343235160802496c54b3407ef19905"
+            "url": "https://github.com/jatoran/continuity/releases/download/v0.4.15/continuity-0.4.15-setup.msi",
+            "sha256": "93b5ac3ada4cab169f2feb685a935bdc1a0d6c1c5ca0cc9256bdb6399a68a0aa"
           },
           "install": {
             "type": "msi",

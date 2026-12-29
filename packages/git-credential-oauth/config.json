@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.18.2"
+      "to": "0.19.0"
     },
-    "0.18.2": {
+    "0.19.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/hickford/git-credential-oauth/releases/download/v0.18.2/git-credential-oauth_0.18.2_windows_amd64.zip",
-            "sha256": "61964a5021b07dee76dc1ae81ddd17ef713d3c89ac766777a6eac3838bf4a41b"
+            "url": "https://github.com/hickford/git-credential-oauth/releases/download/v0.19.0/git-credential-oauth_0.19.0_windows_amd64.zip",
+            "sha256": "2faa0c866b1a1e2facabdee40513f208f6f23b9d1d87a3bc8c148377cdd4232f"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/hickford/git-credential-oauth/releases/download/v0.18.2/git-credential-oauth_0.18.2_windows_arm64.zip",
-            "sha256": "2d93e27cd97bc1b3a3b664ce2c5266158803f7e6445130586f86c34a9d40fdb1"
+            "url": "https://github.com/hickford/git-credential-oauth/releases/download/v0.19.0/git-credential-oauth_0.19.0_windows_arm64.zip",
+            "sha256": "5b9dcc78303a5a9d9707ddba469bc7bb429043c521b24270b9cdc1d9b6f65b44"
           },
           "install": {
             "type": "portable",

@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "5.10.1"
+      "to": "5.11.0"
     },
-    "5.10.1": {
+    "5.11.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/roman-16/proton-cli/releases/download/v5.10.1/proton-cli_5.10.1_windows_amd64.zip",
-            "sha256": "f3cda6ecf447d5f012c8f3ef3df6397d87a852c8f794d0dfc94f508373f38a30"
+            "url": "https://github.com/roman-16/proton-cli/releases/download/v5.11.0/proton-cli_5.11.0_windows_amd64.zip",
+            "sha256": "e008352e319d73589f3b97a3cd942df26e56e07ae6bb07b087e07dacf54f3000"
           },
           "install": {
             "type": "portable",
@@ -26,8 +26,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/roman-16/proton-cli/releases/download/v5.10.1/proton-cli_5.10.1_windows_arm64.zip",
-            "sha256": "627d492700c252bcaf754604567e51a978343eb7759dd99824e97a4dcdfd6ed3"
+            "url": "https://github.com/roman-16/proton-cli/releases/download/v5.11.0/proton-cli_5.11.0_windows_arm64.zip",
+            "sha256": "d58de714bb21a1a1fe8ad82cc61dcc1f699752e9a25847f0676e122965cc48e5"
           },
           "install": {
             "type": "portable",

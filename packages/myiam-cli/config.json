@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.12.0"
+      "to": "1.12.1"
     },
-    "1.12.0": {
+    "1.12.1": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/myiam-io/homebrew-tap/releases/download/myiam-cli-v1.12.0/myiam-cli-1.12.0-windows-x64.zip",
-            "sha256": "a1832f60c0d8db46256087b40e3df0092b87608607e86b4ba537e6ce732c93e8"
+            "url": "https://github.com/myiam-io/homebrew-tap/releases/download/myiam-cli-v1.12.1/myiam-cli-1.12.1-windows-x64.zip",
+            "sha256": "7149fd345baf8ddf5ad59b70cba7732d1eb5b65f17e2ebe04756c9e68f32b138"
           },
           "install": {
             "type": "portable",

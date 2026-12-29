@@ -4,23 +4,23 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.1.27"
+      "to": "1.1.28"
     },
-    "1.1.27": {
+    "1.1.28": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/AlexsJones/llmfit/releases/download/v1.1.27/llmfit-v1.1.27-x86_64-pc-windows-msvc.zip",
-            "sha256": "019204e80bf3e2da16208833bd0b93445ed3e83dd33113b65a53d88e9030a118"
+            "url": "https://github.com/AlexsJones/llmfit/releases/download/v1.1.28/llmfit-v1.1.28-x86_64-pc-windows-msvc.zip",
+            "sha256": "8508e657af49f7eb5ea22aeee1df5ea83fffabb3a9dfe9b9410ef7c72e837768"
           },
           "install": {
             "type": "portable",
             "archive": "zip"
           },
           "commands": {
-            "llmfit": "llmfit-v1.1.27-x86_64-pc-windows-msvc/llmfit.exe"
+            "llmfit": "llmfit-v1.1.28-x86_64-pc-windows-msvc/llmfit.exe"
           }
         }
       }

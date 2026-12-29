@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.12.1"
+      "to": "0.12.2"
     },
-    "0.12.1": {
+    "0.12.2": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/securitypedant/octomon/releases/download/v0.12.1/octomon-x86_64-pc-windows-msvc.zip",
-            "sha256": "42375dd9ca5cddc119db844e680a2e580c31eacd538671db3686a2523a8e8258"
+            "url": "https://github.com/securitypedant/octomon/releases/download/v0.12.2/octomon-x86_64-pc-windows-msvc.zip",
+            "sha256": "11d88ada9abdfdc05bad2cc01f122af3aa7663f213178c4c86335e451ea587c5"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/securitypedant/octomon/releases/download/v0.12.1/octomon-aarch64-pc-windows-msvc.zip",
-            "sha256": "24acaf9118f7e7c70ae547e0a40a9600891881dd2663fb71e522425c461c60a4"
+            "url": "https://github.com/securitypedant/octomon/releases/download/v0.12.2/octomon-aarch64-pc-windows-msvc.zip",
+            "sha256": "3ea8c71f88a5043a601519da9632d3f0643b0c9b8bf0f4d34f384a4bf60e4fa8"
           },
           "install": {
             "type": "portable",

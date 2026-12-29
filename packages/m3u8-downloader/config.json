@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.10.0"
+      "to": "0.12.0"
     },
-    "0.10.0": {
+    "0.12.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/gonwan/m3u8-downloader/releases/download/v0.10.0/m3u8downloader-v0.10.0-win32-x64.zip",
-            "sha256": "9bd3a72dfd8711b88e7e94034f835bc5b0782875f2a948d764ab257be83fe04b"
+            "url": "https://github.com/gonwan/m3u8-downloader/releases/download/v0.12.0/m3u8downloader-v0.12.0-win32-x64.zip",
+            "sha256": "9bc5dad6025d844851b720ef4682953e0096c38e8b22208a12f828f8ac2adac7"
           },
           "install": {
             "type": "portable",

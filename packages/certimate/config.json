@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.4.42"
+      "to": "0.4.43"
     },
-    "0.4.42": {
+    "0.4.43": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/certimate-go/certimate/releases/download/v0.4.42/certimate_v0.4.42_windows_amd64.zip",
-            "sha256": "103a64baf169faccda1a13b33371399911773013fb7ab70dab984b2f26f80823"
+            "url": "https://github.com/certimate-go/certimate/releases/download/v0.4.43/certimate_v0.4.43_windows_amd64.zip",
+            "sha256": "c8e0affe82d99362d003bd269a4a41ac344e65b456d0ce231d06492cf8e24df2"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/certimate-go/certimate/releases/download/v0.4.42/certimate_v0.4.42_windows_arm64.zip",
-            "sha256": "75419f8cb7da0b4667b10c8f69152912b263ea8e19ff987d7added14ca644305"
+            "url": "https://github.com/certimate-go/certimate/releases/download/v0.4.43/certimate_v0.4.43_windows_arm64.zip",
+            "sha256": "2bf3e92c7d4140a9ce9a9320ba1a409d546571c38ccd498201d702caadd48930"
           },
           "install": {
             "type": "portable",
