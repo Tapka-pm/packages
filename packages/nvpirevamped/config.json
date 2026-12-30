@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "7.3.2.0"
+      "to": "7.4.0.0"
     },
-    "7.3.2.0": {
+    "7.4.0.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/xHybred/NvidiaProfileInspectorRevamped/releases/download/v7.3.2.0/NVPI-R.zip",
-            "sha256": "febb6e1dda9b420e918aeb54deaf176612a5f2371b0287079bd58a5103757d47"
+            "url": "https://github.com/xHybred/NvidiaProfileInspectorRevamped/releases/download/v7.4.0.0/NVPI-R.zip",
+            "sha256": "d414b093764530d1da352aa34df689dd086277a2c2a4b07e077c4c204d3ac217"
           },
           "install": {
             "type": "portable",

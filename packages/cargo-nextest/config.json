@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.9.154"
+      "to": "0.9.155"
     },
-    "0.9.154": {
+    "0.9.155": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/nextest-rs/nextest/releases/download/cargo-nextest-0.9.154/cargo-nextest-0.9.154-x86_64-pc-windows-msvc.zip",
-            "sha256": "5e12f72b603894c6e0a2b2b8c4421e1a3009633ff6ef49be8c85be61f43a9e83"
+            "url": "https://github.com/nextest-rs/nextest/releases/download/cargo-nextest-0.9.155/cargo-nextest-0.9.155-x86_64-pc-windows-msvc.zip",
+            "sha256": "ac1108241aad54000b9fd7b9617cbfc04e4c124b38dd67f56c911c4c4d672cdd"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/nextest-rs/nextest/releases/download/cargo-nextest-0.9.154/cargo-nextest-0.9.154-aarch64-pc-windows-msvc.zip",
-            "sha256": "bc74b7b67ff0abdb955c5797e104c757975ce4bcaf9c8d4a5f440af5ca0ca8b5"
+            "url": "https://github.com/nextest-rs/nextest/releases/download/cargo-nextest-0.9.155/cargo-nextest-0.9.155-aarch64-pc-windows-msvc.zip",
+            "sha256": "d91a9a84e5830013b4f02e4bb8c229b97ebecf78beadf21d09ebebac2f532b07"
           },
           "install": {
             "type": "portable",

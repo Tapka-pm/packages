@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "2.8.0"
+      "to": "2.9.0"
     },
-    "2.8.0": {
+    "2.9.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/internetdata/cli/releases/download/v2.8.0/internetdata_2.8.0_windows_amd64.zip",
-            "sha256": "6f0d02dd7d9bc497bb6c1d48918a1656bca077d319d1a114308c9d96c94b76c8"
+            "url": "https://github.com/internetdata/cli/releases/download/v2.9.0/internetdata_2.9.0_windows_amd64.zip",
+            "sha256": "0f8de027c3dbf7f043a293624cd883c02012c1c1478867e705bc5636723b40e3"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/internetdata/cli/releases/download/v2.8.0/internetdata_2.8.0_windows_arm64.zip",
-            "sha256": "4e023e0153778fc1ce1aaf71f46c9675017c1443dbd14dd9df9aeb4b07a40271"
+            "url": "https://github.com/internetdata/cli/releases/download/v2.9.0/internetdata_2.9.0_windows_arm64.zip",
+            "sha256": "3ec6500438573b29ed6c69ef833e162b7902b87b6214a2f720660172b44ed88c"
           },
           "install": {
             "type": "portable",

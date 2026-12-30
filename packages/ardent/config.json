@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.18.0"
+      "to": "0.18.1"
     },
-    "0.18.0": {
+    "0.18.1": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/idleberg/ardent/releases/download/v0.18.0/ardent-0.18.0-windows-x64.zip",
-            "sha256": "91261b28a1981d1abbdf03e7a39724e95cca39e4439cda946702cfb54c31fdb9"
+            "url": "https://github.com/idleberg/ardent/releases/download/v0.18.1/ardent-0.18.1-windows-x64.zip",
+            "sha256": "5030e64b935b25989636d7d8577749480b9cb0af6cd5cbd71f3da24a6b4777b3"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/idleberg/ardent/releases/download/v0.18.0/ardent-0.18.0-windows-arm64.zip",
-            "sha256": "431efa786e63f6c3a98689c0e3be52185a7919b0a787b4e988606a54360a455b"
+            "url": "https://github.com/idleberg/ardent/releases/download/v0.18.1/ardent-0.18.1-windows-arm64.zip",
+            "sha256": "2121facc75a1eba39c56baf9e6da6b421c1eb6c0f0f89c06c6362d3e9896a231"
           },
           "install": {
             "type": "portable",

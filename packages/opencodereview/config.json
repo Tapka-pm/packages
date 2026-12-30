@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.15.5"
+      "to": "1.15.6"
     },
-    "1.15.5": {
+    "1.15.6": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/alibaba/open-code-review/releases/download/v1.15.5/opencodereview-windows-amd64.exe",
-            "sha256": "be155caffec7a01376a34ffdb4a61f973df089410175312e402a9d4ecd2d47be"
+            "url": "https://github.com/alibaba/open-code-review/releases/download/v1.15.6/opencodereview-windows-amd64.exe",
+            "sha256": "cce2e81826b3290d78233954bddb0a740d580b35299374d565195828989284b5"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/alibaba/open-code-review/releases/download/v1.15.5/opencodereview-windows-arm64.exe",
-            "sha256": "d7daee03f5b07f5f04ad19ef29dfe71e03d2f31ce9de90fa8e85dd70a272dbf4"
+            "url": "https://github.com/alibaba/open-code-review/releases/download/v1.15.6/opencodereview-windows-arm64.exe",
+            "sha256": "94b30624abcaaa061c13c349bb205bcb54b07ac2d05af3e8106cd4ff0d9444f6"
           },
           "install": {
             "type": "portable",

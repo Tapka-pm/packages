@@ -4,36 +4,36 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.5.0"
+      "to": "0.5.1"
     },
-    "0.5.0": {
+    "0.5.1": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/snowdreamtech/unigo/releases/download/v0.5.0/unigo_0.5.0_windows_amd64.zip",
-            "sha256": "b45a27d213d99414f24d4a722553092bc8c74f800b6f3d2cf05db8053c6d7f68"
+            "url": "https://github.com/snowdreamtech/UniGo/releases/download/v0.5.1/unigo_0.5.1_windows_amd64.zip",
+            "sha256": "b40144fe58d4055f20c8442d3e51f2b700682e46aa456868598ef91ec1e0a46b"
           },
           "install": {
             "type": "portable",
             "archive": "zip"
           },
           "commands": {
-            "unigo": "unigo_0.5.0_windows_amd64/unigo.exe"
+            "unigo": "unigo_0.5.1_windows_amd64/unigo.exe"
           }
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/snowdreamtech/unigo/releases/download/v0.5.0/unigo_0.5.0_windows_arm64.zip",
-            "sha256": "c364a423f576c3d2434537c9ee9a7ae94f4d2c376bc74d6f40b7e297625b4413"
+            "url": "https://github.com/snowdreamtech/UniGo/releases/download/v0.5.1/unigo_0.5.1_windows_arm64.zip",
+            "sha256": "a7f0d51afb16d0f320670d6c4344397021f08a76a5efd2039ed6b4b9bbae7de7"
           },
           "install": {
             "type": "portable",
             "archive": "zip"
           },
           "commands": {
-            "unigo": "unigo_0.5.0_windows_arm64/unigo.exe"
+            "unigo": "unigo_0.5.1_windows_arm64/unigo.exe"
           }
         }
       }

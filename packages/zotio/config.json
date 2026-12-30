@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.36.0"
+      "to": "0.37.0"
     },
-    "0.36.0": {
+    "0.37.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/OrgMentem/zotio/releases/download/v0.36.0/zotio_0.36.0_windows_amd64.zip",
-            "sha256": "e7e77a8226e6bb55f2b3f3f31ed8cc43c01c4001043c8dee1e5ec70f2bc947d3"
+            "url": "https://github.com/OrgMentem/zotio/releases/download/v0.37.0/zotio_0.37.0_windows_amd64.zip",
+            "sha256": "1e9d1953edd78e5ddf2d8f8a9d4e99d99c4a962d29c1d909f042da2bba10e737"
           },
           "install": {
             "type": "portable",
@@ -26,8 +26,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/OrgMentem/zotio/releases/download/v0.36.0/zotio_0.36.0_windows_arm64.zip",
-            "sha256": "71eef1a6982f5a5ccaaf0eb6bb260f8c4196b43c6597ddfa35b1f2ec006c9782"
+            "url": "https://github.com/OrgMentem/zotio/releases/download/v0.37.0/zotio_0.37.0_windows_arm64.zip",
+            "sha256": "de9d90ad3a61a021a0b376284c395776949dff98dca8067b4954f9371321d07a"
           },
           "install": {
             "type": "portable",
