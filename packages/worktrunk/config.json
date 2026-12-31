@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.85.1"
+      "to": "0.86.0"
     },
-    "0.85.1": {
+    "0.86.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/max-sixty/worktrunk/releases/download/v0.85.1/worktrunk-x86_64-pc-windows-msvc.zip",
-            "sha256": "eca646c420de77942c64680aeb66a361ef70304530bf853ae573f7ba5a46c893"
+            "url": "https://github.com/max-sixty/worktrunk/releases/download/v0.86.0/worktrunk-x86_64-pc-windows-msvc.zip",
+            "sha256": "4bf8be329a6d61b73f2b35c90f13d0fee8628772293d9ffd64203d25e992799d"
           },
           "install": {
             "type": "portable",

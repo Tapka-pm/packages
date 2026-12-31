@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.1.7"
+      "to": "1.1.8"
     },
-    "1.1.7": {
+    "1.1.8": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/TheRealJesusTheHacker/NitroCore/releases/download/v1.1.7/NitroCoreOptimizer.exe",
-            "sha256": "27a6ebfe65c6ee55e088b2d513834a3647c7031f5b67209e0b5daa0afa144492"
+            "url": "https://github.com/TheRealJesusTheHacker/NitroCore/releases/download/v1.1.8/NitroCoreOptimizer.exe",
+            "sha256": "9c849afd3021543e2b579128c01f01285d959cecc05e76ce03ea0f291b387fc0"
           },
           "install": {
             "type": "portable",

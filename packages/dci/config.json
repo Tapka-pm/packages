@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "2.9.1"
+      "to": "2.9.2"
     },
-    "2.9.1": {
+    "2.9.2": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/doitintl/dci-cli/releases/download/v2.9.1/dci_2.9.1_windows_amd64.zip",
-            "sha256": "2ada2caa5f7dbfc0269621fa155f0f76bf44125b8cc145feba70d5543dfa530e"
+            "url": "https://github.com/doitintl/dci-cli/releases/download/v2.9.2/dci_2.9.2_windows_amd64.zip",
+            "sha256": "b54d0e0ebe8466de42da165bc6302b0589de440d05a2ce3ba0930d499debb4ab"
           },
           "install": {
             "type": "portable",

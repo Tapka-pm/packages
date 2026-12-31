@@ -4,9 +4,9 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.13.0"
+      "to": "2.0.0"
     },
-    "1.13.0": {
+    "2.0.0": {
       "type": "package",
       "dependencies": [
         "gh",
@@ -15,8 +15,8 @@
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/DuckDuckStudio/Sundry/releases/download/1.13.0/Sundry.zip",
-            "sha256": "6366adbb1194e67a0eaf28ffa3c1509ac59e5383de6c557c409a82ae8f5bb895"
+            "url": "https://github.com/DuckDuckStudio/Sundry/releases/download/2.0.0/Sundry.zip",
+            "sha256": "a3830d633e4fc494299ddedfa30f09ad27999ce582b203f4f0a5e25b1e4eba1c"
           },
           "install": {
             "type": "portable",

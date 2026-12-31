@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "6.3.0"
+      "to": "6.3.1"
     },
-    "6.3.0": {
+    "6.3.1": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/viswajith275/EnvSeal-CLI/releases/download/v6.3.0/envseal-windows-x86_64.zip",
-            "sha256": "1856751aa93316f81c177d2f465a1699eb3c91023e6866b666e5ab1e0b378b96"
+            "url": "https://github.com/viswajith275/EnvSeal-CLI/releases/download/v6.3.1/envseal-windows-x86_64.zip",
+            "sha256": "70b6de8ec645c2314de181360f4ba744bfe408a0e59fb54810208f9656487360"
           },
           "install": {
             "type": "portable",

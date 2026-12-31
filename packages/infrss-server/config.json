@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "2.2.0"
+      "to": "2.2.1"
     },
-    "2.2.0": {
+    "2.2.1": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/AwesomeDog/infinite-rss-reader/releases/download/v2.2.0/infrss-server-windows.exe",
-            "sha256": "648826e470c2d214e54ede36d64eb76f4ab91a96f9465673000d5c65d8af6071"
+            "url": "https://github.com/AwesomeDog/infinite-rss-reader/releases/download/v2.2.1/infrss-server-windows.exe",
+            "sha256": "0e5fcf37c946317db144704a4b3e0962aaaf575b4861070710ed4aec2cfed836"
           },
           "install": {
             "type": "portable",

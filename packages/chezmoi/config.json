@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "2.75.0"
+      "to": "2.75.1"
     },
-    "2.75.0": {
+    "2.75.1": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_2.75.0_windows_amd64.zip",
-            "sha256": "ff4a64907b5070cc1015e1cd6f038e2b1241a44de9077ec6bf9524504e310870"
+            "url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_windows_amd64.zip",
+            "sha256": "e13386541e50c863de813816fc94504fecbe3e086bb1fd8c2c6ede2b517bd243"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_2.75.0_windows_arm64.zip",
-            "sha256": "a1d50490f2ca0106679c4bb2edc38eaec14295f87fd9a8b8c8fe930530f35675"
+            "url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_windows_arm64.zip",
+            "sha256": "66d3aa4f083dd7f970965dc5740a0bbbd6d2d26e839fd49e26fea80facf6df27"
           },
           "install": {
             "type": "portable",

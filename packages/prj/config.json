@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.14.1"
+      "to": "0.15.0"
     },
-    "0.14.1": {
+    "0.15.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/gorodulin/prj/releases/download/v0.14.1/prj-windows-amd64.exe",
-            "sha256": "781b77f1040b81eb736c5a77a7b088550d65825c39f3e830779dc11a3214ff74"
+            "url": "https://github.com/gorodulin/prj/releases/download/v0.15.0/prj-windows-amd64.exe",
+            "sha256": "37c83453e83c169854cecdb0c9231062dc73d6750a83feabb539fd3af96d32f6"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/gorodulin/prj/releases/download/v0.14.1/prj-windows-arm64.exe",
-            "sha256": "710d79ef97fdc5f7ec58b3e2c645d841820f3f134621e7f7481d349405a09860"
+            "url": "https://github.com/gorodulin/prj/releases/download/v0.15.0/prj-windows-arm64.exe",
+            "sha256": "8407856b39bce2241f311525d2a6f77b9f23e996878f1c62d4534831556591f7"
           },
           "install": {
             "type": "portable",

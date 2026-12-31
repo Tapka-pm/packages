@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.5.0"
+      "to": "1.5.1"
     },
-    "1.5.0": {
+    "1.5.1": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/mr-karan/doggo/releases/download/v1.5.0/doggo-windows-x86_64.zip",
-            "sha256": "be0131bf37382c3bd2ee66f27d4ae58d70906e8d3724f1bd4533676403e53307"
+            "url": "https://github.com/mr-karan/doggo/releases/download/v1.5.1/doggo-windows-x86_64.zip",
+            "sha256": "d1d72001edcd5cea254e754367f2837a5d52493bc67ccdc71760b309baac62d6"
           },
           "install": {
             "type": "portable",

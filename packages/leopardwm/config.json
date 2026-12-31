@@ -5,16 +5,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.4.7"
+      "to": "0.5.0"
     },
-    "0.4.7": {
+    "0.5.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/jcardama/LeopardWM/releases/download/v0.4.7/LeopardWM-0.4.7-x86_64.msi",
-            "sha256": "0bdfc736de6301922d69f6c9a79d7f63385ca9b7038c0edecf507772637c6b7a"
+            "url": "https://github.com/jcardama/LeopardWM/releases/download/v0.5.0/LeopardWM-0.5.0-x86_64.msi",
+            "sha256": "7a3b44d5d79fb09b157e8885557d64385167ebca702b9e7a614422c814e8e16f"
           },
           "install": {
             "type": "msi",
@@ -24,8 +24,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/jcardama/LeopardWM/releases/download/v0.4.7/LeopardWM-0.4.7-arm64.msi",
-            "sha256": "94e5397d9bf16e884768b95244a4095f603f78e1047da97a2229cc4463a9fbdd"
+            "url": "https://github.com/jcardama/LeopardWM/releases/download/v0.5.0/LeopardWM-0.5.0-arm64.msi",
+            "sha256": "7f1d9791cb4ca66fd598628ff515baf8b17b52165ba3ed4b013f5a3eb957f6c3"
           },
           "install": {
             "type": "msi",

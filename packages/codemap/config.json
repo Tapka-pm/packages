@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "4.10.0"
+      "to": "4.10.1"
     },
-    "4.10.0": {
+    "4.10.1": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/JordanCoin/codemap/releases/download/v4.10.0/codemap_4.10.0_windows_amd64.zip",
-            "sha256": "ce098a89e14e6c0b3b2047c37ab3a1b9e0f9bf42ea9abfc2f5f82a1c9ca35cf7"
+            "url": "https://github.com/JordanCoin/codemap/releases/download/v4.10.1/codemap_4.10.1_windows_amd64.zip",
+            "sha256": "4719faf42fe8a650f4cf3d08c1dda6d7e21c08f1215251a105c3e75d5383e801"
           },
           "install": {
             "type": "portable",

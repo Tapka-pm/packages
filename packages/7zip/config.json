@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "26.06"
+      "to": "26.07"
     },
-    "26.06": {
+    "26.07": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/ip7z/7zip/releases/download/26.06/7z2606-x64.exe",
-            "sha256": "9b697f65ecc2d9b0152f5ee96d72dde522a7827690349d9307935dacf40f42ec"
+            "url": "https://github.com/ip7z/7zip/releases/download/26.07/7z2607-x64.exe",
+            "sha256": "8e060d5a418d7f546bfe731676c8eccf7955f529f17b15a33bf4059200c37e49"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/ip7z/7zip/releases/download/26.06/7z2606-arm64.exe",
-            "sha256": "036a00d478ef81f4b4b85fb37b0f934d558341f3f51aa7d36d2a26454740e625"
+            "url": "https://github.com/ip7z/7zip/releases/download/26.07/7z2607-arm64.exe",
+            "sha256": "bec93af5b000d67803afe3190fff6d4194132fadd77aaf1719eeedbd86b54178"
           },
           "install": {
             "type": "portable",
