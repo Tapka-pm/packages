@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.4.7"
+      "to": "0.4.9"
     },
-    "0.4.7": {
+    "0.4.9": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/opcr-io/policy/releases/download/v0.4.7/policy_windows_amd64.zip",
-            "sha256": "b8081868cd7088c9cff545dfd9a04a60502eefc1360706b1407813f99f049f59"
+            "url": "https://github.com/opcr-io/policy/releases/download/v0.4.9/policy_windows_amd64.zip",
+            "sha256": "1198ba702fba452dc102c4bd0e8a91ff3b0833aa0e9013e45ee089e0f16018f0"
           },
           "install": {
             "type": "portable",

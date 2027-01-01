@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "2.7.1"
+      "to": "2.7.2"
     },
-    "2.7.1": {
+    "2.7.2": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/itsnateai/CaplockNumlock/releases/download/v2.7.1/CapsNumTray.exe",
-            "sha256": "52e99744b87ac796b5d164ade6a5daa7d0b7e8a7984c4ba3fb3fd96b0e083c6d"
+            "url": "https://github.com/itsnateai/CaplockNumlock/releases/download/v2.7.2/CapsNumTray.exe",
+            "sha256": "89223cc7d1f013ab56076f1186d722b0125d311184f14342f2af64c3da483515"
           },
           "install": {
             "type": "portable",

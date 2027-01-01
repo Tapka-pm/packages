@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.1.1"
+      "to": "1.2.0"
     },
-    "1.1.1": {
+    "1.2.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/Snesnopic/qadmimes/releases/download/v1.1.1/qadmimes-windows-x64.zip",
-            "sha256": "b0b360ed0a5a2ce2a25c748ef941d9595835571d5f0aaa705b2320e399e3a39b"
+            "url": "https://github.com/Snesnopic/qadmimes/releases/download/v1.2.0/qadmimes-windows-x64.zip",
+            "sha256": "1e99d28bae386b86887f92567de0e439c1de2e0eb94849a25ad28d8cfe74eef8"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/Snesnopic/qadmimes/releases/download/v1.1.1/qadmimes-windows-arm64.zip",
-            "sha256": "0e8feaf1219b6a6a1fcb5e94af838619bac416520c61ad60dee3c765bb0fd841"
+            "url": "https://github.com/Snesnopic/qadmimes/releases/download/v1.2.0/qadmimes-windows-arm64.zip",
+            "sha256": "5a6a1eedecbf466513dd5a09bfbec782320db1cd8383490a1f71e6060eaf3ac7"
           },
           "install": {
             "type": "portable",

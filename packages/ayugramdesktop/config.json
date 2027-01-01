@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "7.2.9"
+      "to": "7.6.0"
     },
-    "7.2.9": {
+    "7.6.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/AyuGram/AyuGramDesktop/releases/download/v7.2.9/AyuGram.zip",
-            "sha256": "69aab831164169a6713314bb06792314d4e3af8fba6f1cfbdf2cdcbf44364684"
+            "url": "https://github.com/AyuGram/AyuGramDesktop/releases/download/v7.6.0/AyuGram.zip",
+            "sha256": "46bf8f1454b19d29a604fb314e988779fbe05fd3dd4944e929520687e548a85b"
           },
           "install": {
             "type": "portable",

@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.24.0"
+      "to": "0.24.1"
     },
-    "0.24.0": {
+    "0.24.1": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/oakwood-commons/kvx/releases/download/v0.24.0/kvx_0.24.0_Windows_x86_64.zip",
-            "sha256": "041754fc56cbe74b96e1f92c80fdd34418b7553be4387c7b46a4b225144746a7"
+            "url": "https://github.com/oakwood-commons/kvx/releases/download/v0.24.1/kvx_0.24.1_Windows_x86_64.zip",
+            "sha256": "9d6f6c80c790fc79e125bc4cd0bd8b7ab11b0437f7ca1fd5054dedd6957398c2"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/oakwood-commons/kvx/releases/download/v0.24.0/kvx_0.24.0_Windows_arm64.zip",
-            "sha256": "c2ee6bd592314453dad2e30ef39d3040aebf409e24e518ba693b7daf2eddda3a"
+            "url": "https://github.com/oakwood-commons/kvx/releases/download/v0.24.1/kvx_0.24.1_Windows_arm64.zip",
+            "sha256": "e95efb6a1fdd228878ddf8c7348dc4bce6a330f6cf01e1f6cb3d380e773f6537"
           },
           "install": {
             "type": "portable",

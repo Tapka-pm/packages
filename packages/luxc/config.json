@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.22.0"
+      "to": "0.22.1"
     },
-    "0.22.0": {
+    "0.22.1": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/anderix/lux/releases/download/v0.22.0/luxc-x86_64-pc-windows-msvc.zip",
-            "sha256": "4542edd4f938a8f91dec991c423afaf2fe72c656aec90b528925748d79041344"
+            "url": "https://github.com/anderix/lux/releases/download/v0.22.1/luxc-x86_64-pc-windows-msvc.zip",
+            "sha256": "f61380ad75795d0ec08121a00b6f103ff5e8539c1efb02d714863a1d7ee4a73b"
           },
           "install": {
             "type": "portable",

@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "7.0.1"
+      "to": "7.1.1"
     },
-    "7.0.1": {
+    "7.1.1": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/spizganed/QuickBuds/releases/download/v7.0.1/QuickBuds7.0.1-windows-x64.zip",
-            "sha256": "0d1cb4abb625ae4b123b1db8a7df1edec707de6e57143b3d23997b062bd8d4f9"
+            "url": "https://github.com/spizganed/QuickBuds/releases/download/v7.1.1/QuickBuds7.1.1-windows-x64.zip",
+            "sha256": "a64656c34cd3341c8e721a5f76d8f234a4e5d317e4310dbce14a5a4aa9062456"
           },
           "install": {
             "type": "portable",

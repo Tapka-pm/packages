@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.7.0"
+      "to": "0.8.0"
     },
-    "0.7.0": {
+    "0.8.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/excelano/xray/releases/download/v0.7.0/x-ray-x86_64-pc-windows-msvc.zip",
-            "sha256": "53e23adc06feae1f0142e06c36e9258234edea874ab9be99882207dee9634a15"
+            "url": "https://github.com/excelano/xray/releases/download/v0.8.0/x-ray-x86_64-pc-windows-msvc.zip",
+            "sha256": "1ba897552505f0653f95f32ac26dba256fcdee0d523c56c532cd60f8ba351dc1"
           },
           "install": {
             "type": "portable",

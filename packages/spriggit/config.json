@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.41.0"
+      "to": "0.42.0"
     },
-    "0.41.0": {
+    "0.42.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/Mutagen-Modding/Spriggit/releases/download/0.41.0/SpriggitCLI.zip",
-            "sha256": "9b1088eed09f3b6b9d30a40b3b0545cea4c84c3f821b512590a60819f6916529"
+            "url": "https://github.com/Mutagen-Modding/Spriggit/releases/download/0.42.0/SpriggitCLI.zip",
+            "sha256": "3b76cc7607faa708e9649ba482d8051e96425837e0c490d2bd0eba0c7d1efc38"
           },
           "install": {
             "type": "portable",

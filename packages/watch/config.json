@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.2.1"
+      "to": "1.2.2"
     },
-    "1.2.1": {
+    "1.2.2": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/echocat/watch/releases/download/v1.2.1/watch-windows-amd64.exe",
-            "sha256": "0ad56a95e12b72b87a00eeac85e208e285635b8913c2c6c4be3384f6f6a38e53"
+            "url": "https://github.com/echocat/watch/releases/download/v1.2.2/watch-windows-amd64.exe",
+            "sha256": "b1036a88496fd805b615eca37c311922f64f74ebb78a450392493dcf1aa9026d"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/echocat/watch/releases/download/v1.2.1/watch-windows-arm64.exe",
-            "sha256": "4a43992116675f6a79ab2212636680918242653d500340ba5ac764de2d56615d"
+            "url": "https://github.com/echocat/watch/releases/download/v1.2.2/watch-windows-arm64.exe",
+            "sha256": "f0868d9e0453497ebf1a0b2f6c9f20a32e196884cc4a669ce284ebf7914976aa"
           },
           "install": {
             "type": "portable",

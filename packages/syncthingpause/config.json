@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "3.3.2"
+      "to": "3.3.3"
     },
-    "3.3.2": {
+    "3.3.3": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/itsnateai/syncthingpause/releases/download/v3.3.2/SyncthingPause.exe",
-            "sha256": "a13bad17169cdf7c5e8611cbef102c179b339cfc92b9921770def0166b55a931"
+            "url": "https://github.com/itsnateai/syncthingpause/releases/download/v3.3.3/SyncthingPause.exe",
+            "sha256": "b66f9e8e6061544a73fdabcd4b10a1b61397aeba111e53858811bb0395ffbf7b"
           },
           "install": {
             "type": "portable",

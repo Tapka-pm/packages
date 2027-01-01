@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "3.5.1"
+      "to": "3.5.2"
     },
-    "3.5.1": {
+    "3.5.2": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/emtypyie/Emtypyie.cli/releases/download/v3.5.1/emtypyie-cli-windows-x64-3.5.1.zip",
-            "sha256": "f203d60428b3eecae71ff78bdde5b6cf95242a9c3af2c71249860161c42317c8"
+            "url": "https://github.com/emtypyie/Emtypyie.cli/releases/download/v3.5.2/emtypyie-cli-windows-x64-3.5.2.zip",
+            "sha256": "ad24c913abaa37ad144505c213da41048cec63c04cde205174ed5280f582b486"
           },
           "install": {
             "type": "portable",

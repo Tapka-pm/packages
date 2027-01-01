@@ -4,23 +4,23 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "4.13.2"
+      "to": "4.16.0"
     },
-    "4.13.2": {
+    "4.16.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/MattJColes/lgtmaybe/releases/download/lgtmaybe-v4.13.2/lgtmaybe-4.13.2-windows-x86_64.exe",
-            "sha256": "a320d0932a098f9b5a1d519bb089996483387b283ee751245c05400a8a1511f1"
+            "url": "https://github.com/MattJColes/lgtmaybe/releases/download/lgtmaybe-v4.16.0/lgtmaybe-4.16.0-windows-x86_64.exe",
+            "sha256": "254100ddf93377cb81a68eb476cc22ba338b98b1d655add246f4ab7e8e74b18c"
           },
           "install": {
             "type": "portable",
             "script": "install.ps1"
           },
           "commands": {
-            "lgtmaybe": "lgtmaybe-4.13.2-windows-x86_64.exe"
+            "lgtmaybe": "lgtmaybe-4.16.0-windows-x86_64.exe"
           }
         }
       }
