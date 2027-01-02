@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "2.6.2"
+      "to": "2.6.3"
     },
-    "2.6.2": {
+    "2.6.3": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/itsnateai/MousewithoutBordersToggle/releases/download/v2.6.2/MWBToggle.exe",
-            "sha256": "319f0da3f4700df02557c07f88dfa8cae5087992f4563c05655d78b861b0d30f"
+            "url": "https://github.com/itsnateai/MousewithoutBordersToggle/releases/download/v2.6.3/MWBToggle.exe",
+            "sha256": "e64789cb735c7b3c41c2fdc398f9510cd56cfa517df92d0e1b1af2c22133a7ce"
           },
           "install": {
             "type": "portable",

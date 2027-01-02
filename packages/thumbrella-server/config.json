@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "2.7.0"
+      "to": "3.0.0"
     },
-    "2.7.0": {
+    "3.0.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/thumbrella-dev/thumbrella/releases/download/v2.7.0/thumbrella-v2.7.0-windows-x86_64.zip",
-            "sha256": "1b9ad64f76ede547ba21725b1d74999f3727e3a5403c1710830dd775994569b4"
+            "url": "https://github.com/thumbrella-dev/thumbrella/releases/download/v3.0.0/thumbrella-v3.0.0-windows-x86_64.zip",
+            "sha256": "9afad00e06448a8944190d15ffeedd863271f9a23ba6c222099a5378f279827f"
           },
           "install": {
             "type": "portable",

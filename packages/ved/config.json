@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.5.0"
+      "to": "0.6.0"
     },
-    "0.5.0": {
+    "0.6.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/excelano/ved/releases/download/v0.5.0/ved-x86_64-pc-windows-msvc.zip",
-            "sha256": "75a7535c3344375d5646ec8a5098c6ed6fa0d257d0c75b232e03addfed0d2dba"
+            "url": "https://github.com/excelano/ved/releases/download/v0.6.0/ved-x86_64-pc-windows-msvc.zip",
+            "sha256": "edb6542d2f943dc23ae534c5367786df43b74254144fa3c0cd15d6d90cfb2a24"
           },
           "install": {
             "type": "portable",

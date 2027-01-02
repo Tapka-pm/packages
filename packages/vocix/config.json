@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "1.5.2"
+      "to": "1.5.3"
     },
-    "1.5.2": {
+    "1.5.3": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/RTF22/VOCIX/releases/download/v1.5.2/VOCIX-v1.5.2-win-x64.zip",
-            "sha256": "7418b3f2911b1fec37044551ca142aaac6ed7691c094529a5e38ef18614c9d64"
+            "url": "https://github.com/RTF22/VOCIX/releases/download/v1.5.3/VOCIX-v1.5.3-win-x64.zip",
+            "sha256": "bd096113c838fdc529c2b5c23dfd93ce653686c2d4531efbec65c2e1be6cbe87"
           },
           "install": {
             "type": "portable",

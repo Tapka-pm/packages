@@ -4,23 +4,23 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.7.0"
+      "to": "0.8.0"
     },
-    "0.7.0": {
+    "0.8.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/asanabrial/leteo/releases/download/v0.7.0/leteo-v0.7.0-x86_64-pc-windows-msvc.zip",
-            "sha256": "fc9477ba42d3dc8b098465cb2cb3735717f8907900ca09a058b1b774aca1fc9e"
+            "url": "https://github.com/asanabrial/leteo/releases/download/v0.8.0/leteo-v0.8.0-x86_64-pc-windows-msvc.zip",
+            "sha256": "6d7729c6c738972f277e80d45ab67038aa9c349522353e294fe4599b70268352"
           },
           "install": {
             "type": "portable",
             "archive": "zip"
           },
           "commands": {
-            "leteo": "leteo-v0.7.0-x86_64-pc-windows-msvc/leteo.exe"
+            "leteo": "leteo-v0.8.0-x86_64-pc-windows-msvc/leteo.exe"
           }
         }
       }

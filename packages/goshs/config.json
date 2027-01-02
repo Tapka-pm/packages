@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "2.1.9"
+      "to": "2.2.0"
     },
-    "2.1.9": {
+    "2.2.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/goshs-labs/goshs/releases/download/v2.1.9/goshs_v2.1.9_windows_x86_64.zip",
-            "sha256": "bdc76aaf6b09d039be2d942a0345c6efa09323564996c5b77ba888913f75b196"
+            "url": "https://github.com/goshs-labs/goshs/releases/download/v2.2.0/goshs_v2.2.0_windows_x86_64.zip",
+            "sha256": "e354cbd89b5350c11a03d4a6deb95f22e12d673eaba1526af2b94f2058216906"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/goshs-labs/goshs/releases/download/v2.1.9/goshs_v2.1.9_windows_arm64.zip",
-            "sha256": "0981a1ca7fd67f7ce7e89fb5ac50891d9d46096ae454f9cf84f879b4d310844d"
+            "url": "https://github.com/goshs-labs/goshs/releases/download/v2.2.0/goshs_v2.2.0_windows_arm64.zip",
+            "sha256": "63920f2de38b102c83c9fd3fca1bfa1dfbc56758f17f2c44c3e586fab6b8e861"
           },
           "install": {
             "type": "portable",

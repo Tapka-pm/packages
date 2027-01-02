@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.17.0"
+      "to": "0.18.0"
     },
-    "0.17.0": {
+    "0.18.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/excelano/blick-cli/releases/download/v0.17.0/blick_0.17.0_windows_amd64.zip",
-            "sha256": "f3637493ac9b16bdb085be2e99869928c66fa3237bff7e48a6a7e76e15f004ae"
+            "url": "https://github.com/excelano/blick-cli/releases/download/v0.18.0/blick_0.18.0_windows_amd64.zip",
+            "sha256": "1a2f6d218f73858bfd98a8e01b78b4a8ab33dfa089b231992c03f97ed9ef7972"
           },
           "install": {
             "type": "portable",

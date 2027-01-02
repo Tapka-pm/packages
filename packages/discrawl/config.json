@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.25.2"
+      "to": "0.25.3"
     },
-    "0.25.2": {
+    "0.25.3": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/openclaw/discrawl/releases/download/v0.25.2/discrawl_0.25.2_windows_amd64.zip",
-            "sha256": "4d00a2725a713ff6660a5caba613377f07454813eb8d07647beda9ddcfd84b14"
+            "url": "https://github.com/openclaw/discrawl/releases/download/v0.25.3/discrawl_0.25.3_windows_amd64.zip",
+            "sha256": "4a9e63e3dee4adff3c1146684cb88f275d75a6449de8483063ac263b1ae65ea3"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/openclaw/discrawl/releases/download/v0.25.2/discrawl_0.25.2_windows_arm64.zip",
-            "sha256": "6d0a4260ef8504865cd858042f7c20df57bf37d1cb5efef40e3b00e047390908"
+            "url": "https://github.com/openclaw/discrawl/releases/download/v0.25.3/discrawl_0.25.3_windows_arm64.zip",
+            "sha256": "208feca9499bd2c361f2b17807b2ae06ed560787a4d4ebbab757f81c29e5ef93"
           },
           "install": {
             "type": "portable",

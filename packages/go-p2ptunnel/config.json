@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.2.39"
+      "to": "0.2.41"
     },
-    "0.2.39": {
+    "0.2.41": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/chenjia404/go-p2ptunnel/releases/download/v0.2.39/go-p2ptunnel_0.2.39_windows_amd64.zip",
-            "sha256": "c5880d1336cd1766e7aa7f1f4501609bbe207ff57c30136efbbb6658b0503997"
+            "url": "https://github.com/chenjia404/go-p2ptunnel/releases/download/v0.2.41/go-p2ptunnel_0.2.41_windows_amd64.zip",
+            "sha256": "a2a0b365ded1f01224d96f4896aaeffc8168a2ad8cb81d8d7af0d8b8d04e603c"
           },
           "install": {
             "type": "portable",

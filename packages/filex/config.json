@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "0.76.2"
+      "to": "0.76.3"
     },
-    "0.76.2": {
+    "0.76.3": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/BRF-Tech/filex/releases/download/v0.76.2/filex_0.76.2_windows_x86_64.zip",
-            "sha256": "a684d93c2493908bcae1a63ad851db76d0493fc93bbc4d0a35930a1dc4dd9ae2"
+            "url": "https://github.com/BRF-Tech/filex/releases/download/v0.76.3/filex_0.76.3_windows_x86_64.zip",
+            "sha256": "b78c3181b892a143efd47b473c55ad3f920a9b7e57d9461e307dde1dbc047db3"
           },
           "install": {
             "type": "portable",
@@ -25,8 +25,8 @@
         },
         "arm64": {
           "download": {
-            "url": "https://github.com/BRF-Tech/filex/releases/download/v0.76.2/filex_0.76.2_windows_arm64.zip",
-            "sha256": "085f3a9bfdcbb2f252c18be209f657c123e5114766d01f6ca000a967bcf9f42d"
+            "url": "https://github.com/BRF-Tech/filex/releases/download/v0.76.3/filex_0.76.3_windows_arm64.zip",
+            "sha256": "42b7b80eafd154fb0b5ffcf1248d4299fcf6538615076ba36dbdf7116c907d84"
           },
           "install": {
             "type": "portable",

@@ -4,16 +4,16 @@
   "versions": {
     "latest": {
       "type": "alias",
-      "to": "26.11.0"
+      "to": "27.1.0"
     },
-    "26.11.0": {
+    "27.1.0": {
       "type": "package",
       "dependencies": [],
       "architectures": {
         "x64": {
           "download": {
-            "url": "https://github.com/saghul/txiki.js/releases/download/v26.11.0/txiki-windows-x86_64.zip",
-            "sha256": "93879731c79039af97cece865442d300e1bcf2af0760b60aea70a2949ce7fbac"
+            "url": "https://github.com/saghul/txiki.js/releases/download/v27.1.0/txiki-windows-x86_64.zip",
+            "sha256": "9cb70e44c060d964f06ba8dda3045524cbeb05389bfd8c70a01189987beebc0b"
           },
           "install": {
             "type": "portable",
